@@ -1,0 +1,71 @@
+{
+  "updated": "2026-10-20T15:30:00Z",
+  "quotes": {
+    "ASMDEE-B.ST": {
+      "price": 173.5,
+      "previous_close": 169.0,
+      "currency": "SEK",
+      "market_time": null
+    },
+    "SATS.OL": {
+      "price": 42.95,
+      "previous_close": 42.2,
+      "currency": "NOK",
+      "market_time": null
+    },
+    "SMOP.OL": {
+      "price": 48.7,
+      "previous_close": 49.3,
+      "currency": "NOK",
+      "market_time": null
+    },
+    "ATEA.OL": {
+      "price": 158.8,
+      "previous_close": 159.6,
+      "currency": "NOK",
+      "market_time": null
+    },
+    "PROT.OL": {
+      "price": 432.0,
+      "previous_close": 432.4,
+      "currency": "NOK",
+      "market_time": null
+    },
+    "ATIC.ST": {
+      "price": 25.0,
+      "previous_close": 23.8,
+      "currency": "SEK",
+      "market_time": null
+    },
+    "DFENS.OL": {
+      "price": 12.4,
+      "previous_close": 12.7,
+      "currency": "NOK",
+      "market_time": null
+    },
+    "NAS.OL": {
+      "price": 11.15,
+      "previous_close": 10.965,
+      "currency": "NOK",
+      "market_time": null
+    },
+    "NOVO-B.CO": {
+      "price": 261.2,
+      "previous_close": 256.5,
+      "currency": "DKK",
+      "market_time": null
+    },
+    "NELLY.ST": {
+      "price": 30.3,
+      "previous_close": 30.38,
+      "currency": "SEK",
+      "market_time": null
+    }
+  },
+  "fx": {
+    "NOK": 1.0,
+    "SEK": 0.950074,
+    "DKK": 1.41406
+  },
+  "errors": []
+}
