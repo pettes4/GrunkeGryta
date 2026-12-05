@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portefølje</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --text: #1c1f24; --muted: #6b7280;
+    --line: #e5e7eb; --up: #0f8a4f; --down: #c62f2f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417; --card: #1c1f24; --text: #e8eaed; --muted: #9aa0a6;
+      --line: #2c3036; --up: #3ecf7f; --down: #ff6b6b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 1000px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 20px; }
+
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .card .label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  .card .value { font-size: 1.5rem; font-weight: 600; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .card .sub { font-size: 0.9rem; margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+  .table-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { padding: 10px 12px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 500; border-bottom: 1px solid var(--line); cursor: pointer; user-select: none; }
+  th:hover { color: var(--text); }
+  tbody tr + tr td { border-top: 1px solid var(--line); }
+  td .ticker { display: block; color: var(--muted); font-size: 0.75rem; }
+
+  .up { color: var(--up); }
+  .down { color: var(--down); }
+  .error { color: var(--down); font-size: 0.85rem; margin-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Portefølje</h1>
+  <div class="updated" id="updated">Laster…</div>
+
+  <div class="summary">
+    <div class="card">
+      <div class="label">Verdi</div>
+      <div class="value" id="total-value">–</div>
+    </div>
+    <div class="card">
+      <div class="label">I dag</div>
+      <div class="value" id="today-nok">–</div>
+      <div class="sub" id="today-pct"></div>
+    </div>
+    <div class="card">
+      <div class="label">Avkastning</div>
+      <div class="value" id="return-nok">–</div>
+      <div class="sub" id="return-pct"></div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th data-sort="name">Aksje</th>
+          <th data-sort="shares">Antall</th>
+          <th data-sort="price">Siste kurs</th>
+          <th data-sort="todayPct">I dag %</th>
+          <th data-sort="valueNok">Verdi NOK</th>
+          <th data-sort="returnNok">Avkast. NOK</th>
+          <th data-sort="returnPct">Avkast. %</th>
+          <th data-sort="weight">Andel</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="error" id="errors"></div>
+</main>
+
+<script>
+// ---------- Settings ----------
+const REFRESH_SECONDS = 60;   // how often the page re-reads prices.json
+
+// ---------- Formatting helpers ----------
+const nok = new Intl.NumberFormat("nb-NO", { maximumFractionDigits: 0 });
+const price2 = new Intl.NumberFormat("nb-NO", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const pct = new Intl.NumberFormat("nb-NO", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "always" });
+
+const signClass = (x) => (x > 0 ? "up" : x < 0 ? "down" : "");
+const formatNok = (x, signed = false) => (signed && x > 0 ? "+" : "") + nok.format(x) + " kr";
+
+// ---------- State ----------
+let rows = [];
+let sortKey = "valueNok";
+let sortDescending = true;
+
+// ---------- Loading data ----------
+async function loadHoldings() {
+  const text = await (await fetch("holdings.csv", { cache: "no-store" })).text();
+  const [header, ...lines] = text.trim().split("\n");
+  const columns = header.split(",");
+  return lines.map((line) => {
+    const values = line.split(",");
+    const row = Object.fromEntries(columns.map((c, i) => [c.trim(), values[i].trim()]));
+    row.shares = Number(row.shares);
+    row.cost_nok = Number(row.cost_nok);
+    return row;
+  });
+}
+
+async function loadPrices() {
+  // the ?t= part stops the browser/CDN from serving an old copy
+  const response = await fetch("prices.json?t=" + Date.now(), { cache: "no-store" });
+  return response.json();
+}
+
+// ---------- Calculations ----------
+function calculateRows(holdings, prices) {
+  const result = holdings.map((h) => {
+    const quote = prices.quotes[h.ticker];
+    const fxRate = prices.fx[h.currency];
+    if (!quote || !fxRate) {
+      return { ...h, missing: true, valueNok: 0, todayNok: 0, returnNok: 0 };
+    }
+    const valueNok = h.shares * quote.price * fxRate;
+    const todayNok = h.shares * (quote.price - quote.previous_close) * fxRate;
+    const returnNok = valueNok - h.cost_nok;
+    return {
+      ...h,
+      price: quote.price,
+      todayPct: (quote.price / quote.previous_close - 1) * 100,
+      valueNok,
+      todayNok,
+      returnNok,
+      returnPct: (returnNok / h.cost_nok) * 100,
+    };
+  });
+
+  const totalValue = result.reduce((sum, r) => sum + r.valueNok, 0);
+  result.forEach((r) => (r.weight = (r.valueNok / totalValue) * 100));
+  return result;
+}
+
+// ---------- Rendering ----------
+function renderSummary() {
+  const totalValue = rows.reduce((s, r) => s + r.valueNok, 0);
+  const totalToday = rows.reduce((s, r) => s + r.todayNok, 0);
+  const totalCost = rows.reduce((s, r) => s + r.cost_nok, 0);
+  const totalReturn = totalValue - totalCost;
+  const todayPct = (totalToday / (totalValue - totalToday)) * 100;
+  const returnPct = (totalReturn / totalCost) * 100;
+
+  document.getElementById("total-value").textContent = formatNok(totalValue);
+  setValue("today-nok", formatNok(totalToday, true), totalToday);
+  setValue("today-pct", pct.format(todayPct) + " %", todayPct);
+  setValue("return-nok", formatNok(totalReturn, true), totalReturn);
+  setValue("return-pct", pct.format(returnPct) + " %", returnPct);
+}
+
+function setValue(id, text, number) {
+  const element = document.getElementById(id);
+  element.textContent = text;
+  element.className = element.className.replace(/\b(up|down)\b/g, "").trim() + " " + signClass(number);
+}
+
+function renderTable() {
+  const sorted = [...rows].sort((a, b) => {
+    const x = a[sortKey], y = b[sortKey];
+    const order = typeof x === "string" ? x.localeCompare(y, "nb") : x - y;
+    return sortDescending ? -order : order;
+  });
+
+  document.getElementById("rows").innerHTML = sorted.map((r) => {
+    if (r.missing) {
+      return `<tr><td>${r.name}<span class="ticker">${r.ticker}</span></td>
+              <td colspan="7" class="down">Ingen kurs</td></tr>`;
+    }
+    return `<tr>
+      <td>${r.name}<span class="ticker">${r.ticker}</span></td>
+      <td>${nok.format(r.shares)}</td>
+      <td>${price2.format(r.price)} ${r.currency}</td>
+      <td class="${signClass(r.todayPct)}">${pct.format(r.todayPct)} %</td>
+      <td>${nok.format(r.valueNok)}</td>
+      <td class="${signClass(r.returnNok)}">${(r.returnNok > 0 ? "+" : "") + nok.format(r.returnNok)}</td>
+      <td class="${signClass(r.returnPct)}">${pct.format(r.returnPct)} %</td>
+      <td>${price2.format(r.weight)} %</td>
+    </tr>`;
+  }).join("");
+}
+
+function timeAgo(date) {
+  const minutes = Math.round((Date.now() - date) / 60000);
+  if (minutes < 60) return `${minutes} min siden`;
+  if (minutes < 60 * 24) return `${Math.round(minutes / 60)} t siden`;
+  return `${Math.round(minutes / 1440)} dager siden`;
+}
+
+function renderUpdated(prices) {
+  const updated = new Date(prices.updated);
+  const time = updated.toLocaleString("nb-NO", { dateStyle: "medium", timeStyle: "short" });
+  document.getElementById("updated").textContent =
+    `Kurser oppdatert ${time} (${timeAgo(updated)}) · kurser kan være forsinket`;
+
+  document.getElementById("errors").textContent =
+    prices.errors && prices.errors.length ? "Feil ved siste henting: " + prices.errors.join("; ") : "";
+}
+
+// ---------- Main loop ----------
+let holdings = [];
+
+async function refresh() {
+  try {
+    const prices = await loadPrices();
+    rows = calculateRows(holdings, prices);
+    renderSummary();
+    renderTable();
+    renderUpdated(prices);
+  } catch (error) {
+    document.getElementById("updated").textContent = "Klarte ikke å laste kurser: " + error;
+  }
+}
+
+document.querySelectorAll("th[data-sort]").forEach((th) => {
+  th.addEventListener("click", () => {
+    const key = th.dataset.sort;
+    sortDescending = key === sortKey ? !sortDescending : key !== "name";
+    sortKey = key;
+    renderTable();
+  });
+});
+
+(async function start() {
+  holdings = await loadHoldings();
+  await refresh();
+  setInterval(refresh, REFRESH_SECONDS * 1000);
+})();
+</script>
+</body>
+</html>
