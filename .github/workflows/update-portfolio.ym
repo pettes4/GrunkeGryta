@@ -1,0 +1,45 @@
+# Rebuilds holdings.csv and history.json whenever you upload a new transactions.csv
+# (or change tickers.csv), then fetches fresh prices for the new holdings.
+name: Update portfolio
+
+on:
+  push:
+    paths:
+      - transactions.csv
+      - tickers.csv
+      - build_portfolio.py
+  workflow_dispatch: # lets you run it manually from the Actions tab
+
+permissions:
+  contents: write
+
+# Shared with the price and news workflows so they never push at the same time
+concurrency:
+  group: commit-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build holdings and history
+        run: python build_portfolio.py
+
+      - name: Fetch prices for the new holdings
+        run: python fetch_prices.py
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add holdings.csv history.json prices.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update portfolio from transactions"
+          git pull --rebase
+          git push
