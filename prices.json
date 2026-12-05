@@ -1,71 +1,71 @@
 {
-  "updated": "2026-10-20T15:30:00Z",
+  "updated": "2026-12-05T22:23:51Z",
   "quotes": {
     "ASMDEE-B.ST": {
-      "price": 173.5,
-      "previous_close": 169.0,
+      "price": 158.6,
+      "previous_close": 155.4,
       "currency": "SEK",
-      "market_time": null
+      "market_time": 1796401770
     },
     "SATS.OL": {
-      "price": 42.95,
-      "previous_close": 42.2,
+      "price": 48.6,
+      "previous_close": 47.7,
       "currency": "NOK",
-      "market_time": null
+      "market_time": 1796397910
     },
     "SMOP.OL": {
-      "price": 48.7,
-      "previous_close": 49.3,
+      "price": 59.4,
+      "previous_close": 60.4,
       "currency": "NOK",
-      "market_time": null
+      "market_time": 1796397901
     },
     "ATEA.OL": {
-      "price": 158.8,
-      "previous_close": 159.6,
+      "price": 170.2,
+      "previous_close": 168.2,
       "currency": "NOK",
-      "market_time": null
+      "market_time": 1796397903
     },
     "PROT.OL": {
-      "price": 432.0,
-      "previous_close": 432.4,
+      "price": 514.5,
+      "previous_close": 501.5,
       "currency": "NOK",
-      "market_time": null
+      "market_time": 1796397923
     },
     "ATIC.ST": {
-      "price": 25.0,
-      "previous_close": 23.8,
+      "price": 25.4,
+      "previous_close": 24.95,
       "currency": "SEK",
-      "market_time": null
+      "market_time": 1796401774
     },
     "DFENS.OL": {
-      "price": 12.4,
-      "previous_close": 12.7,
+      "price": 14.15,
+      "previous_close": 13.35,
       "currency": "NOK",
-      "market_time": null
+      "market_time": 1796397920
     },
     "NAS.OL": {
-      "price": 11.15,
-      "previous_close": 10.965,
+      "price": 13.49,
+      "previous_close": 13.29,
       "currency": "NOK",
-      "market_time": null
+      "market_time": 1796398052
     },
     "NOVO-B.CO": {
-      "price": 261.2,
-      "previous_close": 256.5,
+      "price": 286.2,
+      "previous_close": 288.1,
       "currency": "DKK",
-      "market_time": null
+      "market_time": 1796399972
     },
     "NELLY.ST": {
-      "price": 30.3,
-      "previous_close": 30.38,
+      "price": 29.6,
+      "previous_close": 29.48,
       "currency": "SEK",
-      "market_time": null
+      "market_time": 1796401793
     }
   },
   "fx": {
     "NOK": 1.0,
-    "SEK": 0.950074,
-    "DKK": 1.41406
+    "DKK": 1.4347,
+    "SEK": 0.9557
   },
   "errors": []
 }
