@@ -272,8 +272,14 @@ function escapeHtml(text) {
 const safeLink = (url) => (url.startsWith("https://") ? escapeHtml(url) : "#");
 
 // ---------- Calculations ----------
+// Cash is a line in holdings.csv with ticker CASH: shares = amount in NOK
+const isCash = (row) => row.ticker === "CASH";
+
 function calculateRows(prices) {
   const result = holdings.map((h) => {
+    if (isCash(h)) {
+      return { ...h, price: 1, todayPct: 0, todayNok: 0, valueNok: h.shares, returnNok: 0, returnPct: 0 };
+    }
     const quote = prices.quotes[h.ticker];
     const fxRate = prices.fx[h.currency];
     if (!quote || !fxRate) {
@@ -316,10 +322,12 @@ function setText(id, text, number) {
 function renderHeader() {
   const totalValue = rows.reduce((s, r) => s + r.valueNok, 0);
   const totalToday = rows.reduce((s, r) => s + r.todayNok, 0);
-  const totalCost = rows.reduce((s, r) => s + r.cost_nok, 0);
-  const totalReturn = totalValue - totalCost;
+  // return is for the stocks only; cash adds to the total value but not to the return
+  const stocks = rows.filter((r) => !isCash(r));
+  const stockCost = stocks.reduce((s, r) => s + r.cost_nok, 0);
+  const totalReturn = stocks.reduce((s, r) => s + r.returnNok, 0);
   const todayPct = (totalToday / (totalValue - totalToday)) * 100;
-  const returnPct = (totalReturn / totalCost) * 100;
+  const returnPct = (totalReturn / stockCost) * 100;
 
   document.getElementById("total-value").innerHTML = `${nok.format(totalValue)}<small>kr</small>`;
   setText("today-nok", signed(totalToday) + " kr", totalToday);
@@ -332,18 +340,21 @@ function renderStrip() {
   const byWeight = [...rows].filter((r) => !r.missing).sort((a, b) => b.weight - a.weight);
   document.getElementById("strip").innerHTML = byWeight.map((r) => {
     const hasLabel = r.weight >= 5;
-    const label = hasLabel ? `<b>${r.name}</b><span>${pct.format(r.todayPct)} %</span>` : "";
-    return `<div class="${hasLabel ? "labelled" : ""}" style="flex:${r.weight}; background:${heatColour(r.todayPct)}"
-                 title="${r.name}: ${dec2.format(r.weight)} % av porteføljen, ${pct.format(r.todayPct)} % i dag">${label}</div>`;
+    const change = isCash(r) ? "" : `${pct.format(r.todayPct)} %`;
+    const label = hasLabel ? `<b>${r.name}</b><span>${change}</span>` : "";
+    const colour = isCash(r) ? "rgba(255,255,255,0.14)" : heatColour(r.todayPct);
+    return `<div class="${hasLabel ? "labelled" : ""}" style="flex:${r.weight}; background:${colour}"
+                 title="${r.name}: ${dec2.format(r.weight)} % av porteføljen${change ? ", " + change + " i dag" : ""}">${label}</div>`;
   }).join("");
 }
 
 function sortedRows() {
-  return [...rows].sort((a, b) => {
+  const sorted = rows.filter((r) => !isCash(r)).sort((a, b) => {
     const x = a[sortKey], y = b[sortKey];
     const order = typeof x === "string" ? x.localeCompare(y, "nb") : x - y;
     return sortDescending ? -order : order;
   });
+  return [...sorted, ...rows.filter(isCash)];   // cash always last
 }
 
 function flashClass(r) {
@@ -367,6 +378,11 @@ function returnBar(returnPct) {
 function renderTable() {
   const maxWeight = Math.max(...rows.map((r) => r.weight));
   document.getElementById("rows").innerHTML = sortedRows().map((r) => {
+    if (isCash(r)) {
+      return `<tr><td class="name">${r.name}</td><td></td><td></td><td></td>
+        <td>${nok.format(r.valueNok)}</td><td></td><td></td>
+        <td><div class="bar-cell">${dec2.format(r.weight)} %${weightBar(r.weight, maxWeight)}</div></td></tr>`;
+    }
     if (r.missing) {
       return `<tr><td class="name">${r.name}<small>${r.ticker}</small></td>
               <td colspan="7" class="down">Ingen kurs funnet for ${r.ticker}</td></tr>`;
@@ -393,7 +409,15 @@ function renderList() {
   // remember which rows were open so a refresh doesn't close them
   const open = new Set([...document.querySelectorAll("#list details[open]")].map((d) => d.dataset.ticker));
 
-  document.getElementById("list").innerHTML = sortedRows().map((r) => `
+  document.getElementById("list").innerHTML = sortedRows().map((r) => isCash(r) ? `
+    <details data-ticker="CASH">
+      <summary>
+        <span class="n">${r.name}</span>
+        <span class="v">${nok.format(r.valueNok)} kr</span>
+        <span class="t">NOK</span>
+        <span class="p">${dec2.format(r.weight)} % av totalen</span>
+      </summary>
+    </details>` : `
     <details data-ticker="${r.ticker}" ${open.has(r.ticker) ? "open" : ""}>
       <summary>
         <span class="n">${r.name}</span>

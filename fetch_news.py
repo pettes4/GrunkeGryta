@@ -37,6 +37,9 @@ NEWS_QUERIES = {
     "NELLY.ST": '"Nelly Group" OR "Nelly.com"',
     "ATIC.ST": '"Actic Group" OR "Actic aktie"',
     "ASMDEE-B.ST": '"Asmodee"',
+    "STRO.OL": '"StrongPoint"',
+    "SCATC.OL": '"Scatec"',
+    "VAR.OL": '"Vår Energi"',
 }
 
 # Which Google News edition to search, based on the ticker's exchange suffix
@@ -52,8 +55,9 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
 
 
 def read_holdings(path):
+    """Stock rows from holdings.csv (the cash line, ticker CASH, has no news)."""
     with open(path, encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        return [row for row in csv.DictReader(f) if row["ticker"] != "CASH"]
 
 
 def edition_for(ticker):

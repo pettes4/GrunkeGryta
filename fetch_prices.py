@@ -25,8 +25,9 @@ FX_SYMBOLS = {"SEK": "SEKNOK=X", "DKK": "DKKNOK=X", "EUR": "EURNOK=X", "USD": "U
 
 
 def read_holdings(path):
+    """Stock rows from holdings.csv (the cash line, ticker CASH, has no price to fetch)."""
     with open(path, encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        return [row for row in csv.DictReader(f) if row["ticker"] != "CASH"]
 
 
 def fetch_quote(symbol):
