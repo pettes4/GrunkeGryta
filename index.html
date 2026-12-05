@@ -4,102 +4,200 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portefølje</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+  /* ---------- Colours ---------- */
   :root {
-    --bg: #f6f7f9; --card: #ffffff; --text: #1c1f24; --muted: #6b7280;
-    --line: #e5e7eb; --up: #0f8a4f; --down: #c62f2f;
+    --fjord: #12263d;        /* header background */
+    --fjord-light: #1d3a5a;
+    --ice: #eef3f6;          /* page background */
+    --snow: #ffffff;         /* table background */
+    --ink: #142233;          /* main text */
+    --mist: #6c7d8f;         /* secondary text */
+    --line: #dbe4ea;
+    --gain: #1b8a6b;
+    --loss: #d0443c;
+    --gain-on-dark: #5fd3a8;
+    --loss-on-dark: #ff8a7f;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #121417; --card: #1c1f24; --text: #e8eaed; --muted: #9aa0a6;
-      --line: #2c3036; --up: #3ecf7f; --down: #ff6b6b;
+      --ice: #0e1b2a; --snow: #142538; --ink: #e6edf3; --mist: #8a9bb0;
+      --line: #22374d; --gain: #4cc597; --loss: #ff7a6e;
     }
   }
+
   * { box-sizing: border-box; }
   body {
-    margin: 0; padding: 24px; background: var(--bg); color: var(--text);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    margin: 0; background: var(--ice); color: var(--ink);
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
   }
-  main { max-width: 1000px; margin: 0 auto; }
-  h1 { font-size: 1.4rem; margin: 0 0 4px; }
-  .updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 20px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .up { color: var(--gain); }
+  .down { color: var(--loss); }
 
-  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 20px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
-  .card .label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
-  .card .value { font-size: 1.5rem; font-weight: 600; margin-top: 6px; font-variant-numeric: tabular-nums; }
-  .card .sub { font-size: 0.9rem; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  /* ---------- Header ---------- */
+  header {
+    background: radial-gradient(120% 140% at 85% -20%, var(--fjord-light), var(--fjord) 60%);
+    color: #f2f6f9; padding: 28px 0 32px;
+  }
+  .topline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; }
+  h1 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 500; font-size: 1.1rem; margin: 0; opacity: 0.85; }
+  .updated { font-size: 0.85rem; color: #a9bccd; display: flex; align-items: center; gap: 8px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #a9bccd; }
+  .dot.fresh { background: var(--gain-on-dark); box-shadow: 0 0 0 4px rgba(95, 211, 168, 0.18); }
 
-  .table-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; }
+  .total {
+    font-family: "Bricolage Grotesque", sans-serif; font-weight: 700;
+    font-size: clamp(2.8rem, 9vw, 5.2rem); letter-spacing: -0.03em; line-height: 1;
+    margin: 22px 0 14px;
+  }
+  .total small { font-size: 0.4em; font-weight: 500; letter-spacing: 0; opacity: 0.6; margin-left: 6px; }
+
+  .stats { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 1rem; }
+  .stats span.label { color: #a9bccd; margin-left: 6px; }
+  header .up { color: var(--gain-on-dark); }
+  header .down { color: var(--loss-on-dark); }
+
+  /* ---------- Heat strip ---------- */
+  .strip { display: flex; height: 64px; margin-top: 28px; border-radius: 8px; overflow: hidden; gap: 2px; }
+  .strip > div {
+    display: flex; flex-direction: column; justify-content: center;
+    min-width: 0; overflow: hidden; color: #fff; font-size: 0.78rem; line-height: 1.3;
+    transition: background-color 0.6s;
+  }
+  .strip > div.labelled { padding: 0 8px; }
+  .strip b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .strip span { opacity: 0.85; white-space: nowrap; }
+  .strip-note { font-size: 0.78rem; color: #a9bccd; margin-top: 8px; }
+
+  /* ---------- Holdings table (desktop) ---------- */
+  .holdings { margin: 28px auto 40px; }
+  .table-wrap { background: var(--snow); border-radius: 12px; border: 1px solid var(--line); overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-  th, td { padding: 10px 12px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  th, td { padding: 13px 10px; text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { padding-left: 16px; }
+  th:last-child, td:last-child { padding-right: 16px; }
   th:first-child, td:first-child { text-align: left; }
-  th { color: var(--muted); font-weight: 500; border-bottom: 1px solid var(--line); cursor: pointer; user-select: none; }
-  th:hover { color: var(--text); }
+  th {
+    color: var(--mist); font-weight: 500; font-size: 0.82rem;
+    border-bottom: 1px solid var(--line); cursor: pointer; user-select: none;
+  }
+  th:hover, th:focus-visible { color: var(--ink); }
+  th.sorted::after { content: " ↓"; }
+  th.sorted.asc::after { content: " ↑"; }
   tbody tr + tr td { border-top: 1px solid var(--line); }
-  td .ticker { display: block; color: var(--muted); font-size: 0.75rem; }
+  td.name { font-weight: 500; }
+  td.name small { display: block; color: var(--mist); font-weight: 400; font-size: 0.75rem; }
 
-  .up { color: var(--up); }
-  .down { color: var(--down); }
-  .error { color: var(--down); font-size: 0.85rem; margin-top: 12px; }
+  /* small horizontal bars inside cells */
+  .bar-cell { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+  .bar { width: 44px; height: 6px; background: var(--line); border-radius: 3px; position: relative; overflow: hidden; }
+  .bar i { position: absolute; top: 0; bottom: 0; border-radius: 3px; }
+  .bar.weight i { left: 0; background: var(--mist); }
+  .bar.diverge::before { content: ""; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--mist); opacity: 0.5; }
+
+  .pill { display: inline-block; padding: 2px 8px; border-radius: 99px; font-weight: 500; font-size: 0.85rem; }
+  .pill.up { background: color-mix(in srgb, var(--gain) 14%, transparent); }
+  .pill.down { background: color-mix(in srgb, var(--loss) 14%, transparent); }
+
+  /* flash a cell when its price changed since last refresh */
+  @keyframes flash-up { from { background: color-mix(in srgb, var(--gain) 30%, transparent); } }
+  @keyframes flash-down { from { background: color-mix(in srgb, var(--loss) 30%, transparent); } }
+  .flash-up { animation: flash-up 1.6s ease-out; }
+  .flash-down { animation: flash-down 1.6s ease-out; }
+  @media (prefers-reduced-motion: reduce) { .flash-up, .flash-down { animation: none; } }
+
+  /* ---------- Compact list (mobile) ---------- */
+  .list { display: none; background: var(--snow); border-radius: 12px; border: 1px solid var(--line); }
+  .list details + details { border-top: 1px solid var(--line); }
+  .list summary {
+    list-style: none; cursor: pointer; padding: 14px 16px;
+    display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: baseline;
+  }
+  .list summary::-webkit-details-marker { display: none; }
+  .list .n { font-weight: 500; }
+  .list .v { text-align: right; font-weight: 500; }
+  .list .t { color: var(--mist); font-size: 0.78rem; }
+  .list .p { text-align: right; font-size: 0.85rem; }
+  .list dl { margin: 0; padding: 0 16px 14px; display: grid; grid-template-columns: 1fr auto; gap: 6px; font-size: 0.85rem; }
+  .list dt { color: var(--mist); }
+  .list dd { margin: 0; text-align: right; }
+
+  @media (max-width: 720px) {
+    .table-wrap { display: none; }
+    .list { display: block; }
+    .strip { height: 28px; }
+    .strip > div.labelled { padding: 0; }
+    .strip b, .strip span { display: none; }   /* too narrow for text on phones */
+  }
+
+  .error { color: var(--loss); font-size: 0.85rem; margin-top: 12px; }
+  footer { color: var(--mist); font-size: 0.8rem; padding-bottom: 32px; }
 </style>
 </head>
 <body>
-<main>
-  <h1>Portefølje</h1>
-  <div class="updated" id="updated">Laster…</div>
 
-  <div class="summary">
-    <div class="card">
-      <div class="label">Verdi</div>
-      <div class="value" id="total-value">–</div>
+<header>
+  <div class="wrap">
+    <div class="topline">
+      <h1>Portefølje</h1>
+      <div class="updated"><span class="dot" id="dot"></span><span id="updated">Laster kurser</span></div>
     </div>
-    <div class="card">
-      <div class="label">I dag</div>
-      <div class="value" id="today-nok">–</div>
-      <div class="sub" id="today-pct"></div>
+    <div class="total" id="total-value">–</div>
+    <div class="stats">
+      <div><span id="today-nok">–</span> <span id="today-pct"></span><span class="label">i dag</span></div>
+      <div><span id="return-nok">–</span> <span id="return-pct"></span><span class="label">totalt</span></div>
     </div>
-    <div class="card">
-      <div class="label">Avkastning</div>
-      <div class="value" id="return-nok">–</div>
-      <div class="sub" id="return-pct"></div>
-    </div>
+    <div class="strip" id="strip"></div>
+    <div class="strip-note">Bredde viser andel av porteføljen, farge viser dagens bevegelse.</div>
   </div>
+</header>
 
+<section class="holdings wrap">
   <div class="table-wrap">
     <table>
       <thead>
         <tr>
-          <th data-sort="name">Aksje</th>
-          <th data-sort="shares">Antall</th>
-          <th data-sort="price">Siste kurs</th>
-          <th data-sort="todayPct">I dag %</th>
-          <th data-sort="valueNok">Verdi NOK</th>
-          <th data-sort="returnNok">Avkast. NOK</th>
-          <th data-sort="returnPct">Avkast. %</th>
-          <th data-sort="weight">Andel</th>
+          <th data-sort="name" tabindex="0">Aksje</th>
+          <th data-sort="shares" tabindex="0">Antall</th>
+          <th data-sort="price" tabindex="0">Siste kurs</th>
+          <th data-sort="todayPct" tabindex="0">I dag</th>
+          <th data-sort="valueNok" tabindex="0">Verdi NOK</th>
+          <th data-sort="returnNok" tabindex="0">Avkastning NOK</th>
+          <th data-sort="returnPct" tabindex="0">Avkastning %</th>
+          <th data-sort="weight" tabindex="0">Andel</th>
         </tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
   </div>
+  <div class="list" id="list"></div>
   <div class="error" id="errors"></div>
-</main>
+</section>
+
+<footer class="wrap">Kurser fra Yahoo Finance, forsinket ca. 15–30 minutter.</footer>
 
 <script>
 // ---------- Settings ----------
-const REFRESH_SECONDS = 60;   // how often the page re-reads prices.json
+const REFRESH_SECONDS = 60;      // how often the page re-reads prices.json
+const HEAT_MAX_PCT = 3;          // a move of ±3 % or more gets the strongest colour
 
 // ---------- Formatting helpers ----------
 const nok = new Intl.NumberFormat("nb-NO", { maximumFractionDigits: 0 });
-const price2 = new Intl.NumberFormat("nb-NO", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const dec2 = new Intl.NumberFormat("nb-NO", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const pct = new Intl.NumberFormat("nb-NO", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "always" });
 
 const signClass = (x) => (x > 0 ? "up" : x < 0 ? "down" : "");
-const formatNok = (x, signed = false) => (signed && x > 0 ? "+" : "") + nok.format(x) + " kr";
+const signed = (x) => (x > 0 ? "+" : "") + nok.format(x);
 
 // ---------- State ----------
+let holdings = [];
 let rows = [];
+let previousPrices = {};          // ticker -> price at last refresh, for the flash effect
 let sortKey = "valueNok";
 let sortDescending = true;
 
@@ -124,34 +222,48 @@ async function loadPrices() {
 }
 
 // ---------- Calculations ----------
-function calculateRows(holdings, prices) {
+function calculateRows(prices) {
   const result = holdings.map((h) => {
     const quote = prices.quotes[h.ticker];
     const fxRate = prices.fx[h.currency];
     if (!quote || !fxRate) {
-      return { ...h, missing: true, valueNok: 0, todayNok: 0, returnNok: 0 };
+      return { ...h, missing: true, price: 0, todayPct: 0, valueNok: 0, todayNok: 0, returnNok: 0, returnPct: 0 };
     }
     const valueNok = h.shares * quote.price * fxRate;
-    const todayNok = h.shares * (quote.price - quote.previous_close) * fxRate;
     const returnNok = valueNok - h.cost_nok;
     return {
       ...h,
       price: quote.price,
       todayPct: (quote.price / quote.previous_close - 1) * 100,
+      todayNok: h.shares * (quote.price - quote.previous_close) * fxRate,
       valueNok,
-      todayNok,
       returnNok,
       returnPct: (returnNok / h.cost_nok) * 100,
     };
   });
-
   const totalValue = result.reduce((sum, r) => sum + r.valueNok, 0);
   result.forEach((r) => (r.weight = (r.valueNok / totalValue) * 100));
   return result;
 }
 
+// Colour for the heat strip: red for falling, green for rising, blue-grey near zero
+function heatColour(changePct) {
+  const strength = Math.min(Math.abs(changePct) / HEAT_MAX_PCT, 1);
+  const neutral = [58, 84, 110];
+  const target = changePct >= 0 ? [27, 150, 112] : [214, 72, 62];
+  const mix = neutral.map((n, i) => Math.round(n + (target[i] - n) * strength));
+  return `rgb(${mix.join(",")})`;
+}
+
 // ---------- Rendering ----------
-function renderSummary() {
+function setText(id, text, number) {
+  const element = document.getElementById(id);
+  element.textContent = text;
+  element.classList.remove("up", "down");
+  if (signClass(number)) element.classList.add(signClass(number));
+}
+
+function renderHeader() {
   const totalValue = rows.reduce((s, r) => s + r.valueNok, 0);
   const totalToday = rows.reduce((s, r) => s + r.todayNok, 0);
   const totalCost = rows.reduce((s, r) => s + r.cost_nok, 0);
@@ -159,42 +271,93 @@ function renderSummary() {
   const todayPct = (totalToday / (totalValue - totalToday)) * 100;
   const returnPct = (totalReturn / totalCost) * 100;
 
-  document.getElementById("total-value").textContent = formatNok(totalValue);
-  setValue("today-nok", formatNok(totalToday, true), totalToday);
-  setValue("today-pct", pct.format(todayPct) + " %", todayPct);
-  setValue("return-nok", formatNok(totalReturn, true), totalReturn);
-  setValue("return-pct", pct.format(returnPct) + " %", returnPct);
+  document.getElementById("total-value").innerHTML = `${nok.format(totalValue)}<small>kr</small>`;
+  setText("today-nok", signed(totalToday) + " kr", totalToday);
+  setText("today-pct", `(${pct.format(todayPct)} %)`, todayPct);
+  setText("return-nok", signed(totalReturn) + " kr", totalReturn);
+  setText("return-pct", `(${pct.format(returnPct)} %)`, returnPct);
 }
 
-function setValue(id, text, number) {
-  const element = document.getElementById(id);
-  element.textContent = text;
-  element.className = element.className.replace(/\b(up|down)\b/g, "").trim() + " " + signClass(number);
+function renderStrip() {
+  const byWeight = [...rows].filter((r) => !r.missing).sort((a, b) => b.weight - a.weight);
+  document.getElementById("strip").innerHTML = byWeight.map((r) => {
+    const hasLabel = r.weight >= 5;
+    const label = hasLabel ? `<b>${r.name}</b><span>${pct.format(r.todayPct)} %</span>` : "";
+    return `<div class="${hasLabel ? "labelled" : ""}" style="flex:${r.weight}; background:${heatColour(r.todayPct)}"
+                 title="${r.name}: ${dec2.format(r.weight)} % av porteføljen, ${pct.format(r.todayPct)} % i dag">${label}</div>`;
+  }).join("");
 }
 
-function renderTable() {
-  const sorted = [...rows].sort((a, b) => {
+function sortedRows() {
+  return [...rows].sort((a, b) => {
     const x = a[sortKey], y = b[sortKey];
     const order = typeof x === "string" ? x.localeCompare(y, "nb") : x - y;
     return sortDescending ? -order : order;
   });
+}
 
-  document.getElementById("rows").innerHTML = sorted.map((r) => {
+function flashClass(r) {
+  const before = previousPrices[r.ticker];
+  if (before === undefined || before === r.price) return "";
+  return r.price > before ? "flash-up" : "flash-down";
+}
+
+function weightBar(weight, maxWeight) {
+  return `<span class="bar weight"><i style="width:${(weight / maxWeight) * 100}%"></i></span>`;
+}
+
+function returnBar(returnPct) {
+  // half the bar each side of the centre line; ±50 % fills one half
+  const half = Math.min(Math.abs(returnPct) / 50, 1) * 50;
+  const side = returnPct >= 0 ? `left:50%` : `right:50%`;
+  const colour = returnPct >= 0 ? "var(--gain)" : "var(--loss)";
+  return `<span class="bar diverge"><i style="${side}; width:${half}%; background:${colour}"></i></span>`;
+}
+
+function renderTable() {
+  const maxWeight = Math.max(...rows.map((r) => r.weight));
+  document.getElementById("rows").innerHTML = sortedRows().map((r) => {
     if (r.missing) {
-      return `<tr><td>${r.name}<span class="ticker">${r.ticker}</span></td>
-              <td colspan="7" class="down">Ingen kurs</td></tr>`;
+      return `<tr><td class="name">${r.name}<small>${r.ticker}</small></td>
+              <td colspan="7" class="down">Ingen kurs funnet for ${r.ticker}</td></tr>`;
     }
     return `<tr>
-      <td>${r.name}<span class="ticker">${r.ticker}</span></td>
+      <td class="name">${r.name}<small>${r.ticker}</small></td>
       <td>${nok.format(r.shares)}</td>
-      <td>${price2.format(r.price)} ${r.currency}</td>
-      <td class="${signClass(r.todayPct)}">${pct.format(r.todayPct)} %</td>
+      <td class="${flashClass(r)}">${dec2.format(r.price)} ${r.currency}</td>
+      <td><span class="pill ${signClass(r.todayPct)}">${pct.format(r.todayPct)} %</span></td>
       <td>${nok.format(r.valueNok)}</td>
-      <td class="${signClass(r.returnNok)}">${(r.returnNok > 0 ? "+" : "") + nok.format(r.returnNok)}</td>
-      <td class="${signClass(r.returnPct)}">${pct.format(r.returnPct)} %</td>
-      <td>${price2.format(r.weight)} %</td>
+      <td class="${signClass(r.returnNok)}">${signed(r.returnNok)}</td>
+      <td><div class="bar-cell"><span class="${signClass(r.returnPct)}">${pct.format(r.returnPct)} %</span>${returnBar(r.returnPct)}</div></td>
+      <td><div class="bar-cell">${dec2.format(r.weight)} %${weightBar(r.weight, maxWeight)}</div></td>
     </tr>`;
   }).join("");
+
+  document.querySelectorAll("th[data-sort]").forEach((th) => {
+    th.classList.toggle("sorted", th.dataset.sort === sortKey);
+    th.classList.toggle("asc", th.dataset.sort === sortKey && !sortDescending);
+  });
+}
+
+function renderList() {
+  // remember which rows were open so a refresh doesn't close them
+  const open = new Set([...document.querySelectorAll("#list details[open]")].map((d) => d.dataset.ticker));
+
+  document.getElementById("list").innerHTML = sortedRows().map((r) => `
+    <details data-ticker="${r.ticker}" ${open.has(r.ticker) ? "open" : ""}>
+      <summary>
+        <span class="n">${r.name}</span>
+        <span class="v ${flashClass(r)}">${nok.format(r.valueNok)} kr</span>
+        <span class="t">${r.ticker}</span>
+        <span class="p ${signClass(r.todayPct)}">${r.missing ? "Ingen kurs" : pct.format(r.todayPct) + " % i dag"}</span>
+      </summary>
+      <dl>
+        <dt>Antall</dt><dd>${nok.format(r.shares)}</dd>
+        <dt>Siste kurs</dt><dd>${dec2.format(r.price)} ${r.currency}</dd>
+        <dt>Avkastning</dt><dd class="${signClass(r.returnNok)}">${signed(r.returnNok)} kr (${pct.format(r.returnPct)} %)</dd>
+        <dt>Andel</dt><dd>${dec2.format(r.weight)} %</dd>
+      </dl>
+    </details>`).join("");
 }
 
 function timeAgo(date) {
@@ -207,35 +370,44 @@ function timeAgo(date) {
 function renderUpdated(prices) {
   const updated = new Date(prices.updated);
   const time = updated.toLocaleString("nb-NO", { dateStyle: "medium", timeStyle: "short" });
-  document.getElementById("updated").textContent =
-    `Kurser oppdatert ${time} (${timeAgo(updated)}) · kurser kan være forsinket`;
+  document.getElementById("updated").textContent = `Oppdatert ${time}, ${timeAgo(updated)}`;
+  // green dot when prices are less than 45 minutes old
+  document.getElementById("dot").classList.toggle("fresh", Date.now() - updated < 45 * 60000);
 
   document.getElementById("errors").textContent =
     prices.errors && prices.errors.length ? "Feil ved siste henting: " + prices.errors.join("; ") : "";
 }
 
-// ---------- Main loop ----------
-let holdings = [];
+function renderAll() {
+  renderHeader();
+  renderStrip();
+  renderTable();
+  renderList();
+}
 
+// ---------- Main loop ----------
 async function refresh() {
   try {
     const prices = await loadPrices();
-    rows = calculateRows(holdings, prices);
-    renderSummary();
-    renderTable();
+    rows = calculateRows(prices);
+    renderAll();
     renderUpdated(prices);
+    rows.forEach((r) => (previousPrices[r.ticker] = r.price));
   } catch (error) {
     document.getElementById("updated").textContent = "Klarte ikke å laste kurser: " + error;
   }
 }
 
+function sortBy(key) {
+  sortDescending = key === sortKey ? !sortDescending : key !== "name";
+  sortKey = key;
+  renderTable();
+  renderList();
+}
+
 document.querySelectorAll("th[data-sort]").forEach((th) => {
-  th.addEventListener("click", () => {
-    const key = th.dataset.sort;
-    sortDescending = key === sortKey ? !sortDescending : key !== "name";
-    sortKey = key;
-    renderTable();
-  });
+  th.addEventListener("click", () => sortBy(th.dataset.sort));
+  th.addEventListener("keydown", (e) => { if (e.key === "Enter") sortBy(th.dataset.sort); });
 });
 
 (async function start() {
