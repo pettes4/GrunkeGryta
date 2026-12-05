@@ -135,9 +135,64 @@
     .strip b, .strip span { display: none; }   /* too narrow for text on phones */
   }
 
+  /* ---------- History ---------- */
+  .history { margin-bottom: 40px; }
+  .history-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .history-head h2, .news h2 {
+    font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.5rem; letter-spacing: -0.01em; margin: 0 0 14px;
+  }
+  .history-head span { color: var(--mist); font-size: 0.85rem; }
+  .history-hero { display: flex; flex-wrap: wrap; gap: 12px 56px; align-items: flex-end; margin-bottom: 20px; }
+  .hero-value { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -0.02em; line-height: 1.05; }
+  .hero-value.small { font-size: clamp(1.5rem, 4vw, 2rem); }
+  .hero-label { color: var(--mist); font-size: 0.9rem; margin-top: 4px; }
+
+  .history-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-bottom: 16px; }
+  .panel { background: var(--snow); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  .panel h3 { font-size: 0.95rem; font-weight: 600; margin: 0 0 12px; }
+
+  .breakdown { display: grid; grid-template-columns: 1fr auto; gap: 7px 16px; margin: 0; font-size: 0.9rem; }
+  .breakdown dt { color: var(--mist); }
+  .breakdown dd { margin: 0; text-align: right; }
+  .breakdown .sum { border-top: 1px solid var(--line); padding-top: 7px; font-weight: 600; color: var(--ink); }
+  .breakdown .gap { height: 6px; grid-column: 1 / -1; }
+  .breakdown .muted { font-size: 0.8rem; }
+
+  :root { --pay-div: #2f6fae; --pay-cap: #b57a16; }
+  @media (prefers-color-scheme: dark) { :root { --pay-div: #5b9be0; --pay-cap: #c99236; } }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.8rem; color: var(--mist); margin-bottom: 14px; }
+  .legend .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  .swatch.div { background: var(--pay-div); }
+  .swatch.cap { background: var(--pay-cap); }
+  .bars { display: flex; align-items: flex-end; gap: 10px; height: 190px; }
+  .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; min-width: 0; }
+  .bar-col .amount { font-size: 0.75rem; color: var(--ink); margin-bottom: 4px; white-space: nowrap; }
+  .bar-col .stack { width: 100%; max-width: 44px; display: flex; flex-direction: column-reverse; gap: 2px; }
+  .bar-col .stack i { display: block; width: 100%; }
+  .bar-col .stack i:last-child { border-radius: 4px 4px 0 0; }
+  .bar-col .stack i.div { background: var(--pay-div); }
+  .bar-col .stack i.cap { background: var(--pay-cap); }
+  .bar-col .year { font-size: 0.78rem; color: var(--mist); margin-top: 6px; border-top: 1px solid var(--line); width: 100%; text-align: center; padding-top: 4px; }
+
+  .closed-positions summary { cursor: pointer; font-weight: 600; font-size: 0.95rem; }
+  .closed-positions summary span { color: var(--mist); font-weight: 400; margin-left: 6px; }
+  .closed-scroll { overflow-x: auto; margin-top: 12px; }
+  .closed-positions table { font-size: 0.85rem; }
+  .closed-positions th, .closed-positions td { padding: 8px 10px; }
+  .closed-positions th { cursor: default; }
+  .closed-positions td.name { white-space: normal; min-width: 140px; }
+  .note { color: var(--mist); font-size: 0.78rem; margin: 10px 0 0; }
+
+  @media (max-width: 720px) {
+    .history-grid { grid-template-columns: 1fr; }
+    .hide-narrow { display: none; }
+    .closed-positions { padding: 16px 12px; }
+    .closed-positions th, .closed-positions td { padding: 8px 6px; }
+    .closed-positions td.name { min-width: 0; }
+  }
+
   /* ---------- News ---------- */
   .news { margin-bottom: 40px; }
-  .news h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.5rem; letter-spacing: -0.01em; margin: 0 0 14px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
   .chips button {
     font: inherit; font-size: 0.85rem; cursor: pointer; padding: 5px 12px; border-radius: 99px;
@@ -204,6 +259,53 @@
   <div class="error" id="errors"></div>
 </section>
 
+<section class="history wrap" id="history-section" hidden>
+  <div class="history-head">
+    <h2>Hele perioden</h2>
+    <span id="history-since"></span>
+  </div>
+
+  <div class="history-hero">
+    <div>
+      <div class="hero-value" id="h-gain">–</div>
+      <div class="hero-label" id="h-gain-pct"></div>
+    </div>
+    <div>
+      <div class="hero-value small" id="h-xirr">–</div>
+      <div class="hero-label">årlig avkastning, pengevektet</div>
+    </div>
+  </div>
+
+  <div class="history-grid">
+    <div class="panel">
+      <h3>Regnestykket</h3>
+      <dl class="breakdown" id="h-breakdown"></dl>
+    </div>
+    <div class="panel">
+      <h3>Utbetalinger per år</h3>
+      <div class="legend">
+        <span><i class="swatch div"></i>Utbytte etter kildeskatt</span>
+        <span><i class="swatch cap"></i>Tilbakebetalt kapital</span>
+      </div>
+      <div class="bars" id="h-bars"></div>
+    </div>
+  </div>
+
+  <details class="panel closed-positions">
+    <summary id="h-closed-summary">Avsluttede posisjoner</summary>
+    <div class="closed-scroll">
+      <table>
+        <thead>
+          <tr><th>Aksje</th><th class="hide-narrow">Periode</th><th class="hide-narrow">Solgt for</th><th>Resultat NOK</th><th>Resultat %</th></tr>
+        </thead>
+        <tbody id="h-closed"></tbody>
+      </table>
+      <p class="note">Resultat er alt du fikk ut av aksjen (salg, utbytte og tilbakebetalt kapital) minus det du betalte, i kroner og etter gebyrer. Prosent er av det du kjøpte for. Fusjoner og fisjoner er slått sammen til én rad.</p>
+    </div>
+  </details>
+  <div class="error" id="history-warnings"></div>
+</section>
+
 <section class="news wrap" id="news-section" hidden>
   <h2>Nyheter</h2>
   <div class="chips" id="news-filter"></div>
@@ -235,6 +337,7 @@ let news = [];                    // headlines from news.json
 let newsFilter = null;            // ticker to show news for, or null for all
 
 const MAX_NEWS_SHOWN = 20;
+let historyData = null;           // all-time figures from history.json
 
 // ---------- Loading data ----------
 async function loadHoldings() {
@@ -263,6 +366,11 @@ async function loadNews() {
   const response = await fetch("news.json?t=" + Date.now(), { cache: "no-store" });
   if (!response.ok) return [];    // no news.json yet: the news section just stays hidden
   return (await response.json()).items || [];
+}
+
+async function loadHistory() {
+  const response = await fetch("history.json?t=" + Date.now(), { cache: "no-store" });
+  return response.ok ? response.json() : null;   // no history.json: the section stays hidden
 }
 
 // Headlines come from outside sources, so escape them before putting them in the page
@@ -469,6 +577,106 @@ function renderNews() {
     : `<li class="news-empty">Ingen nyheter for denne aksjen de siste to ukene.</li>`;
 }
 
+// ---------- All-time history ----------
+
+// Money-weighted annual return (XIRR): the yearly rate that makes all deposits,
+// withdrawals and today's value add up to zero. Solved by bisection.
+function annualReturn(cashflows, valueToday) {
+  const flows = cashflows.map((c) => ({ t: new Date(c.date), amount: -c.amount }));  // deposits are money out of your pocket
+  flows.push({ t: new Date(), amount: valueToday });
+  const start = flows[0].t;
+  const presentValue = (rate) =>
+    flows.reduce((sum, f) => sum + f.amount / Math.pow(1 + rate, (f.t - start) / (365.25 * 86400000)), 0);
+
+  let low = -0.99, high = 10;
+  if (presentValue(low) * presentValue(high) > 0) return null;   // no solution in range
+  for (let i = 0; i < 200; i++) {
+    const mid = (low + high) / 2;
+    if (presentValue(low) * presentValue(mid) <= 0) high = mid; else low = mid;
+  }
+  return ((low + high) / 2) * 100;
+}
+
+const formatDate = (iso) => new Date(iso).toLocaleDateString("nb-NO", { day: "numeric", month: "short", year: "numeric" });
+const monthYear = (iso) => new Date(iso).toLocaleDateString("nb-NO", { month: "short", year: "numeric" });
+
+function renderHistory() {
+  const h = historyData;
+  document.getElementById("history-section").hidden = !h;
+  if (!h) return;
+
+  // live numbers, based on today's prices
+  const valueToday = rows.reduce((s, r) => s + r.valueNok, 0);
+  const unrealised = rows.filter((r) => !isCash(r)).reduce((s, r) => s + r.returnNok, 0);
+  const netDeposits = h.deposits + h.withdrawals;
+  const gain = valueToday - netDeposits;
+  const dividendsNet = h.dividends_total + h.withholding_total;
+  const xirr = annualReturn(h.cashflows, valueToday);
+
+  document.getElementById("history-since").textContent = `Siden ${formatDate(h.first_date)}`;
+  setText("h-gain", signed(gain) + " kr", gain);
+  document.getElementById("h-gain-pct").textContent =
+    `gevinst totalt, ${pct.format((gain / netDeposits) * 100)} % av netto innskudd`;
+  setText("h-xirr", xirr === null ? "–" : `${pct.format(xirr)} %`, xirr);
+
+  const line = (label, value, extra = "") =>
+    `<dt class="${extra}">${label}</dt><dd class="${extra} ${extra.includes("sign") ? signClass(value) : ""}">${extra.includes("sign") ? signed(value) : nok.format(value)} kr</dd>`;
+  document.getElementById("h-breakdown").innerHTML = [
+    line("Satt inn", h.deposits),
+    line("Tatt ut", h.withdrawals),
+    line("Netto innskudd", netDeposits, "sum"),
+    line("Verdi i dag, aksjer og kontanter", valueToday),
+    line("Gevinst", gain, "sum sign"),
+    `<div class="gap"></div>`,
+    line("Urealisert, aksjene du eier nå", unrealised, "sign"),
+    line("Realisert, solgte aksjer", h.realised_total, "sign"),
+    line("Utbytte etter kildeskatt", dividendsNet, "sign"),
+    line("Plattformavgift", h.platform_fees_total, "sign"),
+    `<div class="gap"></div>`,
+    line("Herav kurtasje og valutagebyr", h.brokerage_total, "muted"),
+    line("Herav tilbakebetalt kapital", h.capital_returns_total, "muted"),
+  ].join("");
+
+  renderPayoutBars(h.payouts_by_year);
+  renderClosedPositions(h.closed_positions);
+
+  document.getElementById("history-warnings").textContent = (h.warnings || []).join(" ");
+}
+
+function renderPayoutBars(years) {
+  const totals = years.map((y) => y.dividends + y.withholding + y.capital_returns);
+  const max = Math.max(...totals, 1);
+  const height = (value) => `${(Math.max(value, 0) / max) * 150}px`;   // 150px = tallest bar
+
+  document.getElementById("h-bars").innerHTML = years.map((y, i) => {
+    const dividends = y.dividends + y.withholding;
+    const tooltip = `${y.year}: utbytte ${nok.format(dividends)} kr, tilbakebetalt kapital ${nok.format(y.capital_returns)} kr`;
+    return `<div class="bar-col" title="${tooltip}">
+      <span class="amount">${nok.format(totals[i])}</span>
+      <div class="stack">
+        ${dividends > 0 ? `<i class="div" style="height:${height(dividends)}"></i>` : ""}
+        ${y.capital_returns > 0 ? `<i class="cap" style="height:${height(y.capital_returns)}"></i>` : ""}
+      </div>
+      <span class="year">${y.year}</span>
+    </div>`;
+  }).join("");
+}
+
+function renderClosedPositions(closed) {
+  const total = closed.reduce((s, c) => s + c.result_nok, 0);
+  document.getElementById("h-closed-summary").innerHTML =
+    `Avsluttede posisjoner <span>${closed.length} aksjer, ${signed(total)} kr samlet</span>`;
+
+  document.getElementById("h-closed").innerHTML = closed.map((c) => `
+    <tr>
+      <td class="name">${escapeHtml(c.name)}</td>
+      <td class="hide-narrow">${monthYear(c.first_buy || c.last_sale)} – ${monthYear(c.last_sale)}</td>
+      <td class="hide-narrow">${nok.format(c.sold_nok)}</td>
+      <td class="${signClass(c.result_nok)}">${signed(c.result_nok)}</td>
+      <td class="${signClass(c.result_pct)}">${c.result_pct === null ? "–" : pct.format(c.result_pct) + " %"}</td>
+    </tr>`).join("");
+}
+
 document.getElementById("news-filter").addEventListener("click", (event) => {
   const button = event.target.closest("button");
   if (!button) return;
@@ -504,10 +712,14 @@ function renderAll() {
 // ---------- Main loop ----------
 async function refresh() {
   try {
-    const [prices, latestNews] = await Promise.all([loadPrices(), loadNews().catch(() => news)]);
+    const [prices, latestNews, latestHistory] = await Promise.all([
+      loadPrices(), loadNews().catch(() => news), loadHistory().catch(() => historyData),
+    ]);
     news = latestNews;
+    historyData = latestHistory;
     rows = calculateRows(prices);
     renderAll();
+    renderHistory();
     renderNews();
     renderUpdated(prices);
     rows.forEach((r) => (previousPrices[r.ticker] = r.price));
