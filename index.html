@@ -135,6 +135,31 @@
     .strip b, .strip span { display: none; }   /* too narrow for text on phones */
   }
 
+  /* ---------- News ---------- */
+  .news { margin-bottom: 40px; }
+  .news h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.5rem; letter-spacing: -0.01em; margin: 0 0 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .chips button {
+    font: inherit; font-size: 0.85rem; cursor: pointer; padding: 5px 12px; border-radius: 99px;
+    border: 1px solid var(--line); background: var(--snow); color: var(--ink);
+  }
+  .chips button:hover { border-color: var(--mist); }
+  .chips button[aria-pressed="true"] { background: var(--fjord); border-color: var(--fjord); color: #fff; }
+  .chips button span { color: var(--mist); margin-left: 4px; }
+  .chips button[aria-pressed="true"] span { color: #a9bccd; }
+  .news-list { list-style: none; margin: 0; padding: 0; background: var(--snow); border: 1px solid var(--line); border-radius: 12px; }
+  .news-list li { padding: 14px 16px; }
+  .news-list li + li { border-top: 1px solid var(--line); }
+  .news-list a { color: var(--ink); text-decoration: none; font-weight: 500; line-height: 1.4; }
+  .news-list a:hover { text-decoration: underline; }
+  .news-meta { color: var(--mist); font-size: 0.8rem; margin-top: 4px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+  .news-meta .tag { color: var(--ink); background: var(--ice); border-radius: 4px; padding: 1px 6px; }
+  .news-empty { color: var(--mist); }
+  .list .headlines { list-style: none; margin: 0; padding: 0 16px 14px; font-size: 0.85rem; }
+  .list .headlines li + li { margin-top: 8px; }
+  .list .headlines a { color: var(--ink); }
+  .list .headlines small { display: block; color: var(--mist); }
+
   .error { color: var(--loss); font-size: 0.85rem; margin-top: 12px; }
   footer { color: var(--mist); font-size: 0.8rem; padding-bottom: 32px; }
 </style>
@@ -179,6 +204,12 @@
   <div class="error" id="errors"></div>
 </section>
 
+<section class="news wrap" id="news-section" hidden>
+  <h2>Nyheter</h2>
+  <div class="chips" id="news-filter"></div>
+  <ul class="news-list" id="news-list"></ul>
+</section>
+
 <footer class="wrap">Kurser fra Yahoo Finance, forsinket ca. 15–30 minutter.</footer>
 
 <script>
@@ -200,6 +231,10 @@ let rows = [];
 let previousPrices = {};          // ticker -> price at last refresh, for the flash effect
 let sortKey = "valueNok";
 let sortDescending = true;
+let news = [];                    // headlines from news.json
+let newsFilter = null;            // ticker to show news for, or null for all
+
+const MAX_NEWS_SHOWN = 20;
 
 // ---------- Loading data ----------
 async function loadHoldings() {
@@ -218,8 +253,23 @@ async function loadHoldings() {
 async function loadPrices() {
   // the ?t= part stops the browser/CDN from serving an old copy
   const response = await fetch("prices.json?t=" + Date.now(), { cache: "no-store" });
+  if (!response.ok) {
+    throw new Error(`fant ikke prices.json (HTTP ${response.status}). Ligger filen i samme mappe som index.html?`);
+  }
   return response.json();
 }
+
+async function loadNews() {
+  const response = await fetch("news.json?t=" + Date.now(), { cache: "no-store" });
+  if (!response.ok) return [];    // no news.json yet: the news section just stays hidden
+  return (await response.json()).items || [];
+}
+
+// Headlines come from outside sources, so escape them before putting them in the page
+function escapeHtml(text) {
+  return String(text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+}
+const safeLink = (url) => (url.startsWith("https://") ? escapeHtml(url) : "#");
 
 // ---------- Calculations ----------
 function calculateRows(prices) {
@@ -357,8 +407,50 @@ function renderList() {
         <dt>Avkastning</dt><dd class="${signClass(r.returnNok)}">${signed(r.returnNok)} kr (${pct.format(r.returnPct)} %)</dd>
         <dt>Andel</dt><dd>${dec2.format(r.weight)} %</dd>
       </dl>
+      ${headlinesFor(r.ticker, 2)}
     </details>`).join("");
 }
+
+// The latest few headlines for one stock, shown when a row is opened on mobile
+function headlinesFor(ticker, count) {
+  const items = news.filter((n) => n.ticker === ticker).slice(0, count);
+  if (!items.length) return "";
+  return `<ul class="headlines">${items.map((n) => `
+    <li><a href="${safeLink(n.link)}" target="_blank" rel="noopener">${escapeHtml(n.title)}</a>
+        <small>${escapeHtml(n.source)}, ${timeAgo(new Date(n.published))}</small></li>`).join("")}
+  </ul>`;
+}
+
+function renderNews() {
+  document.getElementById("news-section").hidden = news.length === 0;
+  if (!news.length) return;
+
+  // one filter button per stock that has news, plus "Alle"
+  const counts = {};
+  news.forEach((n) => (counts[n.ticker] = (counts[n.ticker] || 0) + 1));
+  const stocks = holdings.filter((h) => counts[h.ticker]);
+  const button = (ticker, label, count) =>
+    `<button data-ticker="${ticker || ""}" aria-pressed="${newsFilter === ticker}">${escapeHtml(label)}<span>${count}</span></button>`;
+  document.getElementById("news-filter").innerHTML =
+    button(null, "Alle", news.length) + stocks.map((h) => button(h.ticker, h.name, counts[h.ticker])).join("");
+
+  const shown = news.filter((n) => !newsFilter || n.ticker === newsFilter).slice(0, MAX_NEWS_SHOWN);
+  document.getElementById("news-list").innerHTML = shown.length
+    ? shown.map((n) => `
+      <li>
+        <a href="${safeLink(n.link)}" target="_blank" rel="noopener">${escapeHtml(n.title)}</a>
+        <div class="news-meta"><span class="tag">${escapeHtml(n.name)}</span>
+          <span>${escapeHtml(n.source)}</span><span>${timeAgo(new Date(n.published))}</span></div>
+      </li>`).join("")
+    : `<li class="news-empty">Ingen nyheter for denne aksjen de siste to ukene.</li>`;
+}
+
+document.getElementById("news-filter").addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  newsFilter = button.dataset.ticker || null;
+  renderNews();
+});
 
 function timeAgo(date) {
   const minutes = Math.round((Date.now() - date) / 60000);
@@ -388,9 +480,11 @@ function renderAll() {
 // ---------- Main loop ----------
 async function refresh() {
   try {
-    const prices = await loadPrices();
+    const [prices, latestNews] = await Promise.all([loadPrices(), loadNews().catch(() => news)]);
+    news = latestNews;
     rows = calculateRows(prices);
     renderAll();
+    renderNews();
     renderUpdated(prices);
     rows.forEach((r) => (previousPrices[r.ticker] = r.price));
   } catch (error) {
