@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-05T22:23:51Z",
+  "updated": "2026-12-05T22:42:56Z",
   "quotes": {
-    "ASMDEE-B.ST": {
-      "price": 158.6,
-      "previous_close": 155.4,
-      "currency": "SEK",
-      "market_time": 1796401770
-    },
     "SATS.OL": {
       "price": 48.6,
       "previous_close": 47.7,
@@ -19,23 +13,47 @@
       "currency": "NOK",
       "market_time": 1796397901
     },
-    "ATEA.OL": {
-      "price": 170.2,
-      "previous_close": 168.2,
-      "currency": "NOK",
-      "market_time": 1796397903
-    },
     "PROT.OL": {
       "price": 514.5,
       "previous_close": 501.5,
       "currency": "NOK",
       "market_time": 1796397923
     },
+    "ASMDEE-B.ST": {
+      "price": 158.6,
+      "previous_close": 155.4,
+      "currency": "SEK",
+      "market_time": 1796401770
+    },
+    "ATEA.OL": {
+      "price": 170.2,
+      "previous_close": 168.2,
+      "currency": "NOK",
+      "market_time": 1796397903
+    },
     "ATIC.ST": {
       "price": 25.4,
       "previous_close": 24.95,
       "currency": "SEK",
       "market_time": 1796401774
+    },
+    "STRO.OL": {
+      "price": 11.6,
+      "previous_close": 11.4,
+      "currency": "NOK",
+      "market_time": 1796397928
+    },
+    "SCATC.OL": {
+      "price": 90.05,
+      "previous_close": 90.0,
+      "currency": "NOK",
+      "market_time": 1796397914
+    },
+    "VAR.OL": {
+      "price": 44.31,
+      "previous_close": 44.9,
+      "currency": "NOK",
+      "market_time": 1796398078
     },
     "DFENS.OL": {
       "price": 14.15,
