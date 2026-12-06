@@ -1,0 +1,160 @@
+{
+  "updated": "2026-12-06T10:21:01Z",
+  "events": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "type": "ex_dividend",
+      "date": "2018-12-20",
+      "estimated": false
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "type": "ex_dividend",
+      "date": "2019-05-17",
+      "estimated": false
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "type": "ex_dividend",
+      "date": "2023-04-19",
+      "estimated": false
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "type": "ex_dividend",
+      "date": "2023-04-28",
+      "estimated": false
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "type": "ex_dividend",
+      "date": "2024-12-13",
+      "estimated": false
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "type": "ex_dividend",
+      "date": "2026-05-07",
+      "estimated": false
+    },
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "type": "ex_dividend",
+      "date": "2026-05-08",
+      "estimated": false
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "type": "ex_dividend",
+      "date": "2026-08-14",
+      "estimated": false
+    },
+    {
+      "ticker": "SATS.OL",
+      "name": "SATS",
+      "type": "ex_dividend",
+      "date": "2026-08-24",
+      "estimated": false
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "type": "ex_dividend",
+      "date": "2026-10-27",
+      "estimated": false
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "type": "ex_dividend",
+      "date": "2026-11-17",
+      "estimated": false
+    },
+    {
+      "ticker": "ATEA.OL",
+      "name": "Atea",
+      "type": "ex_dividend",
+      "date": "2026-11-18",
+      "estimated": false
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "type": "ex_dividend",
+      "date": "2027-01-05",
+      "estimated": false
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "type": "earnings",
+      "date": "2027-01-27",
+      "estimated": false
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "type": "earnings",
+      "date": "2027-01-29",
+      "estimated": false
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "type": "earnings",
+      "date": "2027-02-03",
+      "estimated": false
+    },
+    {
+      "ticker": "ATEA.OL",
+      "name": "Atea",
+      "type": "earnings",
+      "date": "2027-02-09",
+      "estimated": true
+    },
+    {
+      "ticker": "SATS.OL",
+      "name": "SATS",
+      "type": "earnings",
+      "date": "2027-02-09",
+      "estimated": false
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "type": "earnings",
+      "date": "2027-02-09",
+      "estimated": false
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "type": "earnings",
+      "date": "2027-02-10",
+      "estimated": false
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "type": "earnings",
+      "date": "2027-02-11",
+      "estimated": true
+    },
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "type": "earnings",
+      "date": "2027-02-17",
+      "estimated": false
+    }
+  ],
+  "errors": []
+}
