@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-06T11:45:21Z",
+  "updated": "2026-12-06T12:26:10Z",
   "items": [
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Når slankekultur pakkes inn i gavepapir",
-      "source": "Aftenposten",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
-      "published": "2026-12-06T07:00:00Z"
-    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -104,14 +96,6 @@
       "source": "Investornytt",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YN3AzODRPYXNhVWVRZksyb0xnVDByVThVWDd2MUtkZWJLNGNxWE55cFFHQXVJc2pvR0wxT2ZXRGREOGNCRDFZZUxPbHVHdkJ1eGVZdHduNG1sU0QweUJEOUFvRmxiUWxOX3c?oc=5",
       "published": "2026-12-04T13:30:47Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Legemiddelkonsern mobiliserer etter mulig dataangrep",
-      "source": "TechWatch",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zeGN0d3QxcDA4OV9PX0w4eHJTR0drU0VLVkRLc0cxMENLM2pVS0VxX1laZEh6Sk1CTkRrTkVVc1M1c2lCbGlQY29NNDlPUkpwbmRtT29OdnM5b3JwbFpubkNveXEzbjhH?oc=5",
-      "published": "2026-12-04T13:30:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -250,22 +234,6 @@
       "published": "2026-12-03T07:28:40Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Ny USA-seier for Novo Nordisk",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
-      "published": "2026-12-03T06:30:51Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo får godkjent høyere dose av Ozempic-tabletten i USA",
-      "source": "MEDWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xNkVpd3RxNlpnRVBKT3M2UDlLeTZ3eUUyM2kyM2FfNE1QcHdTd19waENldURwcDlBejQydWpONndpeG1sd05BaWFIUmIzQjVTRUNDcTUtS0haNjRFak1qYkRHYjlXaDZMczdKZ29qLTZKR2s?oc=5",
-      "published": "2026-12-03T06:25:08Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "LUFTFART: UENDRET PASSASJERTRAFIKK VED SWEDAVIAS FLYPLASSER I NOVEMBER",
@@ -282,30 +250,6 @@
       "published": "2026-12-03T04:00:00Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "(+) Novo felles for Wegovy– reklame",
-      "source": "Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzdxUndraG9sUXdOQnotUVhzT3dHNmpTTUJlc21URWJITFBNY1oybnRVSS16ZndOTDB6dWNSajJoMEZUU1czOGFGTWtqLXZCcExjRXBBd1FTNndUcFA3dm9hQVY5eW9tZmVRbXRMZ3dSNUZYdkM4Y1dlTFVLbkNrLThtVG5fMXUtQkZfX0hCdXRWODVqT0hHRFptQ0E5MjV3YXkxWGVyS1FkTTBzTlo4Wg?oc=5",
-      "published": "2026-12-02T14:54:43Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo Nordisk åpner autonomt KI-laboratorium og global bioteknologisk inkubator",
-      "source": "Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
-      "published": "2026-12-02T13:42:04Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo sier opp ansatte igjen i Danmark",
-      "source": "MEDWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
-      "published": "2026-12-02T12:19:59Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
@@ -320,14 +264,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09vZEJEdkNRX0pRcFUweDhzMG84WjFRRjJlVU03amR3bnV6NVpMWXlBWFpwM0dMZmNjd3ZHUUZqYmhJS200aEk1WVFrU2YwVHZXM3huWWctS0Q2d1AzcWtNUDJfVmcyT2g3T3RwNktiT1kyUzhNUFJFaUFEZlNJaWlGenNydXVYUnRJbGhleFk2aThfbzRjRGxsNXU3UmpLMDZScmY1RmgyVUJacEh1N1Fn?oc=5",
       "published": "2026-12-02T07:19:36Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Vekstutsiktene for nordiske aksjer er fortsatt gode",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkJVaVBZc08tYjZ3cENmUS11eTU3djFxb0xkWVl6T1ZnVG9yWGp0NUliR1RSanhiY3RuYjY4QmtpaVJnNWVodDg0dFk1N3E1ME5mLWI2WXJ2LVR5YVpGU1J3T3pFOXo5YnNZcFdoTGFLX3hXVWlnSHpYMmRMNkZ3eTh6UFFmQU9MUlEycWt2SzJZWWJ4bERKazFiZjBGTEdSajVXVzk3cXI?oc=5",
-      "published": "2026-12-01T19:13:17Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -522,14 +458,6 @@
       "published": "2026-11-26T08:00:00Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Thor Medical stanser opptrappingen – StrongPoint inngår strategisk avtale",
-      "source": "Investornytt",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFBjWUZCTzhnMldsZ0x3M1dnNFNFdzlhMk9fWTFLN0JjQWMtUWp0a2tJaXRJZkRlVjdZUWhfeEptcnVCaFlCYnhKdlJkLTRnQmxFV3JKdnIzdVZmQnVTYWtHTWZLbmxXcFRkSkpYM0RvT2VNdUx1UjNIeHlScElXYWVFdFVpa21RdUxQd2tsc21NNzVwcjdsaVREV1pTS0NGTDl3TWQtR0RYSFZKWFExU282ank?oc=5",
-      "published": "2026-11-26T07:37:03Z"
-    },
-    {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
       "title": "Swedbank Robur flaggar upp i Mips",
@@ -546,5 +474,7 @@
       "published": "2026-11-23T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "NOVO-B.CO: HTTP Error 429: Too Many Requests"
+  ]
 }
