@@ -40,7 +40,7 @@ OUTPUT_FILE = "market_history.json"
 CHARTS_DIR = "charts"
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
 HISTORY_URL = ("https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
-               "?period1={start}&period2={end}&interval=1d&events=split")
+               "?period1={start}&period2={end}&interval=1d&events=div%2Csplit")
 SEARCH_URL = "https://query2.finance.yahoo.com/v1/finance/search?q={query}&quotesCount=6&newsCount=0"
 
 # Yahoo suffix for each country prefix of an ISIN, used to pick the right listing
@@ -57,12 +57,22 @@ def get_json(url):
         return json.load(response)
 
 
-def fetch_closes(symbol, start, end):
-    """Daily closing prices [(date, close)], as they were traded that day (splits undone)."""
+def fetch_closes(symbol, start, end, with_dividends=False):
+    """Daily closing prices [(date, close)], as they were traded that day (splits undone).
+    With with_dividends=True, also the dividends per share [(ex-date, amount)] in that period."""
     to_unix = lambda d: int(datetime(d.year, d.month, d.day, tzinfo=timezone.utc).timestamp())
     data = get_json(HISTORY_URL.format(symbol=urllib.parse.quote(symbol), start=to_unix(start),
                                        end=to_unix(end + timedelta(days=1))))
-    return parse_closes(data["chart"]["result"][0])
+    result = data["chart"]["result"][0]
+    if with_dividends:
+        return parse_closes(result), parse_dividends(result)
+    return parse_closes(result)
+
+
+def parse_dividends(result):
+    dividends = (result.get("events") or {}).get("dividends") or {}
+    return sorted((datetime.fromtimestamp(d["date"], tz=timezone.utc).date(), d["amount"])
+                  for d in dividends.values() if d.get("amount"))
 
 
 def parse_closes(result):
@@ -233,17 +243,25 @@ def main():
             s["ticker"] = None
 
     # 2. daily prices per security, checked against your trade prices
-    prices = {}
+    prices, dividends = {}, {}
     for key, s in secs.items():
-        held_from = s["shares"][0][0]
-        held_to = today if s["shares"][-1][1] > 0 else s["shares"][-1][0]
+        held_now = s["shares"][-1][1] > 0
+        start = s["shares"][0][0] - timedelta(days=40)
+        if held_now:
+            start = min(start, today - timedelta(days=400))   # a full year of dividends, even if bought recently
+        end = today if held_now else min(today, s["shares"][-1][0] + timedelta(days=40))
         if not s["ticker"]:
             notes.append(f"{s['name']}: ingen ticker, bruker handelskurser")
             continue
         try:
-            points = fetch_closes(s["ticker"], held_from - timedelta(days=40), min(today, held_to + timedelta(days=40)))
+            points, paid = fetch_closes(s["ticker"], start, end, with_dividends=True)
             if matches_trades(points, s["trade_prices"]):
                 prices[key] = points
+                if held_now:
+                    dividends[LINKED.get(s["name"], s["name"])] = {
+                        "currency": s["currency"],
+                        "per_share": [[d.isoformat(), round(a, 6)] for d, a in paid],
+                    }
             else:
                 notes.append(f"{s['name']} ({s['ticker']}): Yahoo-kurs stemmer ikke med handelskurser, bruker handelskurser")
         except Exception as error:
@@ -306,6 +324,7 @@ def main():
         "market_price_share": coverage,     # % of the curve valued with real market prices
         "year_start": year_start or previous.get("year_start"),
         "charts": charts,
+        "dividends": dividends,             # per share, by ex-date, for stocks held now
         "found_tickers": found_tickers,
         "notes": notes,
         "errors": errors,
