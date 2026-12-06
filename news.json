@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:45:12Z",
+  "updated": "2026-12-06T21:44:02Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -88,6 +88,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
       "published": "2026-12-04T15:39:35Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Investorene lastet opp: Dette er ukens heteste aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa25IcllaSkRCMHMtaDdUTThfZllQM3l5S2ZVN1NoX0loaEt6bzR1QlVQOVdJbXdraUVwblVUR3pQWXdWYS0tZUhMRWppR3hBNFJmOWwzdi1XbnNMYTE3SnFQTTQzQWJYY3pmcExXZERmUFQ4NmUtVFdQTThPbUVrdmtUWDdkckRxVVhfNUZfckI5SGV2RFVNc3VJU1BYclMzMXo1aTVrUmZsUQ?oc=5",
+      "published": "2026-12-04T14:16:39Z"
     },
     {
       "ticker": "VAR.OL",
@@ -266,14 +274,6 @@
       "published": "2026-12-03T06:30:51Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo får godkjent høyere dose av Ozempic-tabletten i USA",
-      "source": "MEDWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xNkVpd3RxNlpnRVBKT3M2UDlLeTZ3eUUyM2kyM2FfNE1QcHdTd19waENldURwcDlBejQydWpONndpeG1sd05BaWFIUmIzQjVTRUNDcTUtS0haNjRFak1qYkRHYjlXaDZMczdKZ29qLTZKR2s?oc=5",
-      "published": "2026-12-03T06:25:08Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "LUFTFART: UENDRET PASSASJERTRAFIKK VED SWEDAVIAS FLYPLASSER I NOVEMBER",
@@ -338,14 +338,6 @@
       "published": "2026-12-01T19:13:17Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "BØRS: ARCTIC BYTTER UT FIRE AKSJER I TOPPVALGPORTEFØLJE",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnN4LWJPS0lqSFBPc0M0VWNLNWlFRnR2bXc2aVNxa0RCNW5nVTZSWm1wY3lGVHZDR3RVVUp6NU5pYm9FQVN0bUg0dGZzLXFvbnhLWUsyUTdYazBhR0pnS2Z5R1hkRkFndUF4c19UT1JZOWJHcnlYVGZocXZRQjFBQnh6NDliQWpGWno5V2lmeHIwd3l3akYxNmstczJraGNXZnQyOEc1NFJSUQ?oc=5",
-      "published": "2026-12-01T15:09:01Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "PROTECTOR: AWC KJØPT 92.367 AKSJER, KURS 496,0",
@@ -376,14 +368,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUhUSFN1SzREaVE4TmY4a1g2VWNnTGRaUEk0SzFxT3lpVW9CbFRWc1VmUUdDUExxaC1RNXlzWHJia21UU3Y2aTl3emoyTDVZUnVBeGhZUnZ5RjFWZWxpaXJxalY3bUNWeHRua1hJR2FIcU5ZT1E4NXptc1NsYlkwa2pyeG4wNkhZcXJfM3lMNkUtREdEeEdQd3oyamZ5enkzZVV3am9XcFVNbGl4dy1V?oc=5",
       "published": "2026-12-01T11:08:31Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "BØRS: FEARNLEY TAR INN 7 AKSJER BLANT SINE TOPPVALG, 6 GÅR UT",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWFVKZHh3RjhiUThrblpHQ2VjdWt5bTJ0OXBtc2l5eXVWTkhPUUczcXRpZ3FKejd4cEE4ZzlWdnQ1Qm5LbUV0LUNNbUlreEV4cmFhWmJyTVhhcFJjNklVRURZREZYS2FfbW1kUTZlRGhxNExsckwzYzUxYmcwRFdiWW5aQzNra1NsTkV3WVZkUVlXb2pvLVJ0aTV1dWJzSFN0UWZ1MmJuZnF0N0NWa1RPWg?oc=5",
-      "published": "2026-12-01T08:11:22Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -498,6 +482,14 @@
       "published": "2026-11-27T08:00:00Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Et nytt narrativ for mangfoldsinnsats: Trump setter mangfoldsarbeidet under press – norske selskaper merker konsekvensene",
+      "source": "Utrop",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EZ1dmWnFZM0ZSLXlnaXZXRWN0NTNhOGREOHlGeUpHRlh6bS15cnNBbXgwRUVJZWh3N2p2VHdfYWNOWU9FTDlBN3JKUDY5YmlJUkdN?oc=5",
+      "published": "2026-11-27T07:09:12Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "H&M-chef blir ny vd för Nelly – ”Gedigen erfarenhet”",
@@ -506,12 +498,12 @@
       "published": "2026-11-26T14:46:24Z"
     },
     {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
-      "published": "2026-11-26T08:00:00Z"
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec: Starter bygging av 126 mw-solkraftverk i Sør-Afrika",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUklwMENqLVFHa1BqRW5XRFJTNUJVNW9EeXp2amthblBaVmd5Z1VqYkVOdmZ1S0RId1RBTkVWWTBLMER2dUdvZ3FfTG1xSUdwR3lqT3FzU3V5MkdXUUpuSDVYT0V2ajN0QkhmRlVtUk4yM2k4R3pIZ3JLNDFILWMzSUtWX2Y0cTRnSks2QnZzOE1PUFBWUnl1cFJKRGVpYlBYV1BzcDAyeHB1TkxqNTBF?oc=5",
+      "published": "2026-11-26T09:14:57Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -536,6 +528,14 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Swedbank Robur flaggar upp i Mips",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44RWRLekFHRnpDdFp1Vl8zTm44Y2tpX1Y0a2x2NVBtWF9DT2d1Uk9FZXRhR2xIZ2dIZzJfNk9SejM0LS1pbC1sRmE5NnJGU0ZLUE05QlpnUFhlYjhObFFqRXJWNDd1a2w5b1hhRXkxVjJndXhjY24xVE5sRQ?oc=5",
+      "published": "2026-11-24T11:53:39Z"
     },
     {
       "ticker": "STRO.OL",
