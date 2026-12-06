@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T23:19:36Z",
+  "generated": "2026-12-06T11:18:10Z",
   "cash": 91075.37,
   "first_date": "2021-04-28",
   "last_date": "2026-12-02",
@@ -109,6 +109,7 @@
   "platform_fees_total": -287.62,
   "closed_positions": [
     {
+      "key": "Subsea 7",
       "name": "Subsea 7",
       "first_buy": "2024-04-10",
       "last_sale": "2026-10-01",
@@ -120,6 +121,7 @@
       "result_pct": 40.9
     },
     {
+      "key": "Shelf Drilling",
       "name": "Shelf Drilling (inkl. Shelf Drilling North Sea)",
       "first_buy": "2022-01-24",
       "last_sale": "2025-05-02",
@@ -131,6 +133,7 @@
       "result_pct": 130.51
     },
     {
+      "key": "Sea1 Offshore",
       "name": "Sea1 Offshore",
       "first_buy": "2022-02-28",
       "last_sale": "2023-09-13",
@@ -142,6 +145,7 @@
       "result_pct": 374.43
     },
     {
+      "key": "Borr Drilling",
       "name": "Borr Drilling",
       "first_buy": "2022-01-24",
       "last_sale": "2025-05-07",
@@ -153,6 +157,7 @@
       "result_pct": 188.5
     },
     {
+      "key": "thyssenkrupp AG",
       "name": "thyssenkrupp AG (inkl. TKMS AG + Co KGaA)",
       "first_buy": "2025-04-03",
       "last_sale": "2025-11-06",
@@ -164,6 +169,7 @@
       "result_pct": 44.35
     },
     {
+      "key": "Morrow Bank",
       "name": "Morrow Bank",
       "first_buy": "2025-03-11",
       "last_sale": "2026-03-03",
@@ -175,6 +181,7 @@
       "result_pct": 31.27
     },
     {
+      "key": "Gjensidige Forsikring",
       "name": "Gjensidige Forsikring",
       "first_buy": "2024-04-10",
       "last_sale": "2025-05-13",
@@ -186,6 +193,7 @@
       "result_pct": 55.94
     },
     {
+      "key": "DNB Fund Disruptive Opp N NOK Acc",
       "name": "DNB Fund Disruptive Opp N NOK Acc",
       "first_buy": "2025-02-17",
       "last_sale": "2025-11-07",
@@ -197,6 +205,7 @@
       "result_pct": 27.88
     },
     {
+      "key": "Terranor Group",
       "name": "Terranor Group",
       "first_buy": "2025-08-29",
       "last_sale": "2026-02-11",
@@ -208,6 +217,7 @@
       "result_pct": 20.64
     },
     {
+      "key": "Odfjell Drilling",
       "name": "Odfjell Drilling (inkl. Odfjell Technology)",
       "first_buy": "2022-02-22",
       "last_sale": "2023-09-13",
@@ -219,6 +229,7 @@
       "result_pct": 72.82
     },
     {
+      "key": "SAAB B",
       "name": "SAAB B",
       "first_buy": "2026-01-02",
       "last_sale": "2026-04-08",
@@ -230,6 +241,7 @@
       "result_pct": 10.19
     },
     {
+      "key": "Aker BP",
       "name": "Aker BP",
       "first_buy": "2024-04-10",
       "last_sale": "2025-09-10",
@@ -241,6 +253,7 @@
       "result_pct": 9.99
     },
     {
+      "key": "Lea Bank",
       "name": "Lea Bank",
       "first_buy": "2025-02-12",
       "last_sale": "2025-08-05",
@@ -252,6 +265,7 @@
       "result_pct": 26.17
     },
     {
+      "key": "Pareto Bank",
       "name": "Pareto Bank",
       "first_buy": "2024-04-10",
       "last_sale": "2025-04-24",
@@ -263,6 +277,7 @@
       "result_pct": 19.11
     },
     {
+      "key": "Swedish Match AB",
       "name": "Swedish Match AB",
       "first_buy": "2021-06-15",
       "last_sale": "2022-11-11",
@@ -274,6 +289,7 @@
       "result_pct": 48.74
     },
     {
+      "key": "DNB Bank",
       "name": "DNB Bank",
       "first_buy": "2024-04-10",
       "last_sale": "2025-03-05",
@@ -285,6 +301,7 @@
       "result_pct": 25.59
     },
     {
+      "key": "Austevoll Seafood",
       "name": "Austevoll Seafood",
       "first_buy": "2024-04-10",
       "last_sale": "2026-09-15",
@@ -296,6 +313,7 @@
       "result_pct": 7.39
     },
     {
+      "key": "MPC Container Ships",
       "name": "MPC Container Ships",
       "first_buy": "2021-06-15",
       "last_sale": "2023-09-11",
@@ -307,6 +325,7 @@
       "result_pct": 12.11
     },
     {
+      "key": "KLP AksjeNorden Indeks P",
       "name": "KLP AksjeNorden Indeks P",
       "first_buy": "2023-02-24",
       "last_sale": "2025-02-14",
@@ -318,6 +337,7 @@
       "result_pct": 26.01
     },
     {
+      "key": "Nordnet Norge Indeks",
       "name": "Nordnet Norge Indeks",
       "first_buy": "2023-02-24",
       "last_sale": "2025-02-13",
@@ -329,6 +349,7 @@
       "result_pct": 23.42
     },
     {
+      "key": "Frontline",
       "name": "Frontline",
       "first_buy": "2023-02-13",
       "last_sale": "2023-09-13",
@@ -340,6 +361,7 @@
       "result_pct": 15.04
     },
     {
+      "key": "3030 DVD",
       "name": "3030 DVD",
       "first_buy": "2022-02-22",
       "last_sale": "2023-01-23",
@@ -351,6 +373,7 @@
       "result_pct": 54.18
     },
     {
+      "key": "Kitron",
       "name": "Kitron",
       "first_buy": "2024-04-10",
       "last_sale": "2025-02-12",
@@ -362,6 +385,7 @@
       "result_pct": 21.06
     },
     {
+      "key": "Northern Ocean Ltd.",
       "name": "Northern Ocean Ltd.",
       "first_buy": "2022-02-22",
       "last_sale": "2023-01-23",
@@ -373,6 +397,7 @@
       "result_pct": 42.47
     },
     {
+      "key": "SalMar",
       "name": "SalMar",
       "first_buy": "2025-09-10",
       "last_sale": "2026-09-15",
@@ -384,6 +409,7 @@
       "result_pct": 7.64
     },
     {
+      "key": "Mowi",
       "name": "Mowi",
       "first_buy": "2024-04-10",
       "last_sale": "2025-03-04",
@@ -395,6 +421,7 @@
       "result_pct": 7.95
     },
     {
+      "key": "Gram Car Carriers",
       "name": "Gram Car Carriers",
       "first_buy": "2023-04-24",
       "last_sale": "2023-09-11",
@@ -406,6 +433,7 @@
       "result_pct": 6.98
     },
     {
+      "key": "Evolution",
       "name": "Evolution",
       "first_buy": "2025-05-13",
       "last_sale": "2025-06-23",
@@ -417,6 +445,7 @@
       "result_pct": 2.07
     },
     {
+      "key": "Kid",
       "name": "Kid",
       "first_buy": "2024-04-10",
       "last_sale": "2025-02-13",
@@ -428,6 +457,7 @@
       "result_pct": 3.47
     },
     {
+      "key": "Nordic Mining",
       "name": "Nordic Mining",
       "first_buy": "2025-02-13",
       "last_sale": "2025-06-10",
@@ -439,6 +469,7 @@
       "result_pct": 1.29
     },
     {
+      "key": "DNB USA Index A",
       "name": "DNB USA Index A",
       "first_buy": "2024-04-12",
       "last_sale": "2025-03-13",
@@ -450,6 +481,7 @@
       "result_pct": 6.1
     },
     {
+      "key": "REC Silicon",
       "name": "REC Silicon",
       "first_buy": "2021-05-31",
       "last_sale": "2022-03-09",
@@ -461,6 +493,7 @@
       "result_pct": 2.81
     },
     {
+      "key": "Ensurge Micropower",
       "name": "Ensurge Micropower",
       "first_buy": "2024-04-10",
       "last_sale": "2025-05-15",
@@ -472,6 +505,7 @@
       "result_pct": 1.77
     },
     {
+      "key": "EAM SOLAR ASA",
       "name": "EAM SOLAR ASA",
       "first_buy": "2025-03-10",
       "last_sale": "2025-03-19",
@@ -483,6 +517,7 @@
       "result_pct": 0.82
     },
     {
+      "key": "Grieg Seafood",
       "name": "Grieg Seafood",
       "first_buy": "2025-02-20",
       "last_sale": "2025-03-11",
@@ -494,6 +529,7 @@
       "result_pct": 0.15
     },
     {
+      "key": "Salmon Evolution",
       "name": "Salmon Evolution",
       "first_buy": "2025-04-03",
       "last_sale": "2025-04-04",
@@ -505,6 +541,7 @@
       "result_pct": -0.3
     },
     {
+      "key": "NRC Group",
       "name": "NRC Group",
       "first_buy": "2025-03-05",
       "last_sale": "2025-04-30",
@@ -516,6 +553,7 @@
       "result_pct": -0.66
     },
     {
+      "key": "Selvaag Bolig",
       "name": "Selvaag Bolig",
       "first_buy": "2024-04-10",
       "last_sale": "2025-05-08",
@@ -527,6 +565,7 @@
       "result_pct": -1.96
     },
     {
+      "key": "Equinor",
       "name": "Equinor",
       "first_buy": "2025-04-08",
       "last_sale": "2025-05-13",
@@ -538,6 +577,7 @@
       "result_pct": -2.35
     },
     {
+      "key": "Yara International",
       "name": "Yara International",
       "first_buy": "2021-06-15",
       "last_sale": "2022-03-08",
@@ -549,6 +589,7 @@
       "result_pct": -10.21
     },
     {
+      "key": "Norsk Hydro",
       "name": "Norsk Hydro",
       "first_buy": "2023-02-16",
       "last_sale": "2023-09-13",
@@ -560,6 +601,7 @@
       "result_pct": -13.57
     },
     {
+      "key": "Klaveness Combination Carriers",
       "name": "Klaveness Combination Carriers",
       "first_buy": "2023-02-16",
       "last_sale": "2023-09-11",
@@ -571,6 +613,7 @@
       "result_pct": -10.41
     },
     {
+      "key": "TGS",
       "name": "TGS (inkl. PGS)",
       "first_buy": "2022-03-21",
       "last_sale": "2025-04-01",
@@ -582,6 +625,7 @@
       "result_pct": -4.0
     },
     {
+      "key": "Höegh Autoliners",
       "name": "Höegh Autoliners",
       "first_buy": "2023-04-24",
       "last_sale": "2025-04-04",
@@ -593,6 +637,7 @@
       "result_pct": -2.41
     },
     {
+      "key": "Vend Marketplaces",
       "name": "Vend Marketplaces",
       "first_buy": "2025-04-08",
       "last_sale": "2026-02-11",
@@ -604,6 +649,7 @@
       "result_pct": -11.63
     },
     {
+      "key": "ARCHER LIMITED",
       "name": "ARCHER LIMITED",
       "first_buy": "2023-02-07",
       "last_sale": "2023-03-13",
@@ -615,6 +661,7 @@
       "result_pct": -71.64
     },
     {
+      "key": "Eutelsat Communications SA",
       "name": "Eutelsat Communications SA",
       "first_buy": "2025-03-14",
       "last_sale": "2025-09-10",
@@ -626,5 +673,4980 @@
       "result_pct": -41.05
     }
   ],
+  "stocks": {
+    "REC Silicon": {
+      "name": "REC Silicon",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 10820.03,
+      "sold": 11123.91,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2021-05-31",
+          "type": "buy",
+          "name": "REC Silicon",
+          "shares": 1.0,
+          "price": 17.03,
+          "currency": "NOK",
+          "amount": -18.03,
+          "shares_after": 1.0
+        },
+        {
+          "date": "2022-01-31",
+          "type": "buy",
+          "name": "REC Silicon",
+          "shares": 700.0,
+          "price": 15.39,
+          "currency": "NOK",
+          "amount": -10802.0,
+          "shares_after": 701.0
+        },
+        {
+          "date": "2022-03-09",
+          "type": "sell",
+          "name": "REC Silicon",
+          "shares": 701.0,
+          "price": 15.91,
+          "currency": "NOK",
+          "amount": 11123.91,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "MPC Container Ships": {
+      "name": "MPC Container Ships",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 47329.55,
+      "sold": 51049.85,
+      "dividends": 319.1,
+      "other_cash": 1692.69,
+      "capital_returns": 1692.69,
+      "trades": [
+        {
+          "date": "2021-06-15",
+          "type": "buy",
+          "name": "MPC Container Ships",
+          "shares": 460.0,
+          "price": 20.5,
+          "currency": "NOK",
+          "amount": -9459.0,
+          "shares_after": 460.0
+        },
+        {
+          "date": "2021-06-23",
+          "type": "sell",
+          "name": "MPC Container Ships",
+          "shares": 460.0,
+          "price": 24.15,
+          "currency": "NOK",
+          "amount": 11080.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2023-02-16",
+          "type": "buy",
+          "name": "MPC Container Ships",
+          "shares": 575.0,
+          "price": 17.36,
+          "currency": "NOK",
+          "amount": -10011.0,
+          "shares_after": 575.0
+        },
+        {
+          "date": "2023-02-22",
+          "type": "buy",
+          "name": "MPC Container Ships",
+          "shares": 295.0,
+          "price": 17.09,
+          "currency": "NOK",
+          "amount": -5070.55,
+          "shares_after": 870.0
+        },
+        {
+          "date": "2023-02-27",
+          "type": "buy",
+          "name": "MPC Container Ships",
+          "shares": 280.0,
+          "price": 17.95,
+          "currency": "NOK",
+          "amount": -5055.0,
+          "shares_after": 1150.0
+        },
+        {
+          "date": "2023-03-15",
+          "type": "sell",
+          "name": "MPC Container Ships",
+          "shares": 1150.0,
+          "price": 18.64,
+          "currency": "NOK",
+          "amount": 21403.85,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2023-04-24",
+          "type": "buy",
+          "name": "MPC Container Ships",
+          "shares": 1000.0,
+          "price": 17.705,
+          "currency": "NOK",
+          "amount": -17734.0,
+          "shares_after": 1000.0
+        },
+        {
+          "date": "2023-09-11",
+          "type": "sell",
+          "name": "MPC Container Ships",
+          "shares": 1000.0,
+          "price": 18.595,
+          "currency": "NOK",
+          "amount": 18566.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-02-28",
+          "type": "capital_return",
+          "shares": 575.0,
+          "amount": 416.19
+        },
+        {
+          "date": "2023-06-28",
+          "type": "dividend",
+          "shares": 1000.0,
+          "amount": 319.1
+        },
+        {
+          "date": "2023-06-29",
+          "type": "capital_return",
+          "shares": 1000.0,
+          "amount": 1276.5
+        }
+      ]
+    },
+    "Yara International": {
+      "name": "Yara International",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 9421.0,
+      "sold": 8059.0,
+      "dividends": 400.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2021-06-15",
+          "type": "buy",
+          "name": "Yara International",
+          "shares": 20.0,
+          "price": 469.6,
+          "currency": "NOK",
+          "amount": -9421.0,
+          "shares_after": 20.0
+        },
+        {
+          "date": "2022-03-08",
+          "type": "sell",
+          "name": "Yara International",
+          "shares": 20.0,
+          "price": 404.4,
+          "currency": "NOK",
+          "amount": 8059.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2021-09-15",
+          "type": "dividend",
+          "shares": 20.0,
+          "amount": 400.0
+        }
+      ]
+    },
+    "Swedish Match AB": {
+      "name": "Swedish Match AB",
+      "isin": "",
+      "currency": "SEK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 17969.0,
+      "sold": 26547.0,
+      "dividends": 180.63,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2021-06-15",
+          "type": "buy",
+          "name": "Swedish Match AB",
+          "shares": 120.0,
+          "price": 78.5399,
+          "currency": "SEK",
+          "amount": -9476.0,
+          "shares_after": 120.0
+        },
+        {
+          "date": "2022-02-14",
+          "type": "buy",
+          "name": "Swedish Match AB",
+          "shares": 120.0,
+          "price": 72.72,
+          "currency": "SEK",
+          "amount": -8493.0,
+          "shares_after": 240.0
+        },
+        {
+          "date": "2022-11-04",
+          "type": "event",
+          "name": "Swedish Match AB",
+          "shares": 240.0,
+          "price": 0.0,
+          "currency": "SEK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2022-11-04",
+          "type": "event",
+          "name": "Swedish Match AB",
+          "shares": 240.0,
+          "price": 0.0,
+          "currency": "SEK",
+          "amount": 0.0,
+          "shares_after": 240.0
+        },
+        {
+          "date": "2022-11-11",
+          "type": "sell",
+          "name": "Swedish Match AB",
+          "shares": 240.0,
+          "price": 116.0,
+          "currency": "NOK",
+          "amount": 26547.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2022-05-03",
+          "type": "dividend",
+          "shares": 240.0,
+          "amount": 212.51
+        },
+        {
+          "date": "2022-05-03",
+          "type": "withholding",
+          "shares": 240.0,
+          "amount": -31.88
+        }
+      ]
+    },
+    "Borr Drilling": {
+      "name": "Borr Drilling",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 25303.71,
+      "sold": 71554.52,
+      "dividends": 84.46,
+      "other_cash": 1362.74,
+      "capital_returns": 1362.74,
+      "trades": [
+        {
+          "date": "2022-01-24",
+          "type": "buy",
+          "name": "Borr Drilling",
+          "shares": 583.0,
+          "price": 17.136,
+          "currency": "NOK",
+          "amount": -10019.29,
+          "shares_after": 583.0
+        },
+        {
+          "date": "2022-01-24",
+          "type": "buy",
+          "name": "Borr Drilling",
+          "shares": 730.0,
+          "price": 17.104,
+          "currency": "NOK",
+          "amount": -12514.92,
+          "shares_after": 1313.0
+        },
+        {
+          "date": "2022-03-08",
+          "type": "buy",
+          "name": "Borr Drilling",
+          "shares": 87.0,
+          "price": 31.5,
+          "currency": "NOK",
+          "amount": -2769.5,
+          "shares_after": 1400.0
+        },
+        {
+          "date": "2023-01-23",
+          "type": "sell",
+          "name": "Borr Drilling",
+          "shares": 600.0,
+          "price": 57.17,
+          "currency": "NOK",
+          "amount": 34250.55,
+          "shares_after": 800.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "Borr Drilling",
+          "shares": 400.0,
+          "price": 76.25,
+          "currency": "NOK",
+          "amount": 30454.25,
+          "shares_after": 400.0
+        },
+        {
+          "date": "2025-01-07",
+          "type": "event",
+          "name": "Borr Drilling",
+          "shares": 400.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-01-07",
+          "type": "event",
+          "name": "Borr Drilling",
+          "shares": 400.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 400.0
+        },
+        {
+          "date": "2025-01-07",
+          "type": "event",
+          "name": "Borr Drilling",
+          "shares": 400.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-01-07",
+          "type": "event",
+          "name": "Borr Drilling",
+          "shares": 400.0,
+          "price": 0.0,
+          "currency": "USD",
+          "amount": 0.0,
+          "shares_after": 400.0
+        },
+        {
+          "date": "2025-05-07",
+          "type": "sell",
+          "name": "Borr Drilling",
+          "shares": 400.0,
+          "price": 1.6805,
+          "currency": "NOK",
+          "amount": 6849.72,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-01-25",
+          "type": "capital_return",
+          "shares": 400.0,
+          "amount": 209.69
+        },
+        {
+          "date": "2024-03-21",
+          "type": "capital_return",
+          "shares": 400.0,
+          "amount": 211.62
+        },
+        {
+          "date": "2024-06-20",
+          "type": "capital_return",
+          "shares": 400.0,
+          "amount": 427.76
+        },
+        {
+          "date": "2024-09-11",
+          "type": "capital_return",
+          "shares": 400.0,
+          "amount": 424.23
+        },
+        {
+          "date": "2024-12-19",
+          "type": "capital_return",
+          "shares": 400.0,
+          "amount": 89.44
+        },
+        {
+          "date": "2025-03-20",
+          "type": "dividend",
+          "shares": 400.0,
+          "amount": 84.46
+        }
+      ]
+    },
+    "Shelf Drilling": {
+      "name": "Shelf Drilling (inkl. Shelf Drilling North Sea)",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 54629.7,
+      "sold": 123525.36,
+      "dividends": 0.0,
+      "other_cash": 2400.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2022-01-24",
+          "type": "buy",
+          "name": "Shelf Drilling",
+          "shares": 1650.0,
+          "price": 7.48,
+          "currency": "NOK",
+          "amount": -12371.0,
+          "shares_after": 1650.0
+        },
+        {
+          "date": "2022-01-24",
+          "type": "buy",
+          "name": "Shelf Drilling",
+          "shares": 1310.0,
+          "price": 7.55,
+          "currency": "NOK",
+          "amount": -9919.5,
+          "shares_after": 2960.0
+        },
+        {
+          "date": "2022-01-26",
+          "type": "buy",
+          "name": "Shelf Drilling",
+          "shares": 40.0,
+          "price": 7.43,
+          "currency": "NOK",
+          "amount": -326.2,
+          "shares_after": 3000.0
+        },
+        {
+          "date": "2022-01-26",
+          "type": "buy",
+          "name": "Shelf Drilling",
+          "shares": 300.0,
+          "price": 7.35,
+          "currency": "NOK",
+          "amount": -2234.0,
+          "shares_after": 3300.0
+        },
+        {
+          "date": "2022-03-08",
+          "type": "buy",
+          "name": "Shelf Drilling",
+          "shares": 1700.0,
+          "price": 8.36,
+          "currency": "NOK",
+          "amount": -14241.0,
+          "shares_after": 5000.0
+        },
+        {
+          "date": "2022-12-05",
+          "type": "buy",
+          "name": "Shelf Drilling North Sea",
+          "shares": 400.0,
+          "price": 24.4,
+          "currency": "NOK",
+          "amount": -9789.0,
+          "shares_after": 400.0
+        },
+        {
+          "date": "2023-01-23",
+          "type": "sell",
+          "name": "Shelf Drilling",
+          "shares": 2000.0,
+          "price": 28.0,
+          "currency": "NOK",
+          "amount": 55916.0,
+          "shares_after": 3000.0
+        },
+        {
+          "date": "2023-02-08",
+          "type": "buy",
+          "name": "Shelf Drilling North Sea",
+          "shares": 200.0,
+          "price": 28.6,
+          "currency": "NOK",
+          "amount": -5749.0,
+          "shares_after": 600.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "Shelf Drilling",
+          "shares": 1500.0,
+          "price": 33.75,
+          "currency": "NOK",
+          "amount": 50549.06,
+          "shares_after": 1500.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "Shelf Drilling North Sea",
+          "shares": 300.0,
+          "price": 27.9,
+          "currency": "NOK",
+          "amount": 8341.0,
+          "shares_after": 300.0
+        },
+        {
+          "date": "2024-10-21",
+          "type": "event",
+          "name": "Shelf Drilling North Sea",
+          "shares": 300.0,
+          "price": 8.0,
+          "currency": "NOK",
+          "amount": 2400.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2024-10-21",
+          "type": "event",
+          "name": "Shelf Drilling",
+          "shares": 315.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 1815.0
+        },
+        {
+          "date": "2025-05-02",
+          "type": "sell",
+          "name": "Shelf Drilling",
+          "shares": 1815.0,
+          "price": 4.82,
+          "currency": "NOK",
+          "amount": 8719.3,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-10-21",
+          "type": "settlement",
+          "shares": 300.0,
+          "amount": 2400.0
+        }
+      ]
+    },
+    "Northern Ocean Ltd.": {
+      "name": "Northern Ocean Ltd.",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 9786.0,
+      "sold": 13942.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2022-02-22",
+          "type": "buy",
+          "name": "Northern Ocean Ltd.",
+          "shares": 1000.0,
+          "price": 6.98,
+          "currency": "NOK",
+          "amount": -7009.0,
+          "shares_after": 1000.0
+        },
+        {
+          "date": "2022-03-31",
+          "type": "buy",
+          "name": "Northern Ocean Ltd.",
+          "shares": 100.0,
+          "price": 8.99,
+          "currency": "NOK",
+          "amount": -928.0,
+          "shares_after": 1100.0
+        },
+        {
+          "date": "2022-03-31",
+          "type": "buy",
+          "name": "Northern Ocean Ltd.",
+          "shares": 200.0,
+          "price": 9.1,
+          "currency": "NOK",
+          "amount": -1849.0,
+          "shares_after": 1300.0
+        },
+        {
+          "date": "2022-05-16",
+          "type": "sell",
+          "name": "Northern Ocean Ltd.",
+          "shares": 500.0,
+          "price": 10.08,
+          "currency": "NOK",
+          "amount": 5011.0,
+          "shares_after": 800.0
+        },
+        {
+          "date": "2023-01-23",
+          "type": "sell",
+          "name": "Northern Ocean Ltd.",
+          "shares": 800.0,
+          "price": 11.2,
+          "currency": "NOK",
+          "amount": 8931.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Odfjell Drilling": {
+      "name": "Odfjell Drilling (inkl. Odfjell Technology)",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 18458.0,
+      "sold": 31388.27,
+      "dividends": 511.12,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2022-02-22",
+          "type": "buy",
+          "name": "Odfjell Drilling",
+          "shares": 400.0,
+          "price": 22.52,
+          "currency": "NOK",
+          "amount": -9037.0,
+          "shares_after": 400.0
+        },
+        {
+          "date": "2022-02-24",
+          "type": "buy",
+          "name": "Odfjell Drilling",
+          "shares": 200.0,
+          "price": 22.58,
+          "currency": "NOK",
+          "amount": -4545.0,
+          "shares_after": 600.0
+        },
+        {
+          "date": "2022-03-18",
+          "type": "buy",
+          "name": "Odfjell Drilling",
+          "shares": 100.0,
+          "price": 23.66,
+          "currency": "NOK",
+          "amount": -2395.0,
+          "shares_after": 700.0
+        },
+        {
+          "date": "2022-03-21",
+          "type": "buy",
+          "name": "Odfjell Drilling",
+          "shares": 100.0,
+          "price": 24.52,
+          "currency": "NOK",
+          "amount": -2481.0,
+          "shares_after": 800.0
+        },
+        {
+          "date": "2022-03-29",
+          "type": "event",
+          "name": "Odfjell Technology",
+          "shares": 133.0,
+          "price": 26.34,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 133.0
+        },
+        {
+          "date": "2022-05-16",
+          "type": "sell",
+          "name": "Odfjell Technology",
+          "shares": 133.0,
+          "price": 21.505,
+          "currency": "NOK",
+          "amount": 2831.17,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "Odfjell Drilling",
+          "shares": 800.0,
+          "price": 35.75,
+          "currency": "NOK",
+          "amount": 28557.1,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-09-12",
+          "type": "dividend",
+          "shares": 800.0,
+          "amount": 511.12
+        }
+      ]
+    },
+    "3030 DVD": {
+      "name": "3030 DVD",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 8176.2,
+      "sold": 12605.75,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2022-02-22",
+          "type": "buy",
+          "name": "3030 DVD",
+          "shares": 800.0,
+          "price": 10.184,
+          "currency": "NOK",
+          "amount": -8176.2,
+          "shares_after": 800.0
+        },
+        {
+          "date": "2022-05-16",
+          "type": "sell",
+          "name": "3030 DVD",
+          "shares": 200.0,
+          "price": 13.6,
+          "currency": "NOK",
+          "amount": 2691.0,
+          "shares_after": 600.0
+        },
+        {
+          "date": "2023-01-23",
+          "type": "sell",
+          "name": "3030 DVD",
+          "shares": 255.0,
+          "price": 16.65,
+          "currency": "NOK",
+          "amount": 4216.75,
+          "shares_after": 345.0
+        },
+        {
+          "date": "2023-01-23",
+          "type": "sell",
+          "name": "3030 DVD",
+          "shares": 345.0,
+          "price": 16.6,
+          "currency": "NOK",
+          "amount": 5698.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Sea1 Offshore": {
+      "name": "Sea1 Offshore",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 14797.4,
+      "sold": 70202.88,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2022-02-28",
+          "type": "buy",
+          "name": "Sea1 Offshore",
+          "shares": 2600.0,
+          "price": 4.519,
+          "currency": "NOK",
+          "amount": -11778.4,
+          "shares_after": 2600.0
+        },
+        {
+          "date": "2022-03-08",
+          "type": "buy",
+          "name": "Sea1 Offshore",
+          "shares": 500.0,
+          "price": 5.98,
+          "currency": "NOK",
+          "amount": -3019.0,
+          "shares_after": 3100.0
+        },
+        {
+          "date": "2023-01-23",
+          "type": "sell",
+          "name": "Sea1 Offshore",
+          "shares": 1219.0,
+          "price": 16.4,
+          "currency": "NOK",
+          "amount": 19961.61,
+          "shares_after": 1881.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "Sea1 Offshore",
+          "shares": 1881.0,
+          "price": 26.75,
+          "currency": "NOK",
+          "amount": 50241.27,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "TGS": {
+      "name": "TGS (inkl. PGS)",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 104120.83,
+      "sold": 98019.0,
+      "dividends": 1332.67,
+      "other_cash": 606.04,
+      "capital_returns": 606.04,
+      "trades": [
+        {
+          "date": "2022-03-21",
+          "type": "buy",
+          "name": "PGS",
+          "shares": 1000.0,
+          "price": 3.376,
+          "currency": "NOK",
+          "amount": -3405.0,
+          "shares_after": 1000.0
+        },
+        {
+          "date": "2022-05-16",
+          "type": "buy",
+          "name": "PGS",
+          "shares": 1500.0,
+          "price": 5.465,
+          "currency": "NOK",
+          "amount": -8226.5,
+          "shares_after": 2500.0
+        },
+        {
+          "date": "2022-06-02",
+          "type": "buy",
+          "name": "PGS",
+          "shares": 500.0,
+          "price": 6.28,
+          "currency": "NOK",
+          "amount": -3169.0,
+          "shares_after": 3000.0
+        },
+        {
+          "date": "2023-03-03",
+          "type": "buy",
+          "name": "PGS",
+          "shares": 1000.0,
+          "price": 11.24,
+          "currency": "NOK",
+          "amount": -11269.0,
+          "shares_after": 4000.0
+        },
+        {
+          "date": "2023-04-24",
+          "type": "buy",
+          "name": "PGS",
+          "shares": 2000.0,
+          "price": 8.0,
+          "currency": "NOK",
+          "amount": -16029.0,
+          "shares_after": 6000.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "PGS",
+          "shares": 6000.0,
+          "price": 8.234,
+          "currency": "NOK",
+          "amount": 49329.89,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "PGS",
+          "shares": 2968.0,
+          "price": 8.74,
+          "currency": "NOK",
+          "amount": -25979.23,
+          "shares_after": 2968.0
+        },
+        {
+          "date": "2024-07-02",
+          "type": "event",
+          "name": "PGS",
+          "shares": 2968.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2024-07-02",
+          "type": "event",
+          "name": "TGS",
+          "shares": 202.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 202.0
+        },
+        {
+          "date": "2024-07-18",
+          "type": "buy",
+          "name": "TGS",
+          "shares": 72.0,
+          "price": 137.8,
+          "currency": "NOK",
+          "amount": -9950.6,
+          "shares_after": 274.0
+        },
+        {
+          "date": "2024-07-18",
+          "type": "buy",
+          "name": "TGS",
+          "shares": 73.0,
+          "price": 136.0,
+          "currency": "NOK",
+          "amount": -9957.0,
+          "shares_after": 347.0
+        },
+        {
+          "date": "2024-10-17",
+          "type": "sell",
+          "name": "TGS",
+          "shares": 152.0,
+          "price": 98.3,
+          "currency": "NOK",
+          "amount": 14912.6,
+          "shares_after": 195.0
+        },
+        {
+          "date": "2025-02-13",
+          "type": "buy",
+          "name": "TGS",
+          "shares": 100.0,
+          "price": 111.6,
+          "currency": "NOK",
+          "amount": -11189.0,
+          "shares_after": 295.0
+        },
+        {
+          "date": "2025-03-13",
+          "type": "buy",
+          "name": "TGS",
+          "shares": 50.0,
+          "price": 98.35,
+          "currency": "NOK",
+          "amount": -4946.5,
+          "shares_after": 345.0
+        },
+        {
+          "date": "2025-04-01",
+          "type": "sell",
+          "name": "TGS",
+          "shares": 345.0,
+          "price": 98.05,
+          "currency": "NOK",
+          "amount": 33776.51,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-07-09",
+          "type": "capital_return",
+          "shares": 2968.0,
+          "amount": 606.04
+        },
+        {
+          "date": "2024-08-09",
+          "type": "dividend",
+          "shares": 347.0,
+          "amount": 523.97
+        },
+        {
+          "date": "2024-11-13",
+          "type": "dividend",
+          "shares": 195.0,
+          "amount": 298.35
+        },
+        {
+          "date": "2025-03-12",
+          "type": "dividend",
+          "shares": 295.0,
+          "amount": 510.35
+        }
+      ]
+    },
+    "PGS ASA Tegningsrett.OLD": {
+      "name": "PGS ASA Tegningsrett.OLD",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 0.0,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2022-07-01",
+          "type": "event",
+          "name": "PGS ASA Tegningsrett.OLD",
+          "shares": 138.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 138.0
+        },
+        {
+          "date": "2022-07-21",
+          "type": "event",
+          "name": "PGS ASA Tegningsrett.OLD",
+          "shares": 138.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "PGS ASA Tegningsrett": {
+      "name": "PGS ASA Tegningsrett",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 0.0,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2022-11-28",
+          "type": "event",
+          "name": "PGS ASA Tegningsrett",
+          "shares": 237.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 237.0
+        },
+        {
+          "date": "2022-12-13",
+          "type": "event",
+          "name": "PGS ASA Tegningsrett",
+          "shares": 237.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "ARCHER LIMITED": {
+      "name": "ARCHER LIMITED",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 30349.09,
+      "sold": 8607.38,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-02-07",
+          "type": "buy",
+          "name": "ARCHER LIMITED",
+          "shares": 1000.0,
+          "price": 3.53,
+          "currency": "NOK",
+          "amount": -3559.0,
+          "shares_after": 1000.0
+        },
+        {
+          "date": "2023-02-07",
+          "type": "buy",
+          "name": "ARCHER LIMITED",
+          "shares": 1828.0,
+          "price": 3.555,
+          "currency": "NOK",
+          "amount": -6527.54,
+          "shares_after": 2828.0
+        },
+        {
+          "date": "2023-02-09",
+          "type": "buy",
+          "name": "ARCHER LIMITED",
+          "shares": 1326.0,
+          "price": 3.77,
+          "currency": "NOK",
+          "amount": -5028.02,
+          "shares_after": 4154.0
+        },
+        {
+          "date": "2023-02-13",
+          "type": "buy",
+          "name": "ARCHER LIMITED",
+          "shares": 1055.0,
+          "price": 4.755,
+          "currency": "NOK",
+          "amount": -5045.53,
+          "shares_after": 5209.0
+        },
+        {
+          "date": "2023-03-03",
+          "type": "buy",
+          "name": "ARCHER LIMITED",
+          "shares": 2000.0,
+          "price": 5.08,
+          "currency": "NOK",
+          "amount": -10189.0,
+          "shares_after": 7209.0
+        },
+        {
+          "date": "2023-03-13",
+          "type": "sell",
+          "name": "ARCHER LIMITED",
+          "shares": 7209.0,
+          "price": 1.198,
+          "currency": "NOK",
+          "amount": 8607.38,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Frontline": {
+      "name": "Frontline",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 29808.55,
+      "sold": 31043.86,
+      "dividends": 3249.28,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-02-13",
+          "type": "buy",
+          "name": "Frontline",
+          "shares": 122.0,
+          "price": 164.0,
+          "currency": "NOK",
+          "amount": -20038.01,
+          "shares_after": 122.0
+        },
+        {
+          "date": "2023-02-22",
+          "type": "buy",
+          "name": "Frontline",
+          "shares": 28.0,
+          "price": 178.18,
+          "currency": "NOK",
+          "amount": -5018.04,
+          "shares_after": 150.0
+        },
+        {
+          "date": "2023-02-27",
+          "type": "buy",
+          "name": "Frontline",
+          "shares": 25.0,
+          "price": 188.94,
+          "currency": "NOK",
+          "amount": -4752.5,
+          "shares_after": 175.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "Frontline",
+          "shares": 175.0,
+          "price": 177.66,
+          "currency": "NOK",
+          "amount": 31043.86,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-04-04",
+          "type": "dividend",
+          "shares": 175.0,
+          "amount": 1935.91
+        },
+        {
+          "date": "2023-07-04",
+          "type": "dividend",
+          "shares": 175.0,
+          "amount": 1313.37
+        }
+      ]
+    },
+    "NORTHERN OCEAN LTD TEGNINGSRETTER": {
+      "name": "NORTHERN OCEAN LTD TEGNINGSRETTER",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 0.0,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-02-16",
+          "type": "event",
+          "name": "NORTHERN OCEAN LTD TEGNINGSRETTER",
+          "shares": 48.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 48.0
+        },
+        {
+          "date": "2023-03-02",
+          "type": "event",
+          "name": "NORTHERN OCEAN LTD TEGNINGSRETTER",
+          "shares": 48.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Norsk Hydro": {
+      "name": "Norsk Hydro",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 15106.8,
+      "sold": 11955.7,
+      "dividends": 1101.75,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-02-16",
+          "type": "buy",
+          "name": "Norsk Hydro",
+          "shares": 130.0,
+          "price": 76.56,
+          "currency": "NOK",
+          "amount": -9981.8,
+          "shares_after": 130.0
+        },
+        {
+          "date": "2023-02-22",
+          "type": "buy",
+          "name": "Norsk Hydro",
+          "shares": 65.0,
+          "price": 78.4,
+          "currency": "NOK",
+          "amount": -5125.0,
+          "shares_after": 195.0
+        },
+        {
+          "date": "2023-09-13",
+          "type": "sell",
+          "name": "Norsk Hydro",
+          "shares": 195.0,
+          "price": 61.46,
+          "currency": "NOK",
+          "amount": 11955.7,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-05-22",
+          "type": "dividend",
+          "shares": 195.0,
+          "amount": 1101.75
+        }
+      ]
+    },
+    "Klaveness Combination Carriers": {
+      "name": "Klaveness Combination Carriers",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 20019.4,
+      "sold": 15821.0,
+      "dividends": 2113.75,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-02-16",
+          "type": "buy",
+          "name": "Klaveness Combination Carriers",
+          "shares": 125.0,
+          "price": 79.6,
+          "currency": "NOK",
+          "amount": -9979.0,
+          "shares_after": 125.0
+        },
+        {
+          "date": "2023-02-22",
+          "type": "buy",
+          "name": "Klaveness Combination Carriers",
+          "shares": 61.0,
+          "price": 81.6,
+          "currency": "NOK",
+          "amount": -5006.6,
+          "shares_after": 186.0
+        },
+        {
+          "date": "2023-02-27",
+          "type": "buy",
+          "name": "Klaveness Combination Carriers",
+          "shares": 64.0,
+          "price": 78.2,
+          "currency": "NOK",
+          "amount": -5033.8,
+          "shares_after": 250.0
+        },
+        {
+          "date": "2023-09-11",
+          "type": "sell",
+          "name": "Klaveness Combination Carriers",
+          "shares": 250.0,
+          "price": 63.4,
+          "currency": "NOK",
+          "amount": 15821.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-03-03",
+          "type": "dividend",
+          "shares": 125.0,
+          "amount": 386.9
+        },
+        {
+          "date": "2023-05-25",
+          "type": "dividend",
+          "shares": 250.0,
+          "amount": 1061.25
+        },
+        {
+          "date": "2023-09-14",
+          "type": "dividend",
+          "shares": 250.0,
+          "amount": 665.6
+        }
+      ]
+    },
+    "KLP AksjeNorden Indeks P": {
+      "name": "KLP AksjeNorden Indeks P",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 20000.0,
+      "sold": 25161.6,
+      "dividends": 0.0,
+      "other_cash": 40.71,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-02-24",
+          "type": "buy",
+          "name": "KLP AksjeNorden Indeks P",
+          "shares": 1.3396,
+          "price": 7464.9691,
+          "currency": "NOK",
+          "amount": -10000.0,
+          "shares_after": 1.3396
+        },
+        {
+          "date": "2023-03-08",
+          "type": "buy",
+          "name": "KLP AksjeNorden Indeks P",
+          "shares": 1.3076,
+          "price": 7647.3323,
+          "currency": "NOK",
+          "amount": -10000.0,
+          "shares_after": 2.6471
+        },
+        {
+          "date": "2025-02-14",
+          "type": "sell",
+          "name": "KLP AksjeNorden Indeks P",
+          "shares": 2.6472,
+          "price": 9504.9882,
+          "currency": "NOK",
+          "amount": 25161.6,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-04-10",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 1.47
+        },
+        {
+          "date": "2023-07-10",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 4.71
+        },
+        {
+          "date": "2023-10-09",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 4.61
+        },
+        {
+          "date": "2024-01-15",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 4.86
+        },
+        {
+          "date": "2024-04-15",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 5.23
+        },
+        {
+          "date": "2024-07-08",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 5.68
+        },
+        {
+          "date": "2024-10-14",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 5.89
+        },
+        {
+          "date": "2025-01-13",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 5.63
+        },
+        {
+          "date": "2025-04-14",
+          "type": "settlement",
+          "shares": 1.0,
+          "amount": 2.63
+        }
+      ]
+    },
+    "Nordnet Norge Indeks": {
+      "name": "Nordnet Norge Indeks",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 20000.0,
+      "sold": 24684.87,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-02-24",
+          "type": "buy",
+          "name": "Nordnet Norge Indeks",
+          "shares": 51.4509,
+          "price": 194.36,
+          "currency": "NOK",
+          "amount": -10000.0,
+          "shares_after": 51.4509
+        },
+        {
+          "date": "2023-03-08",
+          "type": "buy",
+          "name": "Nordnet Norge Indeks",
+          "shares": 50.9632,
+          "price": 196.22,
+          "currency": "NOK",
+          "amount": -10000.0,
+          "shares_after": 102.414
+        },
+        {
+          "date": "2025-02-13",
+          "type": "sell",
+          "name": "Nordnet Norge Indeks",
+          "shares": 102.4141,
+          "price": 241.03,
+          "currency": "NOK",
+          "amount": 24684.87,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Archer Limited Tegnignsrett": {
+      "name": "Archer Limited Tegnignsrett",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 0.0,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-03-13",
+          "type": "event",
+          "name": "Archer Limited Tegnignsrett",
+          "shares": 24007.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 24007.0
+        },
+        {
+          "date": "2023-03-27",
+          "type": "event",
+          "name": "Archer Limited Tegnignsrett",
+          "shares": 24007.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Gram Car Carriers": {
+      "name": "Gram Car Carriers",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 25297.89,
+      "sold": 25970.98,
+      "dividends": 0.0,
+      "other_cash": 1092.0,
+      "capital_returns": 1092.0,
+      "trades": [
+        {
+          "date": "2023-04-24",
+          "type": "buy",
+          "name": "Gram Car Carriers",
+          "shares": 150.0,
+          "price": 168.4,
+          "currency": "NOK",
+          "amount": -25297.89,
+          "shares_after": 150.0
+        },
+        {
+          "date": "2023-09-11",
+          "type": "sell",
+          "name": "Gram Car Carriers",
+          "shares": 150.0,
+          "price": 173.4,
+          "currency": "NOK",
+          "amount": 25970.98,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-05-24",
+          "type": "capital_return",
+          "shares": 150.0,
+          "amount": 358.5
+        },
+        {
+          "date": "2023-08-22",
+          "type": "capital_return",
+          "shares": 150.0,
+          "amount": 733.5
+        }
+      ]
+    },
+    "Höegh Autoliners": {
+      "name": "Höegh Autoliners",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 181349.12,
+      "sold": 164659.04,
+      "dividends": 12311.88,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2023-04-24",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 377.0,
+          "price": 66.35,
+          "currency": "NOK",
+          "amount": -25051.47,
+          "shares_after": 377.0
+        },
+        {
+          "date": "2023-09-11",
+          "type": "sell",
+          "name": "Höegh Autoliners",
+          "shares": 377.0,
+          "price": 81.25,
+          "currency": "NOK",
+          "amount": 30585.3,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 152.0,
+          "price": 98.2,
+          "currency": "NOK",
+          "amount": -14955.4,
+          "shares_after": 152.0
+        },
+        {
+          "date": "2024-09-17",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 54.0,
+          "price": 136.5,
+          "currency": "NOK",
+          "amount": -7400.0,
+          "shares_after": 206.0
+        },
+        {
+          "date": "2024-10-10",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 68.0,
+          "price": 132.3,
+          "currency": "NOK",
+          "amount": -9025.4,
+          "shares_after": 274.0
+        },
+        {
+          "date": "2024-10-24",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 38.0,
+          "price": 128.1,
+          "currency": "NOK",
+          "amount": -4896.8,
+          "shares_after": 312.0
+        },
+        {
+          "date": "2025-02-20",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 112.0,
+          "price": 88.7,
+          "currency": "NOK",
+          "amount": -9963.4,
+          "shares_after": 424.0
+        },
+        {
+          "date": "2025-02-21",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 168.0,
+          "price": 88.8,
+          "currency": "NOK",
+          "amount": -14947.4,
+          "shares_after": 592.0
+        },
+        {
+          "date": "2025-02-24",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 181.0,
+          "price": 82.5,
+          "currency": "NOK",
+          "amount": -14961.5,
+          "shares_after": 773.0
+        },
+        {
+          "date": "2025-03-20",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 60.0,
+          "price": 82.0,
+          "currency": "NOK",
+          "amount": -4949.0,
+          "shares_after": 833.0
+        },
+        {
+          "date": "2025-03-27",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 67.0,
+          "price": 76.55,
+          "currency": "NOK",
+          "amount": -5157.85,
+          "shares_after": 900.0
+        },
+        {
+          "date": "2025-04-01",
+          "type": "sell",
+          "name": "Höegh Autoliners",
+          "shares": 900.0,
+          "price": 77.7,
+          "currency": "NOK",
+          "amount": 69825.1,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-04-03",
+          "type": "buy",
+          "name": "Höegh Autoliners",
+          "shares": 940.0,
+          "price": 74.4,
+          "currency": "NOK",
+          "amount": -70040.9,
+          "shares_after": 940.0
+        },
+        {
+          "date": "2025-04-03",
+          "type": "sell",
+          "name": "Höegh Autoliners",
+          "shares": 273.0,
+          "price": 73.1,
+          "currency": "NOK",
+          "amount": 19926.37,
+          "shares_after": 667.0
+        },
+        {
+          "date": "2025-04-04",
+          "type": "sell",
+          "name": "Höegh Autoliners",
+          "shares": 667.0,
+          "price": 66.55,
+          "currency": "NOK",
+          "amount": 44322.27,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2023-05-15",
+          "type": "dividend",
+          "shares": 377.0,
+          "amount": 1276.14
+        },
+        {
+          "date": "2023-08-30",
+          "type": "dividend",
+          "shares": 377.0,
+          "amount": 1389.17
+        },
+        {
+          "date": "2024-05-07",
+          "type": "dividend",
+          "shares": 152.0,
+          "amount": 954.48
+        },
+        {
+          "date": "2024-08-29",
+          "type": "dividend",
+          "shares": 152.0,
+          "amount": 1092.06
+        },
+        {
+          "date": "2024-12-17",
+          "type": "dividend",
+          "shares": 312.0,
+          "amount": 4451.12
+        },
+        {
+          "date": "2025-03-04",
+          "type": "dividend",
+          "shares": 592.0,
+          "amount": 3148.91
+        }
+      ]
+    },
+    "Austevoll Seafood": {
+      "name": "Austevoll Seafood",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 82885.57,
+      "sold": 84209.5,
+      "dividends": 4805.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Austevoll Seafood",
+          "shares": 425.0,
+          "price": 84.45,
+          "currency": "NOK",
+          "amount": -35945.09,
+          "shares_after": 425.0
+        },
+        {
+          "date": "2024-08-30",
+          "type": "buy",
+          "name": "Austevoll Seafood",
+          "shares": 52.0,
+          "price": 94.7999,
+          "currency": "NOK",
+          "amount": -4958.6,
+          "shares_after": 477.0
+        },
+        {
+          "date": "2025-03-11",
+          "type": "sell",
+          "name": "Austevoll Seafood",
+          "shares": 477.0,
+          "price": 99.0,
+          "currency": "NOK",
+          "amount": 47152.17,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-09-10",
+          "type": "buy",
+          "name": "Austevoll Seafood",
+          "shares": 445.0,
+          "price": 94.2,
+          "currency": "NOK",
+          "amount": -41981.88,
+          "shares_after": 445.0
+        },
+        {
+          "date": "2026-09-15",
+          "type": "sell",
+          "name": "Austevoll Seafood",
+          "shares": 445.0,
+          "price": 83.4,
+          "currency": "NOK",
+          "amount": 37057.33,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-06-11",
+          "type": "dividend",
+          "shares": 425.0,
+          "amount": 1912.5
+        },
+        {
+          "date": "2026-06-11",
+          "type": "dividend",
+          "shares": 445.0,
+          "amount": 2892.5
+        }
+      ]
+    },
+    "SATS": {
+      "name": "SATS",
+      "isin": "NO0010863285",
+      "currency": "NOK",
+      "shares_now": 2185.0,
+      "cost_now": 67455.44,
+      "paid": 92835.75,
+      "sold": 39934.41,
+      "dividends": 0.0,
+      "other_cash": 4413.7,
+      "capital_returns": 4413.7,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "SATS",
+          "shares": 1147.0,
+          "price": 18.2999,
+          "currency": "NOK",
+          "amount": -21021.59,
+          "shares_after": 1147.0
+        },
+        {
+          "date": "2025-02-17",
+          "type": "buy",
+          "name": "SATS",
+          "shares": 304.0,
+          "price": 32.6,
+          "currency": "NOK",
+          "amount": -9939.4,
+          "shares_after": 1451.0
+        },
+        {
+          "date": "2025-02-27",
+          "type": "buy",
+          "name": "SATS",
+          "shares": 325.0,
+          "price": 30.5,
+          "currency": "NOK",
+          "amount": -9941.5,
+          "shares_after": 1776.0
+        },
+        {
+          "date": "2025-03-04",
+          "type": "buy",
+          "name": "SATS",
+          "shares": 330.0,
+          "price": 30.2,
+          "currency": "NOK",
+          "amount": -9995.0,
+          "shares_after": 2106.0
+        },
+        {
+          "date": "2025-04-01",
+          "type": "sell",
+          "name": "SATS",
+          "shares": 591.0,
+          "price": 33.8,
+          "currency": "NOK",
+          "amount": 19945.84,
+          "shares_after": 1515.0
+        },
+        {
+          "date": "2025-04-03",
+          "type": "buy",
+          "name": "SATS",
+          "shares": 590.0,
+          "price": 33.8,
+          "currency": "NOK",
+          "amount": -19971.91,
+          "shares_after": 2105.0
+        },
+        {
+          "date": "2025-05-07",
+          "type": "buy",
+          "name": "SATS",
+          "shares": 633.0,
+          "price": 34.65,
+          "currency": "NOK",
+          "amount": -21966.35,
+          "shares_after": 2738.0
+        },
+        {
+          "date": "2025-05-26",
+          "type": "sell",
+          "name": "SATS",
+          "shares": 553.0,
+          "price": 36.2,
+          "currency": "NOK",
+          "amount": 19988.57,
+          "shares_after": 2185.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2025-09-04",
+          "type": "capital_return",
+          "shares": 2185.0,
+          "amount": 1376.55
+        },
+        {
+          "date": "2026-03-09",
+          "type": "capital_return",
+          "shares": 2185.0,
+          "amount": 1463.95
+        },
+        {
+          "date": "2026-08-27",
+          "type": "capital_return",
+          "shares": 2185.0,
+          "amount": 1573.2
+        }
+      ]
+    },
+    "Selvaag Bolig": {
+      "name": "Selvaag Bolig",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 40005.71,
+      "sold": 37079.9,
+      "dividends": 2140.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Selvaag Bolig",
+          "shares": 825.0,
+          "price": 38.15,
+          "currency": "NOK",
+          "amount": -31520.96,
+          "shares_after": 825.0
+        },
+        {
+          "date": "2025-02-13",
+          "type": "buy",
+          "name": "Selvaag Bolig",
+          "shares": 227.0,
+          "price": 37.25,
+          "currency": "NOK",
+          "amount": -8484.75,
+          "shares_after": 1052.0
+        },
+        {
+          "date": "2025-05-08",
+          "type": "sell",
+          "name": "Selvaag Bolig",
+          "shares": 1052.0,
+          "price": 35.3,
+          "currency": "NOK",
+          "amount": 37079.9,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-07",
+          "type": "dividend",
+          "shares": 825.0,
+          "amount": 825.0
+        },
+        {
+          "date": "2025-05-07",
+          "type": "dividend",
+          "shares": 1052.0,
+          "amount": 1315.0
+        }
+      ]
+    },
+    "Kitron": {
+      "name": "Kitron",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 21016.88,
+      "sold": 24946.4,
+      "dividends": 496.5,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Kitron",
+          "shares": 662.0,
+          "price": 31.6999,
+          "currency": "NOK",
+          "amount": -21016.88,
+          "shares_after": 662.0
+        },
+        {
+          "date": "2025-02-12",
+          "type": "sell",
+          "name": "Kitron",
+          "shares": 662.0,
+          "price": 37.74,
+          "currency": "NOK",
+          "amount": 24946.4,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-15",
+          "type": "dividend",
+          "shares": 662.0,
+          "amount": 496.5
+        }
+      ]
+    },
+    "Pareto Bank": {
+      "name": "Pareto Bank",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 50304.34,
+      "sold": 59915.4,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Pareto Bank",
+          "shares": 468.0,
+          "price": 55.5,
+          "currency": "NOK",
+          "amount": -26012.96,
+          "shares_after": 468.0
+        },
+        {
+          "date": "2025-02-13",
+          "type": "sell",
+          "name": "Pareto Bank",
+          "shares": 15.0,
+          "price": 77.6,
+          "currency": "NOK",
+          "amount": 1135.0,
+          "shares_after": 453.0
+        },
+        {
+          "date": "2025-02-17",
+          "type": "sell",
+          "name": "Pareto Bank",
+          "shares": 453.0,
+          "price": 75.9,
+          "currency": "NOK",
+          "amount": 34331.13,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-04-14",
+          "type": "buy",
+          "name": "Pareto Bank",
+          "shares": 330.0,
+          "price": 73.5,
+          "currency": "NOK",
+          "amount": -24291.38,
+          "shares_after": 330.0
+        },
+        {
+          "date": "2025-04-24",
+          "type": "sell",
+          "name": "Pareto Bank",
+          "shares": 330.0,
+          "price": 74.2,
+          "currency": "NOK",
+          "amount": 24449.27,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Mowi": {
+      "name": "Mowi",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 31409.84,
+      "sold": 32826.89,
+      "dividends": 1078.7,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Mowi",
+          "shares": 161.0,
+          "price": 194.8,
+          "currency": "NOK",
+          "amount": -31409.84,
+          "shares_after": 161.0
+        },
+        {
+          "date": "2025-03-04",
+          "type": "sell",
+          "name": "Mowi",
+          "shares": 161.0,
+          "price": 204.2,
+          "currency": "NOK",
+          "amount": 32826.89,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-27",
+          "type": "dividend",
+          "shares": 161.0,
+          "amount": 241.5
+        },
+        {
+          "date": "2024-09-06",
+          "type": "dividend",
+          "shares": 161.0,
+          "amount": 273.7
+        },
+        {
+          "date": "2024-11-22",
+          "type": "dividend",
+          "shares": 161.0,
+          "amount": 241.5
+        },
+        {
+          "date": "2025-02-28",
+          "type": "dividend",
+          "shares": 161.0,
+          "amount": 322.0
+        }
+      ]
+    },
+    "DNB Bank": {
+      "name": "DNB Bank",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 25857.13,
+      "sold": 30586.85,
+      "dividends": 1888.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "DNB Bank",
+          "shares": 118.0,
+          "price": 218.8,
+          "currency": "NOK",
+          "amount": -25857.13,
+          "shares_after": 118.0
+        },
+        {
+          "date": "2025-03-05",
+          "type": "sell",
+          "name": "DNB Bank",
+          "shares": 118.0,
+          "price": 259.6,
+          "currency": "NOK",
+          "amount": 30586.85,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-08",
+          "type": "dividend",
+          "shares": 118.0,
+          "amount": 1888.0
+        }
+      ]
+    },
+    "Gjensidige Forsikring": {
+      "name": "Gjensidige Forsikring",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 25982.52,
+      "sold": 38935.91,
+      "dividends": 1580.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Gjensidige Forsikring",
+          "shares": 158.0,
+          "price": 164.2,
+          "currency": "NOK",
+          "amount": -25982.52,
+          "shares_after": 158.0
+        },
+        {
+          "date": "2025-05-13",
+          "type": "sell",
+          "name": "Gjensidige Forsikring",
+          "shares": 158.0,
+          "price": 246.8,
+          "currency": "NOK",
+          "amount": 38935.91,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2025-03-28",
+          "type": "dividend",
+          "shares": 158.0,
+          "amount": 1580.0
+        }
+      ]
+    },
+    "Kid": {
+      "name": "Kid",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 25991.33,
+      "sold": 25735.74,
+      "dividends": 1157.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Kid",
+          "shares": 178.0,
+          "price": 145.8,
+          "currency": "NOK",
+          "amount": -25991.33,
+          "shares_after": 178.0
+        },
+        {
+          "date": "2025-02-13",
+          "type": "sell",
+          "name": "Kid",
+          "shares": 178.0,
+          "price": 144.8,
+          "currency": "NOK",
+          "amount": 25735.74,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-31",
+          "type": "dividend",
+          "shares": 178.0,
+          "amount": 623.0
+        },
+        {
+          "date": "2024-11-29",
+          "type": "dividend",
+          "shares": 178.0,
+          "amount": 534.0
+        }
+      ]
+    },
+    "Ensurge Micropower": {
+      "name": "Ensurge Micropower",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 10461.5,
+      "sold": 10646.9,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Ensurge Micropower",
+          "shares": 8393.0,
+          "price": 1.2429,
+          "currency": "NOK",
+          "amount": -10461.5,
+          "shares_after": 8393.0
+        },
+        {
+          "date": "2025-05-15",
+          "type": "sell",
+          "name": "Ensurge Micropower",
+          "shares": 8393.0,
+          "price": 1.272,
+          "currency": "NOK",
+          "amount": 10646.9,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Subsea 7": {
+      "name": "Subsea 7",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 176830.12,
+      "sold": 237836.11,
+      "dividends": 11315.5,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 119.0,
+          "price": 175.6,
+          "currency": "NOK",
+          "amount": -20927.74,
+          "shares_after": 119.0
+        },
+        {
+          "date": "2025-02-24",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 76.0,
+          "price": 195.5,
+          "currency": "NOK",
+          "amount": -14887.0,
+          "shares_after": 195.0
+        },
+        {
+          "date": "2025-04-01",
+          "type": "sell",
+          "name": "Subsea 7",
+          "shares": 195.0,
+          "price": 166.9,
+          "currency": "NOK",
+          "amount": 32496.68,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-04-03",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 249.0,
+          "price": 160.1,
+          "currency": "NOK",
+          "amount": -39924.7,
+          "shares_after": 249.0
+        },
+        {
+          "date": "2025-04-03",
+          "type": "sell",
+          "name": "Subsea 7",
+          "shares": 249.0,
+          "price": 155.5,
+          "currency": "NOK",
+          "amount": 38661.42,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-04-30",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 270.0,
+          "price": 155.8,
+          "currency": "NOK",
+          "amount": -42129.1,
+          "shares_after": 270.0
+        },
+        {
+          "date": "2025-07-24",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 93.0,
+          "price": 213.4,
+          "currency": "NOK",
+          "amount": -19875.97,
+          "shares_after": 363.0
+        },
+        {
+          "date": "2025-11-06",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 13.0,
+          "price": 183.3,
+          "currency": "NOK",
+          "amount": -2411.9,
+          "shares_after": 376.0
+        },
+        {
+          "date": "2026-03-03",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 123.0,
+          "price": 243.4,
+          "currency": "NOK",
+          "amount": -29983.11,
+          "shares_after": 499.0
+        },
+        {
+          "date": "2026-05-28",
+          "type": "buy",
+          "name": "Subsea 7",
+          "shares": 22.0,
+          "price": 302.8,
+          "currency": "NOK",
+          "amount": -6690.6,
+          "shares_after": 521.0
+        },
+        {
+          "date": "2026-10-01",
+          "type": "sell",
+          "name": "Subsea 7",
+          "shares": 521.0,
+          "price": 320.4,
+          "currency": "NOK",
+          "amount": 166678.01,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-14",
+          "type": "dividend",
+          "shares": 119.0,
+          "amount": 357.0
+        },
+        {
+          "date": "2024-11-07",
+          "type": "dividend",
+          "shares": 119.0,
+          "amount": 357.0
+        },
+        {
+          "date": "2025-05-21",
+          "type": "dividend",
+          "shares": 270.0,
+          "amount": 1755.0
+        },
+        {
+          "date": "2025-11-06",
+          "type": "dividend",
+          "shares": 363.0,
+          "amount": 2359.5
+        },
+        {
+          "date": "2026-05-28",
+          "type": "dividend",
+          "shares": 499.0,
+          "amount": 6487.0
+        }
+      ]
+    },
+    "Norwegian Air Shuttle": {
+      "name": "Norwegian Air Shuttle",
+      "isin": "NO0010196140",
+      "currency": "NOK",
+      "shares_now": 11314.0,
+      "cost_now": 160019.2,
+      "paid": 160019.2,
+      "sold": 0.0,
+      "dividends": 15867.8,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 1176.0,
+          "price": 17.845,
+          "currency": "NOK",
+          "amount": -21017.2,
+          "shares_after": 1176.0
+        },
+        {
+          "date": "2025-03-25",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 425.0,
+          "price": 11.74,
+          "currency": "NOK",
+          "amount": -5018.5,
+          "shares_after": 1601.0
+        },
+        {
+          "date": "2025-03-27",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 803.0,
+          "price": 12.405,
+          "currency": "NOK",
+          "amount": -9990.22,
+          "shares_after": 2404.0
+        },
+        {
+          "date": "2025-03-31",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 843.0,
+          "price": 11.85,
+          "currency": "NOK",
+          "amount": -10018.55,
+          "shares_after": 3247.0
+        },
+        {
+          "date": "2025-04-04",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 411.0,
+          "price": 12.16,
+          "currency": "NOK",
+          "amount": -5026.76,
+          "shares_after": 3658.0
+        },
+        {
+          "date": "2025-04-11",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 424.0,
+          "price": 11.75,
+          "currency": "NOK",
+          "amount": -5011.0,
+          "shares_after": 4082.0
+        },
+        {
+          "date": "2025-04-30",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 1000.0,
+          "price": 13.6,
+          "currency": "NOK",
+          "amount": -13629.0,
+          "shares_after": 5082.0
+        },
+        {
+          "date": "2025-05-08",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 1492.0,
+          "price": 13.4,
+          "currency": "NOK",
+          "amount": -20022.79,
+          "shares_after": 6574.0
+        },
+        {
+          "date": "2025-06-12",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 1000.0,
+          "price": 13.205,
+          "currency": "NOK",
+          "amount": -13234.0,
+          "shares_after": 7574.0
+        },
+        {
+          "date": "2025-08-12",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 446.0,
+          "price": 15.755,
+          "currency": "NOK",
+          "amount": -7055.73,
+          "shares_after": 8020.0
+        },
+        {
+          "date": "2026-03-03",
+          "type": "buy",
+          "name": "Norwegian Air Shuttle",
+          "shares": 3294.0,
+          "price": 15.155,
+          "currency": "NOK",
+          "amount": -49995.45,
+          "shares_after": 11314.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2025-08-19",
+          "type": "dividend",
+          "shares": 7574.0,
+          "amount": 6816.6
+        },
+        {
+          "date": "2026-05-14",
+          "type": "dividend",
+          "shares": 11314.0,
+          "amount": 9051.2
+        }
+      ]
+    },
+    "Protector Forsikring": {
+      "name": "Protector Forsikring",
+      "isin": "NO0010209331",
+      "currency": "NOK",
+      "shares_now": 315.0,
+      "cost_now": 119939.91,
+      "paid": 119939.91,
+      "sold": 0.0,
+      "dividends": 8614.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Protector Forsikring",
+          "shares": 111.0,
+          "price": 233.0,
+          "currency": "NOK",
+          "amount": -25901.79,
+          "shares_after": 111.0
+        },
+        {
+          "date": "2025-02-12",
+          "type": "buy",
+          "name": "Protector Forsikring",
+          "shares": 31.0,
+          "price": 316.5,
+          "currency": "NOK",
+          "amount": -9840.5,
+          "shares_after": 142.0
+        },
+        {
+          "date": "2025-08-05",
+          "type": "buy",
+          "name": "Protector Forsikring",
+          "shares": 40.0,
+          "price": 497.5,
+          "currency": "NOK",
+          "amount": -19929.85,
+          "shares_after": 182.0
+        },
+        {
+          "date": "2025-10-23",
+          "type": "buy",
+          "name": "Protector Forsikring",
+          "shares": 42.0,
+          "price": 462.5,
+          "currency": "NOK",
+          "amount": -19454.14,
+          "shares_after": 224.0
+        },
+        {
+          "date": "2026-02-12",
+          "type": "buy",
+          "name": "Protector Forsikring",
+          "shares": 3.0,
+          "price": 507.0,
+          "currency": "NOK",
+          "amount": -1550.0,
+          "shares_after": 227.0
+        },
+        {
+          "date": "2026-04-10",
+          "type": "buy",
+          "name": "Protector Forsikring",
+          "shares": 83.0,
+          "price": 491.8,
+          "currency": "NOK",
+          "amount": -40880.63,
+          "shares_after": 310.0
+        },
+        {
+          "date": "2026-05-07",
+          "type": "buy",
+          "name": "Protector Forsikring",
+          "shares": 5.0,
+          "price": 470.8,
+          "currency": "NOK",
+          "amount": -2383.0,
+          "shares_after": 315.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-09",
+          "type": "dividend",
+          "shares": 111.0,
+          "amount": 222.0
+        },
+        {
+          "date": "2024-07-24",
+          "type": "dividend",
+          "shares": 111.0,
+          "amount": 222.0
+        },
+        {
+          "date": "2025-02-13",
+          "type": "dividend",
+          "shares": 111.0,
+          "amount": 444.0
+        },
+        {
+          "date": "2025-05-08",
+          "type": "dividend",
+          "shares": 142.0,
+          "amount": 426.0
+        },
+        {
+          "date": "2025-07-23",
+          "type": "dividend",
+          "shares": 142.0,
+          "amount": 284.0
+        },
+        {
+          "date": "2025-11-04",
+          "type": "dividend",
+          "shares": 224.0,
+          "amount": 672.0
+        },
+        {
+          "date": "2026-02-10",
+          "type": "dividend",
+          "shares": 224.0,
+          "amount": 1344.0
+        },
+        {
+          "date": "2026-05-06",
+          "type": "dividend",
+          "shares": 310.0,
+          "amount": 2480.0
+        },
+        {
+          "date": "2026-07-22",
+          "type": "dividend",
+          "shares": 315.0,
+          "amount": 945.0
+        },
+        {
+          "date": "2026-11-04",
+          "type": "dividend",
+          "shares": 315.0,
+          "amount": 1575.0
+        }
+      ]
+    },
+    "Vår Energi": {
+      "name": "Vår Energi",
+      "isin": "NO0011202772",
+      "currency": "NOK",
+      "shares_now": 2205.0,
+      "cost_now": 100168.83,
+      "paid": 280322.52,
+      "sold": 219719.02,
+      "dividends": 15636.77,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 699.0,
+          "price": 37.1,
+          "currency": "NOK",
+          "amount": -25971.8,
+          "shares_after": 699.0
+        },
+        {
+          "date": "2024-08-19",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 282.0,
+          "price": 35.41,
+          "currency": "NOK",
+          "amount": -10014.62,
+          "shares_after": 981.0
+        },
+        {
+          "date": "2024-08-30",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 138.0,
+          "price": 36.12,
+          "currency": "NOK",
+          "amount": -5013.56,
+          "shares_after": 1119.0
+        },
+        {
+          "date": "2024-09-03",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 145.0,
+          "price": 34.25,
+          "currency": "NOK",
+          "amount": -4995.25,
+          "shares_after": 1264.0
+        },
+        {
+          "date": "2025-02-13",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 286.0,
+          "price": 34.96,
+          "currency": "NOK",
+          "amount": -10027.56,
+          "shares_after": 1550.0
+        },
+        {
+          "date": "2025-04-01",
+          "type": "sell",
+          "name": "Vår Energi",
+          "shares": 1550.0,
+          "price": 34.17,
+          "currency": "NOK",
+          "amount": 52884.05,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-04-03",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 1550.0,
+          "price": 32.92,
+          "currency": "NOK",
+          "amount": -51102.54,
+          "shares_after": 1550.0
+        },
+        {
+          "date": "2025-04-04",
+          "type": "sell",
+          "name": "Vår Energi",
+          "shares": 1550.0,
+          "price": 29.76,
+          "currency": "NOK",
+          "amount": 46058.81,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 1013.0,
+          "price": 29.6,
+          "currency": "NOK",
+          "amount": -30029.78,
+          "shares_after": 1013.0
+        },
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 174.0,
+          "price": 28.6,
+          "currency": "NOK",
+          "amount": -5005.4,
+          "shares_after": 1187.0
+        },
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 350.0,
+          "price": 28.28,
+          "currency": "NOK",
+          "amount": -9927.0,
+          "shares_after": 1537.0
+        },
+        {
+          "date": "2025-04-09",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 180.0,
+          "price": 27.75,
+          "currency": "NOK",
+          "amount": -5024.0,
+          "shares_after": 1717.0
+        },
+        {
+          "date": "2025-05-02",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 316.0,
+          "price": 27.5,
+          "currency": "NOK",
+          "amount": -8719.0,
+          "shares_after": 2033.0
+        },
+        {
+          "date": "2025-05-08",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 213.0,
+          "price": 28.07,
+          "currency": "NOK",
+          "amount": -6007.91,
+          "shares_after": 2246.0
+        },
+        {
+          "date": "2025-08-22",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 73.0,
+          "price": 33.85,
+          "currency": "NOK",
+          "amount": -2500.05,
+          "shares_after": 2319.0
+        },
+        {
+          "date": "2025-11-25",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 91.0,
+          "price": 31.62,
+          "currency": "NOK",
+          "amount": -2906.42,
+          "shares_after": 2410.0
+        },
+        {
+          "date": "2026-02-12",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 85.0,
+          "price": 33.88,
+          "currency": "NOK",
+          "amount": -2908.8,
+          "shares_after": 2495.0
+        },
+        {
+          "date": "2026-04-01",
+          "type": "sell",
+          "name": "Vår Energi",
+          "shares": 2495.0,
+          "price": 48.48,
+          "currency": "NOK",
+          "amount": 120776.16,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "type": "buy",
+          "name": "Vår Energi",
+          "shares": 2205.0,
+          "price": 45.36,
+          "currency": "NOK",
+          "amount": -100168.83,
+          "shares_after": 2205.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-07",
+          "type": "dividend",
+          "shares": 699.0,
+          "amount": 833.21
+        },
+        {
+          "date": "2024-08-05",
+          "type": "dividend",
+          "shares": 699.0,
+          "amount": 827.62
+        },
+        {
+          "date": "2024-11-04",
+          "type": "dividend",
+          "shares": 1264.0,
+          "amount": 1491.52
+        },
+        {
+          "date": "2025-02-24",
+          "type": "dividend",
+          "shares": 1550.0,
+          "amount": 1880.15
+        },
+        {
+          "date": "2025-05-07",
+          "type": "dividend",
+          "shares": 1717.0,
+          "amount": 2137.66
+        },
+        {
+          "date": "2025-08-26",
+          "type": "dividend",
+          "shares": 2246.0,
+          "amount": 2744.61
+        },
+        {
+          "date": "2025-11-24",
+          "type": "dividend",
+          "shares": 2319.0,
+          "amount": 2808.31
+        },
+        {
+          "date": "2026-02-11",
+          "type": "dividend",
+          "shares": 2410.0,
+          "amount": 2913.69
+        }
+      ]
+    },
+    "Aker BP": {
+      "name": "Aker BP",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 113236.32,
+      "sold": 116900.09,
+      "dividends": 7646.74,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-10",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 108.0,
+          "price": 289.0,
+          "currency": "NOK",
+          "amount": -31258.82,
+          "shares_after": 108.0
+        },
+        {
+          "date": "2024-08-19",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 38.0,
+          "price": 262.1,
+          "currency": "NOK",
+          "amount": -9988.8,
+          "shares_after": 146.0
+        },
+        {
+          "date": "2024-09-03",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 20.0,
+          "price": 246.3,
+          "currency": "NOK",
+          "amount": -4955.0,
+          "shares_after": 166.0
+        },
+        {
+          "date": "2024-09-12",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 32.0,
+          "price": 228.6,
+          "currency": "NOK",
+          "amount": -7344.2,
+          "shares_after": 198.0
+        },
+        {
+          "date": "2024-09-17",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 22.0,
+          "price": 224.2,
+          "currency": "NOK",
+          "amount": -4961.4,
+          "shares_after": 220.0
+        },
+        {
+          "date": "2025-04-01",
+          "type": "sell",
+          "name": "Aker BP",
+          "shares": 220.0,
+          "price": 250.7,
+          "currency": "NOK",
+          "amount": 55071.27,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 68.0,
+          "price": 220.0,
+          "currency": "NOK",
+          "amount": -14989.0,
+          "shares_after": 68.0
+        },
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 70.0,
+          "price": 214.0,
+          "currency": "NOK",
+          "amount": -15009.0,
+          "shares_after": 138.0
+        },
+        {
+          "date": "2025-04-09",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 23.0,
+          "price": 210.3,
+          "currency": "NOK",
+          "amount": -4865.9,
+          "shares_after": 161.0
+        },
+        {
+          "date": "2025-04-09",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 23.0,
+          "price": 209.2,
+          "currency": "NOK",
+          "amount": -4840.6,
+          "shares_after": 184.0
+        },
+        {
+          "date": "2025-05-08",
+          "type": "buy",
+          "name": "Aker BP",
+          "shares": 67.0,
+          "price": 223.8,
+          "currency": "NOK",
+          "amount": -15023.6,
+          "shares_after": 251.0
+        },
+        {
+          "date": "2025-09-10",
+          "type": "sell",
+          "name": "Aker BP",
+          "shares": 251.0,
+          "price": 246.7,
+          "currency": "NOK",
+          "amount": 61828.82,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-05-07",
+          "type": "dividend",
+          "shares": 108.0,
+          "amount": 711.93
+        },
+        {
+          "date": "2024-07-24",
+          "type": "dividend",
+          "shares": 108.0,
+          "amount": 697.27
+        },
+        {
+          "date": "2024-11-12",
+          "type": "dividend",
+          "shares": 220.0,
+          "amount": 1450.81
+        },
+        {
+          "date": "2025-02-24",
+          "type": "dividend",
+          "shares": 220.0,
+          "amount": 1554.04
+        },
+        {
+          "date": "2025-05-20",
+          "type": "dividend",
+          "shares": 251.0,
+          "amount": 1635.85
+        },
+        {
+          "date": "2025-07-25",
+          "type": "dividend",
+          "shares": 251.0,
+          "amount": 1596.84
+        }
+      ]
+    },
+    "DNB USA Index A": {
+      "name": "DNB USA Index A",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 10000.0,
+      "sold": 10610.28,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-04-12",
+          "type": "buy",
+          "name": "DNB USA Index A",
+          "shares": 15.5568,
+          "price": 642.8066,
+          "currency": "NOK",
+          "amount": -10000.0,
+          "shares_after": 15.5568
+        },
+        {
+          "date": "2025-03-13",
+          "type": "sell",
+          "name": "DNB USA Index A",
+          "shares": 15.5568,
+          "price": 682.035,
+          "currency": "NOK",
+          "amount": 10610.28,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Novo Nordisk B": {
+      "name": "Novo Nordisk B",
+      "isin": "DK0062498333",
+      "currency": "DKK",
+      "shares_now": 267.0,
+      "cost_now": 156236.78,
+      "paid": 156236.78,
+      "sold": 0.0,
+      "dividends": 4426.84,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-08-07",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 5.0,
+          "price": 840.0,
+          "currency": "DKK",
+          "amount": -6676.45,
+          "shares_after": 5.0
+        },
+        {
+          "date": "2024-09-12",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 5.0,
+          "price": 917.9,
+          "currency": "DKK",
+          "amount": -7399.13,
+          "shares_after": 10.0
+        },
+        {
+          "date": "2024-09-27",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 5.0,
+          "price": 810.2,
+          "currency": "DKK",
+          "amount": -6428.38,
+          "shares_after": 15.0
+        },
+        {
+          "date": "2025-03-12",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 9.0,
+          "price": 510.7,
+          "currency": "DKK",
+          "amount": -7214.58,
+          "shares_after": 24.0
+        },
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 11.0,
+          "price": 431.0,
+          "currency": "DKK",
+          "amount": -7674.66,
+          "shares_after": 35.0
+        },
+        {
+          "date": "2025-04-24",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 23.0,
+          "price": 406.5,
+          "currency": "DKK",
+          "amount": -14921.34,
+          "shares_after": 58.0
+        },
+        {
+          "date": "2025-04-24",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 14.0,
+          "price": 405.8,
+          "currency": "DKK",
+          "amount": -9084.69,
+          "shares_after": 72.0
+        },
+        {
+          "date": "2025-04-25",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 4.0,
+          "price": 396.25,
+          "currency": "DKK",
+          "amount": -2547.54,
+          "shares_after": 76.0
+        },
+        {
+          "date": "2025-07-29",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 25.0,
+          "price": 380.0,
+          "currency": "DKK",
+          "amount": -15118.06,
+          "shares_after": 101.0
+        },
+        {
+          "date": "2025-08-01",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 33.0,
+          "price": 299.4,
+          "currency": "DKK",
+          "amount": -15703.1,
+          "shares_after": 134.0
+        },
+        {
+          "date": "2025-08-06",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 50.0,
+          "price": 303.0,
+          "currency": "DKK",
+          "amount": -24147.34,
+          "shares_after": 184.0
+        },
+        {
+          "date": "2025-11-25",
+          "type": "buy",
+          "name": "Novo Nordisk B",
+          "shares": 83.0,
+          "price": 298.0,
+          "currency": "DKK",
+          "amount": -39321.51,
+          "shares_after": 267.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2024-08-19",
+          "type": "dividend",
+          "shares": 5.0,
+          "amount": 27.72
+        },
+        {
+          "date": "2024-08-19",
+          "type": "withholding",
+          "shares": 5.0,
+          "amount": -7.48
+        },
+        {
+          "date": "2025-04-01",
+          "type": "dividend",
+          "shares": 24.0,
+          "amount": 290.02
+        },
+        {
+          "date": "2025-04-01",
+          "type": "withholding",
+          "shares": 24.0,
+          "amount": -78.31
+        },
+        {
+          "date": "2025-08-19",
+          "type": "dividend",
+          "shares": 184.0,
+          "amount": 1102.58
+        },
+        {
+          "date": "2025-08-19",
+          "type": "withholding",
+          "shares": 184.0,
+          "amount": -297.7
+        },
+        {
+          "date": "2026-03-31",
+          "type": "dividend",
+          "shares": 267.0,
+          "amount": 3180.84
+        },
+        {
+          "date": "2026-03-31",
+          "type": "withholding",
+          "shares": 267.0,
+          "amount": -858.83
+        },
+        {
+          "date": "2026-08-18",
+          "type": "dividend",
+          "shares": 267.0,
+          "amount": 1463.01
+        },
+        {
+          "date": "2026-08-18",
+          "type": "withholding",
+          "shares": 267.0,
+          "amount": -395.01
+        }
+      ]
+    },
+    "ENSURGE TEGNINGSRETT": {
+      "name": "ENSURGE TEGNINGSRETT",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 0.0,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2024-11-08",
+          "type": "event",
+          "name": "ENSURGE TEGNINGSRETT",
+          "shares": 215.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 215.0
+        },
+        {
+          "date": "2024-11-22",
+          "type": "event",
+          "name": "ENSURGE TEGNINGSRETT",
+          "shares": 215.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Asmodee": {
+      "name": "Asmodee",
+      "isin": "SE0023615638",
+      "currency": "SEK",
+      "shares_now": 1.0,
+      "cost_now": 113.91,
+      "paid": 10252.0,
+      "sold": 9411.0,
+      "dividends": 0.46,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-02-07",
+          "type": "buy",
+          "name": "Asmodee",
+          "shares": 90.0,
+          "price": 110.04,
+          "currency": "SEK",
+          "amount": -10252.0,
+          "shares_after": 90.0
+        },
+        {
+          "date": "2026-03-03",
+          "type": "sell",
+          "name": "Asmodee",
+          "shares": 89.0,
+          "price": 101.5,
+          "currency": "NOK",
+          "amount": 9411.0,
+          "shares_after": 1.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2026-10-05",
+          "type": "dividend",
+          "shares": 1.0,
+          "amount": 0.54
+        },
+        {
+          "date": "2026-10-05",
+          "type": "withholding",
+          "shares": 1.0,
+          "amount": -0.08
+        }
+      ]
+    },
+    "Lea Bank": {
+      "name": "Lea Bank",
+      "isin": "",
+      "currency": "SEK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 42901.0,
+      "sold": 48788.0,
+      "dividends": 5340.18,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-02-12",
+          "type": "buy",
+          "name": "Lea Bank",
+          "shares": 1002.0,
+          "price": 9.98,
+          "currency": "SEK",
+          "amount": -10405.0,
+          "shares_after": 1002.0
+        },
+        {
+          "date": "2025-02-13",
+          "type": "buy",
+          "name": "Lea Bank",
+          "shares": 970.0,
+          "price": 10.3,
+          "currency": "SEK",
+          "amount": -10432.0,
+          "shares_after": 1972.0
+        },
+        {
+          "date": "2025-02-17",
+          "type": "buy",
+          "name": "Lea Bank",
+          "shares": 1304.0,
+          "price": 11.5,
+          "currency": "SEK",
+          "amount": -15634.0,
+          "shares_after": 3276.0
+        },
+        {
+          "date": "2025-05-16",
+          "type": "buy",
+          "name": "Lea Bank",
+          "shares": 433.0,
+          "price": 13.85,
+          "currency": "SEK",
+          "amount": -6430.0,
+          "shares_after": 3709.0
+        },
+        {
+          "date": "2025-08-05",
+          "type": "sell",
+          "name": "Lea Bank",
+          "shares": 1983.0,
+          "price": 12.45,
+          "currency": "NOK",
+          "amount": 26133.0,
+          "shares_after": 1726.0
+        },
+        {
+          "date": "2025-08-05",
+          "type": "sell",
+          "name": "Lea Bank",
+          "shares": 1726.0,
+          "price": 12.3999,
+          "currency": "NOK",
+          "amount": 22655.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2025-05-20",
+          "type": "dividend",
+          "shares": 3276.0,
+          "amount": 6282.57
+        },
+        {
+          "date": "2025-05-20",
+          "type": "withholding",
+          "shares": 3276.0,
+          "amount": -942.39
+        }
+      ]
+    },
+    "Nordic Mining": {
+      "name": "Nordic Mining",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 51044.38,
+      "sold": 51701.13,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-02-13",
+          "type": "buy",
+          "name": "Nordic Mining",
+          "shares": 431.0,
+          "price": 23.125,
+          "currency": "NOK",
+          "amount": -9995.88,
+          "shares_after": 431.0
+        },
+        {
+          "date": "2025-02-17",
+          "type": "buy",
+          "name": "Nordic Mining",
+          "shares": 657.0,
+          "price": 22.8,
+          "currency": "NOK",
+          "amount": -15008.6,
+          "shares_after": 1088.0
+        },
+        {
+          "date": "2025-05-21",
+          "type": "buy",
+          "name": "Nordic Mining",
+          "shares": 528.0,
+          "price": 20.8,
+          "currency": "NOK",
+          "amount": -11011.4,
+          "shares_after": 1616.0
+        },
+        {
+          "date": "2025-05-26",
+          "type": "buy",
+          "name": "Nordic Mining",
+          "shares": 655.0,
+          "price": 22.9,
+          "currency": "NOK",
+          "amount": -15028.5,
+          "shares_after": 2271.0
+        },
+        {
+          "date": "2025-06-10",
+          "type": "sell",
+          "name": "Nordic Mining",
+          "shares": 2271.0,
+          "price": 22.8,
+          "currency": "NOK",
+          "amount": 51701.13,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "DNB Fund Disruptive Opp N NOK Acc": {
+      "name": "DNB Fund Disruptive Opp N NOK Acc",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 49999.99,
+      "sold": 63937.89,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-02-17",
+          "type": "buy",
+          "name": "DNB Fund Disruptive Opp N NOK Acc",
+          "shares": 123.6767,
+          "price": 242.5679,
+          "currency": "NOK",
+          "amount": -30000.0,
+          "shares_after": 123.6767
+        },
+        {
+          "date": "2025-02-26",
+          "type": "buy",
+          "name": "DNB Fund Disruptive Opp N NOK Acc",
+          "shares": 88.6153,
+          "price": 225.6946,
+          "currency": "NOK",
+          "amount": -19999.99,
+          "shares_after": 212.292
+        },
+        {
+          "date": "2025-11-07",
+          "type": "sell",
+          "name": "DNB Fund Disruptive Opp N NOK Acc",
+          "shares": 212.292,
+          "price": 301.179,
+          "currency": "NOK",
+          "amount": 63937.89,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Grieg Seafood": {
+      "name": "Grieg Seafood",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 31904.0,
+      "sold": 31952.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-02-20",
+          "type": "buy",
+          "name": "Grieg Seafood",
+          "shares": 340.0,
+          "price": 49.9,
+          "currency": "NOK",
+          "amount": -16995.0,
+          "shares_after": 340.0
+        },
+        {
+          "date": "2025-02-21",
+          "type": "buy",
+          "name": "Grieg Seafood",
+          "shares": 300.0,
+          "price": 49.6,
+          "currency": "NOK",
+          "amount": -14909.0,
+          "shares_after": 640.0
+        },
+        {
+          "date": "2025-03-11",
+          "type": "sell",
+          "name": "Grieg Seafood",
+          "shares": 640.0,
+          "price": 50.0,
+          "currency": "NOK",
+          "amount": 31952.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Actic Group": {
+      "name": "Actic Group",
+      "isin": "SE0009269467",
+      "currency": "SEK",
+      "shares_now": 452.0,
+      "cost_now": 9493.81,
+      "paid": 83712.0,
+      "sold": 156586.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-03-05",
+          "type": "buy",
+          "name": "Actic Group",
+          "shares": 3000.0,
+          "price": 10.0,
+          "currency": "SEK",
+          "amount": -32182.0,
+          "shares_after": 3000.0
+        },
+        {
+          "date": "2025-04-07",
+          "type": "buy",
+          "name": "Actic Group",
+          "shares": 1035.0,
+          "price": 9.66,
+          "currency": "SEK",
+          "amount": -10843.0,
+          "shares_after": 4035.0
+        },
+        {
+          "date": "2025-05-06",
+          "type": "sell",
+          "name": "Actic Group",
+          "shares": 1000.0,
+          "price": 21.0,
+          "currency": "NOK",
+          "amount": 22521.0,
+          "shares_after": 3035.0
+        },
+        {
+          "date": "2025-05-26",
+          "type": "buy",
+          "name": "Actic Group",
+          "shares": 1000.0,
+          "price": 18.5,
+          "currency": "SEK",
+          "amount": -19683.0,
+          "shares_after": 4035.0
+        },
+        {
+          "date": "2025-06-03",
+          "type": "sell",
+          "name": "Actic Group",
+          "shares": 1000.0,
+          "price": 20.5,
+          "currency": "NOK",
+          "amount": 21618.0,
+          "shares_after": 3035.0
+        },
+        {
+          "date": "2025-06-16",
+          "type": "buy",
+          "name": "Actic Group",
+          "shares": 1000.0,
+          "price": 20.0,
+          "currency": "SEK",
+          "amount": -21004.0,
+          "shares_after": 4035.0
+        },
+        {
+          "date": "2025-08-05",
+          "type": "sell",
+          "name": "Actic Group",
+          "shares": 2000.0,
+          "price": 34.3,
+          "currency": "NOK",
+          "amount": 72415.0,
+          "shares_after": 2035.0
+        },
+        {
+          "date": "2026-09-15",
+          "type": "sell",
+          "name": "Actic Group",
+          "shares": 1583.0,
+          "price": 26.55,
+          "currency": "NOK",
+          "amount": 40032.0,
+          "shares_after": 452.0
+        }
+      ],
+      "payouts": []
+    },
+    "NRC Group": {
+      "name": "NRC Group",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 56033.36,
+      "sold": 55664.28,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-03-05",
+          "type": "buy",
+          "name": "NRC Group",
+          "shares": 6000.0,
+          "price": 5.0,
+          "currency": "NOK",
+          "amount": -30045.0,
+          "shares_after": 6000.0
+        },
+        {
+          "date": "2025-03-13",
+          "type": "buy",
+          "name": "NRC Group",
+          "shares": 2004.0,
+          "price": 4.93,
+          "currency": "NOK",
+          "amount": -9908.72,
+          "shares_after": 8004.0
+        },
+        {
+          "date": "2025-03-25",
+          "type": "buy",
+          "name": "NRC Group",
+          "shares": 961.0,
+          "price": 5.2,
+          "currency": "NOK",
+          "amount": -5026.2,
+          "shares_after": 8965.0
+        },
+        {
+          "date": "2025-03-31",
+          "type": "buy",
+          "name": "NRC Group",
+          "shares": 1202.0,
+          "price": 4.99,
+          "currency": "NOK",
+          "amount": -6026.98,
+          "shares_after": 10167.0
+        },
+        {
+          "date": "2025-04-04",
+          "type": "buy",
+          "name": "NRC Group",
+          "shares": 1118.0,
+          "price": 4.47,
+          "currency": "NOK",
+          "amount": -5026.46,
+          "shares_after": 11285.0
+        },
+        {
+          "date": "2025-04-30",
+          "type": "sell",
+          "name": "NRC Group",
+          "shares": 11285.0,
+          "price": 4.94,
+          "currency": "NOK",
+          "amount": 55664.28,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "EAM SOLAR ASA": {
+      "name": "EAM SOLAR ASA",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 10057.05,
+      "sold": 10139.36,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-03-10",
+          "type": "buy",
+          "name": "EAM SOLAR ASA",
+          "shares": 6250.0,
+          "price": 0.8,
+          "currency": "NOK",
+          "amount": -5029.0,
+          "shares_after": 6250.0
+        },
+        {
+          "date": "2025-03-12",
+          "type": "sell",
+          "name": "EAM SOLAR ASA",
+          "shares": 6250.0,
+          "price": 1.29,
+          "currency": "NOK",
+          "amount": 8033.5,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-03-13",
+          "type": "buy",
+          "name": "EAM SOLAR ASA",
+          "shares": 4830.0,
+          "price": 1.035,
+          "currency": "NOK",
+          "amount": -5028.05,
+          "shares_after": 4830.0
+        },
+        {
+          "date": "2025-03-19",
+          "type": "sell",
+          "name": "EAM SOLAR ASA",
+          "shares": 4830.0,
+          "price": 0.442,
+          "currency": "NOK",
+          "amount": 2105.86,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Morrow Bank": {
+      "name": "Morrow Bank",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 53320.58,
+      "sold": 67996.0,
+      "dividends": 2000.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-03-11",
+          "type": "buy",
+          "name": "Morrow Bank",
+          "shares": 990.0,
+          "price": 10.1,
+          "currency": "NOK",
+          "amount": -10028.0,
+          "shares_after": 990.0
+        },
+        {
+          "date": "2025-03-12",
+          "type": "buy",
+          "name": "Morrow Bank",
+          "shares": 1000.0,
+          "price": 10.0,
+          "currency": "NOK",
+          "amount": -10029.0,
+          "shares_after": 1990.0
+        },
+        {
+          "date": "2025-04-01",
+          "type": "buy",
+          "name": "Morrow Bank",
+          "shares": 2000.0,
+          "price": 10.6,
+          "currency": "NOK",
+          "amount": -21231.8,
+          "shares_after": 3990.0
+        },
+        {
+          "date": "2025-04-04",
+          "type": "buy",
+          "name": "Morrow Bank",
+          "shares": 1010.0,
+          "price": 9.9,
+          "currency": "NOK",
+          "amount": -10028.0,
+          "shares_after": 5000.0
+        },
+        {
+          "date": "2025-04-11",
+          "type": "buy",
+          "name": "Morrow Bank",
+          "shares": 207.0,
+          "price": 9.54,
+          "currency": "NOK",
+          "amount": -2003.78,
+          "shares_after": 5207.0
+        },
+        {
+          "date": "2026-01-05",
+          "type": "event",
+          "name": "Morrow Bank",
+          "shares": 5207.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2026-01-05",
+          "type": "event",
+          "name": "MORROW BANK ASA ACCEPT",
+          "shares": 5207.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 5207.0
+        },
+        {
+          "date": "2026-01-19",
+          "type": "event",
+          "name": "MORROW BANK ASA ACCEPT",
+          "shares": 5207.0,
+          "price": 0.0,
+          "currency": "NOK",
+          "amount": 0.0,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2026-01-19",
+          "type": "event",
+          "name": "Morrow Bank",
+          "shares": 5207.0,
+          "price": 0.0,
+          "currency": "SEK",
+          "amount": 0.0,
+          "shares_after": 5207.0
+        },
+        {
+          "date": "2026-03-03",
+          "type": "sell",
+          "name": "Morrow Bank",
+          "shares": 5207.0,
+          "price": 12.52,
+          "currency": "NOK",
+          "amount": 67996.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2025-04-24",
+          "type": "dividend",
+          "shares": 5000.0,
+          "amount": 2000.0
+        }
+      ]
+    },
+    "Eutelsat Communications SA": {
+      "name": "Eutelsat Communications SA",
+      "isin": "",
+      "currency": "EUR",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 53545.74,
+      "sold": 31563.84,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-03-14",
+          "type": "buy",
+          "name": "Eutelsat Communications SA",
+          "shares": 303.0,
+          "price": 6.6,
+          "currency": "EUR",
+          "amount": -23340.32,
+          "shares_after": 303.0
+        },
+        {
+          "date": "2025-03-17",
+          "type": "buy",
+          "name": "Eutelsat Communications SA",
+          "shares": 160.0,
+          "price": 6.245,
+          "currency": "EUR",
+          "amount": -11639.97,
+          "shares_after": 463.0
+        },
+        {
+          "date": "2025-03-21",
+          "type": "buy",
+          "name": "Eutelsat Communications SA",
+          "shares": 119.0,
+          "price": 4.2,
+          "currency": "EUR",
+          "amount": -5783.79,
+          "shares_after": 582.0
+        },
+        {
+          "date": "2025-03-24",
+          "type": "sell",
+          "name": "Eutelsat Communications SA",
+          "shares": 300.0,
+          "price": 3.85,
+          "currency": "NOK",
+          "amount": 13060.24,
+          "shares_after": 282.0
+        },
+        {
+          "date": "2025-04-03",
+          "type": "buy",
+          "name": "Eutelsat Communications SA",
+          "shares": 124.0,
+          "price": 3.984,
+          "currency": "EUR",
+          "amount": -5688.42,
+          "shares_after": 406.0
+        },
+        {
+          "date": "2025-05-09",
+          "type": "buy",
+          "name": "Eutelsat Communications SA",
+          "shares": 147.0,
+          "price": 4.07,
+          "currency": "EUR",
+          "amount": -7093.24,
+          "shares_after": 553.0
+        },
+        {
+          "date": "2025-09-10",
+          "type": "sell",
+          "name": "Eutelsat Communications SA",
+          "shares": 553.0,
+          "price": 2.895,
+          "currency": "NOK",
+          "amount": 18503.6,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Salmon Evolution": {
+      "name": "Salmon Evolution",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 24907.31,
+      "sold": 24832.69,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-04-03",
+          "type": "buy",
+          "name": "Salmon Evolution",
+          "shares": 4145.0,
+          "price": 6.0,
+          "currency": "NOK",
+          "amount": -24907.31,
+          "shares_after": 4145.0
+        },
+        {
+          "date": "2025-04-04",
+          "type": "sell",
+          "name": "Salmon Evolution",
+          "shares": 4145.0,
+          "price": 6.0,
+          "currency": "NOK",
+          "amount": 24832.69,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "thyssenkrupp AG": {
+      "name": "thyssenkrupp AG (inkl. TKMS AG + Co KGaA)",
+      "isin": "",
+      "currency": "EUR",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 56051.38,
+      "sold": 80349.0,
+      "dividends": 0.0,
+      "other_cash": 562.99,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-04-03",
+          "type": "buy",
+          "name": "thyssenkrupp AG",
+          "shares": 312.0,
+          "price": 9.578,
+          "currency": "EUR",
+          "amount": -34127.07,
+          "shares_after": 312.0
+        },
+        {
+          "date": "2025-04-04",
+          "type": "buy",
+          "name": "thyssenkrupp AG",
+          "shares": 113.0,
+          "price": 8.788,
+          "currency": "EUR",
+          "amount": -11557.32,
+          "shares_after": 425.0
+        },
+        {
+          "date": "2025-06-10",
+          "type": "buy",
+          "name": "thyssenkrupp AG",
+          "shares": 108.0,
+          "price": 8.278,
+          "currency": "EUR",
+          "amount": -10366.99,
+          "shares_after": 533.0
+        },
+        {
+          "date": "2025-10-20",
+          "type": "event",
+          "name": "TKMS AG + Co KGaA",
+          "shares": 26.65,
+          "price": 0.0,
+          "currency": "EUR",
+          "amount": 0.0,
+          "shares_after": 26.65
+        },
+        {
+          "date": "2025-10-23",
+          "type": "event",
+          "name": "TKMS AG + Co KGaA",
+          "shares": 0.65,
+          "price": 74.35,
+          "currency": "NOK",
+          "amount": 562.99,
+          "shares_after": 26.0
+        },
+        {
+          "date": "2025-11-05",
+          "type": "sell",
+          "name": "thyssenkrupp AG",
+          "shares": 533.0,
+          "price": 9.3139,
+          "currency": "NOK",
+          "amount": 57921.17,
+          "shares_after": 0.0
+        },
+        {
+          "date": "2025-11-06",
+          "type": "sell",
+          "name": "TKMS AG + Co KGaA",
+          "shares": 26.0,
+          "price": 73.8,
+          "currency": "NOK",
+          "amount": 22427.83,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2025-10-23",
+          "type": "settlement",
+          "shares": 0.65,
+          "amount": 562.99
+        }
+      ]
+    },
+    "Equinor": {
+      "name": "Equinor",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 34395.04,
+      "sold": 33587.54,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Equinor",
+          "shares": 39.0,
+          "price": 250.6,
+          "currency": "NOK",
+          "amount": -9802.4,
+          "shares_after": 39.0
+        },
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Equinor",
+          "shares": 80.0,
+          "price": 247.0,
+          "currency": "NOK",
+          "amount": -19789.64,
+          "shares_after": 119.0
+        },
+        {
+          "date": "2025-04-09",
+          "type": "buy",
+          "name": "Equinor",
+          "shares": 20.0,
+          "price": 238.7,
+          "currency": "NOK",
+          "amount": -4803.0,
+          "shares_after": 139.0
+        },
+        {
+          "date": "2025-05-13",
+          "type": "sell",
+          "name": "Equinor",
+          "shares": 139.0,
+          "price": 242.0,
+          "currency": "NOK",
+          "amount": 33587.54,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Vend Marketplaces": {
+      "name": "Vend Marketplaces",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 77870.17,
+      "sold": 67951.52,
+      "dividends": 864.57,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-04-08",
+          "type": "buy",
+          "name": "Vend Marketplaces",
+          "shares": 181.0,
+          "price": 274.4,
+          "currency": "NOK",
+          "amount": -49740.9,
+          "shares_after": 181.0
+        },
+        {
+          "date": "2025-05-30",
+          "type": "buy",
+          "name": "Vend Marketplaces",
+          "shares": 25.0,
+          "price": 326.4,
+          "currency": "NOK",
+          "amount": -8189.0,
+          "shares_after": 206.0
+        },
+        {
+          "date": "2025-08-05",
+          "type": "buy",
+          "name": "Vend Marketplaces",
+          "shares": 51.0,
+          "price": 390.4,
+          "currency": "NOK",
+          "amount": -19940.27,
+          "shares_after": 257.0
+        },
+        {
+          "date": "2026-02-11",
+          "type": "sell",
+          "name": "Vend Marketplaces",
+          "shares": 257.0,
+          "price": 264.8,
+          "currency": "NOK",
+          "amount": 67951.52,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2025-05-15",
+          "type": "dividend",
+          "shares": 181.0,
+          "amount": 407.25
+        },
+        {
+          "date": "2025-06-23",
+          "type": "dividend",
+          "shares": 206.0,
+          "amount": 457.32
+        }
+      ]
+    },
+    "Evolution": {
+      "name": "Evolution",
+      "isin": "",
+      "currency": "SEK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 72487.0,
+      "sold": 73988.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-05-13",
+          "type": "buy",
+          "name": "Evolution",
+          "shares": 103.0,
+          "price": 656.2,
+          "currency": "SEK",
+          "amount": -72487.0,
+          "shares_after": 103.0
+        },
+        {
+          "date": "2025-05-26",
+          "type": "sell",
+          "name": "Evolution",
+          "shares": 30.0,
+          "price": 649.2,
+          "currency": "NOK",
+          "amount": 20586.0,
+          "shares_after": 73.0
+        },
+        {
+          "date": "2025-06-23",
+          "type": "sell",
+          "name": "Evolution",
+          "shares": 73.0,
+          "price": 703.0,
+          "currency": "NOK",
+          "amount": 53402.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "Terranor Group": {
+      "name": "Terranor Group",
+      "isin": "",
+      "currency": "SEK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 65677.0,
+      "sold": 79232.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-08-29",
+          "type": "buy",
+          "name": "Terranor Group",
+          "shares": 338.0,
+          "price": 23.0,
+          "currency": "SEK",
+          "amount": -8316.0,
+          "shares_after": 338.0
+        },
+        {
+          "date": "2025-08-29",
+          "type": "buy",
+          "name": "Terranor Group",
+          "shares": 1000.0,
+          "price": 23.0,
+          "currency": "SEK",
+          "amount": -24553.0,
+          "shares_after": 1338.0
+        },
+        {
+          "date": "2025-08-29",
+          "type": "buy",
+          "name": "Terranor Group",
+          "shares": 642.0,
+          "price": 23.0,
+          "currency": "SEK",
+          "amount": -15769.0,
+          "shares_after": 1980.0
+        },
+        {
+          "date": "2025-09-10",
+          "type": "buy",
+          "name": "Terranor Group",
+          "shares": 551.0,
+          "price": 29.0,
+          "currency": "SEK",
+          "amount": -17039.0,
+          "shares_after": 2531.0
+        },
+        {
+          "date": "2025-10-10",
+          "type": "sell",
+          "name": "Terranor Group",
+          "shares": 1000.0,
+          "price": 30.55,
+          "currency": "NOK",
+          "amount": 32261.0,
+          "shares_after": 1531.0
+        },
+        {
+          "date": "2026-02-11",
+          "type": "sell",
+          "name": "Terranor Group",
+          "shares": 1531.0,
+          "price": 28.8499,
+          "currency": "NOK",
+          "amount": 46971.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": []
+    },
+    "SalMar": {
+      "name": "SalMar",
+      "isin": "",
+      "currency": "NOK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 41558.24,
+      "sold": 43953.47,
+      "dividends": 780.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-09-10",
+          "type": "buy",
+          "name": "SalMar",
+          "shares": 78.0,
+          "price": 532.0,
+          "currency": "NOK",
+          "amount": -41558.24,
+          "shares_after": 78.0
+        },
+        {
+          "date": "2026-09-15",
+          "type": "sell",
+          "name": "SalMar",
+          "shares": 78.0,
+          "price": 564.3525,
+          "currency": "NOK",
+          "amount": 43953.47,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2026-07-03",
+          "type": "dividend",
+          "shares": 78.0,
+          "amount": 780.0
+        }
+      ]
+    },
+    "Fjord Defence Group": {
+      "name": "Fjord Defence Group",
+      "isin": "NO0013647693",
+      "currency": "NOK",
+      "shares_now": 5511.0,
+      "cost_now": 80103.8,
+      "paid": 80103.8,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2025-12-10",
+          "type": "buy",
+          "name": "Fjord Defence Group",
+          "shares": 2327.0,
+          "price": 12.8899,
+          "currency": "NOK",
+          "amount": -30040.02,
+          "shares_after": 2327.0
+        },
+        {
+          "date": "2026-03-03",
+          "type": "buy",
+          "name": "Fjord Defence Group",
+          "shares": 3184.0,
+          "price": 15.7,
+          "currency": "NOK",
+          "amount": -50063.78,
+          "shares_after": 5511.0
+        }
+      ],
+      "payouts": []
+    },
+    "SAAB B": {
+      "name": "SAAB B",
+      "isin": "",
+      "currency": "SEK",
+      "shares_now": 0,
+      "cost_now": 0,
+      "paid": 118209.0,
+      "sold": 130141.0,
+      "dividends": 111.65,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2026-01-02",
+          "type": "buy",
+          "name": "SAAB B",
+          "shares": 125.0,
+          "price": 558.0,
+          "currency": "SEK",
+          "amount": -76501.0,
+          "shares_after": 125.0
+        },
+        {
+          "date": "2026-01-15",
+          "type": "sell",
+          "name": "SAAB B",
+          "shares": 80.0,
+          "price": 695.1,
+          "currency": "NOK",
+          "amount": 60675.0,
+          "shares_after": 45.0
+        },
+        {
+          "date": "2026-03-03",
+          "type": "buy",
+          "name": "SAAB B",
+          "shares": 62.0,
+          "price": 639.6,
+          "currency": "SEK",
+          "amount": -41708.0,
+          "shares_after": 107.0
+        },
+        {
+          "date": "2026-04-08",
+          "type": "sell",
+          "name": "SAAB B",
+          "shares": 107.0,
+          "price": 631.5,
+          "currency": "NOK",
+          "amount": 69466.0,
+          "shares_after": 0.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2026-04-09",
+          "type": "dividend",
+          "shares": 107.0,
+          "amount": 131.35
+        },
+        {
+          "date": "2026-04-09",
+          "type": "withholding",
+          "shares": 107.0,
+          "amount": -19.7
+        }
+      ]
+    },
+    "Atea": {
+      "name": "Atea",
+      "isin": "NO0004822503",
+      "currency": "NOK",
+      "shares_now": 570.0,
+      "cost_now": 76101.38,
+      "paid": 80376.38,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 4275.0,
+      "capital_returns": 4275.0,
+      "trades": [
+        {
+          "date": "2026-02-11",
+          "type": "buy",
+          "name": "Atea",
+          "shares": 570.0,
+          "price": 140.8,
+          "currency": "NOK",
+          "amount": -80376.38,
+          "shares_after": 570.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2026-05-26",
+          "type": "capital_return",
+          "shares": 570.0,
+          "amount": 2137.5
+        },
+        {
+          "date": "2026-11-23",
+          "type": "capital_return",
+          "shares": 570.0,
+          "amount": 2137.5
+        }
+      ]
+    },
+    "Smartoptics Group": {
+      "name": "Smartoptics Group",
+      "isin": "NO0011012502",
+      "currency": "NOK",
+      "shares_now": 3495.0,
+      "cost_now": 140078.5,
+      "paid": 140078.5,
+      "sold": 0.0,
+      "dividends": 1006.2,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2026-02-13",
+          "type": "buy",
+          "name": "Smartoptics Group",
+          "shares": 1677.0,
+          "price": 29.8394,
+          "currency": "NOK",
+          "amount": -50115.76,
+          "shares_after": 1677.0
+        },
+        {
+          "date": "2026-05-12",
+          "type": "buy",
+          "name": "Smartoptics Group",
+          "shares": 563.0,
+          "price": 53.0,
+          "currency": "NOK",
+          "amount": -29883.76,
+          "shares_after": 2240.0
+        },
+        {
+          "date": "2026-10-22",
+          "type": "buy",
+          "name": "Smartoptics Group",
+          "shares": 1255.0,
+          "price": 47.8,
+          "currency": "NOK",
+          "amount": -60078.98,
+          "shares_after": 3495.0
+        }
+      ],
+      "payouts": [
+        {
+          "date": "2026-05-19",
+          "type": "dividend",
+          "shares": 1677.0,
+          "amount": 1006.2
+        }
+      ]
+    },
+    "Nelly Group": {
+      "name": "Nelly Group",
+      "isin": "SE0015245535",
+      "currency": "SEK",
+      "shares_now": 2000.0,
+      "cost_now": 103014.0,
+      "paid": 103014.0,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2026-04-13",
+          "type": "buy",
+          "name": "Nelly Group",
+          "shares": 1000.0,
+          "price": 65.65,
+          "currency": "SEK",
+          "amount": -67367.0,
+          "shares_after": 1000.0
+        },
+        {
+          "date": "2026-05-12",
+          "type": "buy",
+          "name": "Nelly Group",
+          "shares": 1000.0,
+          "price": 35.72,
+          "currency": "SEK",
+          "amount": -35647.0,
+          "shares_after": 2000.0
+        }
+      ],
+      "payouts": []
+    },
+    "Scatec": {
+      "name": "Scatec",
+      "isin": "NO0010715139",
+      "currency": "NOK",
+      "shares_now": 1126.0,
+      "cost_now": 100082.4,
+      "paid": 100082.4,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2026-11-05",
+          "type": "buy",
+          "name": "Scatec",
+          "shares": 1126.0,
+          "price": 88.75,
+          "currency": "NOK",
+          "amount": -100082.4,
+          "shares_after": 1126.0
+        }
+      ],
+      "payouts": []
+    },
+    "StrongPoint": {
+      "name": "StrongPoint",
+      "isin": "NO0010098247",
+      "currency": "NOK",
+      "shares_now": 3365.0,
+      "cost_now": 35048.49,
+      "paid": 35048.49,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2026-11-05",
+          "type": "buy",
+          "name": "StrongPoint",
+          "shares": 3365.0,
+          "price": 10.4,
+          "currency": "NOK",
+          "amount": -35048.49,
+          "shares_after": 3365.0
+        }
+      ],
+      "payouts": []
+    }
+  },
   "warnings": []
 }
