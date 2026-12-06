@@ -241,6 +241,33 @@
   .chart-tip b { display: block; margin-bottom: 4px; }
   .chart-tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
 
+  /* ---------- Price chart in the detail view ---------- */
+  #sd-chart-block { margin: 4px 0 18px; }
+  #sd-chart { width: 100%; height: 240px; display: block; overflow: visible; }
+  #sd-chart .grid { stroke: var(--line); stroke-width: 1; }
+  #sd-chart .axis-label { fill: var(--mist); font-size: 11px; }
+  #sd-chart .price { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linejoin: round; opacity: 0.85; }
+  #sd-chart .price.estimated { stroke-dasharray: 5 4; }
+  #sd-chart .trade { stroke: var(--snow); stroke-width: 1.5; }
+  #sd-chart .trade.buy { fill: var(--gain); }
+  #sd-chart .trade.sell { fill: var(--loss); }
+  .mark.buy { background: var(--gain); }
+  .mark.sell { background: var(--loss); }
+  #sd-chart-block .legend span { white-space: nowrap; }
+  #sd-chart .payout { stroke: var(--snow); stroke-width: 1.5; }
+  #sd-chart .payout.dividend { fill: var(--pay-div); }
+  #sd-chart .payout.capital_return { fill: var(--pay-cap); }
+  #sd-chart .avg { stroke: var(--mist); stroke-dasharray: 2 4; stroke-width: 1.5; }
+  #sd-chart .avg-label { fill: var(--mist); }
+  #sd-chart .coming { stroke: var(--birthday); stroke-dasharray: 4 3; stroke-width: 1.5; }
+  #sd-chart .today { stroke: var(--line); stroke-width: 1; }
+  #sd-chart .cursor { stroke: var(--mist); stroke-width: 1; }
+  .mark { display: inline-block; width: 10px; height: 9px; margin-right: 6px; vertical-align: -1px; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+  .mark.sell { clip-path: polygon(0 0, 100% 0, 50% 100%); }
+  .swatch.round { border-radius: 50%; }
+  .swatch.line.avg { background: repeating-linear-gradient(90deg, var(--mist) 0 2px, transparent 2px 5px); }
+  .swatch.line.coming { background: repeating-linear-gradient(90deg, var(--birthday) 0 4px, transparent 4px 7px); }
+
   /* ---------- Forecast, spread, trades ---------- */
   .forecast-total { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.8rem; font-weight: 700; margin-bottom: 12px; }
   .spread, .trades { margin-bottom: 40px; }
@@ -483,6 +510,21 @@
   <div class="sd-hero">
     <div class="hero-value small" id="sd-gain"></div>
     <div class="hero-label" id="sd-gain-label"></div>
+  </div>
+  <div id="sd-chart-block" hidden>
+    <div class="legend">
+      <span><i class="mark buy"></i>Kjøp</span>
+      <span><i class="mark sell"></i>Salg</span>
+      <span><i class="swatch div round"></i>Utbytte</span>
+      <span><i class="swatch cap round"></i>Tilbakebetalt kapital</span>
+      <span id="sd-avg-legend"><i class="swatch line avg"></i>Snittkurs</span>
+      <span id="sd-upcoming-legend"><i class="swatch line coming"></i>Kommende dato</span>
+    </div>
+    <div class="chart-wrap">
+      <svg id="sd-chart" role="img" aria-label="Kursutvikling med kjøp, salg og utbytte"></svg>
+      <div class="chart-tip" id="sd-tip" hidden></div>
+    </div>
+    <p class="note" id="sd-chart-note"></p>
   </div>
   <dl class="breakdown" id="sd-breakdown"></dl>
   <h3>Handler</h3>
@@ -1058,9 +1100,14 @@ function chartData() {
   }
   curve.push({ t: today, deposits: netDepositsToday(), bench: benchmarkValueNow() });
 
-  // our value: one point per day from value_log.csv, plus right now
-  const ours = valueLog.map(([d, v]) => ({ t: localDate(d), v }));
-  ours.push({ t: today, v: valueToday() });
+  // our value: calculated weekly history (market_history.json) up to the first day in
+  // value_log.csv, then one point per day from the log, then right now
+  const logged = valueLog.map(([d, v]) => ({ t: localDate(d), v }));
+  const logStart = logged.length ? logged[0].t : today;
+  const history = ((marketHistory && marketHistory.portfolio_curve) || [])
+    .map(([d, v]) => ({ t: localDate(d), v }))
+    .filter((p) => p.t < logStart);
+  const ours = [...history, ...logged, { t: today, v: valueToday() }];
   return { curve, ours };
 }
 
@@ -1130,9 +1177,14 @@ function renderValueChart() {
   hit.onpointerleave = () => { tip.hidden = true; cursor.setAttribute("visibility", "hidden"); };
 
   const firstLog = valueLog.length ? localDate(valueLog[0][0]) : new Date();
+  const logDate = firstLog.toLocaleDateString("nb-NO", { day: "numeric", month: "short", year: "numeric" });
+  const share = marketHistory && marketHistory.market_price_share;
   document.getElementById("value-chart-note").textContent =
-    `Grunkegryta-linjen starter ${firstLog.toLocaleDateString("nb-NO", { day: "numeric", month: "short", year: "numeric" })}: ` +
-    `verdien lagres én gang om dagen fra da av. OSEBX-linjen viser hva innskuddene ville vært verdt i indeksen, med utbytte reinvestert.`;
+    (marketHistory && marketHistory.portfolio_curve
+      ? `Grunkegryta-linjen før ${logDate} er regnet ut uke for uke fra handlene og historiske kurser ` +
+        `(${dec2.format(share)} % med markedskurser, resten anslått fra kursene dere handlet til). Fra ${logDate} lagres verdien hver dag. `
+      : `Grunkegryta-linjen starter ${logDate}: verdien lagres én gang om dagen fra da av. `) +
+    `OSEBX-linjen viser hva innskuddene ville vært verdt i indeksen, med utbytte reinvestert.`;
 }
 
 // 1, 2 or 5 x a power of ten, for round axis numbers
@@ -1316,6 +1368,7 @@ function openStock(key) {
   const dialog = document.getElementById("stock-dialog");
   if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
+  renderStockChart(key, s, row);
   history.replaceState(null, "", "#aksje=" + encodeURIComponent(key));   // shareable link to this stock
 }
 
@@ -1337,6 +1390,129 @@ function openStockFromLink() {
   if (match) openStock(decodeURIComponent(match[1]));
 }
 window.addEventListener("hashchange", openStockFromLink);
+
+// ---------- Price chart in the stock detail view ----------
+
+const chartCache = {};   // chart file path -> loaded data
+
+async function loadStockPrices(key) {
+  const path = marketHistory && marketHistory.charts && marketHistory.charts[key];
+  if (!path) return null;
+  if (!chartCache[path]) {
+    const response = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+    chartCache[path] = response.ok ? await response.json() : null;
+  }
+  return chartCache[path];
+}
+
+const EVENT_MARK = { earnings: "Rapport", ex_dividend: "Eks utbytte", dividend_payment: "Utbetaling" };
+
+async function renderStockChart(key, s, row) {
+  const block = document.getElementById("sd-chart-block");
+  const data = await loadStockPrices(key).catch(() => null);
+
+  // prices: from Yahoo if we have them, otherwise a line through the prices you traded at
+  let points, currency, fromTrades = false;
+  const ownTrades = s.trades.filter((t) => t.name === key && t.price > 0 && t.type !== "event");
+  if (data && data.closes.length) {
+    points = data.closes.map(([d, c]) => ({ t: localDate(d), p: c }));
+    currency = data.currency;
+  } else if (ownTrades.length >= 2) {
+    points = ownTrades.map((t) => ({ t: localDate(t.date), p: t.price }));
+    currency = ownTrades[0].currency;
+    fromTrades = true;
+  } else {
+    block.hidden = true;
+    return;
+  }
+  if (row && row.price) points.push({ t: new Date(), p: row.price });   // live price today
+  block.hidden = false;
+
+  // things to mark on the chart
+  const trades = ownTrades.map((t) => ({ t: localDate(t.date), p: t.price, kind: t.type, text: `${TRADE_TEXT[t.type]} ${nok.format(t.shares)} à ${dec2.format(t.price)} ${t.currency}` }));
+  const payouts = s.payouts.filter((p) => p.type === "dividend" || p.type === "capital_return")
+    .map((p) => ({ t: localDate(p.date), kind: p.type, text: `${PAYOUT_TEXT[p.type]} ${nok.format(p.amount)} kr${p.shares ? ` (${dec2.format(p.amount / p.shares)} kr/aksje)` : ""}` }));
+  const upcoming = (calendarEvents || [])
+    .filter((e) => row && e.ticker === row.ticker && daysUntil(localDate(e.date)) >= 0 && daysUntil(localDate(e.date)) <= CALENDAR_DAYS_AHEAD)
+    .map((e) => ({ t: localDate(e.date), label: EVENT_MARK[e.type] || e.type, text: `${EVENT_LABELS[e.type] || e.type}${e.estimated ? " (anslått)" : ""}` }));
+  const averagePrice = row && currency === "NOK" && s.shares_now ? s.cost_now / s.shares_now : null;
+
+  // scales
+  const svg = document.getElementById("sd-chart");
+  const width = Math.max(svg.clientWidth, 280), height = svg.clientHeight || 240;
+  svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  const pad = { left: 52, right: 12, top: 18, bottom: 34 };
+  const t0 = points[0].t.getTime();
+  const t1 = Math.max(Date.now(), ...upcoming.map((u) => u.t.getTime() + 3 * 86400000));
+  const values = [...points.map((p) => p.p), ...trades.map((t) => t.p), ...(averagePrice ? [averagePrice] : [])];
+  const lo = Math.min(...values), hi = Math.max(...values);
+  const margin = (hi - lo) * 0.08 || hi * 0.05;
+  const yMin = Math.max(0, lo - margin), yMax = hi + margin;
+  const x = (t) => pad.left + ((t - t0) / (t1 - t0)) * (width - pad.left - pad.right);
+  const y = (v) => pad.top + (1 - (v - yMin) / (yMax - yMin)) * (height - pad.top - pad.bottom);
+  const baseY = height - pad.bottom;
+
+  // axes: four price levels, and month or year labels
+  let grid = "";
+  const step = niceStep((yMax - yMin) / 4);
+  for (let v = Math.ceil(yMin / step) * step; v <= yMax; v += step) {
+    grid += `<line class="grid" x1="${pad.left}" x2="${width - pad.right}" y1="${y(v)}" y2="${y(v)}"/>
+             <text class="axis-label" x="${pad.left - 6}" y="${y(v) + 4}" text-anchor="end">${dec2.format(v).replace(/,00$/, "")}</text>`;
+  }
+  const spanDays = (t1 - t0) / 86400000;
+  const first = new Date(t0);
+  for (let d = new Date(first.getFullYear(), first.getMonth() + 1, 1); d.getTime() <= t1; d.setMonth(d.getMonth() + 1)) {
+    const yearly = spanDays > 700;
+    if (yearly && d.getMonth() !== 0) continue;
+    if (!yearly && spanDays > 250 && d.getMonth() % 3 !== 0) continue;
+    const label = yearly || d.getMonth() === 0 ? String(d.getFullYear()) : d.toLocaleDateString("nb-NO", { month: "short" });
+    grid += `<text class="axis-label" x="${x(d.getTime())}" y="${height - 8}" text-anchor="middle">${label}</text>`;
+  }
+
+  const line = points.map((p, i) => `${i ? "L" : "M"}${x(p.t.getTime()).toFixed(1)},${y(p.p).toFixed(1)}`).join("");
+  const triangle = (cx, cy, up) => up
+    ? `${cx},${cy - 6} ${cx - 5.5},${cy + 4} ${cx + 5.5},${cy + 4}`
+    : `${cx},${cy + 6} ${cx - 5.5},${cy - 4} ${cx + 5.5},${cy - 4}`;
+
+  svg.innerHTML = `${grid}
+    <line class="today" x1="${x(Date.now())}" x2="${x(Date.now())}" y1="${pad.top}" y2="${baseY}"/>
+    ${averagePrice ? `<line class="avg" x1="${pad.left}" x2="${width - pad.right}" y1="${y(averagePrice)}" y2="${y(averagePrice)}"/>
+      <text class="axis-label avg-label" x="${width - pad.right - 4}" y="${y(averagePrice) - 5}" text-anchor="end">snittkurs ${dec2.format(averagePrice)}</text>` : ""}
+    ${upcoming.map((u) => `<line class="coming" x1="${x(u.t.getTime())}" x2="${x(u.t.getTime())}" y1="${pad.top}" y2="${baseY}"/>
+      <text class="axis-label" x="${x(u.t.getTime()) - 4}" y="${pad.top - 5}" text-anchor="end">${u.label}</text>`).join("")}
+    <path class="price ${fromTrades ? "estimated" : ""}" d="${line}"/>
+    ${payouts.map((p) => `<circle class="payout ${p.kind}" cx="${x(p.t.getTime())}" cy="${baseY}" r="4.5"/>`).join("")}
+    ${trades.map((t) => `<polygon class="trade ${t.kind}" points="${triangle(x(t.t.getTime()), y(t.p), t.kind === "buy")}"/>`).join("")}
+    <line class="cursor" id="sd-cursor" y1="${pad.top}" y2="${baseY}" visibility="hidden"/>
+    <rect id="sd-hit" x="${pad.left}" y="0" width="${width - pad.left - pad.right}" height="${height}" fill="transparent"/>`;
+
+  // hover: price that day plus anything that happened within a few days
+  const tip = document.getElementById("sd-tip"), cursor = document.getElementById("sd-cursor");
+  const hit = document.getElementById("sd-hit");
+  const all = [...trades, ...payouts, ...upcoming];
+  hit.onpointermove = (event) => {
+    const box = svg.getBoundingClientRect();
+    const px = event.clientX - box.left;
+    const t = t0 + ((px - pad.left) / (width - pad.left - pad.right)) * (t1 - t0);
+    const nearDays = Math.max(3, spanDays / 120);
+    const p = points.reduce((a, b) => (Math.abs(b.t - t) < Math.abs(a.t - t) ? b : a));
+    const events = all.filter((e) => Math.abs(e.t - t) <= nearDays * 86400000);
+    const shownT = events.length ? events[0].t : (t > Date.now() ? new Date(t) : p.t);
+    cursor.setAttribute("x1", px); cursor.setAttribute("x2", px); cursor.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>${shownT.toLocaleDateString("nb-NO", { day: "numeric", month: "short", year: "numeric" })}</b>
+      ${t <= Date.now() ? `<div>Kurs: ${dec2.format(p.p)} ${currency}</div>` : ""}
+      ${events.map((e) => `<div>${escapeHtml(e.text)}</div>`).join("")}`;
+    tip.hidden = false;
+    tip.style.left = `${Math.min(Math.max(px + 12, 0), box.width - tip.offsetWidth)}px`;
+  };
+  hit.onpointerleave = () => { tip.hidden = true; cursor.setAttribute("visibility", "hidden"); };
+
+  document.getElementById("sd-avg-legend").hidden = !averagePrice;
+  document.getElementById("sd-upcoming-legend").hidden = upcoming.length === 0;
+  document.getElementById("sd-chart-note").textContent = fromTrades
+    ? "Ingen markedskurser for denne aksjen: linjen går mellom kursene dere handlet til."
+    : `Kurs i ${currency}${data && data.ticker ? ` (${data.ticker})` : ""}, fra Yahoo Finance.`;
+}
 
 // ---------- Main loop ----------
 async function refresh() {

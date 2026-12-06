@@ -1,12 +1,19 @@
 """
-Fetch price history needed for comparisons and write market_history.json:
+Fetch price history and write market_history.json + one chart file per stock in charts/.
 
-  benchmark   "What if every deposit and withdrawal had gone into OSEBX instead?"
-              - units: how many index units the deposits would have bought (page uses
-                today's live OSEBX level x units to get the value now)
-              - curve: weekly points (date, net deposits so far, OSEBX alternative value)
-  year_start  The portfolio's value on 31 December last year (holdings from
-              transactions.csv x closing prices that day + cash), for "Gain this year".
+  benchmark        "What if every deposit and withdrawal had gone into OSEBX instead?"
+                   units (x live OSEBX level = value now) and a weekly curve.
+  portfolio_curve  The portfolio's value every week since the first deposit:
+                   shares held that day x closing price x exchange rate + cash.
+  year_start       The value on 31 December last year, for "Gain this year".
+  charts           Stock name -> chart file with daily prices, for the detail view.
+
+Where prices come from, per security:
+  1. Yahoo Finance, using the ticker in tickers.csv, or else found by searching Yahoo for the ISIN.
+     Yahoo's prices are checked against the prices you actually traded at; if they don't
+     match (wrong listing, wrong currency, ...), they are not used.
+  2. Otherwise the prices you traded at, joined by straight lines between trade dates.
+     Good enough for small or delisted holdings; the page says how much is estimated.
 
 Uses only the Python standard library and the reading/FIFO code in build_portfolio.py.
 
@@ -15,56 +22,146 @@ On GitHub:     run daily by .github/workflows/update-calendar.yml
 """
 
 import json
+import os
+import re
 import time
+import urllib.parse
 import urllib.request
+from bisect import bisect_right
+from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
+from statistics import median
 
-from build_portfolio import TICKERS_FILE, TRANSACTIONS_FILE, current_holdings, number, read_tickers, read_transactions
+from build_portfolio import (LINKED, POSITION_TYPES, TICKERS_FILE, TRANSACTIONS_FILE, number,
+                             read_tickers, read_transactions)
 from fetch_prices import BENCHMARK_SYMBOL, FX_SYMBOLS
 
 OUTPUT_FILE = "market_history.json"
-HISTORY_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?period1={start}&period2={end}&interval=1d"
+CHARTS_DIR = "charts"
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
+HISTORY_URL = ("https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
+               "?period1={start}&period2={end}&interval=1d&events=split")
+SEARCH_URL = "https://query2.finance.yahoo.com/v1/finance/search?q={query}&quotesCount=6&newsCount=0"
+
+# Yahoo suffix for each country prefix of an ISIN, used to pick the right listing
+EXCHANGE_SUFFIX = {"NO": ".OL", "SE": ".ST", "DK": ".CO", "FI": ".HE", "DE": ".DE", "FR": ".PA"}
+# Yahoo prices must be within this factor of your own trade prices to be trusted
+MAX_PRICE_MISMATCH = 1.25
 
 
 # ---------- Yahoo ----------
 
-def fetch_closes(symbol, start, end):
-    """Daily closing prices as a sorted list of (date, close) between two dates."""
-    to_unix = lambda d: int(datetime(d.year, d.month, d.day, tzinfo=timezone.utc).timestamp())
-    url = HISTORY_URL.format(symbol=symbol, start=to_unix(start), end=to_unix(end + timedelta(days=1)))
+def get_json(url):
     request = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(request, timeout=30) as response:
-        result = json.load(response)["chart"]["result"][0]
-    return parse_closes(result)
+        return json.load(response)
+
+
+def fetch_closes(symbol, start, end):
+    """Daily closing prices [(date, close)], as they were traded that day (splits undone)."""
+    to_unix = lambda d: int(datetime(d.year, d.month, d.day, tzinfo=timezone.utc).timestamp())
+    data = get_json(HISTORY_URL.format(symbol=urllib.parse.quote(symbol), start=to_unix(start),
+                                       end=to_unix(end + timedelta(days=1))))
+    return parse_closes(data["chart"]["result"][0])
 
 
 def parse_closes(result):
     timestamps = result.get("timestamp") or []
     closes = result["indicators"]["quote"][0].get("close") or []
-    points = [(datetime.fromtimestamp(t, tz=timezone.utc).date(), c) for t, c in zip(timestamps, closes) if c]
-    return sorted(points)
+    points = sorted((datetime.fromtimestamp(t, tz=timezone.utc).date(), c) for t, c in zip(timestamps, closes) if c)
+
+    # Yahoo adjusts old prices for later splits; undo that so prices match the share counts you had then
+    splits = (result.get("events") or {}).get("splits") or {}
+    for split in splits.values():
+        split_day = datetime.fromtimestamp(split["date"], tz=timezone.utc).date()
+        ratio = split["numerator"] / split["denominator"]
+        points = [(d, c * ratio if d < split_day else c) for d, c in points]
+    return points
+
+
+def search_ticker(isin):
+    """Find a Yahoo ticker for an ISIN, preferring the home exchange."""
+    quotes = get_json(SEARCH_URL.format(query=isin)).get("quotes", [])
+    symbols = [q["symbol"] for q in quotes if q.get("symbol")]
+    suffix = EXCHANGE_SUFFIX.get(isin[:2], "")
+    home = [s for s in symbols if suffix and s.endswith(suffix)]
+    return (home or symbols or [None])[0]
 
 
 def close_on(points, day):
-    """Last close on or before `day` (the first one after, if `day` is before the series starts)."""
-    before = [c for d, c in points if d <= day]
-    return before[-1] if before else points[0][1]
+    """Last close on or before `day`; None if the series starts later."""
+    i = bisect_right(points, (day, float("inf")))
+    return points[i - 1][1] if i else None
 
 
-# ---------- Benchmark ----------
+# ---------- What the transactions tell us ----------
+
+def securities(rows):
+    """Per security (ISIN, or name if none): name, currency, trade prices and share counts over time."""
+    found = {}
+    for r in rows:
+        if r["type"] not in POSITION_TYPES:
+            continue
+        key = r["ISIN"].strip() or r["name"]
+        s = found.setdefault(key, {"isin": r["ISIN"].strip(), "name": r["name"], "currency": "",
+                                   "trade_prices": [], "shares": []})
+        if r["type"] == "KJØPT" or (not s["currency"] and r["Valuta_2"].strip()):
+            s["currency"] = r["Valuta_2"].strip() or s["currency"]
+        if r["type"] in ("KJØPT", "SALG") and number(r["Kurs"]) > 0:
+            s["trade_prices"].append((r["date"], number(r["Kurs"])))
+        s["shares"].append((r["date"], number(r["Totalt antall"])))
+    for s in found.values():
+        s["currency"] = s["currency"] or "NOK"
+    return found
+
+
+def shares_on(changes, day):
+    i = bisect_right(changes, (day, float("inf")))
+    return changes[i - 1][1] if i else 0.0
+
+
+def cash_on(rows, day):
+    """Cash balance after the last transaction on or before `day`."""
+    balance = 0.0
+    for r in rows:
+        if r["date"] > day:
+            break
+        balance = number(r["Saldo"])
+    return balance
+
+
+def trade_price_line(trade_prices, day):
+    """Price estimated from your own trades: straight line between trade dates."""
+    if not trade_prices:
+        return None
+    points = sorted(trade_prices)
+    if day <= points[0][0]:
+        return points[0][1]
+    if day >= points[-1][0]:
+        return points[-1][1]
+    i = bisect_right(points, (day, float("inf")))
+    (d0, p0), (d1, p1) = points[i - 1], points[i]
+    span = (d1 - d0).days or 1
+    return p0 + (p1 - p0) * (day - d0).days / span
+
+
+def matches_trades(points, trade_prices):
+    """Do Yahoo's prices agree with the prices you actually traded at?"""
+    ratios = [price / close_on(points, d) for d, price in trade_prices if close_on(points, d)]
+    if not ratios:
+        return False
+    return 1 / MAX_PRICE_MISMATCH <= median(ratios) <= MAX_PRICE_MISMATCH
+
+
+# ---------- Building the outputs ----------
 
 def benchmark(cashflows, points):
     """Put each deposit into the index (and take each withdrawal out) on the same day."""
-    units = 0.0
-    deposits = 0.0
-    curve = []
-    flows = sorted(cashflows)
-    i = 0
-    last_week = None
+    units = deposits = 0.0
+    curve, flows, i, last_week = [], sorted(cashflows), 0, None
     for day, close in points:
         while i < len(flows) and flows[i][0] <= day:
-            units += flows[i][1] / close_on(points, flows[i][0])
+            units += flows[i][1] / (close_on(points, flows[i][0]) or close)
             deposits += flows[i][1]
             i += 1
         week = day.isocalendar()[:2]
@@ -77,89 +174,152 @@ def benchmark(cashflows, points):
     return {"units": units, "curve": curve}
 
 
-# ---------- Value at the start of the year ----------
-
-def year_start_value(rows, tickers, year_end):
-    """Holdings and cash on year_end (from transactions) valued at that day's closing prices."""
-    rows_then = [r for r in rows if r["date"] <= year_end]
-    if not rows_then:
-        return None
-    cash = number(rows_then[-1]["Saldo"])
-    holdings = current_holdings(rows_then)
-    window = (year_end - timedelta(days=14), year_end)
-
-    fx = {"NOK": 1.0}
-    lines, missing = [], []
-    for h in holdings:
-        ticker = tickers.get(h["isin"], {}).get("ticker")
-        try:
-            if not ticker:
-                raise ValueError("ticker mangler i tickers.csv")
-            price = close_on(fetch_closes(ticker, *window), year_end)
-            if h["currency"] not in fx:
-                fx[h["currency"]] = close_on(fetch_closes(FX_SYMBOLS[h["currency"]], *window), year_end)
-            value = h["shares"] * price * fx[h["currency"]]
-            lines.append({"name": h["name"], "ticker": ticker, "shares": h["shares"], "price": price,
-                          "currency": h["currency"], "value_nok": round(value, 2)})
-        except Exception as error:
-            missing.append(f"{h['name']}: {error}")
-        time.sleep(0.5)
-
-    return {
-        "date": year_end.isoformat(),
-        "cash": round(cash, 2),
-        "value_nok": round(sum(l["value_nok"] for l in lines) + cash, 2),
-        "holdings": lines,
-        "missing": missing,
-    }
+def value_on(day, secs, prices, fx, rows):
+    """Portfolio value on `day`, and how much of it was valued with real (Yahoo) prices."""
+    total = from_market = 0.0
+    for key, s in secs.items():
+        shares = shares_on(s["shares"], day)
+        if shares <= 0:
+            continue
+        price = close_on(prices[key], day) if prices.get(key) else None
+        real = price is not None
+        if price is None:
+            price = trade_price_line(s["trade_prices"], day) or 0.0
+        rate = 1.0 if s["currency"] == "NOK" else (close_on(fx.get(s["currency"], []), day) or 0.0)
+        value = shares * price * rate
+        total += value
+        from_market += value if real else 0.0
+    cash = cash_on(rows, day)
+    return total + cash, from_market + cash
 
 
-# ---------- Main ----------
+def slug(name):
+    """'Novo Nordisk B' -> 'novo-nordisk-b', for file names."""
+    name = name.lower().replace("æ", "ae").replace("ø", "o").replace("å", "a").replace("ä", "a").replace("ö", "o")
+    return re.sub(r"[^a-z0-9]+", "-", name).strip("-")
+
 
 def main():
     rows = read_transactions(TRANSACTIONS_FILE)
     tickers = read_tickers(TICKERS_FILE)
     today = date.today()
-    errors = []
+    errors, notes = [], []
 
-    cashflows = [(r["date"], r["amount"]) for r in rows if r["type"] in ("INNSKUDD", "UTTAK INTERNT")]
-    try:
-        points = fetch_closes(BENCHMARK_SYMBOL, cashflows[0][0] - timedelta(days=10), today)
-        bench = {"symbol": BENCHMARK_SYMBOL, **benchmark(cashflows, points)}
-    except Exception as error:
-        errors.append(f"{BENCHMARK_SYMBOL}: {error}")
-        bench = None
-
-    try:
-        year_start = year_start_value(rows, tickers, date(today.year - 1, 12, 31))
-    except Exception as error:
-        errors.append(f"year start: {error}")
-        year_start = None
-
-    # keep yesterday's numbers for whatever failed today
     try:
         with open(OUTPUT_FILE, encoding="utf-8") as f:
             previous = json.load(f)
-        bench = bench or previous.get("benchmark")
-        year_start = year_start or previous.get("year_start")
     except (FileNotFoundError, json.JSONDecodeError):
-        pass
+        previous = {}
+    found_tickers = previous.get("found_tickers", {})   # ISIN -> ticker found by search earlier
+
+    secs = securities(rows)
+    first_day = rows[0]["date"]
+
+    # 1. a Yahoo ticker for every security
+    for key, s in secs.items():
+        known = tickers.get(s["isin"], {}).get("ticker")
+        if known:
+            s["ticker"] = known
+        elif s["isin"] in found_tickers:
+            s["ticker"] = found_tickers[s["isin"]]
+        elif s["isin"]:
+            try:
+                s["ticker"] = found_tickers[s["isin"]] = search_ticker(s["isin"])
+            except Exception as error:
+                errors.append(f"search {s['isin']}: {error}")
+                s["ticker"] = None
+            time.sleep(0.4)
+        else:
+            s["ticker"] = None
+
+    # 2. daily prices per security, checked against your trade prices
+    prices = {}
+    for key, s in secs.items():
+        held_from = s["shares"][0][0]
+        held_to = today if s["shares"][-1][1] > 0 else s["shares"][-1][0]
+        if not s["ticker"]:
+            notes.append(f"{s['name']}: ingen ticker, bruker handelskurser")
+            continue
+        try:
+            points = fetch_closes(s["ticker"], held_from - timedelta(days=40), min(today, held_to + timedelta(days=40)))
+            if matches_trades(points, s["trade_prices"]):
+                prices[key] = points
+            else:
+                notes.append(f"{s['name']} ({s['ticker']}): Yahoo-kurs stemmer ikke med handelskurser, bruker handelskurser")
+        except Exception as error:
+            notes.append(f"{s['name']} ({s['ticker']}): {error}")
+        time.sleep(0.4)
+
+    # 3. exchange rates and the benchmark index
+    fx = {}
+    for currency in sorted({s["currency"] for s in secs.values()} - {"NOK"}):
+        try:
+            fx[currency] = fetch_closes(FX_SYMBOLS[currency], first_day - timedelta(days=10), today)
+        except Exception as error:
+            errors.append(f"{currency}NOK: {error}")
+    cashflows = [(r["date"], r["amount"]) for r in rows if r["type"] in ("INNSKUDD", "UTTAK INTERNT")]
+    try:
+        bench_points = fetch_closes(BENCHMARK_SYMBOL, first_day - timedelta(days=10), today)
+        bench = {"symbol": BENCHMARK_SYMBOL, **benchmark(cashflows, bench_points)}
+    except Exception as error:
+        errors.append(f"{BENCHMARK_SYMBOL}: {error}")
+        bench = previous.get("benchmark")
+
+    # 4. the portfolio's value every Friday since the first deposit (and today)
+    curve, real_total, all_total = [], 0.0, 0.0
+    day = first_day + timedelta(days=(4 - first_day.weekday()) % 7)
+    while day <= today:
+        value, real = value_on(day, secs, prices, fx, rows)
+        curve.append([day.isoformat(), round(value)])
+        real_total, all_total = real_total + real, all_total + value
+        day += timedelta(days=7)
+    coverage = round(real_total / all_total * 100, 1) if all_total else 0
+
+    # 5. value on 31 December last year
+    year_end = date(today.year - 1, 12, 31)
+    year_start = None
+    if year_end >= first_day:
+        value, real = value_on(year_end, secs, prices, fx, rows)
+        estimated = [s["name"] for k, s in secs.items()
+                     if shares_on(s["shares"], year_end) > 0 and not (prices.get(k) and close_on(prices[k], year_end))]
+        year_start = {"date": year_end.isoformat(), "value_nok": round(value, 2),
+                      "cash": round(cash_on(rows, year_end), 2), "missing": estimated}
+
+    # 6. one chart file per stock (detail view), named after the stock as the page knows it
+    os.makedirs(CHARTS_DIR, exist_ok=True)
+    charts = {}
+    for key, points in prices.items():
+        s = secs[key]
+        page_name = LINKED.get(s["name"], s["name"])
+        if LINKED.get(s["name"]) and any(x["name"] == page_name for x in secs.values()):
+            continue    # merged stocks show the chart of the security they became
+        path = f"{CHARTS_DIR}/{slug(page_name)}.json"
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"name": page_name, "ticker": s["ticker"], "currency": s["currency"],
+                       "closes": [[d.isoformat(), round(c, 4)] for d, c in points]}, f, separators=(",", ":"))
+        charts[page_name] = path
 
     output = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "benchmark": bench,
-        "year_start": year_start,
+        "portfolio_curve": curve,
+        "market_price_share": coverage,     # % of the curve valued with real market prices
+        "year_start": year_start or previous.get("year_start"),
+        "charts": charts,
+        "found_tickers": found_tickers,
+        "notes": notes,
         "errors": errors,
     }
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2, ensure_ascii=False)
+        json.dump(output, f, indent=1, ensure_ascii=False)
 
-    print(f"Benchmark: {'ok' if bench else 'missing'}, {len(bench['curve']) if bench else 0} weekly points")
+    print(f"Prices from Yahoo for {len(prices)} of {len(secs)} securities; "
+          f"{coverage} % of the value curve uses market prices")
+    print(f"Benchmark: {'ok' if bench else 'missing'} | weekly points: {len(curve)} | charts: {len(charts)}")
     if year_start:
-        print(f"Value {year_start['date']}: {year_start['value_nok']:,.0f} NOK "
-              f"({len(year_start['holdings'])} stocks, {len(year_start['missing'])} missing)")
-        for m in year_start["missing"]:
-            print("  MISSING", m)
+        print(f"Value {year_start['date']}: {year_start['value_nok']:,.0f} NOK, estimated: {year_start['missing']}")
+    for n in notes:
+        print("  NOTE", n)
     for e in errors:
         print("  ERROR", e)
 

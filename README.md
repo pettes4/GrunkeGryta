@@ -13,10 +13,10 @@ since 2021, and recent news. Prices update every 15 minutes on weekdays, news ev
 | `birthdays.csv` | The gang's birthdays (name, day, month), shown in "Kommende". | Add or remove people |
 | `build_portfolio.py` | Turns `transactions.csv` into `holdings.csv` + `history.json`. | |
 | `fetch_prices.py` | Fetches prices, SEK/DKK→NOK rates and OSEBX into `prices.json`, and logs today's total value in `value_log.csv`. | |
-| `fetch_market_history.py` | Daily: OSEBX history for the "what if everything was in OSEBX" comparison, and the value on 31 Dec for "this year". Writes `market_history.json`. | |
+| `fetch_market_history.py` | Daily: price history from Yahoo for every security ever owned (checked against your own trade prices), exchange rates and OSEBX. Writes `market_history.json` (OSEBX comparison, value week by week since 2021, value on 31 Dec) and one price file per stock in `charts/`. | |
 | `fetch_news.py` | Fetches headlines from Google News into `news.json`. Search words in `NEWS_QUERIES`. | Tune searches |
 | `fetch_calendar.py` | Fetches upcoming report and dividend dates from Yahoo into `calendar.json`. | |
-| `holdings.csv`, `history.json`, `prices.json`, `news.json`, `calendar.json`, `market_history.json`, `value_log.csv` | Generated. | No |
+| `holdings.csv`, `history.json`, `prices.json`, `news.json`, `calendar.json`, `market_history.json`, `value_log.csv`, `charts/` | Generated. | No |
 | `.github/workflows/update-portfolio.yml` | Runs `build_portfolio.py` + `fetch_prices.py` when `transactions.csv` or `tickers.csv` changes. | |
 | `.github/workflows/update-prices.yml` | Runs `fetch_prices.py` every 15 min on weekdays. | |
 | `.github/workflows/update-news.yml` | Runs `fetch_news.py` every hour. | |
@@ -47,6 +47,9 @@ since 2021, and recent news. Prices update every 15 minutes on weekdays, news ev
   buying and selling. Click a stock name to open it; the link (`#aksje=Name`) can be shared.
 - **Compared with OSEBX:** every deposit/withdrawal is "invested" in the OSEBX index (incl.
   dividends) on the same day; the value today is compared with ours.
+- **Value over time:** before the daily value log started, the value is calculated week by week:
+  shares held that day × closing price × exchange rate + cash. Securities Yahoo has no (matching)
+  prices for are valued from the prices you traded at, joined by straight lines; the page shows the share.
 - **This year:** value now − value on 31 Dec − net deposits this year.
 - **Expected dividends:** what each stock paid per share in the last 12 months × shares owned now.
 - **Mergers and spin-offs** are merged into one row via `LINKED` in `build_portfolio.py`.
