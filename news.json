@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-06T13:58:45Z",
+  "updated": "2026-12-06T14:45:50Z",
   "items": [
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Børsgruppen USN til topps",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
+      "published": "2026-12-06T14:35:04Z"
+    },
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
@@ -508,9 +516,9 @@
     {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
-      "title": "Lägre omsättning från byggbolaget",
+      "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
       "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
