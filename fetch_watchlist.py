@@ -9,7 +9,8 @@ the time the answer was sent (added by Google).
 For each suggested stock:
   - find its Yahoo ticker (people can write a name like "Kongsberg Gruppen" or a ticker like
     "KOG.OL"); Nordic listings are preferred. Found tickers are remembered between runs.
-  - fetch today's price, the price the day it was suggested, and a year of weekly prices.
+  - fetch today's price, the price the day it was suggested, two years of daily prices and
+    the dividends paid in that period.
 Several suggestions of the same stock are merged into one line.
 
 To remove a stock: delete its row(s) in the Google Sheet.
@@ -31,7 +32,7 @@ CONFIG_FILE = "config.json"
 OUTPUT_FILE = "watchlist.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
 SEARCH_URL = "https://query2.finance.yahoo.com/v1/finance/search?q={query}&quotesCount=8&newsCount=0"
-CHART_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range={range}&interval={interval}"
+CHART_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range={range}&interval={interval}&events=div"
 
 # Preferred exchanges, best first: Oslo, Stockholm, Copenhagen, Helsinki
 NORDIC_SUFFIXES = [".OL", ".ST", ".CO", ".HE"]
@@ -125,6 +126,13 @@ def closes_of(result):
     return sorted((datetime.fromtimestamp(t, tz=timezone.utc).date(), c) for t, c in zip(timestamps, closes) if c)
 
 
+def dividends_of(result):
+    """Dividends per share [(ex-date, amount)] in the period."""
+    paid = (result.get("events") or {}).get("dividends") or {}
+    return sorted((datetime.fromtimestamp(d["date"], tz=timezone.utc).date(), d["amount"])
+                  for d in paid.values() if d.get("amount"))
+
+
 def close_on(points, day):
     """Last close on or before `day`, or the first close if `day` is before the series."""
     before = [c for d, c in points if d <= day]
@@ -172,13 +180,13 @@ def main():
     for ticker, stock in stocks.items():
         try:
             today = fetch_chart(ticker, "5d", "1d")
-            year = fetch_chart(ticker, "1y", "1d")
+            history_result = fetch_chart(ticker, "2y", "1d")
         except Exception as error:
             errors.append(f"{ticker}: {error}")
             continue
         meta = today["meta"]
         recent = closes_of(today)
-        history = closes_of(year)
+        history = closes_of(history_result)
         added = min(s["date"] for s in stock["suggestions"])
         price = meta.get("regularMarketPrice") or (recent[-1][1] if recent else None)
         previous_close = recent[-2][1] if len(recent) >= 2 else meta.get("chartPreviousClose")
@@ -191,8 +199,9 @@ def main():
             "previous_close": previous_close,
             "added": added,
             "added_price": close_on(history, date.fromisoformat(added)),
-            # one price per week for the small chart
-            "weekly": [[d.isoformat(), round(c, 4)] for i, (d, c) in enumerate(history) if i % 5 == 0 or i == len(history) - 1],
+            # daily prices for two years (the card's small chart uses the last year)
+            "daily": [[d.isoformat(), round(c, 4)] for d, c in history],
+            "dividends": [[d.isoformat(), round(a, 6)] for d, a in dividends_of(history_result)],
         })
         time.sleep(0.4)
 
