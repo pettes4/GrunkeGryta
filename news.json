@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:37:31Z",
+  "updated": "2026-12-06T12:53:30Z",
   "items": [
     {
       "ticker": "NOVO-B.CO",
@@ -234,6 +234,14 @@
       "published": "2026-12-03T08:00:00Z"
     },
     {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Kurskrasch i Vimab – riskerar sparkas ut från First North",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFpzTlJCeThMbGVabTl4UGIzd2VrR3E1aDlPQURxS1lkYXlBVEN6NE1pMm5PR3lCcVFEOHpvZ1lLZHdSbGlaeXc5Wk9rREVTMHpkWmhnaUl3cjNjNXp3c0MyUlFyU0lmelV4ZmtQM2FoYmw5M1A2cVhIa18tTWNuWlY3a2tFcGlQTW1NeHJGTXNsdG4tYzl1ag?oc=5",
+      "published": "2026-12-03T08:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "FJORD DEFENCE: SB1 MARKETS NEDJUSTERER KURSMÅL TIL 20 (21)",
@@ -324,10 +332,10 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "Novo Nordisk kutter i strategiavdelingen",
+      "title": "Vekstutsiktene for nordiske aksjer er fortsatt gode",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNYS00tcGNhYmhYNXloZXJEMnpORzZyRkR1dU85M1J0UmVEb09hVk1MaGhiTEdhdDIwcTMxRFRCelYxQXBCMWtNUVl0Z1RaYTZfR0xhS2wxeUVrVVhSM1RtSnREeEQxdzJmXzNIMTdVemtTMWtWWnFxZ09TLWllS3BxMDFyd0NBRXRuZDhXamJNaEhWREhaMw?oc=5",
-      "published": "2026-12-01T17:58:55Z"
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkJVaVBZc08tYjZ3cENmUS11eTU3djFxb0xkWVl6T1ZnVG9yWGp0NUliR1RSanhiY3RuYjY4QmtpaVJnNWVodDg0dFk1N3E1ME5mLWI2WXJ2LVR5YVpGU1J3T3pFOXo5YnNZcFdoTGFLX3hXVWlnSHpYMmRMNkZ3eTh6UFFmQU9MUlEycWt2SzJZWWJ4bERKazFiZjBGTEdSajVXVzk3cXI?oc=5",
+      "published": "2026-12-01T19:13:17Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -520,14 +528,6 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Swedbank Robur flaggar upp i Mips",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44RWRLekFHRnpDdFp1Vl8zTm44Y2tpX1Y0a2x2NVBtWF9DT2d1Uk9FZXRhR2xIZ2dIZzJfNk9SejM0LS1pbC1sRmE5NnJGU0ZLUE05QlpnUFhlYjhObFFqRXJWNDd1a2w5b1hhRXkxVjJndXhjY24xVE5sRQ?oc=5",
-      "published": "2026-11-24T11:53:39Z"
     },
     {
       "ticker": "STRO.OL",
