@@ -12,6 +12,7 @@ On GitHub:     run automatically by .github/workflows/update-news.yml
 import csv
 import json
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -107,9 +108,26 @@ def parse_rss(xml_bytes):
 
 
 def fetch_news(ticker, name):
+    """Headlines for one stock. If Google says "too many requests" (HTTP 429), wait and try once more."""
     request = urllib.request.Request(build_url(ticker, name), headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=20) as response:
-        return parse_rss(response.read())
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            return parse_rss(response.read())
+    except urllib.error.HTTPError as error:
+        if error.code != 429:
+            raise
+        time.sleep(20)
+        with urllib.request.urlopen(request, timeout=20) as response:
+            return parse_rss(response.read())
+
+
+def previous_items(output_file):
+    """Headlines saved by the last run, so a failed fetch doesn't wipe a stock's news."""
+    try:
+        with open(output_file, encoding="utf-8") as f:
+            return json.load(f).get("items", [])
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
 
 
 def update(stocks, output_file):
@@ -118,12 +136,14 @@ def update(stocks, output_file):
 
     all_items = []
     errors = []
+    previous = previous_items(output_file)
     for row in stocks:
         ticker, name = row["ticker"], row["name"]
         try:
             items = fetch_news(ticker, name)
         except Exception as error:
-            errors.append(f"{ticker}: {error}")
+            errors.append(f"{ticker}: {error} (beholder forrige nyheter)")
+            all_items += [i for i in previous if i["ticker"] == ticker]   # keep last run's headlines
             continue
 
         recent = [i for i in items if datetime.fromisoformat(i["published"].replace("Z", "+00:00")) >= cutoff]
