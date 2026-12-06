@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:44:02Z",
+  "updated": "2026-12-06T22:42:56Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -428,6 +428,14 @@
     {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
+      "title": "Techsektorns comeback lyfter Wall Street",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckpCR2szV2RtSmtRU004U1J5cUlheTJRTF9IeWtWYkRyRHROc1cyZm1VUVZaVkdPZHEyYU9pZWFQaEVXbTFRWjYwUlB5cWQzMlV6R3lielpGOURZTHRjVEdmRXBubVJteXB4SGJCNmZQdEg0M1J0YTRHZVlqQmVuTDlKU20?oc=5",
+      "published": "2026-11-29T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
       "title": "Så lever adeln vidare i USA:s storbolag",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDBXUmp3VUJCbVprOGlIYmtRc1h2azlUX3d4NTVvSTFreGV6UnIxRkVhLWt2WV9TczBJdF9vWlZGM0NhU1VTck50SUY0UVVOLVRycTZsTmVwRzYwZFRMR2w2cXM0WC1iaXRwWGV1YzZ1MXVjQnFueWNvdjQ2WkY5dUln?oc=5",
@@ -528,14 +536,6 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Swedbank Robur flaggar upp i Mips",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44RWRLekFHRnpDdFp1Vl8zTm44Y2tpX1Y0a2x2NVBtWF9DT2d1Uk9FZXRhR2xIZ2dIZzJfNk9SejM0LS1pbC1sRmE5NnJGU0ZLUE05QlpnUFhlYjhObFFqRXJWNDd1a2w5b1hhRXkxVjJndXhjY24xVE5sRQ?oc=5",
-      "published": "2026-11-24T11:53:39Z"
     },
     {
       "ticker": "STRO.OL",
