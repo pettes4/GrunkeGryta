@@ -162,6 +162,10 @@ td.name small { display: block; color: var(--mist); font-weight: 400; font-size:
 .hero-value { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -0.02em; line-height: 1.05; }
 .hero-value.small { font-size: clamp(1.5rem, 4vw, 2rem); }
 .hero-label { color: var(--mist); font-size: 0.9rem; margin-top: 4px; }
+.bench-others { list-style: none; margin: 6px 0 0; padding: 0; color: var(--mist); font-size: 0.9rem; }
+.bench-others li { margin-top: 2px; }
+.bench-others i { display: inline-block; width: 10px; height: 3px; border-radius: 2px; vertical-align: 3px; margin-right: 6px; }
+.bench-others span { font-weight: 600; }
 
 .history-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-bottom: 16px; }
 .panel { background: var(--snow); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
@@ -174,8 +178,8 @@ td.name small { display: block; color: var(--mist); font-weight: 400; font-size:
 .breakdown .gap { height: 6px; grid-column: 1 / -1; }
 .breakdown .muted { font-size: 0.8rem; }
 
-:root { --pay-div: #2f6fae; --pay-cap: #b57a16; --birthday: #b04a8c; }
-@media (prefers-color-scheme: dark) { :root { --pay-div: #5b9be0; --pay-cap: #c99236; --birthday: #e07fbd; } }
+:root { --pay-div: #2f6fae; --pay-cap: #b57a16; --birthday: #b04a8c; --bench-sp: #b04a8c; --bench-dow: #5c8a2e; }
+@media (prefers-color-scheme: dark) { :root { --pay-div: #5b9be0; --pay-cap: #c99236; --birthday: #e07fbd; --bench-sp: #c9649f; --bench-dow: #74a443; } }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.8rem; color: var(--mist); margin-bottom: 14px; }
 .legend .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
 .swatch.div { background: var(--pay-div); }
@@ -211,7 +215,6 @@ td.name small { display: block; color: var(--mist); font-weight: 400; font-size:
 .chart-panel { margin-bottom: 16px; }
 .swatch.line { height: 3px; width: 16px; border-radius: 2px; vertical-align: 3px; }
 .swatch.line.ours { background: var(--pay-div); }
-.swatch.line.bench { background: var(--pay-cap); }
 .swatch.line.deposits { background: repeating-linear-gradient(90deg, var(--mist) 0 4px, transparent 4px 7px); }
 .chart-wrap { position: relative; }
 #value-chart { width: 100%; height: 280px; display: block; overflow: visible; }
@@ -219,11 +222,9 @@ td.name small { display: block; color: var(--mist); font-weight: 400; font-size:
 #value-chart .axis-label { fill: var(--mist); font-size: 12px; }
 #value-chart .series { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #value-chart .ours { stroke: var(--pay-div); }
-#value-chart .bench { stroke: var(--pay-cap); }
 #value-chart .deposits { stroke: var(--mist); stroke-dasharray: 5 4; }
 #value-chart .dot { stroke: var(--snow); stroke-width: 2; vector-effect: non-scaling-stroke; }
 #value-chart .dot.ours { fill: var(--pay-div); }
-#value-chart .dot.bench { fill: var(--pay-cap); }
 #value-chart .cursor { stroke: var(--mist); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .chart-tip {
   position: absolute; top: 0; pointer-events: none; background: var(--snow); border: 1px solid var(--line);

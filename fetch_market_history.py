@@ -1,8 +1,9 @@
 """
 Fetch price history and write market_history.json + one chart file per stock in charts/.
 
-  benchmark        "What if every deposit and withdrawal had gone into OSEBX instead?"
-                   units (x live OSEBX level = value now) and a weekly curve.
+  benchmarks       "What if every deposit and withdrawal had gone into OSEBX / S&P 500 / Dow Jones
+                   instead?" Per index: units (x live level x exchange rate = value now) and a
+                   weekly curve in NOK. US indices are converted to NOK at each day's USDNOK rate.
   portfolio_curve  The portfolio's value every week since the first deposit:
                    shares held that day x closing price x exchange rate + cash.
   year_start       The value on 31 December last year, for "Gain this year".
@@ -34,7 +35,7 @@ from statistics import median
 
 from build_portfolio import (LINKED, POSITION_TYPES, TICKERS_FILE, TRANSACTIONS_FILE, number,
                              read_tickers, read_transactions)
-from fetch_prices import BENCHMARK_SYMBOL, FX_SYMBOLS
+from fetch_prices import BENCHMARKS, FX_SYMBOLS
 
 OUTPUT_FILE = "market_history.json"
 CHARTS_DIR = "charts"
@@ -268,20 +269,29 @@ def main():
             notes.append(f"{s['name']} ({s['ticker']}): {error}")
         time.sleep(0.4)
 
-    # 3. exchange rates and the benchmark index
+    # 3. exchange rates and the benchmark indices
     fx = {}
-    for currency in sorted({s["currency"] for s in secs.values()} - {"NOK"}):
+    currencies = {s["currency"] for s in secs.values()} | {b["currency"] for b in BENCHMARKS}
+    for currency in sorted(currencies - {"NOK"}):
         try:
             fx[currency] = fetch_closes(FX_SYMBOLS[currency], first_day - timedelta(days=10), today)
         except Exception as error:
             errors.append(f"{currency}NOK: {error}")
     cashflows = [(r["date"], r["amount"]) for r in rows if r["type"] in ("INNSKUDD", "UTTAK INTERNT")]
-    try:
-        bench_points = fetch_closes(BENCHMARK_SYMBOL, first_day - timedelta(days=10), today)
-        bench = {"symbol": BENCHMARK_SYMBOL, **benchmark(cashflows, bench_points)}
-    except Exception as error:
-        errors.append(f"{BENCHMARK_SYMBOL}: {error}")
-        bench = previous.get("benchmark")
+    old_benchmarks = {b["symbol"]: b for b in previous.get("benchmarks", [])}
+    benchmarks = []
+    for b in BENCHMARKS:
+        try:
+            points = fetch_closes(b["symbol"], first_day - timedelta(days=10), today)
+            if b["currency"] != "NOK":
+                rates = fx[b["currency"]]        # KeyError (-> error below) if the rate is missing
+                points = [(d, c * close_on(rates, d)) for d, c in points if close_on(rates, d)]
+            benchmarks.append({**b, **benchmark(cashflows, points)})
+        except Exception as error:
+            errors.append(f"{b['symbol']}: {error}")
+            if b["symbol"] in old_benchmarks:
+                benchmarks.append(old_benchmarks[b["symbol"]])
+        time.sleep(0.4)
 
     # 4. the portfolio's value every Friday since the first deposit (and today)
     curve, real_total, all_total = [], 0.0, 0.0
@@ -319,7 +329,7 @@ def main():
 
     output = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "benchmark": bench,
+        "benchmarks": benchmarks,
         "portfolio_curve": curve,
         "market_price_share": coverage,     # % of the curve valued with real market prices
         "year_start": year_start or previous.get("year_start"),
@@ -334,7 +344,8 @@ def main():
 
     print(f"Prices from Yahoo for {len(prices)} of {len(secs)} securities; "
           f"{coverage} % of the value curve uses market prices")
-    print(f"Benchmark: {'ok' if bench else 'missing'} | weekly points: {len(curve)} | charts: {len(charts)}")
+    print(f"Benchmarks: {', '.join(b['name'] for b in benchmarks) or 'missing'} | "
+          f"weekly points: {len(curve)} | charts: {len(charts)}")
     if year_start:
         print(f"Value {year_start['date']}: {year_start['value_nok']:,.0f} NOK, estimated: {year_start['missing']}")
     for n in notes:

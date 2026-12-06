@@ -12,8 +12,8 @@ since 2021, and recent news. Prices update every 15 minutes on weekdays, news ev
 | `tickers.csv` | ISIN → Yahoo ticker and sector, for stocks owned now (and at the last year end). | Add a row when buying a new stock |
 | `birthdays.csv` | The gang's birthdays (name, day, month), shown in "Kommende". | Add or remove people |
 | `build_portfolio.py` | Turns `transactions.csv` into `holdings.csv` + `history.json`. | |
-| `fetch_prices.py` | Fetches prices, SEK/DKK→NOK rates and OSEBX into `prices.json`, and logs today's total value in `value_log.csv`. | |
-| `fetch_market_history.py` | Daily: price history from Yahoo for every security ever owned (checked against your own trade prices), exchange rates and OSEBX. Writes `market_history.json` (OSEBX comparison, value week by week since 2021, value on 31 Dec) and one price file per stock in `charts/`. | |
+| `fetch_prices.py` | Fetches prices, exchange rates to NOK and the comparison indices (OSEBX, S&P 500, Dow Jones) into `prices.json`, and logs today's total value in `value_log.csv`. | |
+| `fetch_market_history.py` | Daily: price history from Yahoo for every security ever owned (checked against your own trade prices), exchange rates and the comparison indices. Writes `market_history.json` (index comparisons, value week by week since 2021, value on 31 Dec) and one price file per stock in `charts/`. | |
 | `fetch_news.py` | Fetches headlines from Google News into `news.json`. Search words in `NEWS_QUERIES`. | Tune searches |
 | `fetch_calendar.py` | Fetches upcoming report and dividend dates from Yahoo into `calendar.json`. | |
 | `holdings.csv`, `history.json`, `prices.json`, `news.json`, `calendar.json`, `market_history.json`, `value_log.csv`, `charts/` | Generated. | No |
@@ -45,8 +45,10 @@ since 2021, and recent news. Prices update every 15 minutes on weekdays, news ev
 - **Gain per stock (detail view):** value today + everything received (sales, dividends,
   capital returns) − everything paid (all buys incl. fees). Works across several rounds of
   buying and selling. Click a stock name to open it; the link (`#aksje=Name`) can be shared.
-- **Compared with OSEBX:** every deposit/withdrawal is "invested" in the OSEBX index (incl.
-  dividends) on the same day; the value today is compared with ours.
+- **Compared with indices:** every deposit/withdrawal is "invested" in OSEBX, S&P 500 and Dow Jones
+  on the same day; the value today is compared with ours. OSEBX includes dividends; S&P 500 and
+  Dow Jones are price indices (no dividends), converted to NOK with each day's USDNOK rate.
+  The list of indices is `BENCHMARKS` in `fetch_prices.py`.
 - **Value over time:** before the daily value log started, the value is calculated week by week:
   shares held that day × closing price × exchange rate + cash. Securities Yahoo has no (matching)
   prices for are valued from the prices you traded at, joined by straight lines; the page shows the share.

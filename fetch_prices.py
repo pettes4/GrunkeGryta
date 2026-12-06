@@ -11,6 +11,7 @@ On GitHub:     run automatically by .github/workflows/update-prices.yml
 import csv
 import json
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -21,8 +22,13 @@ OUTPUT_FILE = "prices.json"
 YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=1d&interval=1d"
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
 
-# The index we compare against: Oslo Børs Benchmark Index (OSEBX), incl. dividends
-BENCHMARK_SYMBOL = "OSEBX.OL"
+# The indices we compare against. OSEBX includes dividends; S&P 500 and Dow Jones are
+# price indices (no dividends). The US indices are converted to NOK with the USDNOK rate.
+BENCHMARKS = [
+    {"symbol": "OSEBX.OL", "name": "OSEBX", "currency": "NOK"},
+    {"symbol": "^GSPC", "name": "S&P 500", "currency": "USD"},
+    {"symbol": "^DJI", "name": "Dow Jones", "currency": "USD"},
+]
 
 # One line per day with the portfolio's total value (stocks + cash), for the value chart
 VALUE_LOG_FILE = "value_log.csv"
@@ -39,7 +45,7 @@ def read_holdings(path):
 
 def fetch_quote(symbol):
     """Return price, previous close, currency and market time for one Yahoo symbol."""
-    url = YAHOO_URL.format(symbol=symbol)
+    url = YAHOO_URL.format(symbol=urllib.parse.quote(symbol))    # ^GSPC -> %5EGSPC
     request = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(request, timeout=20) as response:
         data = json.load(response)
@@ -117,8 +123,9 @@ def main():
                 quotes[symbol] = previous["quotes"][symbol]  # keep last known price
         time.sleep(0.5)  # be polite to Yahoo
 
-    # Exchange rates for the currencies we actually hold
-    currencies = {row["currency"] for row in holdings} - {"NOK"}
+    # Exchange rates for the currencies we hold, and for the benchmark indices
+    currencies = {row["currency"] for row in holdings} | {b["currency"] for b in BENCHMARKS}
+    currencies -= {"NOK"}
     for currency in sorted(currencies):
         try:
             fx[currency] = fetch_quote(FX_SYMBOLS[currency])["price"]
@@ -127,18 +134,23 @@ def main():
             if currency in previous["fx"]:
                 fx[currency] = previous["fx"][currency]
 
-    # Benchmark index
-    try:
-        benchmark = {"symbol": BENCHMARK_SYMBOL, **fetch_quote(BENCHMARK_SYMBOL)}
-    except Exception as error:
-        errors.append(f"{BENCHMARK_SYMBOL}: {error}")
-        benchmark = previous.get("benchmark")
+    # Benchmark indices (keep the last known level if a fetch fails)
+    old_benchmarks = {b["symbol"]: b for b in previous.get("benchmarks", [])}
+    benchmarks = []
+    for b in BENCHMARKS:
+        try:
+            benchmarks.append({**b, **fetch_quote(b["symbol"])})
+        except Exception as error:
+            errors.append(f"{b['symbol']}: {error}")
+            if b["symbol"] in old_benchmarks:
+                benchmarks.append(old_benchmarks[b["symbol"]])
+        time.sleep(0.5)
 
     output = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "quotes": quotes,
         "fx": fx,
-        "benchmark": benchmark,
+        "benchmarks": benchmarks,
         "errors": errors,
     }
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:

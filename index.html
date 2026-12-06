@@ -77,6 +77,7 @@
     <div id="h-bench-box" hidden>
       <div class="hero-value small" id="h-bench">–</div>
       <div class="hero-label" id="h-bench-label">mot OSEBX</div>
+      <ul class="bench-others" id="h-bench-others"></ul>
     </div>
   </div>
 
@@ -85,11 +86,7 @@
       <h3>Verdi over tid</h3>
       <div class="range" id="value-range" aria-label="Tidsperiode"></div>
     </div>
-    <div class="legend">
-      <span><i class="swatch line ours"></i>Grunkegryta</span>
-      <span><i class="swatch line bench"></i>Hvis alt var satt i OSEBX</span>
-      <span><i class="swatch line deposits"></i>Netto innskudd</span>
-    </div>
+    <div class="legend" id="value-legend"></div>
     <div class="chart-wrap">
       <svg id="value-chart" viewBox="0 0 1000 320" preserveAspectRatio="none" role="img" aria-label="Verdi over tid"></svg>
       <div class="chart-tip" id="chart-tip" hidden></div>
@@ -246,7 +243,7 @@ let newsFilter = null;            // ticker to show news for, or null for all
 const MAX_NEWS_SHOWN = 20;
 let historyData = null;           // all-time figures from history.json
 let calendarEvents = null;        // upcoming company dates from calendar.json
-let marketHistory = null;         // OSEBX comparison and value at year start, from market_history.json
+let marketHistory = null;         // index comparisons and value at year start, from market_history.json
 let valueLog = [];                // [date, value] per day, from value_log.csv
 let latestPrices = null;          // the last prices.json
 let birthdays = [];               // from birthdays.csv: { name, day, month }
@@ -741,40 +738,72 @@ function stockLink(key, label) {
 const valueToday = () => rows.reduce((s, r) => s + r.valueNok, 0);
 const netDepositsToday = () => historyData.deposits + historyData.withdrawals;
 
-// Value today if every deposit had gone into OSEBX: index units x live index level
-function benchmarkValueNow() {
-  const bench = marketHistory && marketHistory.benchmark;
-  const level = latestPrices && latestPrices.benchmark && latestPrices.benchmark.price;
-  return bench && level ? bench.units * level : null;
+// ----- Comparison indices: "what if every deposit had gone into this index instead?" -----
+
+// One colour per index, so an index keeps its colour everywhere
+const BENCH_COLORS = { "OSEBX.OL": "var(--pay-cap)", "^GSPC": "var(--bench-sp)", "^DJI": "var(--bench-dow)" };
+
+// Older data files have a single OSEBX "benchmark" instead of a "benchmarks" list
+function asList(data) {
+  if (!data) return [];
+  if (data.benchmarks) return data.benchmarks;
+  return data.benchmark ? [{ symbol: "OSEBX.OL", name: "OSEBX", currency: "NOK", ...data.benchmark }] : [];
+}
+
+// Live index levels from prices.json
+const benchmarkQuotes = () => asList(latestPrices);
+
+// The indices with their weekly curve (market_history.json) and value right now in NOK:
+// index units x live level x exchange rate
+function benchmarks() {
+  return asList(marketHistory).map((b) => {
+    const quote = benchmarkQuotes().find((q) => q.symbol === b.symbol);
+    const rate = b.currency === "NOK" ? 1 : latestPrices && latestPrices.fx && latestPrices.fx[b.currency];
+    return { ...b, color: BENCH_COLORS[b.symbol] || "var(--mist)",
+             valueNow: quote && rate ? b.units * quote.price * rate : null };
+  });
 }
 
 function renderBenchmark() {
-  const b = latestPrices && latestPrices.benchmark;
-  document.getElementById("bench-today").textContent =
-    b && b.previous_close ? `, OSEBX ${pct.format((b.price / b.previous_close - 1) * 100)} %` : "";
+  const today = benchmarkQuotes().filter((q) => q.previous_close)
+    .map((q) => `${q.name} ${pct.format((q.price / q.previous_close - 1) * 100)} %`);
+  document.getElementById("bench-today").textContent = today.length ? ", " + today.join(", ") : "";
 
-  const benchValue = benchmarkValueNow();
-  document.getElementById("h-bench-box").hidden = !historyData || benchValue === null;
-  if (!historyData || benchValue === null) return;
-  const difference = valueToday() - benchValue;
+  // the first index (OSEBX) is the big number, the others are listed below it
+  const [main, ...others] = benchmarks().filter((b) => b.valueNow !== null);
+  document.getElementById("h-bench-box").hidden = !historyData || !main;
+  if (!historyData || !main) return;
+  const difference = valueToday() - main.valueNow;
   setText("h-bench", signed(difference) + " kr", difference);
   document.getElementById("h-bench-label").textContent =
-    `${difference >= 0 ? "bedre" : "dårligere"} enn om alt var satt i OSEBX (${nok.format(benchValue)} kr)`;
+    `${difference >= 0 ? "bedre" : "dårligere"} enn om alt var satt i ${main.name} (${nok.format(main.valueNow)} kr)`;
+  document.getElementById("h-bench-others").innerHTML = others.map((b) => {
+    const diff = valueToday() - b.valueNow;
+    return `<li><i style="background:${b.color}"></i><span class="${signClass(diff)}">${signed(diff)} kr</span>
+      mot ${escapeHtml(b.name)} (${nok.format(b.valueNow)} kr)</li>`;
+  }).join("");
 }
 
 // ----- Value over time (SVG line chart) -----
 
 function chartData() {
   const today = new Date();
-  // net deposits + OSEBX alternative: weekly points from market_history.json, or deposits only
-  let curve = [];
-  if (marketHistory && marketHistory.benchmark) {
-    curve = marketHistory.benchmark.curve.map(([d, dep, bench]) => ({ t: localDate(d), deposits: dep, bench }));
+  // the index alternatives: weekly points from market_history.json, then right now
+  const benches = benchmarks().map((b) => ({
+    ...b,
+    points: [...b.curve.map(([d, , v]) => ({ t: localDate(d), v })),
+             ...(b.valueNow !== null ? [{ t: today, v: b.valueNow }] : [])],
+  }));
+
+  // net deposits: from the first index curve (it has them weekly), or from the cash flows
+  let curve;
+  if (benches.length) {
+    curve = benches[0].curve.map(([d, dep]) => ({ t: localDate(d), deposits: dep }));
   } else {
     let sum = 0;
-    curve = historyData.cashflows.map((c) => ({ t: localDate(c.date), deposits: (sum += c.amount), bench: null }));
+    curve = historyData.cashflows.map((c) => ({ t: localDate(c.date), deposits: (sum += c.amount) }));
   }
-  curve.push({ t: today, deposits: netDepositsToday(), bench: benchmarkValueNow() });
+  curve.push({ t: today, deposits: netDepositsToday() });
 
   // our value: calculated weekly history (market_history.json) up to the first day in
   // value_log.csv, then one point per day from the log, then right now
@@ -784,7 +813,7 @@ function chartData() {
     .map(([d, v]) => ({ t: localDate(d), v }))
     .filter((p) => p.t < logStart);
   const ours = [...history, ...logged, { t: today, v: valueToday() }];
-  return { curve, ours };
+  return { curve, ours, benches };
 }
 
 // ----- Time horizon buttons (shared by both charts) -----
@@ -853,12 +882,18 @@ function renderValueChart() {
   const width = Math.max(svg.clientWidth, 300), height = svg.clientHeight || 280;
   svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
   const pad = { left: 74, right: 12, top: 10, bottom: 26 };
-  const { curve, ours } = chartData();
+  const { curve, ours, benches } = chartData();
+
+  document.getElementById("value-legend").innerHTML =
+    `<span><i class="swatch line ours"></i>Grunkegryta</span>` +
+    benches.map((b) => `<span><i class="swatch line" style="background:${b.color}"></i>${escapeHtml(b.name)}</span>`).join("") +
+    `<span><i class="swatch line deposits"></i>Netto innskudd</span>`;
 
   const from = rangeStart(valueRange);
   const t0 = Math.max(from ? from.getTime() : 0, curve[0].t.getTime()), t1 = Date.now();
   const visible = (p) => p.t.getTime() >= t0;
-  const shown = [...curve.filter(visible).flatMap((p) => [p.deposits, p.bench].filter((v) => v !== null)),
+  const shown = [...curve.filter(visible).map((p) => p.deposits),
+                 ...benches.flatMap((b) => b.points.filter(visible).map((p) => p.v)),
                  ...ours.filter(visible).map((p) => p.v)];
   const axis = valueAxis(Math.min(...shown), Math.max(...shown), valueRange === "all");
   const x = (t) => pad.left + ((t - t0) / (t1 - t0)) * (width - pad.left - pad.right);
@@ -876,16 +911,16 @@ function renderValueChart() {
   grid += timeLabels(t0, t1, x, height - 6);
 
   const last = ours[ours.length - 1];
-  const lastBench = curve[curve.length - 1].bench;
   // lines outside the chosen period are cut off at the plot edges
   svg.innerHTML = `<defs><clipPath id="vc-clip"><rect x="${pad.left}" y="0" width="${width - pad.left - pad.right}" height="${height}"/></clipPath></defs>
     ${grid}
     <g clip-path="url(#vc-clip)">
       <path class="series deposits" d="${steps}"/>
-      <path class="series bench" d="${line(curve, (p) => p.bench)}"/>
+      ${benches.map((b) => `<path class="series" style="stroke:${b.color}" d="${line(b.points, (p) => p.v)}"/>`).join("")}
       <path class="series ours" d="${line(ours, (p) => p.v)}"/>
     </g>
-    ${lastBench ? `<circle class="dot bench" cx="${x(t1)}" cy="${y(lastBench)}" r="4"/>` : ""}
+    ${benches.filter((b) => b.valueNow !== null).map((b) =>
+      `<circle class="dot" style="fill:${b.color}" cx="${x(t1)}" cy="${y(b.valueNow)}" r="4"/>`).join("")}
     <circle class="dot ours" cx="${x(t1)}" cy="${y(last.v)}" r="4.5"/>
     <line class="cursor" id="chart-cursor" y1="${pad.top}" y2="${height - pad.bottom}" visibility="hidden"/>
     <rect id="chart-hit" x="${pad.left}" y="0" width="${width - pad.left - pad.right}" height="${height}" fill="transparent"/>`;
@@ -906,7 +941,11 @@ function renderValueChart() {
     cursor.setAttribute("visibility", "visible");
     tip.innerHTML = `<b>${at.toLocaleDateString("nb-NO", { day: "numeric", month: "short", year: "numeric" })}</b>
       <div><i style="background:var(--pay-div)"></i>Grunkegryta: ${oursText}</div>
-      ${p.bench !== null ? `<div><i style="background:var(--pay-cap)"></i>OSEBX: ${nok.format(p.bench)} kr</div>` : ""}
+      ${benches.map((b) => {
+        const q = b.points.length ? nearest(b.points, t) : null;
+        return q && Math.abs(q.t - t) < 8 * 86400000
+          ? `<div><i style="background:${b.color}"></i>${escapeHtml(b.name)}: ${nok.format(q.v)} kr</div>` : "";
+      }).join("")}
       <div><i style="background:var(--mist)"></i>Netto innskudd: ${nok.format(p.deposits)} kr</div>`;
     tip.hidden = false;
     tip.style.left = `${Math.min(Math.max(px + 12, 0), box.width - tip.offsetWidth)}px`;
@@ -923,7 +962,9 @@ function renderValueChart() {
       ? `Grunkegryta-linjen før ${logDate} er regnet ut uke for uke fra handlene og historiske kurser ` +
         `(${dec2.format(share)} % med markedskurser, resten anslått fra kursene dere handlet til). Fra ${logDate} lagres verdien hver dag. `
       : `Grunkegryta-linjen starter ${logDate}: verdien lagres én gang om dagen fra da av. `) +
-    `OSEBX-linjen viser hva innskuddene ville vært verdt i indeksen, med utbytte reinvestert.`;
+    `Indekslinjene viser hva innskuddene ville vært verdt om hver krone var satt i indeksen samme dag. ` +
+    `OSEBX er med utbytte reinvestert. S&P 500 og Dow Jones er uten utbytte, og er regnet om til kroner ` +
+    `med dollarkursen hver dag, så kronekursen påvirker dem.`;
 }
 
 // 1, 2 or 5 x a power of ten, for round axis numbers
