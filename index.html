@@ -135,6 +135,28 @@
     .strip b, .strip span { display: none; }   /* too narrow for text on phones */
   }
 
+  /* ---------- Upcoming dates ---------- */
+  .upcoming { margin-bottom: 40px; }
+  .upcoming h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.5rem; letter-spacing: -0.01em; margin: 0 0 14px; }
+  .events { list-style: none; margin: 0; padding: 0; background: var(--snow); border: 1px solid var(--line); border-radius: 12px; }
+  .events li { display: grid; grid-template-columns: 52px 1fr auto; gap: 14px; align-items: center; padding: 12px 16px; }
+  .events li + li { border-top: 1px solid var(--line); }
+  .events .day { text-align: center; line-height: 1.1; }
+  .events .day b { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.45rem; font-weight: 700; }
+  .events .day span { font-size: 0.75rem; color: var(--mist); }
+  .events .what { min-width: 0; }
+  .events .what .company { font-weight: 500; }
+  .events .what .kind { font-size: 0.82rem; color: var(--mist); display: flex; align-items: center; gap: 6px; margin-top: 2px; }
+  .events .kind i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+  .kind i.earnings { background: var(--pay-div); }
+  .kind i.ex_dividend { background: var(--pay-cap); }
+  .kind i.dividend_payment { background: var(--gain); }
+  .kind i.birthday { background: var(--birthday); }
+  .events .when { font-size: 0.82rem; color: var(--mist); white-space: nowrap; }
+  .events .empty { display: block; color: var(--mist); }
+  .next-event { color: #a9bccd; }
+  .next-event b { color: #f2f6f9; font-weight: 500; }
+
   /* ---------- History ---------- */
   .history { margin-bottom: 40px; }
   .history-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
@@ -158,8 +180,8 @@
   .breakdown .gap { height: 6px; grid-column: 1 / -1; }
   .breakdown .muted { font-size: 0.8rem; }
 
-  :root { --pay-div: #2f6fae; --pay-cap: #b57a16; }
-  @media (prefers-color-scheme: dark) { :root { --pay-div: #5b9be0; --pay-cap: #c99236; } }
+  :root { --pay-div: #2f6fae; --pay-cap: #b57a16; --birthday: #b04a8c; }
+  @media (prefers-color-scheme: dark) { :root { --pay-div: #5b9be0; --pay-cap: #c99236; --birthday: #e07fbd; } }
   .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.8rem; color: var(--mist); margin-bottom: 14px; }
   .legend .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
   .swatch.div { background: var(--pay-div); }
@@ -231,6 +253,7 @@
     <div class="stats">
       <div><span id="today-nok">–</span> <span id="today-pct"></span><span class="label">i dag</span></div>
       <div><span id="return-nok">–</span> <span id="return-pct"></span><span class="label">totalt</span></div>
+      <div class="next-event" id="next-event" hidden></div>
     </div>
     <div class="strip" id="strip"></div>
     <div class="strip-note">Bredde viser andel av porteføljen, farge viser dagens bevegelse.</div>
@@ -257,6 +280,12 @@
   </div>
   <div class="list" id="list"></div>
   <div class="error" id="errors"></div>
+</section>
+
+<section class="upcoming wrap" id="calendar-section" hidden>
+  <h2>Kommende</h2>
+  <ul class="events" id="events"></ul>
+  <p class="note">Selskapsdatoer fra Yahoo Finance, oppdatert daglig. Noen selskaper mangler datoer, og anslåtte datoer kan endres.</p>
 </section>
 
 <section class="history wrap" id="history-section" hidden>
@@ -338,6 +367,10 @@ let newsFilter = null;            // ticker to show news for, or null for all
 
 const MAX_NEWS_SHOWN = 20;
 let historyData = null;           // all-time figures from history.json
+let calendarEvents = null;        // upcoming company dates from calendar.json
+let birthdays = [];               // from birthdays.csv: { name, day, month }
+
+const CALENDAR_DAYS_AHEAD = 90;
 
 // ---------- Loading data ----------
 async function loadHoldings() {
@@ -366,6 +399,21 @@ async function loadNews() {
   const response = await fetch("news.json?t=" + Date.now(), { cache: "no-store" });
   if (!response.ok) return [];    // no news.json yet: the news section just stays hidden
   return (await response.json()).items || [];
+}
+
+async function loadCalendar() {
+  const response = await fetch("calendar.json?t=" + Date.now(), { cache: "no-store" });
+  return response.ok ? (await response.json()).events : null;   // no calendar.json: section hidden
+}
+
+async function loadBirthdays() {
+  const response = await fetch("birthdays.csv", { cache: "no-store" });
+  if (!response.ok) return [];
+  const [, ...lines] = (await response.text()).trim().split("\n");
+  return lines.map((line) => {
+    const [name, day, month] = line.split(",").map((v) => v.trim());
+    return { name, day: Number(day), month: Number(month) };
+  });
 }
 
 async function loadHistory() {
@@ -577,6 +625,85 @@ function renderNews() {
     : `<li class="news-empty">Ingen nyheter for denne aksjen de siste to ukene.</li>`;
 }
 
+// ---------- Upcoming company dates ----------
+
+const EVENT_LABELS = {
+  earnings: "Resultatrapport",
+  ex_dividend: "Eks utbytte (må eie aksjen dagen før)",
+  dividend_payment: "Utbytte utbetales",
+  birthday: "Bursdag",
+};
+const EVENT_SHORT = { earnings: "resultatrapport", ex_dividend: "eks utbytte", dividend_payment: "utbytte utbetales", birthday: "bursdag" };
+
+// "Aksel", "Aksel og Christian", "Aksel, Christian og Erik"
+function joinNames(names) {
+  return names.length < 2 ? names.join("") : names.slice(0, -1).join(", ") + " og " + names[names.length - 1];
+}
+
+// Each birthday's next date (this year, or next year if it has passed), same-day birthdays as one event
+function birthdayEvents() {
+  const byDate = {};
+  for (const b of birthdays) {
+    const now = new Date();
+    let date = new Date(now.getFullYear(), b.month - 1, b.day);
+    if (daysUntil(date) < 0) date = new Date(now.getFullYear() + 1, b.month - 1, b.day);
+    const key = date.toDateString();
+    byDate[key] = byDate[key] || { type: "birthday", day: date, names: [], estimated: false };
+    byDate[key].names.push(b.name);
+  }
+  return Object.values(byDate).map((e) => ({ ...e, name: joinNames(e.names) }));
+}
+
+// "2026-02-04" -> local Date at midnight (avoids time-zone shifts)
+function localDate(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+
+function daysUntil(date) {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  return Math.round((date - today) / 86400000);
+}
+
+function whenText(days) {
+  if (days === 0) return "i dag";
+  if (days === 1) return "i morgen";
+  return `om ${days} dager`;
+}
+
+function renderCalendar() {
+  const nothingToShow = calendarEvents === null && birthdays.length === 0;
+  document.getElementById("calendar-section").hidden = nothingToShow;
+  const nextLine = document.getElementById("next-event");
+  if (nothingToShow) { nextLine.hidden = true; return; }
+
+  const companyEvents = (calendarEvents || []).map((e) => ({ ...e, day: localDate(e.date) }));
+  const upcoming = [...companyEvents, ...birthdayEvents()]
+    .filter((e) => daysUntil(e.day) >= 0 && daysUntil(e.day) <= CALENDAR_DAYS_AHEAD)
+    .sort((a, b) => a.day - b.day);
+
+  document.getElementById("events").innerHTML = upcoming.length
+    ? upcoming.map((e) => `
+      <li>
+        <div class="day"><b>${e.day.getDate()}</b><span>${e.day.toLocaleDateString("nb-NO", { month: "short" })}</span></div>
+        <div class="what">
+          <div class="company">${escapeHtml(e.name)}</div>
+          <div class="kind"><i class="${e.type}"></i>${EVENT_LABELS[e.type] || e.type}${e.estimated ? ", anslått dato" : ""}</div>
+        </div>
+        <div class="when">${whenText(daysUntil(e.day))}</div>
+      </li>`).join("")
+    : `<li><span class="empty">Ingen kjente datoer de neste ${CALENDAR_DAYS_AHEAD} dagene.</span></li>`;
+
+  // one line in the header about the very next event
+  nextLine.hidden = upcoming.length === 0;
+  if (upcoming.length) {
+    const e = upcoming[0];
+    const date = e.day.toLocaleDateString("nb-NO", { day: "numeric", month: "short" });
+    nextLine.innerHTML = `Neste: <b>${escapeHtml(e.name)}</b>, ${EVENT_SHORT[e.type] || e.type} ${date}`;
+  }
+}
+
 // ---------- All-time history ----------
 
 // Money-weighted annual return (XIRR): the yearly rate that makes all deposits,
@@ -712,13 +839,16 @@ function renderAll() {
 // ---------- Main loop ----------
 async function refresh() {
   try {
-    const [prices, latestNews, latestHistory] = await Promise.all([
+    const [prices, latestNews, latestHistory, latestCalendar] = await Promise.all([
       loadPrices(), loadNews().catch(() => news), loadHistory().catch(() => historyData),
+      loadCalendar().catch(() => calendarEvents),
     ]);
     news = latestNews;
     historyData = latestHistory;
+    calendarEvents = latestCalendar;
     rows = calculateRows(prices);
     renderAll();
+    renderCalendar();
     renderHistory();
     renderNews();
     renderUpdated(prices);
@@ -742,6 +872,7 @@ document.querySelectorAll("th[data-sort]").forEach((th) => {
 
 (async function start() {
   holdings = await loadHoldings();
+  birthdays = await loadBirthdays().catch(() => []);
   await refresh();
   setInterval(refresh, REFRESH_SECONDS * 1000);
 })();

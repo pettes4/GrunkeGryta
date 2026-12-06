@@ -1,0 +1,38 @@
+# Fetches upcoming company dates (reports, dividends) once a day and commits calendar.json.
+name: Update calendar
+
+on:
+  schedule:
+    - cron: "37 4 * * *" # every day at 04:37 UTC (05:37 Oslo time in winter)
+  workflow_dispatch: # lets you run it manually from the Actions tab
+
+permissions:
+  contents: write
+
+# Shared with the other workflows so they never push at the same time
+concurrency:
+  group: commit-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch calendar
+        run: python fetch_calendar.py
+
+      - name: Commit calendar.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add calendar.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update calendar"
+          git pull --rebase
+          git push
