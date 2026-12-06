@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:49:17Z",
+  "updated": "2026-12-06T10:49:54Z",
   "items": [
     {
       "ticker": "NOVO-B.CO",
@@ -210,14 +210,6 @@
       "published": "2026-12-04T07:04:39Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Overgangsalder: Disse tre symptomene gir hormonbehandling på blå resept",
-      "source": "Dagens.no",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHRHaHp2SWlyajVMTS1ad3BPN3N2YndKV2dzTURvUERzQnFPYjczcUxnMWRXSGllVnQzTmlJMWhpb1EwOXgxd0VPejhFbmFzV3RWX05NQS1MUHUycnNGUDNnZWtGekIxUGlPOTZvNUtTenBobWpfeWEtLWZhblZMTUJ4dUdRSl9OSmhGMzJlcUZET190bVdFSEJsOUxrcVVDaHlEZg?oc=5",
-      "published": "2026-12-03T14:56:27Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "PROT: Ny rente",
@@ -328,6 +320,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09vZEJEdkNRX0pRcFUweDhzMG84WjFRRjJlVU03amR3bnV6NVpMWXlBWFpwM0dMZmNjd3ZHUUZqYmhJS200aEk1WVFrU2YwVHZXM3huWWctS0Q2d1AzcWtNUDJfVmcyT2g3T3RwNktiT1kyUzhNUFJFaUFEZlNJaWlGenNydXVYUnRJbGhleFk2aThfbzRjRGxsNXU3UmpLMDZScmY1RmgyVUJacEh1N1Fn?oc=5",
       "published": "2026-12-02T07:19:36Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Vekstutsiktene for nordiske aksjer er fortsatt gode",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkJVaVBZc08tYjZ3cENmUS11eTU3djFxb0xkWVl6T1ZnVG9yWGp0NUliR1RSanhiY3RuYjY4QmtpaVJnNWVodDg0dFk1N3E1ME5mLWI2WXJ2LVR5YVpGU1J3T3pFOXo5YnNZcFdoTGFLX3hXVWlnSHpYMmRMNkZ3eTh6UFFmQU9MUlEycWt2SzJZWWJ4bERKazFiZjBGTEdSajVXVzk3cXI?oc=5",
+      "published": "2026-12-01T19:13:17Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -520,14 +520,6 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Thor Medical stanser opptrappingen – StrongPoint inngår strategisk avtale",
-      "source": "Investornytt",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFBjWUZCTzhnMldsZ0x3M1dnNFNFdzlhMk9fWTFLN0JjQWMtUWp0a2tJaXRJZkRlVjdZUWhfeEptcnVCaFlCYnhKdlJkLTRnQmxFV3JKdnIzdVZmQnVTYWtHTWZLbmxXcFRkSkpYM0RvT2VNdUx1UjNIeHlScElXYWVFdFVpa21RdUxQd2tsc21NNzVwcjdsaVREV1pTS0NGTDl3TWQtR0RYSFZKWFExU282ank?oc=5",
-      "published": "2026-11-26T07:37:03Z"
     },
     {
       "ticker": "ATIC.ST",
