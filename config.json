@@ -1,0 +1,11 @@
+{
+  "watchlist": {
+    "sheet_csv_url": "",
+    "form_action_url": "",
+    "form_fields": {
+      "stock": "",
+      "suggested_by": "",
+      "reason": ""
+    }
+  }
+}

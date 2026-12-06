@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add calendar.json market_history.json charts
+          git add calendar.json watchlist_calendar.json market_history.json charts
           git diff --cached --quiet && exit 0
           git commit -m "Update calendar and market history"
           git pull --rebase

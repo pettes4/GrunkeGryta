@@ -1,6 +1,6 @@
 """
 Fetch upcoming company dates (quarterly reports, ex-dividend, dividend payment)
-for the stocks in holdings.csv and write them to calendar.json.
+for the stocks in holdings.csv (-> calendar.json) and on the watchlist (-> watchlist_calendar.json).
 
 Uses only the Python standard library. Dates come from Yahoo Finance's
 "calendarEvents" data (unofficial). Yahoo requires a cookie + "crumb" token
@@ -22,6 +22,8 @@ from datetime import datetime, timezone
 
 HOLDINGS_FILE = "holdings.csv"
 OUTPUT_FILE = "calendar.json"
+WATCHLIST_FILE = "watchlist.json"
+WATCHLIST_OUTPUT_FILE = "watchlist_calendar.json"
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"}
 COOKIE_URL = "https://fc.yahoo.com"
@@ -86,18 +88,20 @@ def fetch_events(opener, crumb, ticker, name):
         return parse_calendar(json.load(response), ticker, name)
 
 
-def main():
-    holdings = read_holdings(HOLDINGS_FILE)
-    events, errors = [], []
-
+def read_watchlist(path):
+    """Stocks on the watchlist (watchlist.json from fetch_watchlist.py), if there is one."""
     try:
-        opener, crumb = yahoo_session()
-    except Exception as error:
-        errors.append(f"Yahoo login: {error}")
-        opener, crumb = None, ""
+        with open(path, encoding="utf-8") as f:
+            return [{"ticker": i["ticker"], "name": i["name"]} for i in json.load(f).get("items", [])]
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
 
+
+def update(stocks, output_file, opener, crumb, login_error):
+    """Fetch dates for a list of stocks and write them to output_file."""
+    events, errors = [], [login_error] if login_error else []
     if opener:
-        for row in holdings:
+        for row in stocks:
             try:
                 events += fetch_events(opener, crumb, row["ticker"], row["name"])
             except Exception as error:
@@ -105,9 +109,9 @@ def main():
             time.sleep(0.5)  # be polite to Yahoo
 
     # if everything failed, keep yesterday's dates rather than showing nothing
-    if not events:
+    if not events and stocks:
         try:
-            with open(OUTPUT_FILE, encoding="utf-8") as f:
+            with open(output_file, encoding="utf-8") as f:
                 events = json.load(f).get("events", [])
         except (FileNotFoundError, json.JSONDecodeError):
             pass
@@ -118,12 +122,23 @@ def main():
         "events": events,
         "errors": errors,
     }
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+    with open(output_file, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 
-    print(f"Saved {len(events)} dates for {len(holdings)} stocks.")
+    print(f"{output_file}: saved {len(events)} dates for {len(stocks)} stocks.")
     for message in errors:
         print("  ERROR", message)
+
+
+def main():
+    try:
+        opener, crumb = yahoo_session()
+        login_error = None
+    except Exception as error:
+        opener, crumb, login_error = None, "", f"Yahoo login: {error}"
+
+    update(read_holdings(HOLDINGS_FILE), OUTPUT_FILE, opener, crumb, login_error)
+    update(read_watchlist(WATCHLIST_FILE), WATCHLIST_OUTPUT_FILE, opener, crumb, login_error)
 
 
 if __name__ == "__main__":

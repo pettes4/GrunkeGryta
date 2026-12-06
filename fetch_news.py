@@ -1,5 +1,6 @@
 """
-Fetch recent news headlines for the stocks in holdings.csv and write them to news.json.
+Fetch recent news headlines for the stocks in holdings.csv (-> news.json) and on the
+watchlist (-> watchlist_news.json).
 
 Uses only the Python standard library. Headlines come from Google News RSS search,
 one search per company. Only headline, source, time and link are stored.
@@ -19,6 +20,8 @@ from email.utils import parsedate_to_datetime
 
 HOLDINGS_FILE = "holdings.csv"
 OUTPUT_FILE = "news.json"
+WATCHLIST_FILE = "watchlist.json"
+WATCHLIST_OUTPUT_FILE = "watchlist_news.json"
 
 MAX_ITEMS_PER_STOCK = 8
 MAX_AGE_DAYS = 14
@@ -67,8 +70,19 @@ def edition_for(ticker):
     return DEFAULT_EDITION
 
 
+# legal endings that make searches too narrow ("Kongsberg Gruppen ASA" -> "Kongsberg Gruppen")
+LEGAL_ENDINGS = [" ASA", " AB (publ)", " (publ)", " AB", " A/S", " Oyj", " Ltd", " Limited", " Inc.", " Inc", " plc", " SA", " AG", " N.V."]
+
+
+def search_name(name):
+    for ending in LEGAL_ENDINGS:
+        if name.endswith(ending):
+            return name[: -len(ending)].strip()
+    return name
+
+
 def build_url(ticker, name):
-    query = NEWS_QUERIES.get(ticker, f'"{name}"')
+    query = NEWS_QUERIES.get(ticker, f'"{search_name(name)}"')
     params = {"q": f"{query} when:{MAX_AGE_DAYS}d", **edition_for(ticker)}
     return RSS_URL + urllib.parse.urlencode(params)
 
@@ -98,13 +112,13 @@ def fetch_news(ticker, name):
         return parse_rss(response.read())
 
 
-def main():
-    holdings = read_holdings(HOLDINGS_FILE)
+def update(stocks, output_file):
+    """Fetch headlines for a list of stocks and write them to output_file."""
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
 
     all_items = []
     errors = []
-    for row in holdings:
+    for row in stocks:
         ticker, name = row["ticker"], row["name"]
         try:
             items = fetch_news(ticker, name)
@@ -131,12 +145,26 @@ def main():
         "items": all_items,
         "errors": errors,
     }
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+    with open(output_file, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 
-    print(f"Saved {len(all_items)} headlines.")
+    print(f"{output_file}: saved {len(all_items)} headlines.")
     for message in errors:
         print("  ERROR", message)
+
+
+def read_watchlist(path):
+    """Stocks on the watchlist (watchlist.json from fetch_watchlist.py), if there is one."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return [{"ticker": i["ticker"], "name": i["name"]} for i in json.load(f).get("items", [])]
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+
+def main():
+    update(read_holdings(HOLDINGS_FILE), OUTPUT_FILE)
+    update(read_watchlist(WATCHLIST_FILE), WATCHLIST_OUTPUT_FILE)
 
 
 if __name__ == "__main__":

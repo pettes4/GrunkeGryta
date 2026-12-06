@@ -1,4 +1,5 @@
-# Fetches news headlines once an hour (every day) and commits news.json.
+# Once an hour, every day: the watchlist (suggestions + prices) and news headlines
+# for both the portfolio and the watchlist.
 name: Update news
 
 on:
@@ -24,14 +25,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch news
+      - name: Fetch watchlist (suggestions from the Google Sheet + prices)
+        run: python fetch_watchlist.py
+
+      - name: Fetch news (portfolio and watchlist)
         run: python fetch_news.py
 
-      - name: Commit news.json
+      - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add news.json
+          git add news.json watchlist.json watchlist_news.json
           git diff --cached --quiet && exit 0
           git commit -m "Update news"
           git pull --rebase
