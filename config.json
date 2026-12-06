@@ -1,6 +1,6 @@
 {
   "watchlist": {
-    "sheet_csv_url": "",
+    "sheet_csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTslCRKIk3xu8NXbi16yZ4MJGmJtOtYY1hdQOd5DfHIB5sjKW5chAgCFRoTahbuaNOrUfcjMjYkQXc5/pub?gid=1048383671&single=true&output=csv",
     "form_action_url": "https://docs.google.com/forms/d/e/1FAIpQLSfBitCVP_M20lEgSpVvLHMjYuVCMexvPZZQpWYXyz0eXv9Ygg/formResponse",
     "form_fields": {
       "stock": "entry.255224901",
