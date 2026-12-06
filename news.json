@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:58:09Z",
+  "updated": "2026-12-06T02:12:09Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -170,20 +170,20 @@
       "published": "2026-12-04T08:00:36Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI: SEB OPPJUSTERER KURSMÅL TIL 43 (41), GJENTAR SELG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUGF0RUo0QlZ6Q0QtdXgtUzZ1b2hjeXlncE1yd0JDYU5RZXAyMzgwZHNaejJ1ZlhubjB1Zl9zQjhrZjdyNHNjS2J2dnJDQ253Zld0cUVQYzVzREtJLTRhVEo3VjJYOFdTWDlCTTFqQ1B3aGZGUmlpdmg5ZWh6Wm9ENmRaS0pxWEo4a1cwWlJaVGVxOHR2a0ZkVnBaZDRJUU1FVy04X0lZZHVoeWNNSnc?oc=5",
+      "published": "2026-12-04T07:40:02Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian setter novemberrekord – OpenAI-uro sender teknologibørsene ned",
       "source": "Investornytt",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWjY1b0dGRGNQUERYMEJ5eFF2NFlCa0x1WWFZb2QtbmQxMmZzcUNfV2NNWDN3dXdIYVpHcnBrOTlDRWlldTFfR2NhVTVlNHpmTE9OV1ZGRkFjRVNCQXlhbmNuelZ3UHFCWmpTVWZ6RWRVWklGcHZpM1RVN1hWbjd0TkpFLURhZzB1RmxiWGFRVUs1dGRzRjd5ekNmb3ZIWTI2TEpHWjA3VzAxazA?oc=5",
       "published": "2026-12-04T07:29:37Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi: SEB oppjusterer kursmål til 43 (41), gjentar selg",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnRkdXR4a1RjNkNZLUFuUV8xMl84cXU0VTlsVHpRX3BMbnk2VzBhdGN5anRIYlU1Uy1BaWltcnVpaEdaVXFweWEyTGJ6S2pHNkJjTTR4WHp4S2tYc0w1Y21ndi1WWGlJZ2ptV1JxREhQOEZrQXAyaU1oYmFUY0YzcnRNS29OQUVIZS1CbnJaS29JZGZIdFF1MmhsaVRnVUlYdDFMNUFGQjQ3a3poX1E?oc=5",
-      "published": "2026-12-04T07:17:44Z"
     },
     {
       "ticker": "NAS.OL",
@@ -224,14 +224,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
       "published": "2026-12-03T13:14:04Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Oslo Børs faller: Oljefall tynger tungvekter – gruveaksje stuper",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekpSdDZIejkxb2dEbVJMMkdac2lHN1I0dUpJWXp4ZkdkNXdHOWplSkVsV04zUlVZQlVRTzVMOTZJT2dWUDRTNzZQLUhqN25xWTBUMl9BTEtYbFBWVFlSRElaelViQk9iUHRteWV4THZicTJ3bzdRYUVYS2MwSjd0ZFVHdGtxV3BHaVBxcWt4dzdGVEl6WDhfcVJhRjBKRjQydU9GM0RqVnAwaGdlMVRiX2Nyd1ozUQ?oc=5",
-      "published": "2026-12-03T11:38:56Z"
     },
     {
       "ticker": "PROT.OL",
@@ -511,6 +503,14 @@
       "title": "Lägre omsättning från byggbolaget",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSW9qaWp2NnpURzVIa0NpUy05cGdmYXlTYmRqbzBZQmFPMWY4Mm5sNmhhUm1EVlk5TzIzZFlkMElpcl9YSU11M2xBZDU5X0EweTdwak5IMUFjbk5UekFOcmFJd0JxZjdaN2hsaW5KUzVfdFNPYnI1WS1nY0JnVVFrVmIxVlpnTlNQS2Z2aHB5RXItNEd6RXo5bzllaE1nNFA2ZXlUR3hLQVFJdGhZYngweTNvMy1adkpBOG5sZld3QUw2YWlKNWdGaA?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
