@@ -137,7 +137,7 @@
   <ul class="news-list" id="news-list"></ul>
 </section>
 
-<footer class="wrap">Kurser fra Yahoo Finance, oppdatert hver time. Forslag kommer fra et Google-skjema og dukker opp innen en time.</footer>
+<footer class="wrap">Kurser fra Yahoo Finance, oppdatert hver time. Forslag kommer fra et Google-skjema og dukker opp etter et par minutter.</footer>
 
 <dialog id="stock-dialog" aria-labelledby="sd-title">
   <div class="sd-head">
@@ -264,7 +264,7 @@ async function setUpForm() {
       button.disabled = false;
       status.className = "form-status " + (ok ? "ok" : "fail");
       status.textContent = ok
-        ? `Takk, ${data.get("by")}! ${data.get("stock")} dukker opp i lista innen en time.`
+        ? `Takk, ${data.get("by")}! ${data.get("stock")} dukker opp i lista om et par minutter.`
         : "Fikk ikke svar fra Google Forms. Prøv igjen om litt.";
       if (ok) form.reset();
     }

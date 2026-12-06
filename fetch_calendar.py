@@ -15,6 +15,7 @@ On GitHub:     run automatically by .github/workflows/update-calendar.yml
 import csv
 import http.cookiejar
 import json
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -137,7 +138,9 @@ def main():
     except Exception as error:
         opener, crumb, login_error = None, "", f"Yahoo login: {error}"
 
-    update(read_holdings(HOLDINGS_FILE), OUTPUT_FILE, opener, crumb, login_error)
+    # "--watchlist-only": just the watchlist (used right after a new suggestion)
+    if "--watchlist-only" not in sys.argv:
+        update(read_holdings(HOLDINGS_FILE), OUTPUT_FILE, opener, crumb, login_error)
     update(read_watchlist(WATCHLIST_FILE), WATCHLIST_OUTPUT_FILE, opener, crumb, login_error)
 
 

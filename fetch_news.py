@@ -11,6 +11,7 @@ On GitHub:     run automatically by .github/workflows/update-news.yml
 
 import csv
 import json
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -183,7 +184,9 @@ def read_watchlist(path):
 
 
 def main():
-    update(read_holdings(HOLDINGS_FILE), OUTPUT_FILE)
+    # "--watchlist-only": just the watchlist (used right after a new suggestion; fewer Google searches)
+    if "--watchlist-only" not in sys.argv:
+        update(read_holdings(HOLDINGS_FILE), OUTPUT_FILE)
     update(read_watchlist(WATCHLIST_FILE), WATCHLIST_OUTPUT_FILE)
 
 

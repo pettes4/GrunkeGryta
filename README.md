@@ -89,3 +89,22 @@ every hour (via the Update news workflow). Links are in `config.json`.
 
 **Remove a stock:** delete its row(s) in the Google Sheet.
 **Wrong stock found:** write the ticker instead (e.g. `KOG.OL`) in the sheet.
+
+### Instant updates when someone suggests a stock
+
+The Google Sheet starts the **Update watchlist** workflow (`update-watchlist.yml`) on every form
+answer, using a small Apps Script (`google_apps_script.js`). The new suggestion is passed along,
+because the published CSV only catches up after a few minutes. Without this, suggestions still
+arrive with the hourly Update news run.
+
+Setup (once):
+1. GitHub: Settings (your profile) -> Developer settings -> Personal access tokens ->
+   Fine-grained tokens -> Generate new token. Repository access: only **GrunkeGryta**.
+   Permissions: **Actions: Read and write**. Copy the token.
+2. The Google Sheet with the answers: Extensions -> Apps Script. Paste `google_apps_script.js`.
+3. Project settings (gear icon) -> Script properties -> add `GITHUB_TOKEN` = the token.
+4. Triggers (clock icon) -> Add trigger: function `onFormSubmit`, event source "From spreadsheet",
+   event type "On form submit". Approve the access Google asks for.
+5. Test: run `testStart` from the editor; "Update watchlist" should start in GitHub Actions.
+
+When the token expires, renew it in step 1 and update the script property.

@@ -23,6 +23,7 @@ On GitHub:     run every hour by .github/workflows/update-news.yml
 import csv
 import io
 import json
+import os
 import time
 import urllib.parse
 import urllib.request
@@ -95,6 +96,21 @@ def read_suggestions(text):
     return suggestions
 
 
+def new_suggestion_from_workflow():
+    """When the Google Sheet starts the update right after a form answer, the answer is passed
+    along in NEW_STOCK / NEW_BY / NEW_REASON, because the published CSV lags a few minutes."""
+    stock = os.environ.get("NEW_STOCK", "").strip()
+    if not stock:
+        return None
+    return {"query": stock, "by": os.environ.get("NEW_BY", "").strip(),
+            "reason": os.environ.get("NEW_REASON", "").strip(), "date": date.today().isoformat()}
+
+
+def already_listed(suggestions, new):
+    return any(s["query"].lower() == new["query"].lower() and s["by"] == new["by"] and s["date"] == new["date"]
+               for s in suggestions)
+
+
 # ---------- Yahoo ----------
 
 def get_json(url):
@@ -157,6 +173,9 @@ def main():
         suggestions = []
     else:
         suggestions = read_suggestions(read_text(config["sheet_csv_url"]))
+    new = new_suggestion_from_workflow()
+    if new and not already_listed(suggestions, new):
+        suggestions.append(new)
 
     # one line per stock, with every suggestion of it
     stocks = {}
