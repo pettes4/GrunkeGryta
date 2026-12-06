@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-06T07:01:55Z",
+  "updated": "2026-12-06T08:17:30Z",
   "items": [
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Når slankekultur pakkes inn i gavepapir",
+      "source": "Aftenposten",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
+      "published": "2026-12-06T07:00:00Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -8,6 +16,14 @@
       "source": "Stavanger Aftenblad",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlY3U0dEY2hCSWxLQlRiSmwwOEV5WVEzcC04SWsxQjV0UHhudFN6alJjbVMtMFZxU0NyZlVIcHkxMk53ZjJ5eVl4LVdfYXIzT0R6bGpXcVc5WUxoNVFSMXpoc2RLZjZqc1paX0d0TjkzbmtNQ1VfYW5XZWVSRHJWMjNlWnJKd0RHMGJYeXRUNzJwZnBXQUZVajBINlJpdw?oc=5",
       "published": "2026-12-06T06:17:53Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZOR0N4Z3pnQ1BQV3djcGsyNG1vbWZ0NmFqRWRyMVExUXZnS2J4MGJIRFdtT3JONExhei1yRHc1dkpGYU5obW9ZLVBGOG5jcGtUai1tbVI1dThVM05jZFZWOVlEX2dtQlY5b0F2TjRBeEtPVzU2c1pETVVrZnE4enBBaHFaNldhb1BUQnRWc3IxU0NBUFQtaWtES2tOUjNLYWpMd055V0VVLXMyZU1mRQ?oc=5",
+      "published": "2026-12-05T16:39:12Z"
     },
     {
       "ticker": "NAS.OL",
@@ -64,14 +80,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
       "published": "2026-12-04T15:39:35Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Investorene lastet opp: Dette er ukens heteste aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa25IcllaSkRCMHMtaDdUTThfZllQM3l5S2ZVN1NoX0loaEt6bzR1QlVQOVdJbXdraUVwblVUR3pQWXdWYS0tZUhMRWppR3hBNFJmOWwzdi1XbnNMYTE3SnFQTTQzQWJYY3pmcExXZERmUFQ4NmUtVFdQTThPbUVrdmtUWDdkckRxVVhfNUZfckI5SGV2RFVNc3VJU1BYclMzMXo1aTVrUmZsUQ?oc=5",
-      "published": "2026-12-04T14:16:39Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -146,6 +154,14 @@
       "published": "2026-12-04T10:55:58Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Stigende kreditturo truer børsene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
+      "published": "2026-12-04T09:15:21Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "VÅR ENERGI/AKER BP: SEB TROR MARKEDET UNDERVURDERER CAPEX-BEHOV",
@@ -200,6 +216,30 @@
       "source": "Dagens.no",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHRHaHp2SWlyajVMTS1ad3BPN3N2YndKV2dzTURvUERzQnFPYjczcUxnMWRXSGllVnQzTmlJMWhpb1EwOXgxd0VPejhFbmFzV3RWX05NQS1MUHUycnNGUDNnZWtGekIxUGlPOTZvNUtTenBobWpfeWEtLWZhblZMTUJ4dUdRSl9OSmhGMzJlcUZET190bVdFSEJsOUxrcVVDaHlEZg?oc=5",
       "published": "2026-12-03T14:56:27Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROT: Ny rente",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
+      "published": "2026-12-03T13:14:04Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "«Protector-klubben»: Kjendisinvestorer cashet inn kultaksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVmM1I3RVVoWU5YWC1lSnNodGhxNlJOLUFoTmRJZW51TlZRSE5ac1hqdGJyMWlTSG1KWjZjTlNOQXRibS1DOEYzOS1lSkRzR25RZndYM3psQzJtSjRmOE9UMWZBYWF2UnhveHRvQVZyYXI0N0JIRWdRclFkUHQ4S3JMMkRqSkl0MzJEb2R0NGVpeDdsRjZzY2x2NG95V0R3R2p6NEZIYkVXT3cyd1VF?oc=5",
+      "published": "2026-12-03T08:14:31Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Gentoo Medias vd köper aktier för 0,6 miljoner",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0FZQTR4eG8wMjZSaVNqS0RQUlhyNGF2dDAxeG9jTDRCRjJBLThnZWJLRGFrZFVKM1pRREdxaU1CT0ZIazdLcmlhQnFGaWxfTDZHcU1zbkJlMXctb3RBNm45TDdaZ3ExQ2d2a2pZVlkwYkRQWGl1Rk1NWkRpRmxKbFpwOW1kLXFUT3RN?oc=5",
+      "published": "2026-12-03T08:00:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -290,6 +330,14 @@
       "published": "2026-12-01T15:09:01Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROTECTOR: AWC KJØPT 92.367 AKSJER, KURS 496,0",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmcwV3MxcUMxeWxDWnIwc0FFMXp6a0VEV3RGbzZzV1V1cEpoOEhNWkh4MENYWmNjQVdsdDN5Ym0tNTFWY0l5NUI3TjJZOTZCNmZlNHplSEp0MXg1dGdCWWlQOFVGQTRxUk1TWVRnR1Y2QUVxM1FzWFd0Y1lkNTV2TXl1UEFQdGNHUzdLSHhLUll2N1VkQWV2dVd5aDY?oc=5",
+      "published": "2026-12-01T14:09:39Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Pareto kastar ut kursvinnaren – tar in fyra nya aktier",
@@ -298,12 +346,28 @@
       "published": "2026-12-01T13:39:02Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "De mindre forsikringsselskapene tar større del av markedet",
+      "source": "Finans Norge",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1htQzdscTY4NHBEc2RxaWFzWWJEejlkckdvTWNJaEVoRUw2cXBLUWVCR09UQk8yTjd5QnpHbjR5S2NKXy1HRHpmc1RmRkNxNk54ZFZiRF9abVhzZWx6STUwNFdtZ0ZhSk9tYzR5bEhMcWJzclBQYTV4MThrVm4zZWg1cWduSDFtWnpqWFhUOXM1ZmFNV05kdm1IQlVVem9fY25xMzJB?oc=5",
+      "published": "2026-12-01T11:53:45Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "NORWEGIAN: KONKURRANSETILSYNET GJENNOMFØRER UANMELDT TILSYN",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUhUSFN1SzREaVE4TmY4a1g2VWNnTGRaUEk0SzFxT3lpVW9CbFRWc1VmUUdDUExxaC1RNXlzWHJia21UU3Y2aTl3emoyTDVZUnVBeGhZUnZ5RjFWZWxpaXJxalY3bUNWeHRua1hJR2FIcU5ZT1E4NXptc1NsYlkwa2pyeG4wNkhZcXJfM3lMNkUtREdEeEdQd3oyamZ5enkzZVV3am9XcFVNbGl4dy1V?oc=5",
       "published": "2026-12-01T11:08:31Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "NAS: The Norwegian Competition Authority conducts an inspection at Norwegian",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdzByeVR5V0FndEY0VWEtM2lqZjZsTDloak41dUpoY3ZpaEpJVGVDUUZ4RTlRdi10dGlacmliX01ja2hYVnhVOEFHSldiUjZnSmZBYkdPQXJBemQ1VmgzWVpXUnVEYnV4LXAzS1ljUk1xdTZGTmdteHU5RDFERkZ0TFBoempReEgxb1VpR29lZXA1Qm5TdXA1S0EzUnA5QjN1Tl82ZlFTYzVSbWZ4QnEtMldoVlBsMHFJSGUyUE9xRmpFRmlNUnV4d0ZicE1HOTJUeEs1SUtJSjE3SmFIQUNPWVVxNXV2WC1EVFFkVmFzZ0llQVlteHFrdA?oc=5",
+      "published": "2026-12-01T11:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -322,12 +386,60 @@
       "published": "2026-12-01T08:01:40Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Storägaren utökar innehavet i Söder Sportfiske – köper aktier för 10 miljoner",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1p2SkpqRUM2Q1EtMHRTWkI2U2hVOU1zdVBndzZ1ZHFTdm10aFh3REozZUlCLVhmR2o5LV9uQU5ES0oxaFl3T3pPSUs1aUhsQ3ZLSGZOZ1lHSVgwUlFLeS1Fd0xMSUNWcnNGNGlOeGJjclY3MmFZU3Q0QWVobEM3enpaNnpidUQybDExaU4zR2Q4bnRza2dtSTd0UzNrV1MwSnd3ZUdWZGRlT1pJNmZVaWJxSQ?oc=5",
+      "published": "2026-12-01T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Dette er Nordnet-kundenes favorittaksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzJrVUFGUGg0RnZkaWJIX3RvQXBFU1drdmQ4ek53dEdLMnRmaXpuZWJjc0ZpUVVPalI2MlNXYjhGVVhFVDJWQlJ2UHYwazFQckVoelZleHVmZ0VJXy1mc3p1R0FpU1BZM0FFSWhMZmktanF0Vy05RThlUVg1NWw5aXVmRy14UzZpOVlTT0txVVBMVkViOUZKUnN3?oc=5",
+      "published": "2026-12-01T07:23:38Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
       "title": "Nordnet-kundene kjøpte Nvidia og energiaksjer i november – og solgte Tesla",
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEt2dDNVdzMxS0FwZFpiSGkzeGxkVFoxSXA1VnNsX3duSXZzVGRqd3pvc2cwSjItMmdIbFBSVmNMNlI5VlBkNjZ4RzdWNnhSc3lQYjQ3YjBTWl9SazJWT2JPeS1NcmROVmY2aVlPSFA5Y3o0U3ZheGk0VXlSTGRlWW1idzU3VEdTWEd5YmY0eHdEbG5uZ1hlUUg2Z1NORnVXX1BPRktEWkg3TlB1alEwMXBrUFF5OUN2TVhrbQ?oc=5",
       "published": "2026-12-01T06:30:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Nordtech förvärvar mjukvarubolaget Real",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFhfMnNJVEZVU1lVOTR5czNIMGlSb3oxNkZpdGFnTURhN0tEZ1cwXzFVWUV2cUhYUGc1bkpPS3pWVlJsSjJmazFVUnJxeEU3VUNhb0hLVXJjTU1JOHBvRndlcW9jVDk3QkhDVGhyS284UGdtMTA4TlpoYkVsaWh1a3pwQQ?oc=5",
+      "published": "2026-11-30T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Utrikesministern lämnar politiken: ”Enorm tacksamhet”",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmF0cFRpWUc0ZnFFSm1kOG5pYkFMRGw0LXFfbjNwTG8wV3dpUjVKWGdvUTBtTzZEN09Ub1lmMktnSUMtN2dqSGtPM2xQUU1udC0zZWt2Q29TeDNPV21MZGpiMEhZdzlNN3Q3dFc4TU04SE44SGZibjhxbm9WbVlSa2JlMTRQWWVSWVdzdFNqbXg4UQ?oc=5",
+      "published": "2026-11-30T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Techsektorns comeback lyfter Wall Street",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckpCR2szV2RtSmtRU004U1J5cUlheTJRTF9IeWtWYkRyRHROc1cyZm1VUVZaVkdPZHEyYU9pZWFQaEVXbTFRWjYwUlB5cWQzMlV6R3lielpGOURZTHRjVEdmRXBubVJteXB4SGJCNmZQdEg0M1J0YTRHZVlqQmVuTDlKU20?oc=5",
+      "published": "2026-11-29T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Så lever adeln vidare i USA:s storbolag",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDBXUmp3VUJCbVprOGlIYmtRc1h2azlUX3d4NTVvSTFreGV6UnIxRkVhLWt2WV9TczBJdF9vWlZGM0NhU1VTck50SUY0UVVOLVRycTZsTmVwRzYwZFRMR2w2cXM0WC1iaXRwWGV1YzZ1MXVjQnFueWNvdjQ2WkY5dUln?oc=5",
+      "published": "2026-11-29T07:20:48Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -386,6 +498,14 @@
       "published": "2026-11-26T14:46:24Z"
     },
     {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Lägre omsättning från byggbolaget",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
@@ -404,14 +524,27 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
+      "title": "Thor Medical stanser opptrappingen – StrongPoint inngår strategisk avtale",
+      "source": "Investornytt",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFBjWUZCTzhnMldsZ0x3M1dnNFNFdzlhMk9fWTFLN0JjQWMtUWp0a2tJaXRJZkRlVjdZUWhfeEptcnVCaFlCYnhKdlJkLTRnQmxFV3JKdnIzdVZmQnVTYWtHTWZLbmxXcFRkSkpYM0RvT2VNdUx1UjNIeHlScElXYWVFdFVpa21RdUxQd2tsc21NNzVwcjdsaVREV1pTS0NGTDl3TWQtR0RYSFZKWFExU282ank?oc=5",
+      "published": "2026-11-26T07:37:03Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Swedbank Robur flaggar upp i Mips",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44RWRLekFHRnpDdFp1Vl8zTm44Y2tpX1Y0a2x2NVBtWF9DT2d1Uk9FZXRhR2xIZ2dIZzJfNk9SejM0LS1pbC1sRmE5NnJGU0ZLUE05QlpnUFhlYjhObFFqRXJWNDd1a2w5b1hhRXkxVjJndXhjY24xVE5sRQ?oc=5",
+      "published": "2026-11-24T11:53:39Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
       "title": "(+) Forbrukerne ikke klare for agenthandel",
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXAtMW5VeWxNX1ZDWUpfQU1NSjdMWlJXc0oyYVBNYnlGR09XUXp1Z0NneHhuWFBlU1NOMWNxQWFEXzJhRWFKYW9lQnQ1SDhGM2cwbzBsUjZnNnBzRTVEUTBGdTFPTVp4ZlZHZnNZZk9MSEpLWkEzMnVpckRnTEhoZlVGZENIOGo1ZUJrVGZENGZRZmFYbmlVa2s0WURGZHc2MGFRbmhXay0wSW9MUVNCdzFKRQ?oc=5",
       "published": "2026-11-23T08:00:00Z"
     }
   ],
-  "errors": [
-    "ATIC.ST: HTTP Error 429: Too Many Requests",
-    "PROT.OL: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
