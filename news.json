@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:31:46Z",
+  "updated": "2026-12-06T12:37:31Z",
   "items": [
     {
       "ticker": "NOVO-B.CO",
@@ -8,6 +8,14 @@
       "source": "Aftenposten",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
       "published": "2026-12-06T07:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Her er planen når Vår Energi overtar ConocoPhillips",
+      "source": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlY3U0dEY2hCSWxLQlRiSmwwOEV5WVEzcC04SWsxQjV0UHhudFN6alJjbVMtMFZxU0NyZlVIcHkxMk53ZjJ5eVl4LVdfYXIzT0R6bGpXcVc5WUxoNVFSMXpoc2RLZjZqc1paX0d0TjkzbmtNQ1VfYW5XZWVSRHJWMjNlWnJKd0RHMGJYeXRUNzJwZnBXQUZVajBINlJpdw?oc=5",
+      "published": "2026-12-06T06:17:53Z"
     },
     {
       "ticker": "PROT.OL",
@@ -50,6 +58,14 @@
       "published": "2026-12-05T05:39:45Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Pol G16-1",
+      "source": "Norges Fotballforbund",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EOVpCVHlibjFNaGNYN2ItM09DZHRYZ1p2ZjBXWG9kbUlTV1R0OHg4anhpSFB4eVY1QmNiYVBNZllmRW9PaHZSU0FpM0xRTDRZZkFVQmZXSDFSbi1aOFdMSG1MZGwtY1JK?oc=5",
+      "published": "2026-12-04T23:31:09Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Oslo Børs flatt på ukens siste handelsdag – oljeaksjene synker",
@@ -72,6 +88,22 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa25IcllaSkRCMHMtaDdUTThfZllQM3l5S2ZVN1NoX0loaEt6bzR1QlVQOVdJbXdraUVwblVUR3pQWXdWYS0tZUhMRWppR3hBNFJmOWwzdi1XbnNMYTE3SnFQTTQzQWJYY3pmcExXZERmUFQ4NmUtVFdQTThPbUVrdmtUWDdkckRxVVhfNUZfckI5SGV2RFVNc3VJU1BYclMzMXo1aTVrUmZsUQ?oc=5",
       "published": "2026-12-04T14:16:39Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi i farta!",
+      "source": "Investornytt",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52S0NydFJSa3pYOE96TDFNdXJIMkdpdF9RUXF1X2lKR3YwVGcwX1FlcDNPdFhaaTROZDgyejdhOUJBYjl1MFY4Mm9WTDRXdlU1ZlJqZGNDM2U1d3JUQUlqTGtrY1NhQQ?oc=5",
+      "published": "2026-12-04T13:30:47Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi kan være klar for rekyl mot 52 kroner",
+      "source": "Investornytt",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YN3AzODRPYXNhVWVRZksyb0xnVDByVThVWDd2MUtkZWJLNGNxWE55cFFHQXVJc2pvR0wxT2ZXRGREOGNCRDFZZUxPbHVHdkJ1eGVZdHduNG1sU0QweUJEOUFvRmxiUWxOX3c?oc=5",
+      "published": "2026-12-04T13:30:47Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -114,12 +146,44 @@
       "published": "2026-12-04T10:55:58Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Oljeaksjene faller på Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFd1YXdfMDVreTJUXzJkWWpTbzhreG5oWEtYVVNmN1A1Tmp2SExtdVJOSHdmSGtyVlNBTENTMWpCb2t1c2l6UFhld3IzeUs2Wk1fdENfd0dNSFZadmhKV1BFdVpacWotbVplaFhyYWRZTkJ0bmFfZllJZTZrR1JQZnNwaVFIcXBibjN1V0VR?oc=5",
+      "published": "2026-12-04T10:55:58Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Stigende kreditturo truer børsene",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T09:15:21Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI/AKER BP: SEB TROR MARKEDET UNDERVURDERER CAPEX-BEHOV",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTElXbjJBZ0ZxYmREQ0JzV0RjbExxWDZKVHlBMGpCUkdqVkpjZUwtYkRUSktxcHVLQzdSWEZ6RjRfOVZBamJPTm1HbGZMQzN5RFBBaVRjOGZTMGVSb1VtTFdRYXIzcUI2QUI0Q0pTRGhQeGRTTUU1d1dISnlGeHRKOEE1cDVpWU52ZHJJeE5qQnZyZFhDSnBLSkRmU2xHQmZ1TUM1T2FjT3lJTkROUDFFZUl1UFk?oc=5",
+      "published": "2026-12-04T08:08:45Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Okea steg på flat Oslo Børs",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hYngycHhHZmZUVHp3S0w2R25sTXdvd2VhaUYzVUVTVDFYcjE0Y24zbE1xWmhFbzZyaW5PbFdfcHMyUlM2UDVpYkF6Q3Q0YjdueUdRSGZPdEtpaC1OaGdZT08yS2MzUm0xbzBhR2x6QQ?oc=5",
+      "published": "2026-12-04T08:00:36Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI: SEB OPPJUSTERER KURSMÅL TIL 43 (41), GJENTAR SELG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUGF0RUo0QlZ6Q0QtdXgtUzZ1b2hjeXlncE1yd0JDYU5RZXAyMzgwZHNaejJ1ZlhubjB1Zl9zQjhrZjdyNHNjS2J2dnJDQ253Zld0cUVQYzVzREtJLTRhVEo3VjJYOFdTWDlCTTFqQ1B3aGZGUmlpdmg5ZWh6Wm9ENmRaS0pxWEo4a1cwWlJaVGVxOHR2a0ZkVnBaZDRJUU1FVy04X0lZZHVoeWNNSnc?oc=5",
+      "published": "2026-12-04T07:40:02Z"
     },
     {
       "ticker": "NAS.OL",
@@ -402,6 +466,14 @@
       "published": "2026-11-28T08:35:17Z"
     },
     {
+      "ticker": "SATS.OL",
+      "name": "SATS",
+      "title": "(+) Sats henter Cornelia Herrlin Sørensen",
+      "source": "KOM24.no",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWxNTndQZkpobG5aNm5uQ3ZSVnJKVm9aSWdLZV9Bc3pxWFNYN19sbzY1elItaVFWVk12RHU4RUxiTmpHTnh2UkVFZWRBdEE1SGZnZGZfeTdXTTQ0Rjd1Yndkb1JSQUstR0pqTEJnc01mVG5CM0p0MkpUNzRrbDRpeVIxSnNRUnhwODczNHkxUnJEX2ItQ1l1QTlBcDNzeERWdDRv?oc=5",
+      "published": "2026-11-27T10:27:33Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "EU: FORBEREDER NY MILLIARDPAKKE FOR Å REDUSERE MILITÆR AVHENGIGHET AV USA -BN",
@@ -466,8 +538,5 @@
       "published": "2026-11-23T08:00:00Z"
     }
   ],
-  "errors": [
-    "SATS.OL: HTTP Error 429: Too Many Requests",
-    "VAR.OL: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
