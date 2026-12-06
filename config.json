@@ -1,11 +1,11 @@
 {
   "watchlist": {
     "sheet_csv_url": "",
-    "form_action_url": "",
+    "form_action_url": "https://docs.google.com/forms/d/e/1FAIpQLSfBitCVP_M20lEgSpVvLHMjYuVCMexvPZZQpWYXyz0eXv9Ygg/formResponse",
     "form_fields": {
-      "stock": "",
-      "suggested_by": "",
-      "reason": ""
+      "stock": "entry.255224901",
+      "suggested_by": "entry.1241106387",
+      "reason": "entry.1587891347"
     }
   }
 }
