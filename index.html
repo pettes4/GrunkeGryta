@@ -319,6 +319,10 @@
   .sd-sub { color: var(--mist); font-size: 0.85rem; margin-top: 2px; }
   .sd-close { font-size: 1.1rem; background: var(--ice); color: var(--ink); border: 0; border-radius: 8px; width: 34px; height: 34px; cursor: pointer; flex: none; }
   .sd-hero { margin: 16px 0 14px; }
+  .sd-hero .hero-value { font-size: clamp(2rem, 7vw, 2.6rem); }
+  .sd-gain-line { margin-top: 6px; font-size: 1.05rem; }
+  #sd-gain { font-weight: 600; }
+  #sd-price-line { margin-top: 2px; }
   .sd-table { font-size: 0.85rem; }
   .sd-table th { cursor: default; }
   .sd-table th, .sd-table td { padding: 7px 8px; }
@@ -527,8 +531,9 @@
     <button class="sd-close" id="sd-close" aria-label="Lukk">✕</button>
   </div>
   <div class="sd-hero">
-    <div class="hero-value small" id="sd-gain"></div>
-    <div class="hero-label" id="sd-gain-label"></div>
+    <div class="hero-value" id="sd-main"></div>
+    <div class="sd-gain-line"><span id="sd-gain"></span> <span class="hero-label" id="sd-gain-label"></span></div>
+    <div class="hero-label" id="sd-price-line"></div>
   </div>
   <div id="sd-chart-block" hidden>
     <div class="range" id="stock-range" aria-label="Tidsperiode"></div>
@@ -1423,9 +1428,23 @@ function openStock(key) {
     row ? `${row.ticker}, eier ${nok.format(s.shares_now)} aksjer` : "Solgt ut",
     firstBuy ? `første kjøp ${formatDate(firstBuy.date)}` : "",
   ].filter(Boolean).join(", ");
-  setText("sd-gain", signed(gain) + " kr", gain);
-  document.getElementById("sd-gain-label").textContent = s.paid > 0
-    ? `gevinst totalt, ${pct.format((gain / s.paid) * 100)} % av alt dere har kjøpt for` : "gevinst totalt";
+  // stocks you own: value now is the headline, gain below. Sold stocks: the gain is the headline.
+  const gainText = s.paid > 0 ? `gevinst totalt (${pct.format((gain / s.paid) * 100)} % av alt dere har kjøpt for)` : "gevinst totalt";
+  const main = document.getElementById("sd-main");
+  if (row) {
+    main.textContent = `${nok.format(valueNow)} kr`;
+    main.classList.remove("up", "down");
+    setText("sd-gain", signed(gain) + " kr", gain);
+    document.getElementById("sd-gain-label").textContent = gainText;
+    document.getElementById("sd-price-line").innerHTML = row.missing ? "" :
+      `${nok.format(row.shares)} aksjer à ${dec2.format(row.price)} ${row.currency}, ` +
+      `<span class="${signClass(row.todayPct)}">${pct.format(row.todayPct)} % (${signed(row.todayNok)} kr) i dag</span>`;
+  } else {
+    setText("sd-main", signed(gain) + " kr", gain);
+    document.getElementById("sd-gain").textContent = "";
+    document.getElementById("sd-gain-label").textContent = gainText + ", solgt ut";
+    document.getElementById("sd-price-line").innerHTML = "";
+  }
 
   const line = (label, value, cls = "") =>
     `<dt class="${cls}">${label}</dt><dd class="${cls} ${cls.includes("sign") ? signClass(value) : ""}">${cls.includes("sign") ? signed(value) : nok.format(value)} kr</dd>`;
