@@ -106,8 +106,10 @@ def read_transactions(path):
 
 
 def read_tickers(path):
+    """ISIN -> {"ticker": ..., "sector": ...} (sector may be empty)."""
     with open(path, encoding="utf-8") as f:
-        return {row["isin"].strip(): row["ticker"].strip() for row in csv.DictReader(f)}
+        return {row["isin"].strip(): {"ticker": row["ticker"].strip(), "sector": (row.get("sector") or "").strip()}
+                for row in csv.DictReader(f)}
 
 
 # ---------- Current holdings (FIFO) ----------
@@ -164,6 +166,66 @@ def remove_oldest(key_lots, shares_to_remove):
 
 # ---------- History ----------
 
+TRADE_LABELS = {"KJØPT": "buy", "SALG": "sell"}
+PAYOUT_LABELS = {"UTBYTTE": "dividend", "KUPONGSKATT": "withholding", "TILBAKEBETALING": "capital_return"}
+
+
+def record_for_detail(stock, r):
+    """Keep the rows a stock's detail view shows: trades, swaps/spin-offs and payouts."""
+    shares = number(r["Antall"])
+    if r["type"] in POSITION_TYPES:
+        if r["type"] == "KJØPT":
+            stock["currency"] = r["Valuta_2"].strip() or "NOK"
+        stock["trades"].append({
+            "date": r["date"].isoformat(),
+            "type": TRADE_LABELS.get(r["type"], "event"),
+            "name": r["name"],
+            "shares": shares,
+            "price": number(r["Kurs"]),
+            "currency": r["Valuta_2"].strip() or r["Valuta_1"].strip() or "NOK",
+            "amount": round(r["amount"], 2),
+            "shares_after": number(r["Totalt antall"]),
+        })
+    elif r["type"] in PAYOUT_LABELS or r["type"] in CASH_SETTLEMENT_TYPES:
+        stock["payouts"].append({
+            "date": r["date"].isoformat(),
+            "type": PAYOUT_LABELS.get(r["type"], "settlement"),
+            "shares": shares,
+            "amount": round(r["amount"], 2),
+        })
+
+
+def stock_details(per_stock, holdings):
+    """Everything the page needs to show one stock's full history (held or sold)."""
+    held = defaultdict(lambda: {"shares": 0.0, "cost": 0.0, "isin": ""})
+    for h in holdings:
+        key = LINKED.get(h["name"], h["name"])
+        held[key]["shares"] += h["shares"]
+        held[key]["cost"] += h["cost_nok"]
+        held[key]["isin"] = h["isin"]
+
+    details = {}
+    for name, s in per_stock.items():
+        if not s["trades"]:
+            continue        # never owned (e.g. a fund fee rebate only)
+        others = sorted(s["parts"] - {name})
+        details[name] = {
+            "name": f"{name} (inkl. {', '.join(others)})" if others else name,
+            "isin": held[name]["isin"] if name in held else "",
+            "currency": s["currency"],
+            "shares_now": held[name]["shares"] if name in held else 0,
+            "cost_now": round(held[name]["cost"], 2) if name in held else 0,
+            "paid": round(s["bought"], 2),
+            "sold": round(s["sold"], 2),
+            "dividends": round(s["dividends"], 2),
+            "other_cash": round(s["other_cash"], 2),
+            "capital_returns": round(s["capital_returns"], 2),
+            "trades": s["trades"],
+            "payouts": s["payouts"],
+        }
+    return details
+
+
 def history(rows, holdings):
     deposits = withdrawals = brokerage = platform_fees = 0.0
     cashflows = []
@@ -173,7 +235,8 @@ def history(rows, holdings):
 
     # per security (merged per LINKED): cash paid and received, dividends, dates
     per_stock = defaultdict(lambda: {"bought": 0.0, "sold": 0.0, "other_cash": 0.0, "dividends": 0.0,
-                                     "first_buy": None, "last_sale": None, "parts": set()})
+                                     "capital_returns": 0.0, "first_buy": None, "last_sale": None,
+                                     "parts": set(), "currency": "NOK", "trades": [], "payouts": []})
 
     for r in rows:
         year = r["date"].year
@@ -181,6 +244,8 @@ def history(rows, holdings):
         stock = per_stock[name] if r["name"] else None
         if stock is not None and r["type"] in ("KJØPT", "SALG"):
             stock["parts"].add(r["name"])   # names shown in "(inkl. ...)"; skips temporary swap entries
+        if stock is not None:
+            record_for_detail(stock, r)
 
         if r["type"] == "INNSKUDD":
             deposits += r["amount"]
@@ -195,8 +260,10 @@ def history(rows, holdings):
             withholding[year] += r["amount"]
             stock["dividends"] += r["amount"]
         elif r["type"] == "TILBAKEBETALING":
+            # lowers the cost price, so it is already inside the realised/unrealised gain
             capital_returns[year] += r["amount"]
             stock["other_cash"] += r["amount"]
+            stock["capital_returns"] += r["amount"]
         elif r["type"] in CASH_SETTLEMENT_TYPES:
             stock["other_cash"] += r["amount"]
         elif r["type"] in ("PLATTFORMAVGIFT", "PLATTFORMAVG KORR"):
@@ -225,6 +292,7 @@ def history(rows, holdings):
         result = realised + s["dividends"]
         others = sorted(s["parts"] - {name})
         closed.append({
+            "key": name,
             "name": f"{name} (inkl. {', '.join(others)})" if others else name,
             "first_buy": s["first_buy"],
             "last_sale": s["last_sale"],
@@ -256,6 +324,7 @@ def history(rows, holdings):
         "brokerage_total": round(brokerage, 2),
         "platform_fees_total": round(platform_fees, 2),
         "closed_positions": closed,
+        "stocks": stock_details(per_stock, holdings),
     }
 
 
@@ -264,15 +333,16 @@ def history(rows, holdings):
 def write_holdings(path, holdings, cash, tickers):
     warnings = []
     with open(path, "w", encoding="utf-8") as f:
-        f.write("name,ticker,currency,shares,cost_nok\n")
+        f.write("name,ticker,currency,shares,cost_nok,sector\n")
         for h in sorted(holdings, key=lambda h: h["name"]):
-            ticker = tickers.get(h["isin"])
+            ticker = tickers.get(h["isin"], {}).get("ticker")
+            sector = tickers.get(h["isin"], {}).get("sector") or "Annet"
             if not ticker:
                 warnings.append(f"Mangler Yahoo-ticker for {h['name']} ({h['isin']}). Legg den til i tickers.csv.")
                 continue
             shares = int(h["shares"]) if float(h["shares"]).is_integer() else h["shares"]
-            f.write(f"{h['name'].replace(',', ' ')},{ticker},{h['currency']},{shares},{h['cost_nok']}\n")
-        f.write(f"Kontanter,CASH,NOK,{cash},{cash}\n")
+            f.write(f"{h['name'].replace(',', ' ')},{ticker},{h['currency']},{shares},{h['cost_nok']},{sector}\n")
+        f.write(f"Kontanter,CASH,NOK,{cash},{cash},Kontanter\n")
     return warnings
 
 

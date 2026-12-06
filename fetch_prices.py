@@ -13,12 +13,19 @@ import json
 import time
 import urllib.request
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 HOLDINGS_FILE = "holdings.csv"
 OUTPUT_FILE = "prices.json"
 
 YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=1d&interval=1d"
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
+
+# The index we compare against: Oslo Børs Benchmark Index (OSEBX), incl. dividends
+BENCHMARK_SYMBOL = "OSEBX.OL"
+
+# One line per day with the portfolio's total value (stocks + cash), for the value chart
+VALUE_LOG_FILE = "value_log.csv"
 
 # Yahoo symbols for converting a currency to NOK
 FX_SYMBOLS = {"SEK": "SEKNOK=X", "DKK": "DKKNOK=X", "EUR": "EURNOK=X", "USD": "USDNOK=X"}
@@ -56,6 +63,41 @@ def load_previous_output(path):
         return {"quotes": {}, "fx": {}}
 
 
+def portfolio_value(holdings_path, quotes, fx):
+    """Total value in NOK (stocks + cash), or None if any stock is missing a price."""
+    with open(holdings_path, encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    total = 0.0
+    for row in rows:
+        shares = float(row["shares"])
+        if row["ticker"] == "CASH":
+            total += shares
+            continue
+        quote, rate = quotes.get(row["ticker"]), fx.get(row["currency"])
+        if not quote or not rate:
+            return None    # don't log a value that is too low because a price is missing
+        total += shares * quote["price"] * rate
+    return round(total, 2)
+
+
+def update_value_log(path, value):
+    """Write today's value (Oslo date). Later runs the same day replace the line, so the last one wins.
+    With value None (a price was missing), the log is left as it is."""
+    today = datetime.now(ZoneInfo("Europe/Oslo")).date().isoformat()
+    log = {}
+    try:
+        with open(path, encoding="utf-8") as f:
+            log = {row["date"]: row["value_nok"] for row in csv.DictReader(f)}
+    except FileNotFoundError:
+        pass
+    if value is not None:
+        log[today] = value
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("date,value_nok\n")
+        for date in sorted(log):
+            f.write(f"{date},{log[date]}\n")
+
+
 def main():
     holdings = read_holdings(HOLDINGS_FILE)
     previous = load_previous_output(OUTPUT_FILE)
@@ -85,16 +127,27 @@ def main():
             if currency in previous["fx"]:
                 fx[currency] = previous["fx"][currency]
 
+    # Benchmark index
+    try:
+        benchmark = {"symbol": BENCHMARK_SYMBOL, **fetch_quote(BENCHMARK_SYMBOL)}
+    except Exception as error:
+        errors.append(f"{BENCHMARK_SYMBOL}: {error}")
+        benchmark = previous.get("benchmark")
+
     output = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "quotes": quotes,
         "fx": fx,
+        "benchmark": benchmark,
         "errors": errors,
     }
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2)
 
-    print(f"Fetched {len(quotes)} quotes and {len(fx) - 1} exchange rates.")
+    value = portfolio_value(HOLDINGS_FILE, quotes, fx)
+    update_value_log(VALUE_LOG_FILE, value)   # also creates the file if it doesn't exist yet
+
+    print(f"Fetched {len(quotes)} quotes and {len(fx) - 1} exchange rates. Portfolio value: {value}")
     for message in errors:
         print("  ERROR", message)
 

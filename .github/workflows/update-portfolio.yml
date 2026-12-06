@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add holdings.csv history.json prices.json
+          git add holdings.csv history.json prices.json value_log.csv
           git diff --cached --quiet && exit 0
           git commit -m "Update portfolio from transactions"
           git pull --rebase

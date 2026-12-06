@@ -216,6 +216,75 @@
     .closed-positions td.name { min-width: 0; }
   }
 
+  /* ---------- Value chart ---------- */
+  .chart-panel { margin-bottom: 16px; }
+  .swatch.line { height: 3px; width: 16px; border-radius: 2px; vertical-align: 3px; }
+  .swatch.line.ours { background: var(--pay-div); }
+  .swatch.line.bench { background: var(--pay-cap); }
+  .swatch.line.deposits { background: repeating-linear-gradient(90deg, var(--mist) 0 4px, transparent 4px 7px); }
+  .chart-wrap { position: relative; }
+  #value-chart { width: 100%; height: 280px; display: block; overflow: visible; }
+  #value-chart .grid { stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  #value-chart .axis-label { fill: var(--mist); font-size: 12px; }
+  #value-chart .series { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  #value-chart .ours { stroke: var(--pay-div); }
+  #value-chart .bench { stroke: var(--pay-cap); }
+  #value-chart .deposits { stroke: var(--mist); stroke-dasharray: 5 4; }
+  #value-chart .dot { stroke: var(--snow); stroke-width: 2; vector-effect: non-scaling-stroke; }
+  #value-chart .dot.ours { fill: var(--pay-div); }
+  #value-chart .dot.bench { fill: var(--pay-cap); }
+  #value-chart .cursor { stroke: var(--mist); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .chart-tip {
+    position: absolute; top: 0; pointer-events: none; background: var(--snow); border: 1px solid var(--line);
+    border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; box-shadow: 0 4px 14px rgba(0,0,0,0.12); white-space: nowrap;
+  }
+  .chart-tip b { display: block; margin-bottom: 4px; }
+  .chart-tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+
+  /* ---------- Forecast, spread, trades ---------- */
+  .forecast-total { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.8rem; font-weight: 700; margin-bottom: 12px; }
+  .spread, .trades { margin-bottom: 40px; }
+  .spread h2, .trades h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.5rem; letter-spacing: -0.01em; margin: 0 0 14px; }
+  .hbars { display: grid; grid-template-columns: auto 1fr auto; gap: 10px 12px; align-items: center; font-size: 0.88rem; }
+  .hbars .track { height: 10px; background: var(--ice); border-radius: 5px; overflow: hidden; }
+  .hbars .track i { display: block; height: 100%; background: var(--pay-div); border-radius: 0 5px 5px 0; }
+  .hbars .num { text-align: right; color: var(--mist); white-space: nowrap; }
+  .hbars .num b { color: var(--ink); font-weight: 500; margin-right: 6px; }
+  .trades th:nth-child(2), .trades td:nth-child(2) { text-align: left; }
+  .trade-type { font-size: 0.75rem; font-weight: 600; padding: 1px 6px; border-radius: 4px; margin-right: 6px; }
+  .trade-type.buy { color: var(--pay-div); background: color-mix(in srgb, var(--pay-div) 14%, transparent); }
+  .trade-type.sell { color: var(--pay-cap); background: color-mix(in srgb, var(--pay-cap) 14%, transparent); }
+  .trade-type.event { color: var(--mist); background: var(--ice); }
+
+  /* clickable stock names open the detail view */
+  .stock-link {
+    font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left;
+    text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px;
+  }
+  .stock-link:hover { text-decoration-color: currentColor; }
+  .stock-link:focus-visible, .sd-close:focus-visible, th:focus-visible { outline: 2px solid var(--pay-div); outline-offset: 2px; border-radius: 3px; }
+
+  /* ---------- Stock detail dialog ---------- */
+  #stock-dialog {
+    width: min(760px, calc(100vw - 32px)); max-height: calc(100vh - 48px); border: 1px solid var(--line); border-radius: 14px;
+    background: var(--snow); color: var(--ink); padding: 22px 24px; box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  #stock-dialog::backdrop { background: rgba(10, 20, 32, 0.55); }
+  #stock-dialog h3 { font-size: 0.95rem; margin: 22px 0 8px; }
+  .sd-head { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+  .sd-head h2 { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.5rem; margin: 0; }
+  .sd-sub { color: var(--mist); font-size: 0.85rem; margin-top: 2px; }
+  .sd-close { font-size: 1.1rem; background: var(--ice); color: var(--ink); border: 0; border-radius: 8px; width: 34px; height: 34px; cursor: pointer; flex: none; }
+  .sd-hero { margin: 16px 0 14px; }
+  .sd-table { font-size: 0.85rem; }
+  .sd-table th { cursor: default; }
+  .sd-table th, .sd-table td { padding: 7px 8px; }
+  .sd-table th:nth-child(2), .sd-table td:nth-child(2) { text-align: left; }
+  @media (max-width: 720px) {
+    #stock-dialog { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; border-radius: 0; padding: 18px 14px; }
+    #value-chart { height: 220px; }
+  }
+
   /* ---------- News ---------- */
   .news { margin-bottom: 40px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
@@ -235,6 +304,7 @@
   .news-meta { color: var(--mist); font-size: 0.8rem; margin-top: 4px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
   .news-meta .tag { color: var(--ink); background: var(--ice); border-radius: 4px; padding: 1px 6px; }
   .news-empty { color: var(--mist); }
+  .list .detail-link { margin: 0; padding: 0 16px 14px; font-size: 0.85rem; }
   .list .headlines { list-style: none; margin: 0; padding: 0 16px 14px; font-size: 0.85rem; }
   .list .headlines li + li { margin-top: 8px; }
   .list .headlines a { color: var(--ink); }
@@ -254,7 +324,7 @@
     </div>
     <div class="total" id="total-value">–</div>
     <div class="stats">
-      <div><span id="today-nok">–</span> <span id="today-pct"></span><span class="label">i dag</span></div>
+      <div><span id="today-nok">–</span> <span id="today-pct"></span><span class="label">i dag</span><span class="label" id="bench-today"></span></div>
       <div><span id="return-nok">–</span> <span id="return-pct"></span><span class="label">totalt</span></div>
       <div class="next-event" id="next-event" hidden></div>
     </div>
@@ -306,6 +376,24 @@
       <div class="hero-value small" id="h-xirr">–</div>
       <div class="hero-label">årlig avkastning, pengevektet</div>
     </div>
+    <div id="h-bench-box" hidden>
+      <div class="hero-value small" id="h-bench">–</div>
+      <div class="hero-label" id="h-bench-label">mot OSEBX</div>
+    </div>
+  </div>
+
+  <div class="panel chart-panel" id="value-chart-panel" hidden>
+    <h3>Verdi over tid</h3>
+    <div class="legend">
+      <span><i class="swatch line ours"></i>Grunkegryta</span>
+      <span><i class="swatch line bench"></i>Hvis alt var satt i OSEBX</span>
+      <span><i class="swatch line deposits"></i>Netto innskudd</span>
+    </div>
+    <div class="chart-wrap">
+      <svg id="value-chart" viewBox="0 0 1000 320" preserveAspectRatio="none" role="img" aria-label="Verdi over tid"></svg>
+      <div class="chart-tip" id="chart-tip" hidden></div>
+    </div>
+    <p class="note" id="value-chart-note"></p>
   </div>
 
   <div class="history-grid">
@@ -320,6 +408,20 @@
         <span><i class="swatch cap"></i>Tilbakebetalt kapital</span>
       </div>
       <div class="bars" id="h-bars"></div>
+    </div>
+  </div>
+
+  <div class="history-grid">
+    <div class="panel" id="ytd-panel" hidden>
+      <h3 id="ytd-title">I år</h3>
+      <dl class="breakdown" id="ytd"></dl>
+      <p class="note" id="ytd-note"></p>
+    </div>
+    <div class="panel" id="forecast-panel" hidden>
+      <h3>Forventet utbytte neste 12 måneder</h3>
+      <div class="forecast-total" id="forecast-total"></div>
+      <dl class="breakdown" id="forecast"></dl>
+      <p class="note">Basert på det hver aksje betalte de siste 12 månedene (utbytte etter kildeskatt og tilbakebetalt kapital), ganget med antall aksjer dere eier nå. Selskaper kan endre utbyttet.</p>
     </div>
   </div>
 
@@ -338,6 +440,30 @@
   <div class="error" id="history-warnings"></div>
 </section>
 
+<section class="spread wrap" id="spread-section" hidden>
+  <h2>Fordeling</h2>
+  <div class="history-grid">
+    <div class="panel">
+      <h3>Valuta</h3>
+      <div class="hbars" id="spread-currency"></div>
+    </div>
+    <div class="panel">
+      <h3>Sektor</h3>
+      <div class="hbars" id="spread-sector"></div>
+    </div>
+  </div>
+</section>
+
+<section class="trades wrap" id="trades-section" hidden>
+  <h2>Siste handler</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Dato</th><th>Aksje</th><th class="hide-narrow">Antall</th><th class="hide-narrow">Kurs</th><th>Beløp NOK</th></tr></thead>
+      <tbody id="trades"></tbody>
+    </table>
+  </div>
+</section>
+
 <section class="news wrap" id="news-section" hidden>
   <h2>Nyheter</h2>
   <div class="chips" id="news-filter"></div>
@@ -345,6 +471,37 @@
 </section>
 
 <footer class="wrap">Kurser fra Yahoo Finance, forsinket ca. 15–30 minutter.</footer>
+
+<dialog id="stock-dialog" aria-labelledby="sd-title">
+  <div class="sd-head">
+    <div>
+      <h2 id="sd-title"></h2>
+      <div class="sd-sub" id="sd-sub"></div>
+    </div>
+    <button class="sd-close" id="sd-close" aria-label="Lukk">✕</button>
+  </div>
+  <div class="sd-hero">
+    <div class="hero-value small" id="sd-gain"></div>
+    <div class="hero-label" id="sd-gain-label"></div>
+  </div>
+  <dl class="breakdown" id="sd-breakdown"></dl>
+  <h3>Handler</h3>
+  <div class="closed-scroll">
+    <table class="sd-table">
+      <thead><tr><th>Dato</th><th>Hva</th><th>Antall</th><th class="hide-narrow">Kurs</th><th>Beløp NOK</th></tr></thead>
+      <tbody id="sd-trades"></tbody>
+    </table>
+  </div>
+  <div id="sd-payouts-block">
+    <h3>Utbetalinger</h3>
+    <div class="closed-scroll">
+      <table class="sd-table">
+        <thead><tr><th>Dato</th><th>Hva</th><th class="hide-narrow">Antall aksjer</th><th>Beløp NOK</th></tr></thead>
+        <tbody id="sd-payouts"></tbody>
+      </table>
+    </div>
+  </div>
+</dialog>
 
 <script>
 // ---------- Settings ----------
@@ -371,6 +528,9 @@ let newsFilter = null;            // ticker to show news for, or null for all
 const MAX_NEWS_SHOWN = 20;
 let historyData = null;           // all-time figures from history.json
 let calendarEvents = null;        // upcoming company dates from calendar.json
+let marketHistory = null;         // OSEBX comparison and value at year start, from market_history.json
+let valueLog = [];                // [date, value] per day, from value_log.csv
+let latestPrices = null;          // the last prices.json
 let birthdays = [];               // from birthdays.csv: { name, day, month }
 
 const CALENDAR_DAYS_AHEAD = 90;
@@ -417,6 +577,18 @@ async function loadBirthdays() {
     const [name, day, month] = line.split(",").map((v) => v.trim());
     return { name, day: Number(day), month: Number(month) };
   });
+}
+
+async function loadMarketHistory() {
+  const response = await fetch("market_history.json?t=" + Date.now(), { cache: "no-store" });
+  return response.ok ? response.json() : null;
+}
+
+async function loadValueLog() {
+  const response = await fetch("value_log.csv?t=" + Date.now(), { cache: "no-store" });
+  if (!response.ok) return [];
+  const [, ...lines] = (await response.text()).trim().split("\n");
+  return lines.map((line) => { const [d, v] = line.split(","); return [d.trim(), Number(v)]; });
 }
 
 async function loadHistory() {
@@ -547,7 +719,7 @@ function renderTable() {
               <td colspan="7" class="down">Ingen kurs funnet for ${r.ticker}</td></tr>`;
     }
     return `<tr>
-      <td class="name">${r.name}<small>${r.ticker}</small></td>
+      <td class="name">${stockLink(r.name, r.name)}<small>${r.ticker}</small></td>
       <td>${nok.format(r.shares)}</td>
       <td class="${flashClass(r)}">${dec2.format(r.price)} ${r.currency}</td>
       <td><span class="pill ${signClass(r.todayPct)}">${pct.format(r.todayPct)} %</span></td>
@@ -590,6 +762,7 @@ function renderList() {
         <dt>Avkastning</dt><dd class="${signClass(r.returnNok)}">${signed(r.returnNok)} kr (${pct.format(r.returnPct)} %)</dd>
         <dt>Andel</dt><dd>${dec2.format(r.weight)} %</dd>
       </dl>
+      ${historyData && historyData.stocks[r.name] ? `<p class="detail-link">${stockLink(r.name, "Se alle handler og gevinst")}</p>` : ""}
       ${headlinesFor(r.ticker, 2)}
     </details>`).join("");
 }
@@ -799,7 +972,7 @@ function renderClosedPositions(closed) {
 
   document.getElementById("h-closed").innerHTML = closed.map((c) => `
     <tr>
-      <td class="name">${escapeHtml(c.name)}</td>
+      <td class="name">${stockLink(c.key, c.name)}</td>
       <td class="hide-narrow">${monthYear(c.first_buy || c.last_sale)} – ${monthYear(c.last_sale)}</td>
       <td class="hide-narrow">${nok.format(c.sold_nok)}</td>
       <td class="${signClass(c.result_nok)}">${signed(c.result_nok)}</td>
@@ -839,13 +1012,343 @@ function renderAll() {
   renderList();
 }
 
+// ---------- Extras: benchmark, value chart, this year, dividend forecast, spread, latest trades ----------
+
+// a link that opens a stock's detail view (only if we have its history)
+function stockLink(key, label) {
+  if (!historyData || !historyData.stocks || !historyData.stocks[key]) return escapeHtml(label);
+  return `<button class="stock-link" data-stock="${escapeHtml(key)}">${escapeHtml(label)}</button>`;
+}
+
+const valueToday = () => rows.reduce((s, r) => s + r.valueNok, 0);
+const netDepositsToday = () => historyData.deposits + historyData.withdrawals;
+
+// Value today if every deposit had gone into OSEBX: index units x live index level
+function benchmarkValueNow() {
+  const bench = marketHistory && marketHistory.benchmark;
+  const level = latestPrices && latestPrices.benchmark && latestPrices.benchmark.price;
+  return bench && level ? bench.units * level : null;
+}
+
+function renderBenchmark() {
+  const b = latestPrices && latestPrices.benchmark;
+  document.getElementById("bench-today").textContent =
+    b && b.previous_close ? `, OSEBX ${pct.format((b.price / b.previous_close - 1) * 100)} %` : "";
+
+  const benchValue = benchmarkValueNow();
+  document.getElementById("h-bench-box").hidden = !historyData || benchValue === null;
+  if (!historyData || benchValue === null) return;
+  const difference = valueToday() - benchValue;
+  setText("h-bench", signed(difference) + " kr", difference);
+  document.getElementById("h-bench-label").textContent =
+    `${difference >= 0 ? "bedre" : "dårligere"} enn om alt var satt i OSEBX (${nok.format(benchValue)} kr)`;
+}
+
+// ----- Value over time (SVG line chart) -----
+
+function chartData() {
+  const today = new Date();
+  // net deposits + OSEBX alternative: weekly points from market_history.json, or deposits only
+  let curve = [];
+  if (marketHistory && marketHistory.benchmark) {
+    curve = marketHistory.benchmark.curve.map(([d, dep, bench]) => ({ t: localDate(d), deposits: dep, bench }));
+  } else {
+    let sum = 0;
+    curve = historyData.cashflows.map((c) => ({ t: localDate(c.date), deposits: (sum += c.amount), bench: null }));
+  }
+  curve.push({ t: today, deposits: netDepositsToday(), bench: benchmarkValueNow() });
+
+  // our value: one point per day from value_log.csv, plus right now
+  const ours = valueLog.map(([d, v]) => ({ t: localDate(d), v }));
+  ours.push({ t: today, v: valueToday() });
+  return { curve, ours };
+}
+
+function renderValueChart() {
+  const panel = document.getElementById("value-chart-panel");
+  panel.hidden = !historyData;
+  if (!historyData) return;
+
+  const svg = document.getElementById("value-chart");
+  const width = Math.max(svg.clientWidth, 300), height = svg.clientHeight || 280;
+  svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  const pad = { left: 74, right: 12, top: 10, bottom: 26 };
+  const { curve, ours } = chartData();
+
+  const t0 = curve[0].t.getTime(), t1 = Date.now();
+  const maxValue = Math.max(...curve.map((p) => Math.max(p.deposits, p.bench || 0)), ...ours.map((p) => p.v));
+  const step = niceStep(maxValue / 4);
+  const yMax = Math.ceil(maxValue / step) * step;
+  const x = (t) => pad.left + ((t - t0) / (t1 - t0)) * (width - pad.left - pad.right);
+  const y = (v) => height - pad.bottom - (v / yMax) * (height - pad.top - pad.bottom);
+  const line = (points, value) => points.filter((p) => value(p) !== null)
+    .map((p, i) => `${i ? "L" : "M"}${x(p.t.getTime()).toFixed(1)},${y(value(p)).toFixed(1)}`).join("");
+  // deposits change in steps, so draw them as a staircase
+  const steps = curve.map((p, i) => i ? `H${x(p.t.getTime()).toFixed(1)}V${y(p.deposits).toFixed(1)}` : `M${x(p.t.getTime()).toFixed(1)},${y(p.deposits).toFixed(1)}`).join("");
+
+  let grid = "";
+  for (let v = 0; v <= yMax; v += step) {
+    grid += `<line class="grid" x1="${pad.left}" x2="${width - pad.right}" y1="${y(v)}" y2="${y(v)}"/>
+             <text class="axis-label" x="${pad.left - 8}" y="${y(v) + 4}" text-anchor="end">${nok.format(v)}</text>`;
+  }
+  for (let year = curve[0].t.getFullYear() + 1; year <= new Date().getFullYear(); year++) {
+    const xx = x(new Date(year, 0, 1).getTime());
+    grid += `<text class="axis-label" x="${xx}" y="${height - 6}" text-anchor="middle">${year}</text>`;
+  }
+
+  const last = ours[ours.length - 1];
+  const lastBench = curve[curve.length - 1].bench;
+  svg.innerHTML = `${grid}
+    <path class="series deposits" d="${steps}"/>
+    <path class="series bench" d="${line(curve, (p) => p.bench)}"/>
+    <path class="series ours" d="${line(ours, (p) => p.v)}"/>
+    ${lastBench ? `<circle class="dot bench" cx="${x(t1)}" cy="${y(lastBench)}" r="4"/>` : ""}
+    <circle class="dot ours" cx="${x(t1)}" cy="${y(last.v)}" r="4.5"/>
+    <line class="cursor" id="chart-cursor" y1="${pad.top}" y2="${height - pad.bottom}" visibility="hidden"/>
+    <rect id="chart-hit" x="${pad.left}" y="0" width="${width - pad.left - pad.right}" height="${height}" fill="transparent"/>`;
+
+  // hover: show the values for the nearest week
+  const tip = document.getElementById("chart-tip"), cursor = document.getElementById("chart-cursor");
+  const hit = document.getElementById("chart-hit");
+  const nearest = (list, t) => list.reduce((a, b) => (Math.abs(b.t - t) < Math.abs(a.t - t) ? b : a));
+  hit.onpointermove = (event) => {
+    const box = svg.getBoundingClientRect();
+    const px = event.clientX - box.left;
+    const t = t0 + ((px - pad.left) / (width - pad.left - pad.right)) * (t1 - t0);
+    const p = nearest(curve, t);
+    const o = nearest(ours, t);
+    const oursText = Math.abs(o.t - p.t) < 4 * 86400000 ? `${nok.format(o.v)} kr` : "–";
+    cursor.setAttribute("x1", x(p.t.getTime())); cursor.setAttribute("x2", x(p.t.getTime()));
+    cursor.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>${p.t.toLocaleDateString("nb-NO", { day: "numeric", month: "short", year: "numeric" })}</b>
+      <div><i style="background:var(--pay-div)"></i>Grunkegryta: ${oursText}</div>
+      ${p.bench !== null ? `<div><i style="background:var(--pay-cap)"></i>OSEBX: ${nok.format(p.bench)} kr</div>` : ""}
+      <div><i style="background:var(--mist)"></i>Netto innskudd: ${nok.format(p.deposits)} kr</div>`;
+    tip.hidden = false;
+    tip.style.left = `${Math.min(Math.max(px + 12, 0), box.width - tip.offsetWidth)}px`;
+  };
+  hit.onpointerleave = () => { tip.hidden = true; cursor.setAttribute("visibility", "hidden"); };
+
+  const firstLog = valueLog.length ? localDate(valueLog[0][0]) : new Date();
+  document.getElementById("value-chart-note").textContent =
+    `Grunkegryta-linjen starter ${firstLog.toLocaleDateString("nb-NO", { day: "numeric", month: "short", year: "numeric" })}: ` +
+    `verdien lagres én gang om dagen fra da av. OSEBX-linjen viser hva innskuddene ville vært verdt i indeksen, med utbytte reinvestert.`;
+}
+
+// 1, 2 or 5 x a power of ten, for round axis numbers
+function niceStep(raw) {
+  const power = Math.pow(10, Math.floor(Math.log10(raw)));
+  return [1, 2, 5, 10].map((m) => m * power).find((s) => s >= raw);
+}
+
+// ----- This year -----
+
+function renderYearToDate() {
+  const ys = marketHistory && marketHistory.year_start;
+  const year = new Date().getFullYear();
+  const ok = historyData && ys && localDate(ys.date).getFullYear() === year - 1;
+  document.getElementById("ytd-panel").hidden = !ok;
+  if (!ok) return;
+
+  const depositsThisYear = historyData.cashflows
+    .filter((c) => localDate(c.date).getFullYear() === year).reduce((s, c) => s + c.amount, 0);
+  const now = valueToday();
+  const gain = now - ys.value_nok - depositsThisYear;
+  const base = ys.value_nok + Math.max(depositsThisYear, 0);
+  const payouts = historyData.payouts_by_year.find((p) => p.year === year);
+  const paidOut = payouts ? payouts.dividends + payouts.withholding + payouts.capital_returns : 0;
+
+  document.getElementById("ytd-title").textContent = `I år (${year})`;
+  const line = (label, value, cls = "") =>
+    `<dt class="${cls}">${label}</dt><dd class="${cls} ${cls.includes("sign") ? signClass(value) : ""}">${cls.includes("sign") ? signed(value) : nok.format(value)} kr</dd>`;
+  document.getElementById("ytd").innerHTML = [
+    line(`Verdi ${formatDate(ys.date)}`, ys.value_nok),
+    line("Netto innskudd i år", depositsThisYear),
+    line("Verdi i dag", now),
+    line(`Gevinst i år (${pct.format((gain / base) * 100)} %)`, gain, "sum sign"),
+    `<div class="gap"></div>`,
+    line("Herav utbytte og tilbakebetalt kapital", paidOut, "muted"),
+  ].join("");
+  document.getElementById("ytd-note").textContent = ys.missing && ys.missing.length
+    ? `Mangler kurs ved årsstart for: ${ys.missing.join("; ")}. Gevinsten i år blir derfor for høy.` : "";
+}
+
+// ----- Expected dividends -----
+
+function renderForecast() {
+  const yearAgo = new Date(); yearAgo.setFullYear(yearAgo.getFullYear() - 1);
+  const lines = rows.filter((r) => !isCash(r) && historyData && historyData.stocks[r.name]).map((r) => {
+    const perShare = historyData.stocks[r.name].payouts
+      .filter((p) => p.type !== "settlement" && p.shares > 0 && localDate(p.date) >= yearAgo)
+      .reduce((s, p) => s + p.amount / p.shares, 0);
+    return { name: r.name, amount: perShare * r.shares };
+  }).filter((l) => l.amount > 0.5).sort((a, b) => b.amount - a.amount);
+
+  document.getElementById("forecast-panel").hidden = lines.length === 0;
+  if (!lines.length) return;
+  const total = lines.reduce((s, l) => s + l.amount, 0);
+  document.getElementById("forecast-total").textContent = `ca. ${nok.format(total)} kr`;
+  document.getElementById("forecast").innerHTML = lines
+    .map((l) => `<dt>${stockLink(l.name, l.name)}</dt><dd>${nok.format(l.amount)} kr</dd>`).join("");
+}
+
+// ----- Spread by currency and sector -----
+
+function renderSpread() {
+  const total = valueToday();
+  const group = (keyOf) => {
+    const sums = {};
+    rows.forEach((r) => (sums[keyOf(r)] = (sums[keyOf(r)] || 0) + r.valueNok));
+    return Object.entries(sums).sort((a, b) => b[1] - a[1]);
+  };
+  const bars = (entries) => {
+    const max = entries[0][1];
+    return entries.map(([label, value]) => `
+      <span>${escapeHtml(label)}</span>
+      <span class="track"><i style="width:${(value / max) * 100}%"></i></span>
+      <span class="num"><b>${dec2.format((value / total) * 100)} %</b>${nok.format(value)} kr</span>`).join("");
+  };
+  document.getElementById("spread-section").hidden = rows.length === 0;
+  document.getElementById("spread-currency").innerHTML = bars(group((r) => r.currency || "NOK"));
+  document.getElementById("spread-sector").innerHTML = bars(group((r) => r.sector || "Annet"));
+}
+
+// ----- Latest trades -----
+
+const TRADE_TEXT = { buy: "Kjøp", sell: "Salg", event: "Hendelse" };
+
+function renderTrades() {
+  const trades = Object.entries(historyData.stocks)
+    .flatMap(([key, s]) => s.trades.filter((t) => t.type !== "event").map((t) => ({ ...t, key })))
+    .sort((a, b) => (a.date < b.date ? 1 : -1))
+    .slice(0, 10);
+  document.getElementById("trades-section").hidden = trades.length === 0;
+  document.getElementById("trades").innerHTML = trades.map((t) => `
+    <tr>
+      <td>${formatDate(t.date)}</td>
+      <td class="name"><span class="trade-type ${t.type}">${TRADE_TEXT[t.type]}</span>${stockLink(t.key, t.name)}</td>
+      <td class="hide-narrow">${nok.format(t.shares)}</td>
+      <td class="hide-narrow">${dec2.format(t.price)} ${t.currency}</td>
+      <td class="${signClass(t.amount)}">${signed(t.amount)}</td>
+    </tr>`).join("");
+}
+
+function renderExtras() {
+  renderSpread();
+  if (!historyData) return;
+  renderBenchmark();
+  renderValueChart();
+  renderYearToDate();
+  renderForecast();
+  renderTrades();
+}
+
+window.addEventListener("resize", () => { if (historyData) renderValueChart(); });
+
+// ---------- Stock detail view ----------
+
+const PAYOUT_TEXT = { dividend: "Utbytte", withholding: "Kildeskatt", capital_return: "Tilbakebetalt kapital", settlement: "Oppgjør" };
+
+function openStock(key) {
+  const s = historyData && historyData.stocks[key];
+  if (!s) return;
+  const row = rows.find((r) => r.name === key && !isCash(r));
+  const valueNow = row ? row.valueNok : 0;
+  const received = s.sold + s.dividends + s.other_cash;
+  const gain = valueNow + received - s.paid;
+  const firstBuy = s.trades.find((t) => t.type === "buy");
+
+  document.getElementById("sd-title").textContent = s.name;
+  document.getElementById("sd-sub").textContent = [
+    row ? `${row.ticker}, eier ${nok.format(s.shares_now)} aksjer` : "Solgt ut",
+    firstBuy ? `første kjøp ${formatDate(firstBuy.date)}` : "",
+  ].filter(Boolean).join(", ");
+  setText("sd-gain", signed(gain) + " kr", gain);
+  document.getElementById("sd-gain-label").textContent = s.paid > 0
+    ? `gevinst totalt, ${pct.format((gain / s.paid) * 100)} % av alt dere har kjøpt for` : "gevinst totalt";
+
+  const line = (label, value, cls = "") =>
+    `<dt class="${cls}">${label}</dt><dd class="${cls} ${cls.includes("sign") ? signClass(value) : ""}">${cls.includes("sign") ? signed(value) : nok.format(value)} kr</dd>`;
+  const parts = [
+    line("Betalt for kjøp, inkl. kurtasje", -s.paid, "sign"),
+    line("Fått for salg", s.sold, "sign"),
+    line("Utbytte etter kildeskatt", s.dividends, "sign"),
+  ];
+  if (s.other_cash) parts.push(line("Tilbakebetalt kapital og andre oppgjør", s.other_cash, "sign"));
+  if (row) parts.push(line("Verdi i dag", valueNow, "sign"));
+  parts.push(line("Gevinst totalt", gain, "sum sign"));
+  if (row) {
+    const realised = s.sold - s.paid + s.other_cash + s.cost_now;
+    parts.push(`<div class="gap"></div>`,
+      `<dt class="muted">Snittkurs på aksjene dere eier (FIFO)</dt><dd class="muted">${dec2.format(s.cost_now / s.shares_now)} kr</dd>`,
+      line("Herav urealisert", valueNow - s.cost_now, "muted sign"),
+      line("Herav realisert og utbetalt", realised + s.dividends, "muted sign"));
+  }
+  document.getElementById("sd-breakdown").innerHTML = parts.join("");
+
+  // label swaps/spin-offs by whether they added or removed shares of that security
+  const heldBefore = {};
+  const trades = s.trades.map((t) => {
+    const before = heldBefore[t.name] || 0;
+    heldBefore[t.name] = t.shares_after;
+    const label = t.type === "event" ? (t.shares_after >= before ? "Bytte inn" : "Bytte ut") : TRADE_TEXT[t.type];
+    return { ...t, label };
+  });
+
+  document.getElementById("sd-trades").innerHTML = trades.reverse().map((t) => `
+    <tr>
+      <td>${formatDate(t.date)}</td>
+      <td><span class="trade-type ${t.type}">${t.label}</span>${t.name !== key ? escapeHtml(t.name) : ""}</td>
+      <td>${nok.format(t.shares)}</td>
+      <td class="hide-narrow">${t.price ? `${dec2.format(t.price)} ${t.currency}` : ""}</td>
+      <td class="${signClass(t.amount)}">${t.amount ? signed(t.amount) : ""}</td>
+    </tr>`).join("");
+
+  document.getElementById("sd-payouts-block").hidden = s.payouts.length === 0;
+  document.getElementById("sd-payouts").innerHTML = [...s.payouts].reverse().map((p) => `
+    <tr>
+      <td>${formatDate(p.date)}</td>
+      <td>${PAYOUT_TEXT[p.type] || p.type}</td>
+      <td class="hide-narrow">${p.shares ? nok.format(p.shares) : ""}</td>
+      <td class="${signClass(p.amount)}">${signed(p.amount)}</td>
+    </tr>`).join("");
+
+  const dialog = document.getElementById("stock-dialog");
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+  history.replaceState(null, "", "#aksje=" + encodeURIComponent(key));   // shareable link to this stock
+}
+
+document.addEventListener("click", (event) => {
+  const link = event.target.closest(".stock-link");
+  if (link) openStock(link.dataset.stock);
+});
+document.getElementById("sd-close").addEventListener("click", () => document.getElementById("stock-dialog").close());
+document.getElementById("stock-dialog").addEventListener("close", () => history.replaceState(null, "", location.pathname));
+// click on the dark area outside the dialog box closes it
+document.getElementById("stock-dialog").addEventListener("click", (event) => {
+  const box = event.currentTarget.getBoundingClientRect();
+  const outside = event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom;
+  if (outside) event.currentTarget.close();
+});
+
+function openStockFromLink() {
+  const match = location.hash.match(/^#aksje=(.+)$/);
+  if (match) openStock(decodeURIComponent(match[1]));
+}
+window.addEventListener("hashchange", openStockFromLink);
+
 // ---------- Main loop ----------
 async function refresh() {
   try {
-    const [prices, latestNews, latestHistory, latestCalendar] = await Promise.all([
+    const [prices, latestNews, latestHistory, latestCalendar, latestMarket, latestLog] = await Promise.all([
       loadPrices(), loadNews().catch(() => news), loadHistory().catch(() => historyData),
-      loadCalendar().catch(() => calendarEvents),
+      loadCalendar().catch(() => calendarEvents), loadMarketHistory().catch(() => marketHistory),
+      loadValueLog().catch(() => valueLog),
     ]);
+    latestPrices = prices;
+    marketHistory = latestMarket;
+    valueLog = latestLog;
     news = latestNews;
     historyData = latestHistory;
     calendarEvents = latestCalendar;
@@ -853,6 +1356,7 @@ async function refresh() {
     renderAll();
     renderCalendar();
     renderHistory();
+    renderExtras();
     renderNews();
     renderUpdated(prices);
     rows.forEach((r) => (previousPrices[r.ticker] = r.price));
@@ -877,6 +1381,7 @@ document.querySelectorAll("th[data-sort]").forEach((th) => {
   holdings = await loadHoldings();
   birthdays = await loadBirthdays().catch(() => []);
   await refresh();
+  openStockFromLink();
   setInterval(refresh, REFRESH_SECONDS * 1000);
 })();
 </script>

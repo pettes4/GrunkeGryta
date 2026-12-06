@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+# Shared with the news workflow so the two never push at the same time
+concurrency:
+  group: commit-data
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -24,10 +29,12 @@ jobs:
       - name: Fetch prices
         run: python fetch_prices.py
 
-      - name: Commit prices.json
+      - name: Commit prices.json and value_log.csv
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add prices.json
-          git diff --cached --quiet || git commit -m "Update prices"
+          git add prices.json value_log.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Update prices"
+          git pull --rebase
           git push

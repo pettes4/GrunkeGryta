@@ -1,47 +1,71 @@
 # Portfolio tracker
 
-A static page showing the value of my stock portfolio, with prices updated
-every 15 minutes on weekdays by GitHub Actions.
+A static page (GitHub Pages) showing the value of my stock portfolio, its full history
+since 2021, and recent news. Prices update every 15 minutes on weekdays, news every hour.
 
-| File | What it does |
-|---|---|
-| `index.html` | The page. Reads `holdings.csv` + `prices.json` and calculates everything. |
-| `holdings.csv` | My holdings: name, Yahoo ticker, currency, number of shares, total cost in NOK. |
-| `fetch_prices.py` | Fetches prices + SEK/DKK→NOK rates from Yahoo, writes `prices.json`. Standard library only. |
-| `prices.json` | Latest prices (written by the script, don't edit by hand). |
-| `.github/workflows/update-prices.yml` | Runs the script on a schedule and commits `prices.json`. |
+## Files
 
-## Setup (one time)
+| File | What it does | Edit by hand? |
+|---|---|---|
+| `index.html` | The page. | |
+| `transactions.csv` | Full transaction history, cleaned (see below). The source of truth. | Replace on each update |
+| `tickers.csv` | ISIN → Yahoo ticker and sector, for stocks owned now (and at the last year end). | Add a row when buying a new stock |
+| `birthdays.csv` | The gang's birthdays (name, day, month), shown in "Kommende". | Add or remove people |
+| `build_portfolio.py` | Turns `transactions.csv` into `holdings.csv` + `history.json`. | |
+| `fetch_prices.py` | Fetches prices, SEK/DKK→NOK rates and OSEBX into `prices.json`, and logs today's total value in `value_log.csv`. | |
+| `fetch_market_history.py` | Daily: OSEBX history for the "what if everything was in OSEBX" comparison, and the value on 31 Dec for "this year". Writes `market_history.json`. | |
+| `fetch_news.py` | Fetches headlines from Google News into `news.json`. Search words in `NEWS_QUERIES`. | Tune searches |
+| `fetch_calendar.py` | Fetches upcoming report and dividend dates from Yahoo into `calendar.json`. | |
+| `holdings.csv`, `history.json`, `prices.json`, `news.json`, `calendar.json`, `market_history.json`, `value_log.csv` | Generated. | No |
+| `.github/workflows/update-portfolio.yml` | Runs `build_portfolio.py` + `fetch_prices.py` when `transactions.csv` or `tickers.csv` changes. | |
+| `.github/workflows/update-prices.yml` | Runs `fetch_prices.py` every 15 min on weekdays. | |
+| `.github/workflows/update-news.yml` | Runs `fetch_news.py` every hour. | |
+| `.github/workflows/update-calendar.yml` | Runs `fetch_calendar.py` and `fetch_market_history.py` once a day. | |
 
-1. Create a new **public** repository on GitHub, e.g. `portfolio`.
-2. Upload all files, keeping the folder `.github/workflows/` as it is.
-   (Easiest: "Add file → Upload files", drag in everything incl. the `.github` folder.)
-3. **Settings → Actions → General → Workflow permissions** → choose
-   *Read and write permissions* → Save.
-4. **Settings → Pages** → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)` → Save.
-5. **Actions** tab → *Update prices* → *Run workflow* to fetch prices right away.
-6. After a minute the page is live at `https://<username>.github.io/portfolio/`.
+## Updating after trades
 
-## Changing holdings
+1. Export "Transaksjoner og notater" from the broker.
+2. Clean it: delete the columns **Id, Portefølje, Transaksjonstekst, Sluttseddelnummer,
+   Verifikationsnummer** (Transaksjonstekst contains bank account numbers).
+3. Save as `transactions.csv` (semicolon-separated, as Excel saves it) and upload it,
+   replacing the old one. Never upload the raw export: the repo is public.
+4. If you bought a stock that isn't in `tickers.csv`, add a line `ISIN,TICKER,SECTOR`
+   (Yahoo tickers end in `.OL` Oslo, `.ST` Stockholm, `.CO` Copenhagen, `.HE` Helsinki).
+   The page shows a warning if one is missing.
+5. The **Update portfolio** workflow runs automatically. Reload the page after a minute or two.
 
-Edit `holdings.csv` directly on GitHub. `cost_nok` is total purchase cost in NOK
-(from the broker export: `Verdi NOK − Avkast. NOK`). Yahoo tickers end in
-`.OL` (Oslo), `.ST` (Stockholm), `.CO` (Copenhagen), `.HE` (Helsinki).
+## How the numbers are calculated
+
+- **Cost of current holdings:** FIFO lots in NOK incl. fees, capital returns lower the cost.
+  Matches the broker's GAV.
+- **Realised gain:** per security, cash received minus cash paid (in NOK, so currency
+  effects count), minus the cost of shares still held. Adds up exactly to the total.
+- **Total gain:** value today (stocks + cash) minus net deposits.
+- **Annual return:** money-weighted (XIRR) over deposits, withdrawals and today's value.
+- **Gain per stock (detail view):** value today + everything received (sales, dividends,
+  capital returns) − everything paid (all buys incl. fees). Works across several rounds of
+  buying and selling. Click a stock name to open it; the link (`#aksje=Name`) can be shared.
+- **Compared with OSEBX:** every deposit/withdrawal is "invested" in the OSEBX index (incl.
+  dividends) on the same day; the value today is compared with ours.
+- **This year:** value now − value on 31 Dec − net deposits this year.
+- **Expected dividends:** what each stock paid per share in the last 12 months × shares owned now.
+- **Mergers and spin-offs** are merged into one row via `LINKED` in `build_portfolio.py`.
+  If a new one happens, add it there.
 
 ## Testing locally
 
 ```
+python build_portfolio.py
 python fetch_prices.py
 python -m http.server
 ```
-Then open http://localhost:8000 (opening index.html directly as a file won't work,
-because browsers block reading local files from a page).
+Then open http://localhost:8000.
 
 ## Notes
 
-- Prices are delayed (Yahoo ~15 min + schedule interval). GitHub's scheduled runs
-  can also start late by several minutes at busy times.
-- The schedule is in UTC; during summer time it runs 09:00–18:45 Oslo time instead
-  of 08:00–17:45. Both cover market hours.
-- Yahoo's endpoint is unofficial. If it stops working, only `fetch_quote()` in
-  `fetch_prices.py` needs changing.
+- Prices are delayed (Yahoo ~15 min + schedule). Scheduled runs can start late.
+- The schedule is in UTC (08:00–17:45 Oslo time in winter, an hour later in summer).
+- Calendar dates come from Yahoo and are missing for some smaller companies. Dates marked
+  "anslått" are Yahoo's estimates and can move.
+- Yahoo's and Google's feeds are unofficial. If one breaks, only the fetch function
+  in that script needs changing.
