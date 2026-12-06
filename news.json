@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:44:35Z",
+  "updated": "2026-12-06T19:17:37Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -234,6 +234,14 @@
       "published": "2026-12-03T08:00:00Z"
     },
     {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Kurskrasch i Vimab – riskerar sparkas ut från First North",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFpzTlJCeThMbGVabTl4UGIzd2VrR3E1aDlPQURxS1lkYXlBVEN6NE1pMm5PR3lCcVFEOHpvZ1lLZHdSbGlaeXc5Wk9rREVTMHpkWmhnaUl3cjNjNXp3c0MyUlFyU0lmelV4ZmtQM2FoYmw5M1A2cVhIa18tTWNuWlY3a2tFcGlQTW1NeHJGTXNsdG4tYzl1ag?oc=5",
+      "published": "2026-12-03T08:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "FJORD DEFENCE: SB1 MARKETS NEDJUSTERER KURSMÅL TIL 20 (21)",
@@ -320,14 +328,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkJVaVBZc08tYjZ3cENmUS11eTU3djFxb0xkWVl6T1ZnVG9yWGp0NUliR1RSanhiY3RuYjY4QmtpaVJnNWVodDg0dFk1N3E1ME5mLWI2WXJ2LVR5YVpGU1J3T3pFOXo5YnNZcFdoTGFLX3hXVWlnSHpYMmRMNkZ3eTh6UFFmQU9MUlEycWt2SzJZWWJ4bERKazFiZjBGTEdSajVXVzk3cXI?oc=5",
       "published": "2026-12-01T19:13:17Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "BØRS: ARCTIC BYTTER UT FIRE AKSJER I TOPPVALGPORTEFØLJE",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnN4LWJPS0lqSFBPc0M0VWNLNWlFRnR2bXc2aVNxa0RCNW5nVTZSWm1wY3lGVHZDR3RVVUp6NU5pYm9FQVN0bUg0dGZzLXFvbnhLWUsyUTdYazBhR0pnS2Z5R1hkRkFndUF4c19UT1JZOWJHcnlYVGZocXZRQjFBQnh6NDliQWpGWno5V2lmeHIwd3l3akYxNmstczJraGNXZnQyOEc1NFJSUQ?oc=5",
-      "published": "2026-12-01T15:09:01Z"
     },
     {
       "ticker": "PROT.OL",
@@ -498,6 +498,22 @@
       "published": "2026-11-26T14:46:24Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec: Starter bygging av 126 mw-solkraftverk i Sør-Afrika",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUklwMENqLVFHa1BqRW5XRFJTNUJVNW9EeXp2amthblBaVmd5Z1VqYkVOdmZ1S0RId1RBTkVWWTBLMER2dUdvZ3FfTG1xSUdwR3lqT3FzU3V5MkdXUUpuSDVYT0V2ajN0QkhmRlVtUk4yM2k4R3pIZ3JLNDFILWMzSUtWX2Y0cTRnSks2QnZzOE1PUFBWUnl1cFJKRGVpYlBYV1BzcDAyeHB1TkxqNTBF?oc=5",
+      "published": "2026-11-26T09:14:57Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
       "title": "Lägre omsättning från byggbolaget",
@@ -520,22 +536,6 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Swedbank Robur flaggar upp i Mips",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44RWRLekFHRnpDdFp1Vl8zTm44Y2tpX1Y0a2x2NVBtWF9DT2d1Uk9FZXRhR2xIZ2dIZzJfNk9SejM0LS1pbC1sRmE5NnJGU0ZLUE05QlpnUFhlYjhObFFqRXJWNDd1a2w5b1hhRXkxVjJndXhjY24xVE5sRQ?oc=5",
-      "published": "2026-11-24T11:53:39Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Attendo avslutar hemtjänstavtal med Göteborgs stad",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEJTUkE1R05vemZqY0tEOGZDb1lrc0dFdFF4alViSV9JdVQ2cy0yejZUX0p4RDdYZE1pOGRrSHd0aURFU1B5MFBQdm85Y3NNMDJHeXVLb0RFYlBTVER2MHdibkRCSWxZOUdLaURWSWlnLTdhRk1xUkNfT3I3VVZqZHBGZ3g3VDdmQzlmS0JSODFWQQ?oc=5",
-      "published": "2026-11-24T10:58:38Z"
     },
     {
       "ticker": "STRO.OL",
