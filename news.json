@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:42:56Z",
+  "updated": "2026-12-06T23:40:38Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -210,14 +210,6 @@
       "published": "2026-12-04T07:11:20Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norwegian økte til 1,6 millioner passasjerer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
-      "published": "2026-12-04T07:08:51Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "FJORD DEFENCE: STARTER AKSJETILBAKEKJØPSPROGRAM PÅ INNTIL 10M",
@@ -232,6 +224,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
       "published": "2026-12-03T13:14:04Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Nvidia-aksjen faller i førhandelen",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBraHRnR0dIS1o4c1doWjlubnAzak5hRlZBUGJhRlV2NTZpcEpvSDZ2T1ZFTVZtbzJPRXBoRFJnZHNLWXBDMktXbmo5SlI?oc=5",
+      "published": "2026-12-03T10:03:42Z"
     },
     {
       "ticker": "PROT.OL",
@@ -314,6 +314,14 @@
       "published": "2026-12-02T12:19:59Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "WIZZ AIR: FLØY 5,77M PASSASJERER I NOVEMBER, KABINFAKTOR 83,9%",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2RCTEdqdUFmaHFodzI3YTVYeVlPN1gyY1diTWVqa2s2OU1XTXFLU3ltNkZONzR5cnFMU2V4VDhPUjJrckN3VGlOQmZISnR6NEVlU0xScHBacGU3c3k3WWdGQXlKakNzSUp3NFdnS2labFM4THcyUDZGTnRyZFhfR1NjMExJanJSNEhKSTZiSmZ5cTFnNkdnaVZuYjNqVi1EWlRwY2FVZlh6S3JWODlVSA?oc=5",
+      "published": "2026-12-02T08:04:32Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
@@ -370,6 +378,14 @@
       "published": "2026-12-01T11:08:31Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "BØRS: FEARNLEY TAR INN 7 AKSJER BLANT SINE TOPPVALG, 6 GÅR UT",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWFVKZHh3RjhiUThrblpHQ2VjdWt5bTJ0OXBtc2l5eXVWTkhPUUczcXRpZ3FKejd4cEE4ZzlWdnQ1Qm5LbUV0LUNNbUlreEV4cmFhWmJyTVhhcFJjNklVRURZREZYS2FfbW1kUTZlRGhxNExsckwzYzUxYmcwRFdiWW5aQzNra1NsTkV3WVZkUVlXb2pvLVJ0aTV1dWJzSFN0UWZ1MmJuZnF0N0NWa1RPWg?oc=5",
+      "published": "2026-12-01T08:11:22Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Paretos portfölj fylls med fyra nya aktier",
@@ -394,14 +410,6 @@
       "published": "2026-12-01T07:23:38Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Nordnet-kundene kjøpte Nvidia og energiaksjer i november – og solgte Tesla",
-      "source": "Cision News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEt2dDNVdzMxS0FwZFpiSGkzeGxkVFoxSXA1VnNsX3duSXZzVGRqd3pvc2cwSjItMmdIbFBSVmNMNlI5VlBkNjZ4RzdWNnhSc3lQYjQ3YjBTWl9SazJWT2JPeS1NcmROVmY2aVlPSFA5Y3o0U3ZheGk0VXlSTGRlWW1idzU3VEdTWEd5YmY0eHdEbG5uZ1hlUUg2Z1NORnVXX1BPRktEWkg3TlB1alEwMXBrUFF5OUN2TVhrbQ?oc=5",
-      "published": "2026-12-01T06:30:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Nordnet-kundene kjøpte Nvidia og energiaksjer i november – og solgte Tesla",
@@ -415,14 +423,6 @@
       "title": "Nordtech förvärvar mjukvarubolaget Real",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFhfMnNJVEZVU1lVOTR5czNIMGlSb3oxNkZpdGFnTURhN0tEZ1cwXzFVWUV2cUhYUGc1bkpPS3pWVlJsSjJmazFVUnJxeEU3VUNhb0hLVXJjTU1JOHBvRndlcW9jVDk3QkhDVGhyS284UGdtMTA4TlpoYkVsaWh1a3pwQQ?oc=5",
-      "published": "2026-11-30T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Utrikesministern lämnar politiken: ”Enorm tacksamhet”",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmF0cFRpWUc0ZnFFSm1kOG5pYkFMRGw0LXFfbjNwTG8wV3dpUjVKWGdvUTBtTzZEN09Ub1lmMktnSUMtN2dqSGtPM2xQUU1udC0zZWt2Q29TeDNPV21MZGpiMEhZdzlNN3Q3dFc4TU04SE44SGZibjhxbm9WbVlSa2JlMTRQWWVSWVdzdFNqbXg4UQ?oc=5",
       "published": "2026-11-30T08:00:00Z"
     },
     {
@@ -448,14 +448,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnFOcVF5VWtENkRzaHBRSFNId2hzaEJCQ3U5RC1ZQlBpZVVJT2FQSUdJdXgyTjJJLXo4dTVPcFYweER1RkhEdXpMUkJ4NXZlTi13dDZDYWc0U3lOclk2cTZVMW5DSmdnVVhQck10VDlNWWFHTHdmbkpfeHpOcnhaX19Na0VBX0tyd2ZxZUNveFQyYzllU21TbzF5LXRHUE5EdklORWNQOGRGekE?oc=5",
       "published": "2026-11-29T07:04:33Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Källor: Kan bli ministerstrid mellan C och KD",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdmZGVFFBVlpyc2lKNWdfdmpJUUxsUFlibEZ4THdMMmN6aFZsdlpKQ24zNXlkQUZiSTQ5RDlvellKWEhmOFNvNEI3UzVzS3BpUXgzTURIcHFYTWF4YzdkakJxUkhZODFQVXZB?oc=5",
-      "published": "2026-11-28T09:22:53Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -506,12 +498,12 @@
       "published": "2026-11-26T14:46:24Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec: Starter bygging av 126 mw-solkraftverk i Sør-Afrika",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUklwMENqLVFHa1BqRW5XRFJTNUJVNW9EeXp2amthblBaVmd5Z1VqYkVOdmZ1S0RId1RBTkVWWTBLMER2dUdvZ3FfTG1xSUdwR3lqT3FzU3V5MkdXUUpuSDVYT0V2ajN0QkhmRlVtUk4yM2k4R3pIZ3JLNDFILWMzSUtWX2Y0cTRnSks2QnZzOE1PUFBWUnl1cFJKRGVpYlBYV1BzcDAyeHB1TkxqNTBF?oc=5",
-      "published": "2026-11-26T09:14:57Z"
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
+      "published": "2026-11-26T08:00:00Z"
     },
     {
       "ticker": "ATIC.ST",
