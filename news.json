@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:42:05Z",
+  "updated": "2026-12-06T18:44:35Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -234,14 +234,6 @@
       "published": "2026-12-03T08:00:00Z"
     },
     {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Kurskrasch i Vimab – riskerar sparkas ut från First North",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFpzTlJCeThMbGVabTl4UGIzd2VrR3E1aDlPQURxS1lkYXlBVEN6NE1pMm5PR3lCcVFEOHpvZ1lLZHdSbGlaeXc5Wk9rREVTMHpkWmhnaUl3cjNjNXp3c0MyUlFyU0lmelV4ZmtQM2FoYmw5M1A2cVhIa18tTWNuWlY3a2tFcGlQTW1NeHJGTXNsdG4tYzl1ag?oc=5",
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "FJORD DEFENCE: SB1 MARKETS NEDJUSTERER KURSMÅL TIL 20 (21)",
@@ -428,14 +420,6 @@
     {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
-      "title": "Utrikesministern lämnar politiken: ”Enorm tacksamhet”",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmF0cFRpWUc0ZnFFSm1kOG5pYkFMRGw0LXFfbjNwTG8wV3dpUjVKWGdvUTBtTzZEN09Ub1lmMktnSUMtN2dqSGtPM2xQUU1udC0zZWt2Q29TeDNPV21MZGpiMEhZdzlNN3Q3dFc4TU04SE44SGZibjhxbm9WbVlSa2JlMTRQWWVSWVdzdFNqbXg4UQ?oc=5",
-      "published": "2026-11-30T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
       "title": "Techsektorns comeback lyfter Wall Street",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckpCR2szV2RtSmtRU004U1J5cUlheTJRTF9IeWtWYkRyRHROc1cyZm1VUVZaVkdPZHEyYU9pZWFQaEVXbTFRWjYwUlB5cWQzMlV6R3lielpGOURZTHRjVEdmRXBubVJteXB4SGJCNmZQdEg0M1J0YTRHZVlqQmVuTDlKU20?oc=5",
@@ -536,6 +520,22 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Swedbank Robur flaggar upp i Mips",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44RWRLekFHRnpDdFp1Vl8zTm44Y2tpX1Y0a2x2NVBtWF9DT2d1Uk9FZXRhR2xIZ2dIZzJfNk9SejM0LS1pbC1sRmE5NnJGU0ZLUE05QlpnUFhlYjhObFFqRXJWNDd1a2w5b1hhRXkxVjJndXhjY24xVE5sRQ?oc=5",
+      "published": "2026-11-24T11:53:39Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Attendo avslutar hemtjänstavtal med Göteborgs stad",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEJTUkE1R05vemZqY0tEOGZDb1lrc0dFdFF4alViSV9JdVQ2cy0yejZUX0p4RDdYZE1pOGRrSHd0aURFU1B5MFBQdm85Y3NNMDJHeXVLb0RFYlBTVER2MHdibkRCSWxZOUdLaURWSWlnLTdhRk1xUkNfT3I3VVZqZHBGZ3g3VDdmQzlmS0JSODFWQQ?oc=5",
+      "published": "2026-11-24T10:58:38Z"
     },
     {
       "ticker": "STRO.OL",
