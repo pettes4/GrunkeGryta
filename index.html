@@ -1329,6 +1329,28 @@ function renderForecast() {
     .map((l) => `<dt>${stockLink(l.name, l.name)}</dt><dd>${nok.format(l.amount)} kr</dd>`).join("");
 }
 
+// Without Yahoo data: estimate from the payouts you received yourself.
+// 1. Payouts on the same day (dividend, withholding tax, capital return) count as one payout.
+// 2. How often the company pays = 365 days / average time between its last few payouts
+//    (about 90 days -> 4 a year, about 180 -> 2, more -> 1).
+// 3. Expected per share = the sum of that many of the most recent payouts.
+// A last payout more than 15 months ago counts as stopped.
+function perShareFromOwnPayouts(stock) {
+  const byDay = {};
+  stock.payouts.filter((p) => p.type !== "settlement" && p.shares > 0)
+    .forEach((p) => { byDay[p.date] = (byDay[p.date] || 0) + p.amount / p.shares; });
+  const payouts = Object.entries(byDay).map(([d, perShare]) => ({ t: localDate(d), perShare })).sort((a, b) => a.t - b.t);
+  if (!payouts.length) return 0;
+
+  const stale = new Date(); stale.setMonth(stale.getMonth() - 15);
+  if (payouts[payouts.length - 1].t < stale) return 0;
+
+  const recent = payouts.slice(-5);
+  const gaps = recent.slice(1).map((p, i) => (p.t - recent[i].t) / 86400000);
+  const perYear = gaps.length ? Math.min(12, Math.max(1, Math.round(365 / (gaps.reduce((s, g) => s + g, 0) / gaps.length)))) : 1;
+  return payouts.slice(-perYear).reduce((sum, p) => sum + p.perShare, 0);
+}
+
 // Expected payout per share over the next year, in NOK after withholding tax.
 // Uses what the company paid per share in the last 12 months (Yahoo), whether or not you owned it then.
 // Falls back to the payouts you received yourself when Yahoo has no dividend history.
@@ -1337,9 +1359,7 @@ function expectedPerShare(row, stock, since) {
   const yahoo = marketHistory && marketHistory.dividends && marketHistory.dividends[row.name];
   const exDates = yahoo ? yahoo.per_share.map(([d, a]) => ({ t: localDate(d), a })).filter((d) => d.t >= since) : [];
 
-  if (!exDates.length) {
-    return own.filter((p) => p.type !== "settlement").reduce((sum, p) => sum + p.amount / p.shares, 0);
-  }
+  if (!exDates.length) return perShareFromOwnPayouts(stock);
 
   // withholding tax: the share you have actually paid on this stock's dividends before (0 for Norwegian stocks)
   const paid = stock.payouts.filter((p) => p.type === "dividend").reduce((s, p) => s + p.amount, 0);
