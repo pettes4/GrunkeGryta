@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:42:58Z",
+  "updated": "2026-12-06T16:44:15Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -231,14 +231,6 @@
       "title": "Gentoo Medias vd köper aktier för 0,6 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0FZQTR4eG8wMjZSaVNqS0RQUlhyNGF2dDAxeG9jTDRCRjJBLThnZWJLRGFrZFVKM1pRREdxaU1CT0ZIazdLcmlhQnFGaWxfTDZHcU1zbkJlMXctb3RBNm45TDdaZ3ExQ2d2a2pZVlkwYkRQWGl1Rk1NWkRpRmxKbFpwOW1kLXFUT3RN?oc=5",
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Kurskrasch i Vimab – riskerar sparkas ut från First North",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFpzTlJCeThMbGVabTl4UGIzd2VrR3E1aDlPQURxS1lkYXlBVEN6NE1pMm5PR3lCcVFEOHpvZ1lLZHdSbGlaeXc5Wk9rREVTMHpkWmhnaUl3cjNjNXp3c0MyUlFyU0lmelV4ZmtQM2FoYmw5M1A2cVhIa18tTWNuWlY3a2tFcGlQTW1NeHJGTXNsdG4tYzl1ag?oc=5",
       "published": "2026-12-03T08:00:00Z"
     },
     {
@@ -536,6 +528,14 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Attendo avslutar hemtjänstavtal med Göteborgs stad",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEJTUkE1R05vemZqY0tEOGZDb1lrc0dFdFF4alViSV9JdVQ2cy0yejZUX0p4RDdYZE1pOGRrSHd0aURFU1B5MFBQdm85Y3NNMDJHeXVLb0RFYlBTVER2MHdibkRCSWxZOUdLaURWSWlnLTdhRk1xUkNfT3I3VVZqZHBGZ3g3VDdmQzlmS0JSODFWQQ?oc=5",
+      "published": "2026-11-24T10:58:38Z"
     },
     {
       "ticker": "STRO.OL",
