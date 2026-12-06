@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:17:30Z",
+  "updated": "2026-12-06T09:49:17Z",
   "items": [
     {
       "ticker": "NOVO-B.CO",
@@ -250,6 +250,14 @@
       "published": "2026-12-03T07:49:10Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "NORGE: RISIKOEN FOR FINANSIELL USTABILITET INTERNASJONALT HAR ØKT -FINANSTILSYNET",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSklfVVY4UlZHWE1LY2pYeXhtWDlVNzJWMnNDd2VQbzQ4aTU5ZHA2WU5yck9GdU5EZGxWUG1udnJZeHFDVG5zX29YQWxoQ002NzV1NW9KOFlPU0RwNzVPWnJrVkR0MjR4YzdnMGp4Q01xNjNJZjNucS1lRXhNTzZNVm11RV9VRkd4ZkRhblEzVlYyZGFSTnBKbWl1OW9KamxtQmJTWS1ISVNTTXJYWjZBQ1FIakxFZTNTM1J4N2pTVzd6TXJ2UnRtemFqdw?oc=5",
+      "published": "2026-12-03T07:28:40Z"
+    },
+    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Ny USA-seier for Novo Nordisk",
@@ -400,14 +408,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzJrVUFGUGg0RnZkaWJIX3RvQXBFU1drdmQ4ek53dEdLMnRmaXpuZWJjc0ZpUVVPalI2MlNXYjhGVVhFVDJWQlJ2UHYwazFQckVoelZleHVmZ0VJXy1mc3p1R0FpU1BZM0FFSWhMZmktanF0Vy05RThlUVg1NWw5aXVmRy14UzZpOVlTT0txVVBMVkViOUZKUnN3?oc=5",
       "published": "2026-12-01T07:23:38Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Nordnet-kundene kjøpte Nvidia og energiaksjer i november – og solgte Tesla",
-      "source": "Cision News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEt2dDNVdzMxS0FwZFpiSGkzeGxkVFoxSXA1VnNsX3duSXZzVGRqd3pvc2cwSjItMmdIbFBSVmNMNlI5VlBkNjZ4RzdWNnhSc3lQYjQ3YjBTWl9SazJWT2JPeS1NcmROVmY2aVlPSFA5Y3o0U3ZheGk0VXlSTGRlWW1idzU3VEdTWEd5YmY0eHdEbG5uZ1hlUUg2Z1NORnVXX1BPRktEWkg3TlB1alEwMXBrUFF5OUN2TVhrbQ?oc=5",
-      "published": "2026-12-01T06:30:00Z"
     },
     {
       "ticker": "ATIC.ST",
