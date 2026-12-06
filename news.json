@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:59:01Z",
+  "updated": "2026-12-06T05:55:04Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -226,6 +226,14 @@
       "published": "2026-12-03T13:14:04Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Oslo Børs faller: Oljefall tynger tungvekter – gruveaksje stuper",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekpSdDZIejkxb2dEbVJMMkdac2lHN1I0dUpJWXp4ZkdkNXdHOWplSkVsV04zUlVZQlVRTzVMOTZJT2dWUDRTNzZQLUhqN25xWTBUMl9BTEtYbFBWVFlSRElaelViQk9iUHRteWV4THZicTJ3bzdRYUVYS2MwSjd0ZFVHdGtxV3BHaVBxcWt4dzdGVEl6WDhfcVJhRjBKRjQydU9GM0RqVnAwaGdlMVRiX2Nyd1ozUQ?oc=5",
+      "published": "2026-12-03T11:38:56Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "«Protector-klubben»: Kjendisinvestorer cashet inn kultaksje",
@@ -354,14 +362,6 @@
       "published": "2026-12-01T11:53:45Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "NORWEGIAN: KONKURRANSETILSYNET GJENNOMFØRER UANMELDT TILSYN",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUhUSFN1SzREaVE4TmY4a1g2VWNnTGRaUEk0SzFxT3lpVW9CbFRWc1VmUUdDUExxaC1RNXlzWHJia21UU3Y2aTl3emoyTDVZUnVBeGhZUnZ5RjFWZWxpaXJxalY3bUNWeHRua1hJR2FIcU5ZT1E4NXptc1NsYlkwa2pyeG4wNkhZcXJfM3lMNkUtREdEeEdQd3oyamZ5enkzZVV3am9XcFVNbGl4dy1V?oc=5",
-      "published": "2026-12-01T11:08:31Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "BØRS: FEARNLEY TAR INN 7 AKSJER BLANT SINE TOPPVALG, 6 GÅR UT",
@@ -394,14 +394,6 @@
       "published": "2026-12-01T07:23:38Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Nordnet-kundene kjøpte Nvidia og energiaksjer i november – og solgte Tesla",
-      "source": "Cision News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEt2dDNVdzMxS0FwZFpiSGkzeGxkVFoxSXA1VnNsX3duSXZzVGRqd3pvc2cwSjItMmdIbFBSVmNMNlI5VlBkNjZ4RzdWNnhSc3lQYjQ3YjBTWl9SazJWT2JPeS1NcmROVmY2aVlPSFA5Y3o0U3ZheGk0VXlSTGRlWW1idzU3VEdTWEd5YmY0eHdEbG5uZ1hlUUg2Z1NORnVXX1BPRktEWkg3TlB1alEwMXBrUFF5OUN2TVhrbQ?oc=5",
-      "published": "2026-12-01T06:30:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Nordnet-kundene kjøpte Nvidia og energiaksjer i november – og solgte Tesla",
@@ -424,6 +416,14 @@
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmF0cFRpWUc0ZnFFSm1kOG5pYkFMRGw0LXFfbjNwTG8wV3dpUjVKWGdvUTBtTzZEN09Ub1lmMktnSUMtN2dqSGtPM2xQUU1udC0zZWt2Q29TeDNPV21MZGpiMEhZdzlNN3Q3dFc4TU04SE44SGZibjhxbm9WbVlSa2JlMTRQWWVSWVdzdFNqbXg4UQ?oc=5",
       "published": "2026-11-30T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Disse flyaksjene har størst oppside",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUlZek1UQU1TZWpLYjRKNWM3dXh3dXlKaWd6MlRMRmNfTC1UeVByVDhYdl9JVENmRnkxUVhyNEM3MDJqSTZhUEFSTUdnRGV6VVhUZmYtQXEzbl9CSXlOTzNGRVI0V25GZlVOZlpZWHVidjlXZmZkbkxwMHlLMDk3cDhB?oc=5",
+      "published": "2026-11-29T15:09:58Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -490,6 +490,14 @@
       "published": "2026-11-27T08:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Norwegian Air Shuttle ASA (NAS) - Approval and publication of prospectus supplement",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcC1ZM1VTMnItX0hMYTFzMnBoOHhYZktHTmU2MnZDd2g0YVVOYVdmUDN4WmFzMlF1bkhjOExIOXB4S2llaUNWdzU3dkpTSHJ3elczcUhhSE5IUGs3MmpHNzJjekZUcWFQMjM0ekQ1Qmh3cVU4RVI3UW5ZZlYwczdscXNxRWZ0S0cwRXYzV1dqdDQ4QUR0SUkwbG53MW1GbjlxUTFWV0lOZjNvNlRpaU1EUnZWd21kS1NqdjFiUlZrZU5zeGV4aS14S1RZYlZQZ3lUV2RHS0x2MHdPOTNTTXJlN2FwQ0hHZGNTRkZSekFXa2c1Nm9fc2d3VngyZ0szQQ?oc=5",
+      "published": "2026-11-26T15:50:00Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "H&M-chef blir ny vd för Nelly – ”Gedigen erfarenhet”",
@@ -503,14 +511,6 @@
       "title": "Lägre omsättning från byggbolaget",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
-      "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSW9qaWp2NnpURzVIa0NpUy05cGdmYXlTYmRqbzBZQmFPMWY4Mm5sNmhhUm1EVlk5TzIzZFlkMElpcl9YSU11M2xBZDU5X0EweTdwak5IMUFjbk5UekFOcmFJd0JxZjdaN2hsaW5KUzVfdFNPYnI1WS1nY0JnVVFrVmIxVlpnTlNQS2Z2aHB5RXItNEd6RXo5bzllaE1nNFA2ZXlUR3hLQVFJdGhZYngweTNvMy1adkpBOG5sZld3QUw2YWlKNWdGaA?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
