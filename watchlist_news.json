@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:20:02Z",
+  "updated": "2026-12-07T04:04:31Z",
   "items": [
     {
       "ticker": "ASML",
@@ -8,14 +8,6 @@
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY21pN3VpcGtBY2lBTG1rODFMY19DbEdjSEE3VG1yemlka1JPZjBvMm1TSUFtdGRlWVdSa1NMR0tKNlYyMUgtUG5xOUkyU1hYMGZNSUs4cnFlU0pHaHJqNm5FNFBSVVBORmlNcUV4Ni04ZmQ2TTR6OVRONU5ZVEhPUG1kRXlsNy1pRTZaU2tScHRzWWpuNVQ5Vm12VlhRendUUkNTZktpLW5vbVNsVUxTOFVZN3hMdklqQlpodzBMZEY?oc=5",
       "published": "2026-12-06T16:44:01Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML to PYG | Convert ASML Holding N.V. - New York Registry Shares to Paraguayan Guarani",
-      "source": "OKX",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOR1ZycGx3ZG5KVjB3RGJTcjJ0by0xczdkX3M5MHpwWm1sSTFQa2F6cDlaSFotTzZ5XzFQZFJPQzNoV3RNNlR1ZXBkZ3p1NEtzc3FqbWRiQkszekJxRmhR?oc=5",
-      "published": "2026-12-06T00:00:00Z"
     },
     {
       "ticker": "ASML",
@@ -32,6 +24,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRnNXbDFuZUhnQ1ZOTDBtTG40ZFhuVWYtT2Y0N1NOYkt6eEsxWTdRbFRDNzdqV09mVUx2LXRFOEJiTVlXTjV0aFRvYnBrOXVISzZHdkhiUFBYRmQ3RXd4NWxrRWNtbWM3bWZJN2tpRGdiSDhLOGpLdGdfRTBlNGdic2NIUDBnTEF5SHlTLUVaOW43R3N4RnYzLTEzZU9rOGs4cTJEaU95VF80dVN4Tm5Ldkd6UWMzMVBYVFhWeEVPdEVWWTJmblpJRUo2OVhVb1JiYWVqRkhjRDR1MDN2c0FFbnh4MHlERHRTQUE?oc=5",
       "published": "2026-12-05T07:02:09Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. (ASML) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xYTJNLWlrdEl5bkZ5REJDbzVqREU2amNmcFY1bXp3TU5fQjJfaWtlTUN2NHViZUVtTmIxV18zWUZ5QWx4Y0lRWTJmcHhXQTREcHc?oc=5",
+      "published": "2026-12-05T02:11:01Z"
     },
     {
       "ticker": "ASML",
@@ -92,18 +92,18 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Forsvarsaksjer stuper – Kongsberg setter rekord",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2tXcE1RZTZnQnEzUmpLX1dXXzU0aVc0X1R2c1ZxMDE2LW5RZWNJTFN6eHJCSC1HMXRIQVR6eUpyMFlDOG9GclpNTTJDSXlVeXZraEt2bV9FUHJyUlRhOTlqQ3RseE1QbGhhQk9mZ1l3SlhzTmtwaGRZOGRFYnNLNTdXenBrWGE4aTB4Njl3emlOWGpQV2JTM3ZFdEV4Vzl1T3B3?oc=5",
-      "published": "2026-11-30T12:35:42Z"
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-01T13:42:19Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Torstein Ingvald Tvenge",
+      "title": "Forsvarsaksjer stuper – Kongsberg setter rekord",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOemdZOEpKaWdKVXpLR3ZwUGNxLTJYX3pleGNIYmVJWGJwcHgyVXJNck1yWFVTSGFPMnVZTG03b3VPNGhYeXF2d3F1Z3drRVl2YmszRlcyWGxqZGZxMXU4UjR5V0hJa3h4eU9Gai1KNldQYXFiUkhTQUxuYWVpN2NTbWVFczdJWTFJQkJwcEMxVC0yM0Q0Ukd1STlyckFtWFNzdF82Zms4bXh3THB3S0ZyVnFra2FNSWtTbUlmRmoyN2w5Qkp3OS1qS2pTWExLZExnNFRfNmlsU0RWaU0?oc=5",
-      "published": "2026-11-28T08:35:17Z"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2tXcE1RZTZnQnEzUmpLX1dXXzU0aVc0X1R2c1ZxMDE2LW5RZWNJTFN6eHJCSC1HMXRIQVR6eUpyMFlDOG9GclpNTTJDSXlVeXZraEt2bV9FUHJyUlRhOTlqQ3RseE1QbGhhQk9mZ1l3SlhzTmtwaGRZOGRFYnNLNTdXenBrWGE4aTB4Njl3emlOWGpQV2JTM3ZFdEV4Vzl1T3B3?oc=5",
+      "published": "2026-11-30T12:35:42Z"
     },
     {
       "ticker": "KMAR.OL",
