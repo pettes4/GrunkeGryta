@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:40:38Z",
+  "updated": "2026-12-07T01:00:04Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -378,14 +378,6 @@
       "published": "2026-12-01T11:08:31Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "BØRS: FEARNLEY TAR INN 7 AKSJER BLANT SINE TOPPVALG, 6 GÅR UT",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWFVKZHh3RjhiUThrblpHQ2VjdWt5bTJ0OXBtc2l5eXVWTkhPUUczcXRpZ3FKejd4cEE4ZzlWdnQ1Qm5LbUV0LUNNbUlreEV4cmFhWmJyTVhhcFJjNklVRURZREZYS2FfbW1kUTZlRGhxNExsckwzYzUxYmcwRFdiWW5aQzNra1NsTkV3WVZkUVlXb2pvLVJ0aTV1dWJzSFN0UWZ1MmJuZnF0N0NWa1RPWg?oc=5",
-      "published": "2026-12-01T08:11:22Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Paretos portfölj fylls med fyra nya aktier",
@@ -496,6 +488,14 @@
       "source": "Habit",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYm5uZGFuZ0xzYVVrSDRUemlVY3dMa09XQU9iRzFMV0lZdHkyMk9mR21VZU9MemRZNkdCVkVyUnZobm9WV1dYY1lLS0xmbXlHZnlaTlJpM1RSZ2hZdGp2UXFNT1Zja21FVlVNUlI4Uk1TNkFtc2xoTnJyX2FiWVBLMV9zOEJLaXEzZGdjck9NaVg?oc=5",
       "published": "2026-11-26T14:46:24Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec: Starter bygging av 126 mw-solkraftverk i Sør-Afrika",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUklwMENqLVFHa1BqRW5XRFJTNUJVNW9EeXp2amthblBaVmd5Z1VqYkVOdmZ1S0RId1RBTkVWWTBLMER2dUdvZ3FfTG1xSUdwR3lqT3FzU3V5MkdXUUpuSDVYT0V2ajN0QkhmRlVtUk4yM2k4R3pIZ3JLNDFILWMzSUtWX2Y0cTRnSks2QnZzOE1PUFBWUnl1cFJKRGVpYlBYV1BzcDAyeHB1TkxqNTBF?oc=5",
+      "published": "2026-11-26T09:14:57Z"
     },
     {
       "ticker": "ATIC.ST",

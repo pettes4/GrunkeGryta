@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:40:22Z",
+ "updated": "2026-12-07T00:59:47Z",
  "items": [
   {
    "ticker": "ASML",
@@ -8,14 +8,14 @@
     {
      "by": "Petter",
      "reason": "Lager maskiner som produserer databrikker for KI.",
-     "date": "2026-12-06"
+     "date": "2026-12-07"
     }
    ],
    "currency": "USD",
    "exchange": "NMS",
    "price": 1323.35,
    "previous_close": 1368.219970703125,
-   "added": "2026-12-06",
+   "added": "2026-12-07",
    "added_price": 1323.3499755859375,
    "daily": [
     [
@@ -2065,14 +2065,14 @@
     {
      "by": "Bastian",
      "reason": "Mulig noe undervurdert",
-     "date": "2026-12-06"
+     "date": "2026-12-07"
     }
    ],
    "currency": "NOK",
    "exchange": "OSL",
    "price": 59.72,
    "previous_close": 61.20000076293945,
-   "added": "2026-12-06",
+   "added": "2026-12-07",
    "added_price": 59.720001220703125,
    "daily": [
     [
@@ -2721,14 +2721,14 @@
     {
      "by": "Bastian",
      "reason": "Mulig undervurdert",
-     "date": "2026-12-06"
+     "date": "2026-12-07"
     }
    ],
    "currency": "NOK",
    "exchange": "OSL",
    "price": 16.33,
    "previous_close": 16.59000015258789,
-   "added": "2026-12-06",
+   "added": "2026-12-07",
    "added_price": 16.329999923706055,
    "daily": [
     [
