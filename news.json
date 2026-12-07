@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:52:18Z",
+  "updated": "2026-12-07T21:54:50Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -16,6 +16,14 @@
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T15:58:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "KOMMENTAR: BRED OPPGANG PÅ OSLO BØRS MANDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1Rnc0puYTRRUzRwT21jY0lNQUVlMGNCLTBwNE1WZmEwZHNyYzdqX0xJc2QxS3BjbW4tMWFJakxVN25tbTN1dkhBZFNIM0tpSGcwZjFwR250dENPZ013WjF4NnhxV3RsT2F5RHdHTG1Wd2R0ZGZiR183RHpqSkJNV1AyQ1VBMzByWjFDMFBzRkJmQU54Q3VJbUNB?oc=5",
+      "published": "2026-12-07T15:36:07Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -60,6 +68,14 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Storbank oppgraderer Vår: Venter saftige utbyttter",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnZTalkwZnRHVEs4RGVnajdVRkNjMklfcnR6Q2dXWlBGRzl3OHl0V2NYdEFCcFJfQlhzMUtxTmdKMXZZQmdXTTZmSUN3cVB2a1RzSXlnRTdGa1dCUGFhUURxV2Fka2NFcU1UbU5XT0pNZkRlVjh3TTI2OVljNmYxdmNhbDBGakRMVlQ3TGZZY0luSzJIaW1LeWNjdXJtZTNlTWt3aGtn?oc=5",
+      "published": "2026-12-07T07:35:01Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "VÅR ENERGI: RBC CAPITAL MARKETS OPPGRADERER TIL OUTPERFORM",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGQtaGx1ZDlhT3ZPbWlPUlVLbmk0TnVocGJPYnNZZkFNWnJUd2JWQ2NPYWRkdk9jMHRhd0JMcUl3R3JYeHp0TkxfeGpnUVY5UmJ6OVMyc0RxRzBaZ2lWSzVyQW11cVJrOTJxMzh4VnA1YmhvSTI3ZmxQN3duM2VzY3RSallFbU56Z0hvRFU4THJVR3BCWU43VU5maVNtdjFfOEZnaFRxelltX3RPVEE?oc=5",
@@ -74,12 +90,12 @@
       "published": "2026-12-07T06:25:59Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Petoro-sjefen mener antall aktører på sokkelen ikke er det viktigste",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zd0w5N2QzYUhpQ1BuY1lvR0Z1ZlVETVRMX1RzSWxDTTZIWkNJRWZNakdYMUZnNE9wMElKRno2UGFpTVJ3T2pQODM1Q1ROTUZKU3Nzc3NRN2NMSXVWa0twbWIweGZuYUhNWVkwWA?oc=5",
-      "published": "2026-12-07T05:37:56Z"
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
+      "published": "2026-12-07T06:05:49Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -104,14 +120,6 @@
       "source": "Aftenposten",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
       "published": "2026-12-06T07:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Her er planen når Vår Energi overtar ConocoPhillips",
-      "source": "Stavanger Aftenblad",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlY3U0dEY2hCSWxLQlRiSmwwOEV5WVEzcC04SWsxQjV0UHhudFN6alJjbVMtMFZxU0NyZlVIcHkxMk53ZjJ5eVl4LVdfYXIzT0R6bGpXcVc5WUxoNVFSMXpoc2RLZjZqc1paX0d0TjkzbmtNQ1VfYW5XZWVSRHJWMjNlWnJKd0RHMGJYeXRUNzJwZnBXQUZVajBINlJpdw?oc=5",
-      "published": "2026-12-06T06:17:53Z"
     },
     {
       "ticker": "PROT.OL",
@@ -362,6 +370,14 @@
       "published": "2026-12-02T12:19:59Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2h1NHdheElVSFB6SVZmQk1lVlg4anM3Wjg5MEVFUV9Jb0hxNzFFUXlPcWNoMm8tX1plMzRoZFBwWDJ0bFQ5NnBIeXZrT2daaUM2X291Ul8tUE80Smpyb0RCRmxxX0o5ZmN3REswWkxNTDlBZlRaMkV1a2M4d2toV2lnZjhPR1ZPUDV3WTJzNzl2VC05UDItYk5B?oc=5",
+      "published": "2026-12-02T07:43:05Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "SCATEC: ARCTIC OPPJUSTERER FILIPPINENE-ESTIMATER, ØKER KURSMÅL",
@@ -392,14 +408,6 @@
       "source": "Finans Norge",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1htQzdscTY4NHBEc2RxaWFzWWJEejlkckdvTWNJaEVoRUw2cXBLUWVCR09UQk8yTjd5QnpHbjR5S2NKXy1HRHpmc1RmRkNxNk54ZFZiRF9abVhzZWx6STUwNFdtZ0ZhSk9tYzR5bEhMcWJzclBQYTV4MThrVm4zZWg1cWduSDFtWnpqWFhUOXM1ZmFNV05kdm1IQlVVem9fY25xMzJB?oc=5",
       "published": "2026-12-01T11:53:45Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
-      "published": "2026-12-01T11:26:33Z"
     },
     {
       "ticker": "NAS.OL",
@@ -476,14 +484,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "EU: FORBEREDER NY MILLIARDPAKKE FOR Å REDUSERE MILITÆR AVHENGIGHET AV USA -BN",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1o1RGZpNjFMTzRVX0owcnVSSDlrZ0dVZDNoN3NEaTNydk15d1c4V1p5VFlxME04RVJESFI2WU5DT1hGM25rdTY1eW5sRmMwOXFHN19DVkJsTzFyb2poY2liTlVWcy1pT3VFR3BCbXNTZnBSS05zalY5aXMtWFZiT29takhHQzgyZmdzMC1Zc0s4QzdLeHpSWENtcDI2cWlXbE9hczZVRXU2d2lNN0VicjZ6amU0dFZaeWlEczUxSjVsQ0xObjg0?oc=5",
-      "published": "2026-11-27T08:21:15Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
       "title": "Innsideporteføljen tar gevinst i to aksjer – satser på forsvar og Trøim",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVS1fWHRPWDlGdHE3Q1hYd3FGdlg4bUxUZG1keG95RDNVR2ZoWU5SNnNuQWJhdU5IcC0xV291NjQtdW11bWJGcW9aQ0NhM0gxbmRFOF9JQ2ZuWkpnem9sc2R1MjUyQWFORlp2TGhPQXNjQU5VOS0tWGN6aWU1NVZUa3ZDNEdab3FzSms0UHZNeXdyYm1tclkyWmF6QVFLdEdMSUJzb3VyTVdWOXJHQjg4WU4xTjQ4cUZHbTQtRlA2amQ?oc=5",
@@ -511,6 +511,14 @@
       "title": "Lägre omsättning från byggbolaget",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSW9qaWp2NnpURzVIa0NpUy05cGdmYXlTYmRqbzBZQmFPMWY4Mm5sNmhhUm1EVlk5TzIzZFlkMElpcl9YSU11M2xBZDU5X0EweTdwak5IMUFjbk5UekFOcmFJd0JxZjdaN2hsaW5KUzVfdFNPYnI1WS1nY0JnVVFrVmIxVlpnTlNQS2Z2aHB5RXItNEd6RXo5bzllaE1nNFA2ZXlUR3hLQVFJdGhZYngweTNvMy1adkpBOG5sZld3QUw2YWlKNWdGaA?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:52:23Z",
+  "updated": "2026-12-07T21:54:55Z",
   "items": [
     {
       "ticker": "NDRA",
@@ -37,7 +37,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Dutch Trade Minister to Visit US to Stop ASML Export Curbs",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGhKRlE2R3ppQlpXODhneWphMEx1c3owc0ZJT1BGaVFYeXo4Wi1MR2dMOXVHQ1NoUHFSN3JJYnZHb2VpTU9FdWd4amhFLWhFYkNacTRQUk9TNjVWRUMzaUR0NzJvdEdZcmNEa2RCUTlLS1lSVTVLa1BTbW4wN2lHWEgtRk1DVUJ6c1NJNVV6S0tRSnpYN1I5ZWZITTlzYm04S3JMRl9RT2hWQTFrT3c?oc=5",
       "published": "2026-12-07T12:04:29Z"
     },
@@ -53,7 +53,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "The Nvidia Scandal Is Dragging in Innocent Europeans",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGxMQ0ZFVUhad2YxV0N6a3JDQ2xpTjd4eE9URjg1Q2tvejZaMUlMYmxUR3BtRGlwbW9iRldhMnhCYWkxMFo4SFNsc0htdWl6Y21feU5pWkQya2Y3c0ZmOE1kUTZzZV8tYVQ1dlkwZ3RNOFNuOEpJbGN6bkRoOEMwTzZUVmc5N3F5SzdyN3ZFWk9lRUhOYThzbGp3elNHbmV0UVp0ZHJFNzRXbWZEWF9heWEzeUUyYkNpbGNZTQ?oc=5",
       "published": "2026-12-07T05:00:00Z"
     },
@@ -82,14 +82,6 @@
       "published": "2026-12-06T16:44:01Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Live ENDRA Life Sciences Inc. (NDRA) Technical Analysis",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0aExyX016NV94RnhlVjllWno3OHd0NEl4Zl9OSUhUelVuSndIUGJ5Z01wNnFJaVg2Sk9oZFJWVG1lOWRweEpBRC1mc0g4UmtYUXJuTFRHdXZwTnhDMDNHYV91bHJrdVVxc3RzSnYyRQ?oc=5",
-      "published": "2026-12-05T16:25:51Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Eivind Reiten om fallgrubene for Kongsberg Gruppen: – Kjøper ikke missiler for å være snille med oss",
@@ -104,6 +96,14 @@
       "source": "StockInvest.us",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrblBzclIwMDhldGhwVTZnQWdXN1NNQm9pUnpNX2hWU3NWSFF4MUYzLUVOMTkyTE40NkFZd3R1ZGY2cHh5SndmNA?oc=5",
       "published": "2026-12-04T22:32:09Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-04T16:43:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -133,9 +133,9 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes postpones annual stockholder meeting to December 21 By Investing.com",
-      "source": "Investing.com UK",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaFJvbl9waVBOb2wtMUJ1SVZHYU1ESnRDY3hsZk8xN1cwUnVaclIxT0dqbTFEdmFzeXlBcG5ta19WZHVUd0hXcUt4Q0JkYjlKRG9PYmRMNUFlOVlBdmZCeVlsc1JfNGJPc3UyT2xSR3VkSG5zRXVGWW14RDRYR0ZlNVlTdk9LZHY0czdhNDdwQzFKTkswb3dBdUpOZVBEb05EUm5MNFkycjNIbHlfSWVEVHdhWWdPdWJMd05sclE1UWRoVmM?oc=5",
-      "published": "2026-12-02T11:14:00Z"
+      "source": "Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEw4bzVuUjQxTUIwbThUY21YeF9iRmlLbmszWVF1SGxkOTBWalBod2lOSGU1RFFTbmp5QTB6SUxOa2xyaXgzclgyc3Nxd25ycXV4QzJOMGZtNF9CZG4yRFE0ZUV4dC1FaElDSGhFSlBFM3lPQVM2WllhOWJsSU9XY3dWaEZNTENSdTVsTGplVE1wNHowVnpOMVIzOVFkYU5NZGx0NmpxZUpqLTFwQ1ZrNURTVG9PaFhVYk9XdHNvSUtCVGc?oc=5",
+      "published": "2026-12-02T11:20:23Z"
     },
     {
       "ticker": "NDRA",
@@ -148,18 +148,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "A new CEO starts Dec. 1 at ASP Isotopes (ASPI) unit Renergen, where Jeremy Patullo became CFO Sept. 1.",
+      "title": "A helium producer’s new chief worked with teams that made 272 discoveries in 15 countries.",
       "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1ZvSDlESXJhSnRLQmhVdk53UmcwR1dQSC1TcmthWmpLakF1TWpvX2VVekV3TG8xajhoeEhfNktOX3FZai10dzZnM3NzdkhIQnRob052NW1yM3V3WWg1QVNnaHFOSjRrYl94ZVVzNlVEOUNfaEhvR1BxX2VUYUZ5dXZqTkF4TGwxY2w5a25PMnNXTnFlNGdFTll3dVdzZnlmNFktTVdSS1MyeHp2ZUNQM0s4bnZJZGIw?oc=5",
-      "published": "2026-12-01T21:06:11Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-01T13:42:19Z"
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZi1HN1AxZTBTTkh1X0VjOEIzeHZRN2owWmwtSWs2dFowS24waFZ0T2NBbmZFdHdqdTltaFJ5Q21xNE5oS2VXc1o4U2tIVUdSLWlhc1MwYzBFd1Uxcm94Q1VuTC1mNldkeVUwRDE1STFCbkh0WGJoQmZfNnZ3dUZIRkxRdGZHX0NWdmExTmxvRUFMcGkwbm1qVHZDdVlwU1ZIQU1TclFDZGxHXy1iU1RvNTJ4SnZITVAzZGxxeQ?oc=5",
+      "published": "2026-12-01T13:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -184,6 +176,14 @@
       "source": "vikebladet.no",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmdKeXJVbUtEZTdQQWRpbldmMC1Vam9RSGJvTEhwdjRCcTUyd3J6STZSUlhmX1NrLThzVVU3anNNMHNvQzl1T1pneGkyanh2eFljU1NZTms4Y3FWX0RlM0tOd1lyQXJsbTdjU053OVp5NkZvVGsxVmZjRGlLb21wMDZCVUhVYXpHWm5rR19SOXpWVW9QRXV5VXF6VEhKVkhLYmZ0VmcyWko?oc=5",
       "published": "2026-11-24T08:00:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Form DEF 14A ENDRA Life Sciences Inc For: 23 November By Investing.com",
+      "source": "Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1ZkTVJ3UFhjOUlJSWMzV04xbzFXcVFrVmp1cDZMT3JSQmY3VmFPWlhoTl9IRF9oXzVUUW40NkhRTVRVT0N1bVlmRVQ3U2JKR29waDEwYk1LSEtvdmtJTVlOd2xLRk5vd3BtY0J2emFINDA5azlvUnBQdGs1QXc1LUVsdS00OXIxaFVCakNZU25rc0tUb21ZUGw4U1B1WUZpVnpOUnZvYzQtSW4wbl9wUU90RQ?oc=5",
+      "published": "2026-11-23T23:36:32Z"
     }
   ],
   "errors": []
