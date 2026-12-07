@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:34:55Z",
+  "updated": "2026-12-07T17:44:47Z",
   "quotes": {
     "ATIC.ST": {
       "price": 25.4,
@@ -82,9 +82,9 @@
   },
   "fx": {
     "NOK": 1.0,
-    "DKK": 1.4383,
-    "SEK": 0.9579,
-    "USD": 9.8976
+    "DKK": 1.4379,
+    "SEK": 0.9582,
+    "USD": 9.8981
   },
   "benchmarks": [
     {
@@ -93,23 +93,23 @@
       "currency": "NOK",
       "price": 2142.77,
       "previous_close": 2127.27,
-      "market_time": 1796660385
+      "market_time": 1796663102
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "price": 7217.32,
+      "price": 7209.26,
       "previous_close": 7297.07,
-      "market_time": 1796661292
+      "market_time": 1796665484
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 50460.8,
+      "price": 50392.01,
       "previous_close": 50760.79,
-      "market_time": 1796661293
+      "market_time": 1796665485
     }
   ],
   "errors": []
