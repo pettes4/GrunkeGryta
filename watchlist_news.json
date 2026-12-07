@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-07T22:58:32Z",
+  "updated": "2026-12-07T23:54:36Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML upgraded by New Street",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQkYydlRaNDF1aDlFVV8zeHJraVdnUFVsUmJYbHVabGhENEFGQ2VucC1UdHczMG01VVVxcG8zUVJBN2h5R25GaXotRjhsQUdPMEtvODd5STBqX1NTSFRDcUhQMEVEX1p2aHpGTEVCTkR6dlg1M0RkcWpn?oc=5",
+      "published": "2026-12-07T18:24:39Z"
+    },
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
@@ -8,6 +16,14 @@
       "source": "FinancialContent",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
       "published": "2026-12-07T17:02:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
+      "published": "2026-12-07T13:32:07Z"
     },
     {
       "ticker": "ASML",
@@ -74,14 +90,6 @@
       "published": "2026-12-07T01:28:30Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY21pN3VpcGtBY2lBTG1rODFMY19DbEdjSEE3VG1yemlka1JPZjBvMm1TSUFtdGRlWVdSa1NMR0tKNlYyMUgtUG5xOUkyU1hYMGZNSUs4cnFlU0pHaHJqNm5FNFBSVVBORmlNcUV4Ni04ZmQ2TTR6OVRONU5ZVEhPUG1kRXlsNy1pRTZaU2tScHRzWWpuNVQ5Vm12VlhRendUUkNTZktpLW5vbVNsVUxTOFVZN3hMdklqQlpodzBMZEY?oc=5",
-      "published": "2026-12-06T16:44:01Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Eivind Reiten om fallgrubene for Kongsberg Gruppen: – Kjøper ikke missiler for å være snille med oss",
@@ -100,6 +108,14 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-04T16:43:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
       "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDdnLUZtVDY0ZmZaUnAwejFjT2NReGZrdjZYMkNmWkdYUVY4YnJaT2V4WjhxOGJUMlhCZTFySEZ6ZEVDTXp6Ti10dkxBcVp6R3A0OHNHdXhzMHQzQlZXXzZDYXoxYnNUNndMam1PaTRJN19CNk81dlkzT2Q0M0J3LUNiUjlaTkdWLWdGWFk4YmJMZHJaTU5BWEJUOTlFQ2QxNGNzbDlUNlEtX1J1bFNxUTlkZnR6MHN2N01qQmtzOGJnUlFlMmhIaW9tVXlfZUpRZU1qZVA5S2tuNjREa01Oa29TWG15RVlEYlBqdU52QnpHdjBramhHdmVmcF9zRDBLYnRLdkw5SQ?oc=5",
@@ -112,6 +128,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNazRMeHRBWHRCcVRaUnN1Q1d5Y0d4c0xqdTNVemxwOXFkdTdJYWVNUzYtT2thVkhrLXRXZFIyZWdpNHpGYW8yN1pBbnA1UU9FbGZwSmllU2x3LVc1R1FueXJtVjh5MWNkMVk0c3NzVG9MaE5wQzcyMzV3VVlrSTVDbmhCRmhUTWx4NjgyUllORHRTeVRObnMtbGRoNXBhTHQtTks5TzFGSXF5NjJFcFp3dlN3Sms1SkdaRWZMblFnMUtldHN0VTRRSFdhbDFHaGltbHl3X3hnYVpYR2dKSnkwZjloTGpBeHFpYUtMb1N0eVNYQjR1aGFOeWg1RGtKamVGajRv?oc=5",
       "published": "2026-12-04T14:49:01Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "A U.S. lab will test enriched silicon's heat performance; ASP Isotopes expects to ship its first batch within 48 hours.",
+      "source": "Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeTVMUE5lVU10OElrSF9TQzdvWVhvQkw1QkpMSzZoQ29BVTNKMnlQNmN0MmFKOHBxRlFia1N0Z3hrTUlqTHVYNkRuQm5HNno1Y05EMDcwYWV0d2JicHJZYXpkVDdNOXlhZHdFc2E5R1VKeXRjX1lKVTF3bzN1Q3gxdFpkaUlKQmpoMTlKSklDX1JZV2w3MXpZYmNTX0M1TVRhTHRJT1lNaVg0R3gzWmUyQV9MRDBsaHhPUDR3ag?oc=5",
+      "published": "2026-12-04T13:01:00Z"
     },
     {
       "ticker": "NDRA",
@@ -136,30 +160,6 @@
       "source": "Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJvNWNlSmc5QzNxaVFOaHNVZ1RoR1VDSGNCSVM5RkhQWnlSeTZEUG12UlkxemxGWTB6bHVqTFJkdzNzU0hGTGdxVkJvajRIZjdpbFlVdzRyc1h0dzR2cHdReUNyNnZ4YWc1VVJvSUp2TVhrY1J0Z0MxNnhvYUhfRi1VWWFzZ0E2d3F0SVI5LVZKV0YtVnRzcg?oc=5",
       "published": "2026-12-01T22:25:14Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "A new CEO starts Dec. 1 at ASP Isotopes (ASPI) unit Renergen, where Jeremy Patullo became CFO Sept. 1.",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1ZvSDlESXJhSnRLQmhVdk53UmcwR1dQSC1TcmthWmpLakF1TWpvX2VVekV3TG8xajhoeEhfNktOX3FZai10dzZnM3NzdkhIQnRob052NW1yM3V3WWg1QVNnaHFOSjRrYl94ZVVzNlVEOUNfaEhvR1BxX2VUYUZ5dXZqTkF4TGwxY2w5a25PMnNXTnFlNGdFTll3dVdzZnlmNFktTVdSS1MyeHp2ZUNQM0s4bnZJZGIw?oc=5",
-      "published": "2026-12-01T21:06:11Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-01T13:42:19Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "A helium producer’s new chief worked with teams that made 272 discoveries in 15 countries.",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZi1HN1AxZTBTTkh1X0VjOEIzeHZRN2owWmwtSWs2dFowS24waFZ0T2NBbmZFdHdqdTltaFJ5Q21xNE5oS2VXc1o4U2tIVUdSLWlhc1MwYzBFd1Uxcm94Q1VuTC1mNldkeVUwRDE1STFCbkh0WGJoQmZfNnZ3dUZIRkxRdGZHX0NWdmExTmxvRUFMcGkwbm1qVHZDdVlwU1ZIQU1TclFDZGxHXy1iU1RvNTJ4SnZITVAzZGxxeQ?oc=5",
-      "published": "2026-12-01T13:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
