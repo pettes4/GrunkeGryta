@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:00:04Z",
+  "updated": "2026-12-07T02:19:58Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -172,14 +172,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "VÅR ENERGI/AKER BP: SEB TROR MARKEDET UNDERVURDERER CAPEX-BEHOV",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTElXbjJBZ0ZxYmREQ0JzV0RjbExxWDZKVHlBMGpCUkdqVkpjZUwtYkRUSktxcHVLQzdSWEZ6RjRfOVZBamJPTm1HbGZMQzN5RFBBaVRjOGZTMGVSb1VtTFdRYXIzcUI2QUI0Q0pTRGhQeGRTTUU1d1dISnlGeHRKOEE1cDVpWU52ZHJJeE5qQnZyZFhDSnBLSkRmU2xHQmZ1TUM1T2FjT3lJTkROUDFFZUl1UFk?oc=5",
-      "published": "2026-12-04T08:08:45Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Okea steg på flat Oslo Børs",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hYngycHhHZmZUVHp3S0w2R25sTXdvd2VhaUYzVUVTVDFYcjE0Y24zbE1xWmhFbzZyaW5PbFdfcHMyUlM2UDVpYkF6Q3Q0YjdueUdRSGZPdEtpaC1OaGdZT08yS2MzUm0xbzBhR2x6QQ?oc=5",
@@ -216,6 +208,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGE3bVdtUnhyR3JQeUFfaHdQLVdZdUJfWFE3ZXJoQmV1YnU3Y3pKSFZwMXZJcFBYQ2c4MlNFeV9uVy16X21pSy11dFh4bVN5TGVyUVlIRWFpYXEzVnpSbjZLTFBlbVgtVUZKajdLWWEyOTFKRUIzZVdXdGp2Y1J2cTJwSmduc3daTXppdEkydmI1VXd3aFVzcDBNRXRXYy1lem1rWlU1ekRkVlVrWVVGNjNn?oc=5",
       "published": "2026-12-04T07:04:39Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI: MOODY'S OPPGRADERER KREDITTRATING TIL BAA2",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU5HQXUxTXBfUG9NLTNRUGZuTG1sbW0tUF9YS3pNNmpxaUxJTWt5YXJDX29JbTZHb0k0blBCNGtZLU91bjcxTTFjVjliYU1ZUGRPZ29lRmJLQ0RhRjJEMF83dHJXT3M0YzVEVWs2NmdwTDdiT2xaRGF5dzBnT0lTLTg2MDlpS1dJQlhqWHVBay1DbW5JaEJoemxxUDVhSXZ6cEQ0dDFuQng?oc=5",
+      "published": "2026-12-04T05:23:58Z"
     },
     {
       "ticker": "PROT.OL",
@@ -378,6 +378,14 @@
       "published": "2026-12-01T11:08:31Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "BØRS: FEARNLEY TAR INN 7 AKSJER BLANT SINE TOPPVALG, 6 GÅR UT",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWFVKZHh3RjhiUThrblpHQ2VjdWt5bTJ0OXBtc2l5eXVWTkhPUUczcXRpZ3FKejd4cEE4ZzlWdnQ1Qm5LbUV0LUNNbUlreEV4cmFhWmJyTVhhcFJjNklVRURZREZYS2FfbW1kUTZlRGhxNExsckwzYzUxYmcwRFdiWW5aQzNra1NsTkV3WVZkUVlXb2pvLVJ0aTV1dWJzSFN0UWZ1MmJuZnF0N0NWa1RPWg?oc=5",
+      "published": "2026-12-01T08:11:22Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Paretos portfölj fylls med fyra nya aktier",
@@ -472,14 +480,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVS1fWHRPWDlGdHE3Q1hYd3FGdlg4bUxUZG1keG95RDNVR2ZoWU5SNnNuQWJhdU5IcC0xV291NjQtdW11bWJGcW9aQ0NhM0gxbmRFOF9JQ2ZuWkpnem9sc2R1MjUyQWFORlp2TGhPQXNjQU5VOS0tWGN6aWU1NVZUa3ZDNEdab3FzSms0UHZNeXdyYm1tclkyWmF6QVFLdEdMSUJzb3VyTVdWOXJHQjg4WU4xTjQ4cUZHbTQtRlA2amQ?oc=5",
       "published": "2026-11-27T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Et nytt narrativ for mangfoldsinnsats: Trump setter mangfoldsarbeidet under press – norske selskaper merker konsekvensene",
-      "source": "Utrop",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EZ1dmWnFZM0ZSLXlnaXZXRWN0NTNhOGREOHlGeUpHRlh6bS15cnNBbXgwRUVJZWh3N2p2VHdfYWNOWU9FTDlBN3JKUDY5YmlJUkdN?oc=5",
-      "published": "2026-11-27T07:09:12Z"
     },
     {
       "ticker": "NELLY.ST",
