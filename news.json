@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-07T13:08:53Z",
+  "updated": "2026-12-07T15:00:02Z",
   "items": [
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Ny slankemedisin knuser bestselgeren",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
-      "published": "2026-12-07T12:41:10Z"
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Lyse inn i varmeplanene for datasentre på Jæren",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mVzN6T3p3YWRoSzJiQ2hBVy1Xbng1Ymp0YlFhNTRsMXlsR2diZkhQUk4xUTFlT0pXaDVwaUYyX3FOU2NyTVhCYXRMd195dC03Zk1ZejhmLS1zYjNTV0NkXzJzdVF1Z3FMNHlJc2QwOUxSanM?oc=5",
+      "published": "2026-12-07T14:53:22Z"
     },
     {
       "ticker": "VAR.OL",
@@ -15,7 +15,15 @@
       "title": "Børsbjellen: AI-fall på Wall Street, tankskipangrep løfter oljen, sjefskifte i Storebrand og Vår Energi-oppgradering",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUDAycWVPeDY4Zjkyb1NaTVRtbEFtR1poSWZ3Zkd3Y1MwaGV2Q1cwc0xrWTJHcE5HN3ZDNVFPMWlKMWNPTXAxVklGd0dkOXFubXRDLWlDaTJMLWdVaDhLZUNfS3ZPLXB0LTZPQUJIMWRFd0s1czZyMndocnpjVGxDVEhkTkN3NW41SUFROV9UNDlpaTFNaE9naThvckVCdEI1ZVlPZUxpbGwxRV9KUl8yM2Zqb3FCSU4teEtCcl92a3V5aENqWFhPeEpsdFg2S24xM3A0TFZORV93aE1KaGZObFVFN0pjd3owM04xRTlXTi1iM3lfUW5ZZHpWVQ?oc=5",
-      "published": "2026-12-07T11:05:33Z"
+      "published": "2026-12-07T13:35:12Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Ny slankemedisin knuser bestselgeren",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
+      "published": "2026-12-07T12:41:10Z"
     },
     {
       "ticker": "VAR.OL",
@@ -34,12 +42,12 @@
       "published": "2026-12-07T09:45:02Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "NORGE(NY): ENIGHET OM BUDSJETTET -MEDIER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOTVfWGdXWGtINmZpY2kwbEVLa3hyVUxCRWR2MUhGZHJEMUdSVHpoZjZoX2pIRE12RG1xaVZlZ3lxOUtIMmJkaUVMOXc0UVRSRnA0bGJSdUh5M0hHUzBHWEdjSU5SVGd3VWpjSTFSa1FkQlFzbnVRVXdJYVRFck5PZTdRUU5zWi0wUGRLRzlrOC1uR1U?oc=5",
-      "published": "2026-12-07T08:56:14Z"
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "A-jättarna hjälper Vita huset med cybersäkerhet",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXBBQ0NlYzFVVGt4dTE3aWlpd3hWMDlZcjRwNktWQ1Y1VWV0UUhWbnNXTEN4R0xkOENmclk2MVRSd3FIM0paTk9vbFlkWW40bl83emNhREVVZ0M1ejBoRHpCb0ZFZFhiUnh4VVdtbHhNb2lnbTdTRXd2Y1BzRFcwUVNKUEdiNjUyQzB0NXRn?oc=5",
+      "published": "2026-12-07T08:21:35Z"
     },
     {
       "ticker": "VAR.OL",
@@ -48,14 +56,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIWVJKX3dwNTl2YVJ0TVl2Q3FBYzNnLTFka3ZnWV82emlOY0RHbFJ2TW1UOElvM1hfWDhQNmRlaHkyMHE0TURpTFAyd19KcDlMcDY0MGJBbGtVNlduVERiejRDR2tKQVBlejVVMy1B?oc=5",
       "published": "2026-12-07T08:00:41Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "NTE nedbemanner – lyser samtidig ut nye stillinger",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WV2JLeVl4NWdiTmJ3NzVJWHM1LVkxMWhyMmVLYU53SmtPTllhdkp3TGxLY3ZjalFyQ29kUUNSMDNrX3cxa252dDhhNmU3dFk1eXV5dml1M2ZNSnpNV3VtYjhud0VzdFpsdExN?oc=5",
-      "published": "2026-12-07T08:00:12Z"
     },
     {
       "ticker": "VAR.OL",
@@ -72,6 +72,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnZTalkwZnRHVEs4RGVnajdVRkNjMklfcnR6Q2dXWlBGRzl3OHl0V2NYdEFCcFJfQlhzMUtxTmdKMXZZQmdXTTZmSUN3cVB2a1RzSXlnRTdGa1dCUGFhUURxV2Fka2NFcU1UbU5XT0pNZkRlVjh3TTI2OVljNmYxdmNhbDBGakRMVlQ3TGZZY0luSzJIaW1LeWNjdXJtZTNlTWt3aGtn?oc=5",
       "published": "2026-12-07T07:35:01Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI: RBC CAPITAL MARKETS OPPGRADERER TIL OUTPERFORM",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGQtaGx1ZDlhT3ZPbWlPUlVLbmk0TnVocGJPYnNZZkFNWnJUd2JWQ2NPYWRkdk9jMHRhd0JMcUl3R3JYeHp0TkxfeGpnUVY5UmJ6OVMyc0RxRzBaZ2lWSzVyQW11cVJrOTJxMzh4VnA1YmhvSTI3ZmxQN3duM2VzY3RSallFbU56Z0hvRFU4THJVR3BCWU43VU5maVNtdjFfOEZnaFRxelltX3RPVEE?oc=5",
+      "published": "2026-12-07T06:28:27Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -136,14 +144,6 @@
       "source": "Teknisk Ukeblad",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
       "published": "2026-12-05T08:25:52Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norsk økonomi i dag: Gjeldskamp i Hexagon Purus – forsvarsmillioner og brasiliansk batterisatsing",
-      "source": "inyheter.no",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1czUHlkVWFZX2hmSWthRndCSXgxdzJCVVNHSE8ycVJhVWJpVlR0c0xlbTkyMTVYbHpEeFpQS2pmeDFLZGtrejBrdmdBdlp6MWlXZ1VVYXltemJCckxQQklCVVI2WTNrNFlyLU9kMl90TUl5QVRKYkx5SDJhZEFVdWVScjc1X0lsTmhib3ZGVkFBYm9obFBiV1lLMkIyeUZOWFZpekVaUk1HSENEZlhQa25Tb2I5RWgzMUtBV0ZuZjc4MTVK?oc=5",
-      "published": "2026-12-05T05:39:45Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -356,10 +356,10 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "Vekstutsiktene for nordiske aksjer er fortsatt gode",
+      "title": "Novo Nordisk kutter i strategiavdelingen",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkJVaVBZc08tYjZ3cENmUS11eTU3djFxb0xkWVl6T1ZnVG9yWGp0NUliR1RSanhiY3RuYjY4QmtpaVJnNWVodDg0dFk1N3E1ME5mLWI2WXJ2LVR5YVpGU1J3T3pFOXo5YnNZcFdoTGFLX3hXVWlnSHpYMmRMNkZ3eTh6UFFmQU9MUlEycWt2SzJZWWJ4bERKazFiZjBGTEdSajVXVzk3cXI?oc=5",
-      "published": "2026-12-01T19:13:17Z"
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNYS00tcGNhYmhYNXloZXJEMnpORzZyRkR1dU85M1J0UmVEb09hVk1MaGhiTEdhdDIwcTMxRFRCelYxQXBCMWtNUVl0Z1RaYTZfR0xhS2wxeUVrVVhSM1RtSnREeEQxdzJmXzNIMTdVemtTMWtWWnFxZ09TLWllS3BxMDFyd0NBRXRuZDhXamJNaEhWREhaMw?oc=5",
+      "published": "2026-12-01T17:58:55Z"
     },
     {
       "ticker": "PROT.OL",
@@ -384,6 +384,14 @@
       "source": "Finans Norge",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1htQzdscTY4NHBEc2RxaWFzWWJEejlkckdvTWNJaEVoRUw2cXBLUWVCR09UQk8yTjd5QnpHbjR5S2NKXy1HRHpmc1RmRkNxNk54ZFZiRF9abVhzZWx6STUwNFdtZ0ZhSk9tYzR5bEhMcWJzclBQYTV4MThrVm4zZWg1cWduSDFtWnpqWFhUOXM1ZmFNV05kdm1IQlVVem9fY25xMzJB?oc=5",
       "published": "2026-12-01T11:53:45Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
+      "published": "2026-12-01T11:26:33Z"
     },
     {
       "ticker": "NAS.OL",
@@ -512,14 +520,6 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3Q4SGRkZEhCU1FKRGFNbTlmMXNfRDIwOE02eXo4Q01TVFVpbHNQcE1jcU9wLU1UN08xOGtJOTVObEFrRGtkMkRJUmtJVjJUeGE0SVN2MkFJTXdwVjhCQUdVcWJUN3c4b0VQazh5bzlIVDZnLUItLXJNLVFkOEtiYXhoVi1tVkNtMlZZSXdQOWVWNG5VTFRwQXI2U2hkSzF5SlExdHpYeGJrc25WTWtSXzBXenhTYW8?oc=5",
       "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Exsitec: Genomgång investeringscase",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xTmw3aFM0Wm5PbU10a2xYbzVJY3o4ZEx5WFRiREpPQU8wbFFKbnBUOXQ4X2VFRUJ5T0l5UGNCZld4b3hzdGFYTXRuWGJnVXpnVDBlb1kxajY1VFc5YllYdnlVMXZOWjQ1cDQ2aFdkMDI5eF9GTGg4OTRzbmw?oc=5",
-      "published": "2026-11-23T15:04:15Z"
     }
   ],
   "errors": []
