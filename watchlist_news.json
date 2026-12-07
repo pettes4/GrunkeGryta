@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:07:11Z",
+  "updated": "2026-12-07T20:52:23Z",
   "items": [
     {
       "ticker": "NDRA",
@@ -108,14 +108,6 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-04T16:43:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
       "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDdnLUZtVDY0ZmZaUnAwejFjT2NReGZrdjZYMkNmWkdYUVY4YnJaT2V4WjhxOGJUMlhCZTFySEZ6ZEVDTXp6Ti10dkxBcVp6R3A0OHNHdXhzMHQzQlZXXzZDYXoxYnNUNndMam1PaTRJN19CNk81dlkzT2Q0M0J3LUNiUjlaTkdWLWdGWFk4YmJMZHJaTU5BWEJUOTlFQ2QxNGNzbDlUNlEtX1J1bFNxUTlkZnR6MHN2N01qQmtzOGJnUlFlMmhIaW9tVXlfZUpRZU1qZVA5S2tuNjREa01Oa29TWG15RVlEYlBqdU52QnpHdjBramhHdmVmcF9zRDBLYnRLdkw5SQ?oc=5",
@@ -160,6 +152,14 @@
       "source": "Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1ZvSDlESXJhSnRLQmhVdk53UmcwR1dQSC1TcmthWmpLakF1TWpvX2VVekV3TG8xajhoeEhfNktOX3FZai10dzZnM3NzdkhIQnRob052NW1yM3V3WWg1QVNnaHFOSjRrYl94ZVVzNlVEOUNfaEhvR1BxX2VUYUZ5dXZqTkF4TGwxY2w5a25PMnNXTnFlNGdFTll3dVdzZnlmNFktTVdSS1MyeHp2ZUNQM0s4bnZJZGIw?oc=5",
       "published": "2026-12-01T21:06:11Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-01T13:42:19Z"
     },
     {
       "ticker": "KMAR.OL",
