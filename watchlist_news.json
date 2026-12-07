@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:02:44Z",
+  "updated": "2026-12-07T19:07:11Z",
   "items": [
     {
       "ticker": "NDRA",
@@ -12,18 +12,18 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML reports transactions under its current share buyback program",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5",
-      "published": "2026-12-07T13:34:59Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
       "title": "Dutch Trade Minister Heads to US to Oppose Bill Further Tightening ASML Export to China",
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN0tla0RWdHlNVlZIVzZlNjE0a185aHBxa1VEQktOZFJ3Sk91bUlfZ3lTWF9ucGs3NDlRd0F4d3hoNUxQdUsyZnJ3LW5FcUIwdUZIQlZhMGdwUVVpczdJRFZUNFdqQ2pEN3NkM2pwY01YZ0VkczdnbXV4aW96UXZybURScW5MNEZuSGdYVGl6LVpkY3JOSXhSdU41dlN6T3gxYTFpZG11elJUU3AzcjUtQU1vWGdUd2ZodHdMTkh4WnpKVVFZcDRlNFhUdFJpYlM3MHdjempLMA?oc=5",
       "published": "2026-12-07T13:20:27Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML China Business at Risk as Netherlands Seeks to Block US Match Act",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzc5bkMyTE1EOHNQNXpzb3QzTlJxNnF4UUxHS1ZiRE4tOXEyaU5sUUl3djhiUHp2ZklWNHFURW96czRDUXh5cWV3cldZUURRSURKVnJjYjBTakJtZUxQYUlJWEEydnhLSGtocTQ5T3Q5UDk0ZXhRR2xPWlpONGtBNDMwTGJJcnA1WjZUdUdIOUdWT09KX0h4SHRUQWZtU3ZkNzh6ZGRzTU92TFlNamI0QXFnUURxS21RSXhIRnZtUGg?oc=5",
+      "published": "2026-12-07T12:56:13Z"
     },
     {
       "ticker": "ASML",
@@ -108,6 +108,14 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-04T16:43:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
       "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDdnLUZtVDY0ZmZaUnAwejFjT2NReGZrdjZYMkNmWkdYUVY4YnJaT2V4WjhxOGJUMlhCZTFySEZ6ZEVDTXp6Ti10dkxBcVp6R3A0OHNHdXhzMHQzQlZXXzZDYXoxYnNUNndMam1PaTRJN19CNk81dlkzT2Q0M0J3LUNiUjlaTkdWLWdGWFk4YmJMZHJaTU5BWEJUOTlFQ2QxNGNzbDlUNlEtX1J1bFNxUTlkZnR6MHN2N01qQmtzOGJnUlFlMmhIaW9tVXlfZUpRZU1qZVA5S2tuNjREa01Oa29TWG15RVlEYlBqdU52QnpHdjBramhHdmVmcF9zRDBLYnRLdkw5SQ?oc=5",
@@ -133,9 +141,9 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes postpones annual stockholder meeting to December 21 By Investing.com",
-      "source": "Investing.com India",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEw4bzVuUjQxTUIwbThUY21YeF9iRmlLbmszWVF1SGxkOTBWalBod2lOSGU1RFFTbmp5QTB6SUxOa2xyaXgzclgyc3Nxd25ycXV4QzJOMGZtNF9CZG4yRFE0ZUV4dC1FaElDSGhFSlBFM3lPQVM2WllhOWJsSU9XY3dWaEZNTENSdTVsTGplVE1wNHowVnpOMVIzOVFkYU5NZGx0NmpxZUpqLTFwQ1ZrNURTVG9PaFhVYk9XdHNvSUtCVGc?oc=5",
-      "published": "2026-12-02T11:20:23Z"
+      "source": "Investing.com UK",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaFJvbl9waVBOb2wtMUJ1SVZHYU1ESnRDY3hsZk8xN1cwUnVaclIxT0dqbTFEdmFzeXlBcG5ta19WZHVUd0hXcUt4Q0JkYjlKRG9PYmRMNUFlOVlBdmZCeVlsc1JfNGJPc3UyT2xSR3VkSG5zRXVGWW14RDRYR0ZlNVlTdk9LZHY0czdhNDdwQzFKTkswb3dBdUpOZVBEb05EUm5MNFkycjNIbHlfSWVEVHdhWWdPdWJMd05sclE1UWRoVmM?oc=5",
+      "published": "2026-12-02T11:14:00Z"
     },
     {
       "ticker": "NDRA",
@@ -146,12 +154,12 @@
       "published": "2026-12-01T22:25:14Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-01T13:42:19Z"
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "A new CEO starts Dec. 1 at ASP Isotopes (ASPI) unit Renergen, where Jeremy Patullo became CFO Sept. 1.",
+      "source": "Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1ZvSDlESXJhSnRLQmhVdk53UmcwR1dQSC1TcmthWmpLakF1TWpvX2VVekV3TG8xajhoeEhfNktOX3FZai10dzZnM3NzdkhIQnRob052NW1yM3V3WWg1QVNnaHFOSjRrYl94ZVVzNlVEOUNfaEhvR1BxX2VUYUZ5dXZqTkF4TGwxY2w5a25PMnNXTnFlNGdFTll3dVdzZnlmNFktTVdSS1MyeHp2ZUNQM0s4bnZJZGIw?oc=5",
+      "published": "2026-12-01T21:06:11Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -176,14 +184,6 @@
       "source": "vikebladet.no",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmdKeXJVbUtEZTdQQWRpbldmMC1Vam9RSGJvTEhwdjRCcTUyd3J6STZSUlhmX1NrLThzVVU3anNNMHNvQzl1T1pneGkyanh2eFljU1NZTms4Y3FWX0RlM0tOd1lyQXJsbTdjU053OVp5NkZvVGsxVmZjRGlLb21wMDZCVUhVYXpHWm5rR19SOXpWVW9QRXV5VXF6VEhKVkhLYmZ0VmcyWko?oc=5",
       "published": "2026-11-24T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Form DEF 14A ENDRA Life Sciences Inc For: 23 November By Investing.com",
-      "source": "Investing.com India",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1ZkTVJ3UFhjOUlJSWMzV04xbzFXcVFrVmp1cDZMT3JSQmY3VmFPWlhoTl9IRF9oXzVUUW40NkhRTVRVT0N1bVlmRVQ3U2JKR29waDEwYk1LSEtvdmtJTVlOd2xLRk5vd3BtY0J2emFINDA5azlvUnBQdGs1QXc1LUVsdS00OXIxaFVCakNZU25rc0tUb21ZUGw4U1B1WUZpVnpOUnZvYzQtSW4wbl9wUU90RQ?oc=5",
-      "published": "2026-11-23T23:36:32Z"
     }
   ],
   "errors": []

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:02:39Z",
+  "updated": "2026-12-07T19:07:06Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -60,14 +60,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Storbank oppgraderer Vår: Venter saftige utbyttter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnZTalkwZnRHVEs4RGVnajdVRkNjMklfcnR6Q2dXWlBGRzl3OHl0V2NYdEFCcFJfQlhzMUtxTmdKMXZZQmdXTTZmSUN3cVB2a1RzSXlnRTdGa1dCUGFhUURxV2Fka2NFcU1UbU5XT0pNZkRlVjh3TTI2OVljNmYxdmNhbDBGakRMVlQ3TGZZY0luSzJIaW1LeWNjdXJtZTNlTWt3aGtn?oc=5",
-      "published": "2026-12-07T07:35:01Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "VÅR ENERGI: RBC CAPITAL MARKETS OPPGRADERER TIL OUTPERFORM",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGQtaGx1ZDlhT3ZPbWlPUlVLbmk0TnVocGJPYnNZZkFNWnJUd2JWQ2NPYWRkdk9jMHRhd0JMcUl3R3JYeHp0TkxfeGpnUVY5UmJ6OVMyc0RxRzBaZ2lWSzVyQW11cVJrOTJxMzh4VnA1YmhvSTI3ZmxQN3duM2VzY3RSallFbU56Z0hvRFU4THJVR3BCWU43VU5maVNtdjFfOEZnaFRxelltX3RPVEE?oc=5",
@@ -120,6 +112,14 @@
       "source": "Aftenposten",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
       "published": "2026-12-06T07:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Her er planen når Vår Energi overtar ConocoPhillips",
+      "source": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlY3U0dEY2hCSWxLQlRiSmwwOEV5WVEzcC04SWsxQjV0UHhudFN6alJjbVMtMFZxU0NyZlVIcHkxMk53ZjJ5eVl4LVdfYXIzT0R6bGpXcVc5WUxoNVFSMXpoc2RLZjZqc1paX0d0TjkzbmtNQ1VfYW5XZWVSRHJWMjNlWnJKd0RHMGJYeXRUNzJwZnBXQUZVajBINlJpdw?oc=5",
+      "published": "2026-12-06T06:17:53Z"
     },
     {
       "ticker": "PROT.OL",
@@ -464,14 +464,6 @@
       "source": "KOM24.no",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWxNTndQZkpobG5aNm5uQ3ZSVnJKVm9aSWdLZV9Bc3pxWFNYN19sbzY1elItaVFWVk12RHU4RUxiTmpHTnh2UkVFZWRBdEE1SGZnZGZfeTdXTTQ0Rjd1Yndkb1JSQUstR0pqTEJnc01mVG5CM0p0MkpUNzRrbDRpeVIxSnNRUnhwODczNHkxUnJEX2ItQ1l1QTlBcDNzeERWdDRv?oc=5",
       "published": "2026-11-27T10:27:33Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "EU: FORBEREDER NY MILLIARDPAKKE FOR Å REDUSERE MILITÆR AVHENGIGHET AV USA -BN",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1o1RGZpNjFMTzRVX0owcnVSSDlrZ0dVZDNoN3NEaTNydk15d1c4V1p5VFlxME04RVJESFI2WU5DT1hGM25rdTY1eW5sRmMwOXFHN19DVkJsTzFyb2poY2liTlVWcy1pT3VFR3BCbXNTZnBSS05zalY5aXMtWFZiT29takhHQzgyZmdzMC1Zc0s4QzdLeHpSWENtcDI2cWlXbE9hczZVRXU2d2lNN0VicjZ6amU0dFZaeWlEczUxSjVsQ0xObjg0?oc=5",
-      "published": "2026-11-27T08:21:15Z"
     },
     {
       "ticker": "DFENS.OL",
