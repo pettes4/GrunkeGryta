@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-07T16:02:05Z",
+  "updated": "2026-12-07T17:02:39Z",
   "items": [
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Lyse inn i varmeplanene for datasentre på Jæren",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mVzN6T3p3YWRoSzJiQ2hBVy1Xbng1Ymp0YlFhNTRsMXlsR2diZkhQUk4xUTFlT0pXaDVwaUYyX3FOU2NyTVhCYXRMd195dC03Zk1ZejhmLS1zYjNTV0NkXzJzdVF1Z3FMNHlJc2QwOUxSanM?oc=5",
-      "published": "2026-12-07T14:53:22Z"
-    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -114,6 +106,14 @@
       "published": "2026-12-06T07:00:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Her er planen når Vår Energi overtar ConocoPhillips",
+      "source": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlY3U0dEY2hCSWxLQlRiSmwwOEV5WVEzcC04SWsxQjV0UHhudFN6alJjbVMtMFZxU0NyZlVIcHkxMk53ZjJ5eVl4LVdfYXIzT0R6bGpXcVc5WUxoNVFSMXpoc2RLZjZqc1paX0d0TjkzbmtNQ1VfYW5XZWVSRHJWMjNlWnJKd0RHMGJYeXRUNzJwZnBXQUZVajBINlJpdw?oc=5",
+      "published": "2026-12-06T06:17:53Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
@@ -144,14 +144,6 @@
       "source": "Teknisk Ukeblad",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
       "published": "2026-12-05T08:25:52Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norsk økonomi i dag: Gjeldskamp i Hexagon Purus – forsvarsmillioner og brasiliansk batterisatsing",
-      "source": "inyheter.no",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1czUHlkVWFZX2hmSWthRndCSXgxdzJCVVNHSE8ycVJhVWJpVlR0c0xlbTkyMTVYbHpEeFpQS2pmeDFLZGtrejBrdmdBdlp6MWlXZ1VVYXltemJCckxQQklCVVI2WTNrNFlyLU9kMl90TUl5QVRKYkx5SDJhZEFVdWVScjc1X0lsTmhib3ZGVkFBYm9obFBiV1lLMkIyeUZOWFZpekVaUk1HSENEZlhQa25Tb2I5RWgzMUtBV0ZuZjc4MTVK?oc=5",
-      "published": "2026-12-05T05:39:45Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -362,14 +354,6 @@
       "published": "2026-12-02T12:19:59Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "WIZZ AIR: FLØY 5,77M PASSASJERER I NOVEMBER, KABINFAKTOR 83,9%",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2RCTEdqdUFmaHFodzI3YTVYeVlPN1gyY1diTWVqa2s2OU1XTXFLU3ltNkZONzR5cnFMU2V4VDhPUjJrckN3VGlOQmZISnR6NEVlU0xScHBacGU3c3k3WWdGQXlKakNzSUp3NFdnS2labFM4THcyUDZGTnRyZFhfR1NjMExJanJSNEhKSTZiSmZ5cTFnNkdnaVZuYjNqVi1EWlRwY2FVZlh6S3JWODlVSA?oc=5",
-      "published": "2026-12-02T08:04:32Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "SCATEC: ARCTIC OPPJUSTERER FILIPPINENE-ESTIMATER, ØKER KURSMÅL",
@@ -384,6 +368,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNYS00tcGNhYmhYNXloZXJEMnpORzZyRkR1dU85M1J0UmVEb09hVk1MaGhiTEdhdDIwcTMxRFRCelYxQXBCMWtNUVl0Z1RaYTZfR0xhS2wxeUVrVVhSM1RtSnREeEQxdzJmXzNIMTdVemtTMWtWWnFxZ09TLWllS3BxMDFyd0NBRXRuZDhXamJNaEhWREhaMw?oc=5",
       "published": "2026-12-01T17:58:55Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROTECTOR: AWC KJØPT 92.367 AKSJER, KURS 496,0",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmcwV3MxcUMxeWxDWnIwc0FFMXp6a0VEV3RGbzZzV1V1cEpoOEhNWkh4MENYWmNjQVdsdDN5Ym0tNTFWY0l5NUI3TjJZOTZCNmZlNHplSEp0MXg1dGdCWWlQOFVGQTRxUk1TWVRnR1Y2QUVxM1FzWFd0Y1lkNTV2TXl1UEFQdGNHUzdLSHhLUll2N1VkQWV2dVd5aDY?oc=5",
+      "published": "2026-12-01T14:09:39Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -402,12 +394,28 @@
       "published": "2026-12-01T11:53:45Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
+      "published": "2026-12-01T11:26:33Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "NORWEGIAN: KONKURRANSETILSYNET GJENNOMFØRER UANMELDT TILSYN",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUhUSFN1SzREaVE4TmY4a1g2VWNnTGRaUEk0SzFxT3lpVW9CbFRWc1VmUUdDUExxaC1RNXlzWHJia21UU3Y2aTl3emoyTDVZUnVBeGhZUnZ5RjFWZWxpaXJxalY3bUNWeHRua1hJR2FIcU5ZT1E4NXptc1NsYlkwa2pyeG4wNkhZcXJfM3lMNkUtREdEeEdQd3oyamZ5enkzZVV3am9XcFVNbGl4dy1V?oc=5",
       "published": "2026-12-01T11:08:31Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Konkurransetilsynet med razzia hos Norwegian",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
+      "published": "2026-12-01T11:01:11Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -424,14 +432,6 @@
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1p2SkpqRUM2Q1EtMHRTWkI2U2hVOU1zdVBndzZ1ZHFTdm10aFh3REozZUlCLVhmR2o5LV9uQU5ES0oxaFl3T3pPSUs1aUhsQ3ZLSGZOZ1lHSVgwUlFLeS1Fd0xMSUNWcnNGNGlOeGJjclY3MmFZU3Q0QWVobEM3enpaNnpidUQybDExaU4zR2Q4bnRza2dtSTd0UzNrV1MwSnd3ZUdWZGRlT1pJNmZVaWJxSQ?oc=5",
       "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Dette er Nordnet-kundenes favorittaksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzJrVUFGUGg0RnZkaWJIX3RvQXBFU1drdmQ4ek53dEdLMnRmaXpuZWJjc0ZpUVVPalI2MlNXYjhGVVhFVDJWQlJ2UHYwazFQckVoelZleHVmZ0VJXy1mc3p1R0FpU1BZM0FFSWhMZmktanF0Vy05RThlUVg1NWw5aXVmRy14UzZpOVlTT0txVVBMVkViOUZKUnN3?oc=5",
-      "published": "2026-12-01T07:23:38Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -476,14 +476,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "EU: FORBEREDER NY MILLIARDPAKKE FOR Å REDUSERE MILITÆR AVHENGIGHET AV USA -BN",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1o1RGZpNjFMTzRVX0owcnVSSDlrZ0dVZDNoN3NEaTNydk15d1c4V1p5VFlxME04RVJESFI2WU5DT1hGM25rdTY1eW5sRmMwOXFHN19DVkJsTzFyb2poY2liTlVWcy1pT3VFR3BCbXNTZnBSS05zalY5aXMtWFZiT29takhHQzgyZmdzMC1Zc0s4QzdLeHpSWENtcDI2cWlXbE9hczZVRXU2d2lNN0VicjZ6amU0dFZaeWlEczUxSjVsQ0xObjg0?oc=5",
-      "published": "2026-11-27T08:21:15Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
       "title": "Innsideporteføljen tar gevinst i to aksjer – satser på forsvar og Trøim",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVS1fWHRPWDlGdHE3Q1hYd3FGdlg4bUxUZG1keG95RDNVR2ZoWU5SNnNuQWJhdU5IcC0xV291NjQtdW11bWJGcW9aQ0NhM0gxbmRFOF9JQ2ZuWkpnem9sc2R1MjUyQWFORlp2TGhPQXNjQU5VOS0tWGN6aWU1NVZUa3ZDNEdab3FzSms0UHZNeXdyYm1tclkyWmF6QVFLdEdMSUJzb3VyTVdWOXJHQjg4WU4xTjQ4cUZHbTQtRlA2amQ?oc=5",
@@ -514,6 +506,14 @@
       "published": "2026-11-26T08:00:00Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSW9qaWp2NnpURzVIa0NpUy05cGdmYXlTYmRqbzBZQmFPMWY4Mm5sNmhhUm1EVlk5TzIzZFlkMElpcl9YSU11M2xBZDU5X0EweTdwak5IMUFjbk5UekFOcmFJd0JxZjdaN2hsaW5KUzVfdFNPYnI1WS1nY0JnVVFrVmIxVlpnTlNQS2Z2aHB5RXItNEd6RXo5bzllaE1nNFA2ZXlUR3hLQVFJdGhZYngweTNvMy1adkpBOG5sZld3QUw2YWlKNWdGaA?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "(+) StrongPoint selger seg ned i datterselskap",
@@ -522,5 +522,7 @@
       "published": "2026-11-26T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "NOVO-B.CO: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
+  ]
 }
