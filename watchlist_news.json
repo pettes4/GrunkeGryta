@@ -1,12 +1,20 @@
 {
-  "updated": "2026-12-07T05:21:25Z",
+  "updated": "2026-12-07T07:29:38Z",
   "items": [
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "The Nvidia Scandal Is Dragging in Innocent Europeans",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGxMQ0ZFVUhad2YxV0N6a3JDQ2xpTjd4eE9URjg1Q2tvejZaMUlMYmxUR3BtRGlwbW9iRldhMnhCYWkxMFo4SFNsc0htdWl6Y21feU5pWkQya2Y3c0ZmOE1kUTZzZV8tYVQ1dlkwZ3RNOFNuOEpJbGN6bkRoOEMwTzZUVmc5N3F5SzdyN3ZFWk9lRUhOYThzbGp3elNHbmV0UVp0ZHJFNzRXbWZEWF9heWEzeUUyYkNpbGNZTQ?oc=5",
+      "published": "2026-12-07T05:00:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Weekly Recap: ASML Q3 results and China sales limits advance",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWw3UUgwUmxCRTI5eEhZMmVvNDNTM2FLZDJ4RjRPQWc2SDR1UEpjQV9oTEFOazBObVNsZktJQ0RfWWZESVlMTHVVQkhsNVlrejFObU5FT2RBYmI4SDMxdWtxc3F2WmJ3Nm54YXQzNWNXNnBBejRlRHlwZFNBMUI0Z3RFMmFrLURpX0phRVBmbTVWMVQzY2dQMUwzQlFNSGh3a0xOVHRtQnpiNjdHMTNlc3hqc29nRWlRMlZ4QUV3?oc=5",
       "published": "2026-12-07T05:00:00Z"
     },
     {
@@ -44,6 +52,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. (ASML) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94MmduQmtRcjdzM0ZITzRpQlRweDhlb3pkV3VucVdvcU5vQXNBbVBYdHZQNnNJRDMxa1kyWFQ0MnRwWXVFNlBCai1xd0pyWnZrSUE?oc=5",
+      "published": "2026-12-05T05:05:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML Holding NV (ASML) Stock Price, Quote, News & History",
       "source": "Benzinga",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUnpBcXZ1S2UyV0VIbGc2UnJnVjg3RGx4TTV2dHFVSjUxTXJfcDEwTklNd1h6ZlQtT0tORFViLWVpdUZQb3l3RFN1RQ?oc=5",
@@ -56,22 +72,6 @@
       "source": "The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzk0d2xOTThzZ3BpUzZ3OWFublJYY1doeExhSGw5eENONGZabGFMNnY3SEh6Y2FDbUpvVE1jWDgtUUNtUHozOGpYMmV6SUJGZ21oMVZZVDN1WHFSRlZXVWdGdXI0Q3BSczJ2U09KOWl1aEtZQWhWQ0sxREhpOEZBUk9LOThfcFFqNHE0ODVObUs5ejFWMmFQQktrcjJuS3lPU25VQjNlVHN6dHhz?oc=5",
       "published": "2026-12-05T00:42:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT1pEd29RV0RxNV9nQVBKNHVydWJKcUo2Mjg3b3owdUlCbnVVcjNvdW0tWUVtY2ZLM0ZBaWR0NXBXanIyQkQ4Q0lJUDd6VDZmMF9maUZ3b1Z6b3VwZEY5SVN5dkQtalB3SmNBVWp5THdiQWM2RWRnV0RtS0p0M05LYVEta09pbUM4bjJOU21VQlZIbHc5cFlaOHhmZHQ?oc=5",
-      "published": "2026-12-05T00:19:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASMLA.XD) Q2 FY2026 Pre Recorded earnings call transcript",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZC1ncFF3MDJxUjg3ZUVzdTRhcjgtZTdqd2ZuVldxbjh5X0VZYXY2aWVNRlNlZm03Z2NhcktYXzRTWVYyMlg0T2pKSUR5SFlvV3NwWWV4VmpHNjJ6NkRiUDlSN2JZQWVkbU84SFdMNDVSUWpQQTN6TkpCamlVZGZpTWh6OGwzSy1DSlhZTEM5N3JFNUpfRnhv?oc=5",
-      "published": "2026-12-04T23:41:39Z"
     },
     {
       "ticker": "KMAR.OL",
