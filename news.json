@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:54:50Z",
+  "updated": "2026-12-07T22:58:27Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -72,6 +72,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnZTalkwZnRHVEs4RGVnajdVRkNjMklfcnR6Q2dXWlBGRzl3OHl0V2NYdEFCcFJfQlhzMUtxTmdKMXZZQmdXTTZmSUN3cVB2a1RzSXlnRTdGa1dCUGFhUURxV2Fka2NFcU1UbU5XT0pNZkRlVjh3TTI2OVljNmYxdmNhbDBGakRMVlQ3TGZZY0luSzJIaW1LeWNjdXJtZTNlTWt3aGtn?oc=5",
       "published": "2026-12-07T07:35:01Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Räntorna vänder upp igen trots svaga jobbsiffror",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzR4OWNwNHNVbGc5Mjg4Rko3UzJHUEJLN0NlQzAzNndpRlpoRjZnVUhKc1l5SXpyNHU5dmNSZXRlVTRBU2loODNUbE5QeHdhR3RWNDltcFcyNjh2bzJpN3AtdVhzRDByS1lGYjBfR0hNMzZRRXNCVVVzZHBTRFlDM0VOM0tPNmd4dnhhOWdLbw?oc=5",
+      "published": "2026-12-07T07:29:05Z"
     },
     {
       "ticker": "VAR.OL",
@@ -210,6 +218,14 @@
       "published": "2026-12-04T11:11:38Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
+      "published": "2026-12-04T11:11:38Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Oljeaksjene faller på Oslo Børs",
@@ -248,14 +264,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaml3QnFTazI3eVVWZ09rcktiMEhMWndTbnhOQnNUZzF4WFVFNGcwcnpLcjdQamMzOGpqZC1jMHdMMENLMXhXUE45dkROajFZS0Z2NGpIRzR6LWktdzkyeWpjNW4wTmNUemJLSTN0bDVOM3dOa1Y0UU1BZDBBSUFiTm96Sy1aMzNRMURxRG5yWmpkSjZ6NG1xR1JFRTN0VWFyQVhKRnc3Zw?oc=5",
       "published": "2026-12-04T07:11:20Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROT: Ny rente",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
-      "published": "2026-12-03T13:14:04Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -402,6 +410,14 @@
       "published": "2026-12-01T13:39:02Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Konkurransetilsynet etterforsker SAS og Norwegian for ulovlig prissamarbeid",
+      "source": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0tqWmRGeV93ZmNZbGRweXlwVDlvUmJVTkxxVEFLS21vaE56WUlDLTVRUGYzSkxVUDl5VC11UURpRjM1YkV6bTJiUDZVc3QwazFvVTVsS3RMS3N1V3p3WXVzZmQ0ZXR3X1hUdUJyak8xa25faGVadWdncjN2NlpONnpEQzBURnZ3S1RBLUhrTlZSaWFJc3VoQ3ppdFJyVkpNcWpfUmdCVUVDRTNmSU1vamZqNnl0Z29mcTBydHdB?oc=5",
+      "published": "2026-12-01T12:40:06Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "De mindre forsikringsselskapene tar større del av markedet",
@@ -410,20 +426,20 @@
       "published": "2026-12-01T11:53:45Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
+      "published": "2026-12-01T11:26:33Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "NORWEGIAN: KONKURRANSETILSYNET GJENNOMFØRER UANMELDT TILSYN",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUhUSFN1SzREaVE4TmY4a1g2VWNnTGRaUEk0SzFxT3lpVW9CbFRWc1VmUUdDUExxaC1RNXlzWHJia21UU3Y2aTl3emoyTDVZUnVBeGhZUnZ5RjFWZWxpaXJxalY3bUNWeHRua1hJR2FIcU5ZT1E4NXptc1NsYlkwa2pyeG4wNkhZcXJfM3lMNkUtREdEeEdQd3oyamZ5enkzZVV3am9XcFVNbGl4dy1V?oc=5",
       "published": "2026-12-01T11:08:31Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Konkurransetilsynet med razzia hos Norwegian",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
-      "published": "2026-12-01T11:01:11Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -474,6 +490,14 @@
       "published": "2026-11-28T08:35:17Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Ser 40 prosent oppside: Kutter kursmålet for andre gang på én uke",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG5UeG5xbHBzUGFuSVh2ZzdwVndXV1lWUFgwTkdzb0lmai1LaXFwQjRzQWlTb2dzS2x3eGxPX292dzRtZTc3bGpKR0liM0pSdkktNnRXRlJRYS1WaHBlVzM3RG1xZU9QVkpqQjEyVWJoUmZXbFlrWXFXMEVlckZsR1Nubk01S01nd0IxRmZPT1laYmd2MjVuZi13YTVYV2tDMHhJRmxXR0lxM25aOVNaTld2Y24tQmZxNDhOaQ?oc=5",
+      "published": "2026-11-27T12:14:18Z"
+    },
+    {
       "ticker": "SATS.OL",
       "name": "SATS",
       "title": "(+) Sats henter Cornelia Herrlin Sørensen",
@@ -503,22 +527,6 @@
       "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
-      "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Lägre omsättning från byggbolaget",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
-      "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSW9qaWp2NnpURzVIa0NpUy05cGdmYXlTYmRqbzBZQmFPMWY4Mm5sNmhhUm1EVlk5TzIzZFlkMElpcl9YSU11M2xBZDU5X0EweTdwak5IMUFjbk5UekFOcmFJd0JxZjdaN2hsaW5KUzVfdFNPYnI1WS1nY0JnVVFrVmIxVlpnTlNQS2Z2aHB5RXItNEd6RXo5bzllaE1nNFA2ZXlUR3hLQVFJdGhZYngweTNvMy1adkpBOG5sZld3QUw2YWlKNWdGaA?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
