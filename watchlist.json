@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:54:13Z",
+ "updated": "2026-12-08T01:02:31Z",
  "items": [
   {
    "ticker": "ASML",
@@ -8,15 +8,15 @@
     {
      "by": "Petter",
      "reason": "Lager maskiner som produserer databrikker for KI.",
-     "date": "2026-12-07"
+     "date": "2026-12-08"
     }
    ],
    "currency": "USD",
    "exchange": "NMS",
    "price": 1333.57,
-   "previous_close": 1323.3499755859375,
-   "added": "2026-12-07",
-   "added_price": 1333.5699462890625,
+   "previous_close": 1368.219970703125,
+   "added": "2026-12-08",
+   "added_price": 1323.3499755859375,
    "daily": [
     [
      "2024-12-09",
@@ -2013,10 +2013,6 @@
     [
      "2026-12-04",
      1323.35
-    ],
-    [
-     "2026-12-07",
-     1333.5699
     ]
    ],
    "dividends": [
@@ -2061,14 +2057,14 @@
     {
      "by": "Bastian",
      "reason": "Mulig noe undervurdert",
-     "date": "2026-12-07"
+     "date": "2026-12-08"
     }
    ],
    "currency": "NOK",
    "exchange": "OSL",
    "price": 59.62,
    "previous_close": 61.20000076293945,
-   "added": "2026-12-07",
+   "added": "2026-12-08",
    "added_price": 59.720001220703125,
    "daily": [
     [
@@ -2717,14 +2713,14 @@
     {
      "by": "Bastian",
      "reason": "Mulig undervurdert",
-     "date": "2026-12-07"
+     "date": "2026-12-08"
     }
    ],
    "currency": "NOK",
    "exchange": "OSL",
    "price": 16.04,
    "previous_close": 16.59000015258789,
-   "added": "2026-12-07",
+   "added": "2026-12-08",
    "added_price": 16.329999923706055,
    "daily": [
     [
@@ -4729,15 +4725,15 @@
     {
      "by": "Tobias",
      "reason": "Bygg og vedlikehold av infrastruktur. Kjøpt opp mange selskaper de to siste årene, som har resultert i økt vekst og lønnsomhet. Kverva Finans (investeringsdirektøren i Kverva er styremedlem i Endur) investerte nesten 50 mil i september da den lå på 109,-",
-     "date": "2026-12-07"
+     "date": "2026-12-08"
     }
    ],
    "currency": "USD",
    "exchange": "NCM",
    "price": 3.98,
-   "previous_close": 3.799999952316284,
-   "added": "2026-12-07",
-   "added_price": 3.9800000190734863,
+   "previous_close": 3.619999885559082,
+   "added": "2026-12-08",
+   "added_price": 3.799999952316284,
    "daily": [
     [
      "2024-12-09",
@@ -6734,10 +6730,6 @@
     [
      "2026-12-04",
      3.8
-    ],
-    [
-     "2026-12-07",
-     3.98
     ]
    ],
    "dividends": []
