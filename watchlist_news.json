@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:02:54Z",
+  "updated": "2026-12-08T20:55:18Z",
   "items": [
     {
       "ticker": "ASML",
@@ -66,6 +66,14 @@
       "published": "2026-12-08T11:07:38Z"
     },
     {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. (ASML) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94MmduQmtRcjdzM0ZITzRpQlRweDhlb3pkV3VucVdvcU5vQXNBbVBYdHZQNnNJRDMxa1kyWFQ0MnRwWXVFNlBCai1xd0pyWnZrSUE?oc=5",
+      "published": "2026-12-08T10:05:12Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Espedal selger seg helt ut av Pareto Bank",
@@ -128,14 +136,6 @@
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQkYydlRaNDF1aDlFVV8zeHJraVdnUFVsUmJYbHVabGhENEFGQ2VucC1UdHczMG01VVVxcG8zUVJBN2h5R25GaXotRjhsQUdPMEtvODd5STBqX1NTSFRDcUhQMEVEX1p2aHpGTEVCTkR6dlg1M0RkcWpn?oc=5",
       "published": "2026-12-07T18:24:39Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML 261211 1785.00P (ASML261211P1785000) Stock Options Chain | Quotes & News",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qUDF6Yk9BNEFtaEJUTzd1dy1ONC1KLUdhY01pLTJtamtpSHF6TUhOdEFUZEJhUjh5V29hLWtVenIxYnVaTmYzenBNRS05bTN3WjhTQ2d6NnVMRFhlV2Q2bU5R?oc=5",
-      "published": "2026-12-07T14:30:00Z"
     },
     {
       "ticker": "NDRA",
@@ -212,6 +212,14 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
+      "title": "A U.S. lab will test enriched silicon's heat performance; ASP Isotopes expects to ship its first batch within 48 hours.",
+      "source": "Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeTVMUE5lVU10OElrSF9TQzdvWVhvQkw1QkpMSzZoQ29BVTNKMnlQNmN0MmFKOHBxRlFia1N0Z3hrTUlqTHVYNkRuQm5HNno1Y05EMDcwYWV0d2JicHJZYXpkVDdNOXlhZHdFc2E5R1VKeXRjX1lKVTF3bzN1Q3gxdFpkaUlKQmpoMTlKSklDX1JZV2w3MXpZYmNTX0M1TVRhTHRJT1lNaVg0R3gzWmUyQV9MRDBsaHhPUDR3ag?oc=5",
+      "published": "2026-12-04T13:01:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) Seasonal returns chart",
       "source": "Yahoo Finance UK",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oX2MtM2Fya2FJcnBTUGhxVDM4eml1Y0RXN2R4cy0wUTJGcTdiTzc2TkVYeDB2VHZaNzR1RDBjNk9BTE50c21BVkprYXpzSDdJV3FxSndtOVRBVTdGNlM1T0R3?oc=5",
@@ -232,22 +240,6 @@
       "source": "Investing.com UK",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaFJvbl9waVBOb2wtMUJ1SVZHYU1ESnRDY3hsZk8xN1cwUnVaclIxT0dqbTFEdmFzeXlBcG5ta19WZHVUd0hXcUt4Q0JkYjlKRG9PYmRMNUFlOVlBdmZCeVlsc1JfNGJPc3UyT2xSR3VkSG5zRXVGWW14RDRYR0ZlNVlTdk9LZHY0czdhNDdwQzFKTkswb3dBdUpOZVBEb05EUm5MNFkycjNIbHlfSWVEVHdhWWdPdWJMd05sclE1UWRoVmM?oc=5",
       "published": "2026-12-02T11:14:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "After selling 23,678 shares in September, ASP Isotopes (ASPI) affiliate Ainscow proposes selling 12,486 more.",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJvNWNlSmc5QzNxaVFOaHNVZ1RoR1VDSGNCSVM5RkhQWnlSeTZEUG12UlkxemxGWTB6bHVqTFJkdzNzU0hGTGdxVkJvajRIZjdpbFlVdzRyc1h0dzR2cHdReUNyNnZ4YWc1VVJvSUp2TVhrY1J0Z0MxNnhvYUhfRi1VWWFzZ0E2d3F0SVI5LVZKV0YtVnRzcg?oc=5",
-      "published": "2026-12-01T22:25:14Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Største bankkollaps på to år",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd1BwcUJETzJXZGtNSXNETnJhZXZwT1dzRGQ0amNpZkxpcXNhamkxQjVuVXZpS01jTURVSklJeG9mTzlPdGVsMjk3V0lVZU9taWVjUWdZZVZZaDhMTG5SUFNEd3RyZHFsVXRwR2IwMUxKZFQycFNNNENTN1huMUxUV2ZEa0xoX3VNSWc?oc=5",
-      "published": "2026-11-28T13:50:59Z"
     }
   ],
   "errors": []

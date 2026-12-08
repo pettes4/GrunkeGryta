@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:02:46Z",
+  "updated": "2026-12-08T20:55:10Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -20,6 +20,14 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Sektorrapport fra SB1: Dette er favorittene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
+      "published": "2026-12-08T12:36:28Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
       "source": "Sokkeldirektoratet",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
@@ -28,10 +36,10 @@
     {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
-      "title": "Rugvistas vd köper aktier",
+      "title": "Europabörserna på grönt – Teknibolagen visar motståndskraft",
       "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZVG1nSXVaRVIzVjJFVy1zTm03MjZ0cVI5NWVoVjUwRFZUaVE0MENyb1VFTElvVnoyLVVESUpnOXJyQ29HTGRwSEVibUF3VEc1YXNFeGFNZE41WTJNdFQ4bTJSUk44SVJmOE9seWJJNVY?oc=5",
-      "published": "2026-12-08T09:51:12Z"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVNUV29yZWdvNlFELVR6WXVYczRIUFFqV2ptMDA4MlYxbDJ3S2dSaXl5ZHJNZWJqbkZmZGFmNHV5cEJnTENFVW9McXFOZ3pwdERrUDdkcFJFbGtrZFlxdkVzMlRvaVBWd3pPUXBCalNGR244MHZsZjI3T3JOcVNaLWlRTUpucy1vcHVvaVI1VFFpT2RxVFhXT3JxMA?oc=5",
+      "published": "2026-12-08T09:51:08Z"
     },
     {
       "ticker": "VAR.OL",
@@ -48,6 +56,14 @@
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
       "published": "2026-12-08T08:41:21Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Leverandøreksporten går mot nytt rekordår",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01bnBVYzhRTFA1MDVrR3AteVFIdHdvVVRtVmxyX3gyTU1yMnZLMnl0T2pxRXoxZmZMQy1jNVgzRVhDLUNBRjNXeXNubTE5ZHU0NUlLd0N3MzBVSnhyRHlCTnBaQ3BMTTBCRUtPWQ?oc=5",
+      "published": "2026-12-08T08:18:29Z"
     },
     {
       "ticker": "VAR.OL",
@@ -90,14 +106,6 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Børsbjellen: AI-fall på Wall Street, tankskipangrep løfter oljen, sjefskifte i Storebrand og Vår Energi-oppgradering",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUDAycWVPeDY4Zjkyb1NaTVRtbEFtR1poSWZ3Zkd3Y1MwaGV2Q1cwc0xrWTJHcE5HN3ZDNVFPMWlKMWNPTXAxVklGd0dkOXFubXRDLWlDaTJMLWdVaDhLZUNfS3ZPLXB0LTZPQUJIMWRFd0s1czZyMndocnpjVGxDVEhkTkN3NW41SUFROV9UNDlpaTFNaE9naThvckVCdEI1ZVlPZUxpbGwxRV9KUl8yM2Zqb3FCSU4teEtCcl92a3V5aENqWFhPeEpsdFg2S24xM3A0TFZORV93aE1KaGZObFVFN0pjd3owM04xRTlXTi1iM3lfUW5ZZHpWVQ?oc=5",
-      "published": "2026-12-07T19:35:12Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
@@ -106,20 +114,20 @@
       "published": "2026-12-07T15:58:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "KOMMENTAR: BRED OPPGANG PÅ OSLO BØRS MANDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1Rnc0puYTRRUzRwT21jY0lNQUVlMGNCLTBwNE1WZmEwZHNyYzdqX0xJc2QxS3BjbW4tMWFJakxVN25tbTN1dkhBZFNIM0tpSGcwZjFwR250dENPZ013WjF4NnhxV3RsT2F5RHdHTG1Wd2R0ZGZiR183RHpqSkJNV1AyQ1VBMzByWjFDMFBzRkJmQU54Q3VJbUNB?oc=5",
-      "published": "2026-12-07T15:36:07Z"
-    },
-    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Ny slankemedisin knuser bestselgeren",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
       "published": "2026-12-07T12:41:10Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
+      "published": "2026-12-07T08:07:39Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -298,14 +306,6 @@
       "published": "2026-12-04T07:11:20Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norwegian økte til 1,6 millioner passasjerer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
-      "published": "2026-12-04T07:08:51Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
@@ -335,14 +335,6 @@
       "title": "Gentoo Medias vd köper aktier för 0,6 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0FZQTR4eG8wMjZSaVNqS0RQUlhyNGF2dDAxeG9jTDRCRjJBLThnZWJLRGFrZFVKM1pRREdxaU1CT0ZIazdLcmlhQnFGaWxfTDZHcU1zbkJlMXctb3RBNm45TDdaZ3ExQ2d2a2pZVlkwYkRQWGl1Rk1NWkRpRmxKbFpwOW1kLXFUT3RN?oc=5",
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Kurskrasch i Vimab – riskerar sparkas ut från First North",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFpzTlJCeThMbGVabTl4UGIzd2VrR3E1aDlPQURxS1lkYXlBVEN6NE1pMm5PR3lCcVFEOHpvZ1lLZHdSbGlaeXc5Wk9rREVTMHpkWmhnaUl3cjNjNXp3c0MyUlFyU0lmelV4ZmtQM2FoYmw5M1A2cVhIa18tTWNuWlY3a2tFcGlQTW1NeHJGTXNsdG4tYzl1ag?oc=5",
       "published": "2026-12-03T08:00:00Z"
     },
     {
@@ -376,6 +368,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
       "published": "2026-12-03T06:30:51Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "LUFTFART: UENDRET PASSASJERTRAFIKK VED SWEDAVIAS FLYPLASSER I NOVEMBER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkMtMnIzQkNUVTFYSjZaYmNLcTFnNDMyVHJ6MHhBblBxaVNtT1VncnJsTFlkZWxhMy14eFFvVFFYWEQ1RkppMEJMZl9ia21RRThNV193dENFZEl2YlZ3UC1rTDJ2OHVnUXVxRldwQnIyeTE5aWVaWTB5WHBMeUNKYjBSTWlVVU9HWjdXRlp6eGlSSEJ6YTREM0pvUHlmc2xNeUpZNmdzYzFWcTlrZ0pSM0FxTWl4aDVKclkyWFF3?oc=5",
+      "published": "2026-12-03T05:49:58Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -440,14 +440,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmcwV3MxcUMxeWxDWnIwc0FFMXp6a0VEV3RGbzZzV1V1cEpoOEhNWkh4MENYWmNjQVdsdDN5Ym0tNTFWY0l5NUI3TjJZOTZCNmZlNHplSEp0MXg1dGdCWWlQOFVGQTRxUk1TWVRnR1Y2QUVxM1FzWFd0Y1lkNTV2TXl1UEFQdGNHUzdLSHhLUll2N1VkQWV2dVd5aDY?oc=5",
       "published": "2026-12-01T14:09:39Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Norwegian-utspillene tilsynet reagerer på: – Sensitivt (+)",
-      "source": "Dagens Næringsliv",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeTVULTN2Y0NXaXMzSUdWLTJaZlJZOVdzWTNWdWpRU3p5UXYyQmlmdXc1ZmRkWTRweUZSVTBRbHVMcjdYLXpPb2hUbWF4Y05jSW5oWGxWRUk0Nk04QkRQdGd0VXV3N0FnamdsbERkVW8wblM4T25HNWpGRFdtamdWQ0VLc0gtbTBheTRuelV2a1JlTDR1VllOMVhLWG5uUWFqQXd0ODB3YTJrTGZiTzVFTnUzTFd2bFRfaGdJWmtyUzYxdw?oc=5",
-      "published": "2026-12-01T13:45:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -551,6 +543,14 @@
       "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Lägre omsättning från byggbolaget",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
