@@ -4,8 +4,9 @@ name: Update prices
 
 on:
   schedule:
-    # Times are UTC: 07:00-16:45 UTC = 08:00-17:45 Oslo time (winter)
-    - cron: "*/15 7-16 * * 1-5"
+    # Times are UTC: 07:07-16:52 UTC = 08:07-17:52 Oslo time (winter).
+    # Odd minutes on purpose: GitHub delays or skips many runs at :00/:15/:30/:45, when everyone's jobs start.
+    - cron: "7,22,37,52 7-16 * * 1-5"
   workflow_dispatch: # lets you run it manually from the Actions tab
 
 permissions:
