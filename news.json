@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-08T10:05:50Z",
+  "updated": "2026-12-08T11:58:12Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
+      "source": "Sokkeldirektoratet",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
+      "published": "2026-12-08T10:17:27Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -36,10 +44,10 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
-      "source": "Sokkeldirektoratet",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
-      "published": "2026-12-08T07:00:02Z"
+      "title": "VÅR ENERGI: BORET TØRT I «ANABELLE»-PROSPEKTET I NORDSJØEN",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTh0Q1k4UF9VZVJ5ZEhWUGlQYjFVOXkyNVNCRmpZM3dOWGRIS2dsS1ZyaFpnVmhEZ3NCWWhuemhGd3FkNDdVTnZTanl6d1gwcTJGMXdES3BqR0pxb2RtM3dzQ0hnRnpQTENfU1BPbENnUVd5ZzhMMDJGblBHNWFZQVpPbGhwanJKa1lQZk1kQjBjVDlrc3NaSnl1LUs0R1h1VmdDUjF4ZmlVT28?oc=5",
+      "published": "2026-12-08T07:00:34Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -90,28 +98,12 @@
       "published": "2026-12-07T12:41:10Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Stillinger – Spennende nøkkelrolle innen finansiell rapportering, konsolidering og skatt i et børsnotert selskap i vekst!",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQam9zaW1nZWNQNk01dGQ2QlNpY3JsUkVmUDN6UzE2SnExeXItSGVSY283VU1HRTBnSVpha1c3bHpfc2VTMU9uOTFnb2s3Tmx2WjQ2YkdBMzhSU05xcXBkeXk3SmJ1R2JHd0pVX2lwMWQzZk9aRGxXdExlLWhpX3NaeFRJeHhWTnFDYjVUOUVYRWNWQ0VUQVBmdGo4bm1PYmdxQl93ekNnTVYwb0QxSzF6Qzh0Q0pOSG1sWDBRQzUxcmV0eXdOUjlYVlByU2w4ci1GejBpeFJxajBCVjYxVXJMV3lTUUpKN3VZVU5LblptbHk?oc=5",
-      "published": "2026-12-07T11:43:05Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "KOMMENTAR: OLJERELATERTE AKSJER LEDER AN OPPGANG PÅ OSLO BØRS MANDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVByMzVRNXBfeUxFWk51TG1HSGNjLWw4Q3VwdXNMQm5FQ2xRUDZrekZ1SFpvdmZZdk5Cai0zWDBTblNFc01MaXgtbzdfbzRsMUxncnVBNW14TGpNc29rUkJ3c0JBb2xDS2ZRcHJZSDkzeW5HSHZkTXFvR2FMcnltOTdxNzlIWlBkREZ6VUQ4Q1ZOdFFscUNXN0Fzb0NHdXNxaUltUUF0WXdRZHNtSlRucW1zU1dnaWo3X1Bn?oc=5",
-      "published": "2026-12-07T10:46:22Z"
-    },
-    {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
-      "title": "A-jättarna hjälper Vita huset med cybersäkerhet",
+      "title": "Räntorna vänder upp igen trots svaga jobbsiffror",
       "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXBBQ0NlYzFVVGt4dTE3aWlpd3hWMDlZcjRwNktWQ1Y1VWV0UUhWbnNXTEN4R0xkOENmclk2MVRSd3FIM0paTk9vbFlkWW40bl83emNhREVVZ0M1ejBoRHpCb0ZFZFhiUnh4VVdtbHhNb2lnbTdTRXd2Y1BzRFcwUVNKUEdiNjUyQzB0NXRn?oc=5",
-      "published": "2026-12-07T08:21:35Z"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzR4OWNwNHNVbGc5Mjg4Rko3UzJHUEJLN0NlQzAzNndpRlpoRjZnVUhKc1l5SXpyNHU5dmNSZXRlVTRBU2loODNUbE5QeHdhR3RWNDltcFcyNjh2bzJpN3AtdVhzRDByS1lGYjBfR0hNMzZRRXNCVVVzZHBTRFlDM0VOM0tPNmd4dnhhOWdLbw?oc=5",
+      "published": "2026-12-07T07:29:05Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -202,6 +194,14 @@
       "published": "2026-12-04T15:39:35Z"
     },
     {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Legemiddelkonsern mobiliserer etter mulig dataangrep",
+      "source": "TechWatch",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zeGN0d3QxcDA4OV9PX0w4eHJTR0drU0VLVkRLc0cxMENLM2pVS0VxX1laZEh6Sk1CTkRrTkVVc1M1c2lCbGlQY29NNDlPUkpwbmRtT29OdnM5b3JwbFpubkNveXEzbjhH?oc=5",
+      "published": "2026-12-04T13:30:00Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Insiderkollen: Storsälj i kursvinnarna",
@@ -280,6 +280,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
       "published": "2026-12-04T07:08:51Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
+      "source": "testix.se",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
+      "published": "2026-12-03T15:29:31Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -386,6 +394,14 @@
       "published": "2026-12-02T12:19:59Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Det viktigste de har lært av Warren Buffett: – Mer enn penger (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNemxUcXo4U2RIUUdBSjBGaUxwUmg1YXEtTlZPMXY2NDQzbkdneUZtb2d1dDRHMXlIYjc3ZnZSaXpKNEZydEp1R1AxbXlJME5ES0RSX2VJMmwtV3F6czNMbEhWTVZEV25zZXMxUlZUdGlsNkRlQXdtMDRfVVRoV29DcWpBMVNldHRNbjlQZmwzclFHaEZTUjZQQ2F2UjBRdjdhTzR0TllGOVFFNXhLU1lNb0pWZ0ZWb0xIdGdEVGI5WXEzcFlYY21ZZGlXMjA2RmM?oc=5",
+      "published": "2026-12-02T08:40:00Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
@@ -400,14 +416,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09vZEJEdkNRX0pRcFUweDhzMG84WjFRRjJlVU03amR3bnV6NVpMWXlBWFpwM0dMZmNjd3ZHUUZqYmhJS200aEk1WVFrU2YwVHZXM3huWWctS0Q2d1AzcWtNUDJfVmcyT2g3T3RwNktiT1kyUzhNUFJFaUFEZlNJaWlGenNydXVYUnRJbGhleFk2aThfbzRjRGxsNXU3UmpLMDZScmY1RmgyVUJacEh1N1Fn?oc=5",
       "published": "2026-12-02T07:19:36Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo Nordisk kutter i strategiavdelingen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNYS00tcGNhYmhYNXloZXJEMnpORzZyRkR1dU85M1J0UmVEb09hVk1MaGhiTEdhdDIwcTMxRFRCelYxQXBCMWtNUVl0Z1RaYTZfR0xhS2wxeUVrVVhSM1RtSnREeEQxdzJmXzNIMTdVemtTMWtWWnFxZ09TLWllS3BxMDFyd0NBRXRuZDhXamJNaEhWREhaMw?oc=5",
-      "published": "2026-12-01T17:58:55Z"
     },
     {
       "ticker": "ASMDEE-B.ST",

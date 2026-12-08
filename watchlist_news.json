@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-08T10:05:55Z",
+  "updated": "2026-12-08T11:58:19Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Espedal selger seg helt ut av Pareto Bank",
+      "source": "FinansWatch.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hVXBtcnlucnMyOXVCbjcxbjdnNXpRalFaSXJOdlg5aUhWVzZVUE1aTjBiWVZKbFNRRkVRSE16ZzBpQUZUVFIzWnAzbGNOWHdCRy0yNlZXYUV0NXFlbjdEd1BqRC14QQ?oc=5",
+      "published": "2026-12-08T09:43:06Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
+      "published": "2026-12-08T09:04:09Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime ASA: Successful listing of bonds on Euronext Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMG5jLTZpWWNpV1UyaHN6Y1ZYRmg5Mk5RM0ZsQ0hRNU1SQU5QM3NPUWxLYkhIU3djUU02S3JINDV1ckQ1VTZFYjZla0pqV1ZQSmVnU0otamRncUVYQ2ZURm40anVsQUpDM2JHRHE4RzlVYUI2cU0teElnUGMwSDdaNDI1SHByc1BQdW9GOVNYSTZDTTBsOEFsZmY3YklVSHRya1dGWVNRNFdiSjNVQkhrdGt4LW80YmJ4aWpKbnN5UXJQTVJIbEdhRjFUV1RHLVZudjFaYUVyNmJYUzd3ekhaYUVHSUdocHNfSXJwMkxmUWNRWDJZ?oc=5",
+      "published": "2026-12-08T07:00:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASME.HA) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DWUVEc2pPQ0FfVzBZd040SklkWW9fYWJpTGRLZjlIQ2J4dTI3UXJzT2Y2VklyWGsxdTNPRmFIb2pYeHVKb21TWUMzX2tWRkRfSzBKNjlxYUlyRl96aC10c1ZQZWxiZw?oc=5",
+      "published": "2026-12-07T23:01:19Z"
+    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
@@ -50,6 +82,14 @@
       "published": "2026-12-07T16:09:54Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Vestas raser på København-børsen",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9McS1qei1RZXZ1UUpGVjN3R2Q1ckRqXzltU3UxZjdrV054dThIelpWMFJ3ZWw3NkVjUUhzUW1ib0lJRHp5U0VqNkg2ckY?oc=5",
+      "published": "2026-12-07T14:26:51Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
@@ -90,12 +130,28 @@
       "published": "2026-12-07T12:04:29Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Dutch envoy to visit US over ASML export curbs",
-      "source": "Breakingthenews.net",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzQxV2Q0bi15VllBSWk2SVFiYVNHMDE4ZWotRnRLT0NCR1BGWmtNTmtHTUc1b3BtYUx2bnRSSU02dXlPODFKX2hrdGxZY2xqZDhNdVlXNUYwTXF3UFhmbk10anMxOHdrR083dDFvbUZRTWJnTXNCclBTOFRSTjh0N2VXMnlhemJsOVFaVGdQMzZSZnJjakE?oc=5",
-      "published": "2026-12-07T12:00:00Z"
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Ny konsernsjef i Storebrand",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsZVRBV3BXUG5NRlVxVTJMZFk3WFpZQ04zRGwtd0pLN2JPZUF4X1lJeThaWjFWOXlMa2FqMV96TC05TUUtdzVnS3phdzM?oc=5",
+      "published": "2026-12-07T10:31:13Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T10:00:00Z"
     },
     {
       "ticker": "NDRA",
@@ -112,14 +168,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRnNXbDFuZUhnQ1ZOTDBtTG40ZFhuVWYtT2Y0N1NOYkt6eEsxWTdRbFRDNzdqV09mVUx2LXRFOEJiTVlXTjV0aFRvYnBrOXVISzZHdkhiUFBYRmQ3RXd4NWxrRWNtbWM3bWZJN2tpRGdiSDhLOGpLdGdfRTBlNGdic2NIUDBnTEF5SHlTLUVaOW43R3N4RnYzLTEzZU9rOGs4cTJEaU95VF80dVN4Tm5Ldkd6UWMzMVBYVFhWeEVPdEVWWTJmblpJRUo2OVhVb1JiYWVqRkhjRDR1MDN2c0FFbnh4MHlERHRTQUE?oc=5",
       "published": "2026-12-05T07:02:09Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Endra Life Sciences Stock Price Forecast. Should You Buy NDRA?",
-      "source": "StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrblBzclIwMDhldGhwVTZnQWdXN1NNQm9pUnpNX2hWU3NWSFF4MUYzLUVOMTkyTE40NkFZd3R1ZGY2cHh5SndmNA?oc=5",
-      "published": "2026-12-04T22:32:09Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -162,6 +210,14 @@
       "published": "2026-12-04T07:33:14Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Prisveksten øker i Sverige",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQdkpubmJEVGQ0dU4wbEZ3V2pNMndNMEJBVGR2MUY0c1laREYxSHhiaVVHNU5SbjBGYUYxUlZSZ3Q0M21VcmhVbk1nYmk?oc=5",
+      "published": "2026-12-04T07:21:33Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes postpones annual stockholder meeting to December 21 By Investing.com",
@@ -176,6 +232,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2tXcE1RZTZnQnEzUmpLX1dXXzU0aVc0X1R2c1ZxMDE2LW5RZWNJTFN6eHJCSC1HMXRIQVR6eUpyMFlDOG9GclpNTTJDSXlVeXZraEt2bV9FUHJyUlRhOTlqQ3RseE1QbGhhQk9mZ1l3SlhzTmtwaGRZOGRFYnNLNTdXenBrWGE4aTB4Njl3emlOWGpQV2JTM3ZFdEV4Vzl1T3B3?oc=5",
       "published": "2026-11-30T12:35:42Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Største bankkollaps på to år",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd1BwcUJETzJXZGtNSXNETnJhZXZwT1dzRGQ0amNpZkxpcXNhamkxQjVuVXZpS01jTURVSklJeG9mTzlPdGVsMjk3V0lVZU9taWVjUWdZZVZZaDhMTG5SUFNEd3RyZHFsVXRwR2IwMUxKZFQycFNNNENTN1huMUxUV2ZEa0xoX3VNSWc?oc=5",
+      "published": "2026-11-28T13:50:59Z"
     },
     {
       "ticker": "KMAR.OL",
