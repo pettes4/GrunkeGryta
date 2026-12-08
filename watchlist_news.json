@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:11:16Z",
+  "updated": "2026-12-08T14:59:11Z",
   "items": [
     {
       "ticker": "ASML",
@@ -42,14 +42,6 @@
       "published": "2026-12-08T07:00:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASME.HA) Seasonal returns chart",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DWUVEc2pPQ0FfVzBZd040SklkWW9fYWJpTGRLZjlIQ2J4dTI3UXJzT2Y2VklyWGsxdTNPRmFIb2pYeHVKb21TWUMzX2tWRkRfSzBKNjlxYUlyRl96aC10c1ZQZWxiZw?oc=5",
-      "published": "2026-12-07T23:01:19Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
@@ -88,6 +80,14 @@
       "source": "FinancialContent",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
       "published": "2026-12-07T17:02:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Bank of Nova Scotia Auto-Callable Notes Linked to ASML, Carvana, NVIDIA",
+      "source": "kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVE5jSWJkRWhidGZqUlNfakNYNnYtWlI1SjI4X09hT1dMYnQ1eEhpMmZLRzR4N2NUSTlSTzVxdmU5SHk2dEJKbXI5ZWlRaUczQnpINnhFcW92Tkt6a21IbXJtZjJWYTBTZ1RpTncxb3VNOU5sd2xwR0dyTWl3OHA2LWYwdF9jMF9jWlhhSHVacW42NUVhUzRuYlNCeWtaTXpjQ0Z1azJ6VkM0czhx?oc=5",
+      "published": "2026-12-07T16:09:54Z"
     },
     {
       "ticker": "NDRA",

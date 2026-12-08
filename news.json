@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-08T13:11:08Z",
+  "updated": "2026-12-08T14:59:03Z",
   "items": [
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
+      "published": "2026-12-08T13:38:11Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -47,7 +55,7 @@
       "title": "Boret tørt i Anabelle",
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
-      "published": "2026-12-08T08:41:25Z"
+      "published": "2026-12-08T08:41:21Z"
     },
     {
       "ticker": "VAR.OL",
@@ -290,20 +298,20 @@
       "published": "2026-12-04T07:11:20Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norwegian økte til 1,6 millioner passasjerer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
-      "published": "2026-12-04T07:08:51Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROT: Ny rente",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
+      "published": "2026-12-03T13:14:04Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -327,14 +335,6 @@
       "title": "Gentoo Medias vd köper aktier för 0,6 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0FZQTR4eG8wMjZSaVNqS0RQUlhyNGF2dDAxeG9jTDRCRjJBLThnZWJLRGFrZFVKM1pRREdxaU1CT0ZIazdLcmlhQnFGaWxfTDZHcU1zbkJlMXctb3RBNm45TDdaZ3ExQ2d2a2pZVlkwYkRQWGl1Rk1NWkRpRmxKbFpwOW1kLXFUT3RN?oc=5",
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Kurskrasch i Vimab – riskerar sparkas ut från First North",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFpzTlJCeThMbGVabTl4UGIzd2VrR3E1aDlPQURxS1lkYXlBVEN6NE1pMm5PR3lCcVFEOHpvZ1lLZHdSbGlaeXc5Wk9rREVTMHpkWmhnaUl3cjNjNXp3c0MyUlFyU0lmelV4ZmtQM2FoYmw5M1A2cVhIa18tTWNuWlY3a2tFcGlQTW1NeHJGTXNsdG4tYzl1ag?oc=5",
       "published": "2026-12-03T08:00:00Z"
     },
     {
@@ -418,20 +418,20 @@
       "published": "2026-12-02T07:19:36Z"
     },
     {
+      "ticker": "SATS.OL",
+      "name": "SATS",
+      "title": "Tromsø-selskap går internasjonalt med digital fedmebehandling",
+      "source": "itromso.no",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkE2U2FDMXY3eG1mQmc4Wk02c1h4bGFfbTk4elBqTXhjQW9sVlpPSXFlSV9tSFZaOC1mY2VCQm5HZWRiLXEtdVR2SjQ5WmlsNVBsSW1Id3pnT2poMEVRTHc1d1VnRlRlXzVfaVdndVp1ZXRSTC1LMU5VMTV2VmtWc0ZpTFlRT0xVSnI5WHhyeFBkcEk0QWhrLTE5U3JwN2p2YmNCQUpB?oc=5",
+      "published": "2026-12-01T20:22:07Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Pareto kastar ut kursvinnaren – tar in fyra nya aktier",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenBWcWJqNTc3TllRdnVOUHZUMTVRajB3dTc5eFhKM29Lc2Rpc0Z3NFItSko1Q3BmM1BGRUNKUlh3eHpnQVR4SDBhS1lyYzRSaWlOVWNFSlNEM2NtakNvTDZwNG9WaEdGYWJySmRPUnhOb3pEekVVQzJUSEpncXJzeDN0aTR4M0I4dUpFMlllYndfNWoxbFZhQTVn?oc=5",
       "published": "2026-12-01T13:38:28Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "De mindre forsikringsselskapene tar større del av markedet",
-      "source": "Finans Norge",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1htQzdscTY4NHBEc2RxaWFzWWJEejlkckdvTWNJaEVoRUw2cXBLUWVCR09UQk8yTjd5QnpHbjR5S2NKXy1HRHpmc1RmRkNxNk54ZFZiRF9abVhzZWx6STUwNFdtZ0ZhSk9tYzR5bEhMcWJzclBQYTV4MThrVm4zZWg1cWduSDFtWnpqWFhUOXM1ZmFNV05kdm1IQlVVem9fY25xMzJB?oc=5",
-      "published": "2026-12-01T11:53:45Z"
     },
     {
       "ticker": "STRO.OL",
@@ -471,6 +471,14 @@
       "title": "Storägaren utökar innehavet i Söder Sportfiske – köper aktier för 10 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1p2SkpqRUM2Q1EtMHRTWkI2U2hVOU1zdVBndzZ1ZHFTdm10aFh3REozZUlCLVhmR2o5LV9uQU5ES0oxaFl3T3pPSUs1aUhsQ3ZLSGZOZ1lHSVgwUlFLeS1Fd0xMSUNWcnNGNGlOeGJjclY3MmFZU3Q0QWVobEM3enpaNnpidUQybDExaU4zR2Q4bnRza2dtSTd0UzNrV1MwSnd3ZUdWZGRlT1pJNmZVaWJxSQ?oc=5",
+      "published": "2026-12-01T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Wesports operativa chef köper aktier",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSWIxcENDM3pKa1dCWFR5elVtRENTR1BhZnRYRTJNODBrUzV2aGNhaU1iMGZTNXFCR191bWpjRlo0ZjZyclNWV2FDVGZvMFhjV0NPN2EtTm5XVkY0TjlPWkZXZlA5Sl9laTByWXU4LXJTZERyenFPLXNLeUJaWmc?oc=5",
       "published": "2026-12-01T08:00:00Z"
     },
     {
