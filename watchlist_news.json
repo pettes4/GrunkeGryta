@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:59:11Z",
+  "updated": "2026-12-08T15:58:58Z",
   "items": [
     {
       "ticker": "ASML",
@@ -21,7 +21,7 @@
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Espedal selger seg helt ut av Pareto Bank",
-      "source": "FinansWatch.no",
+      "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hVXBtcnlucnMyOXVCbjcxbjdnNXpRalFaSXJOdlg5aUhWVzZVUE1aTjBiWVZKbFNRRkVRSE16ZzBpQUZUVFIzWnAzbGNOWHdCRy0yNlZXYUV0NXFlbjdEd1BqRC14QQ?oc=5",
       "published": "2026-12-08T09:43:06Z"
     },
@@ -40,6 +40,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMG5jLTZpWWNpV1UyaHN6Y1ZYRmg5Mk5RM0ZsQ0hRNU1SQU5QM3NPUWxLYkhIU3djUU02S3JINDV1ckQ1VTZFYjZla0pqV1ZQSmVnU0otamRncUVYQ2ZURm40anVsQUpDM2JHRHE4RzlVYUI2cU0teElnUGMwSDdaNDI1SHByc1BQdW9GOVNYSTZDTTBsOEFsZmY3YklVSHRya1dGWVNRNFdiSjNVQkhrdGt4LW80YmJ4aWpKbnN5UXJQTVJIbEdhRjFUV1RHLVZudjFaYUVyNmJYUzd3ekhaYUVHSUdocHNfSXJwMkxmUWNRWDJZ?oc=5",
       "published": "2026-12-08T07:00:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASME.HA) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DWUVEc2pPQ0FfVzBZd040SklkWW9fYWJpTGRLZjlIQ2J4dTI3UXJzT2Y2VklyWGsxdTNPRmFIb2pYeHVKb21TWUMzX2tWRkRfSzBKNjlxYUlyRl96aC10c1ZQZWxiZw?oc=5",
+      "published": "2026-12-07T23:01:19Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -90,6 +98,14 @@
       "published": "2026-12-07T16:09:54Z"
     },
     {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML 261211 1785.00P (ASML261211P1785000) Stock Options Chain | Quotes & News",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qUDF6Yk9BNEFtaEJUTzd1dy1ONC1KLUdhY01pLTJtamtpSHF6TUhOdEFUZEJhUjh5V29hLWtVenIxYnVaTmYzenBNRS05bTN3WjhTQ2d6NnVMRFhlV2Q2bU5R?oc=5",
+      "published": "2026-12-07T14:30:00Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
@@ -104,22 +120,6 @@
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN0tla0RWdHlNVlZIVzZlNjE0a185aHBxa1VEQktOZFJ3Sk91bUlfZ3lTWF9ucGs3NDlRd0F4d3hoNUxQdUsyZnJ3LW5FcUIwdUZIQlZhMGdwUVVpczdJRFZUNFdqQ2pEN3NkM2pwY01YZ0VkczdnbXV4aW96UXZybURScW5MNEZuSGdYVGl6LVpkY3JOSXhSdU41dlN6T3gxYTFpZG11elJUU3AzcjUtQU1vWGdUd2ZodHdMTkh4WnpKVVFZcDRlNFhUdFJpYlM3MHdjempLMA?oc=5",
       "published": "2026-12-07T13:20:27Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML reports transactions under its current share buyback program",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGpqOXloRFJVQi0zRnpseHBxLTRTdWJqVUlNRzQ4Q3loSHhXMU5YaGFfMTNwQVV0YWd3Q0lXaUx3eDEwai1DNktHRDNSbkJ0X2JMNE1sNmpzVnhUbkkzUWcyNXFhMGRiV2ZpbUotc1NvVkgzdEdWM1MyUGRIa1VpVl9SQTk4T3VyRURkcVA3OFk4ZkRSZ2loZklCX0ZHQnFUNC1vWWJuVkQ3eGpLUXBPQmxhUGxtcDBrc3JJeUJWZ1lHY1pod1hBQ0w0ZThVdGdYZ1FwUFVKNzhZOVnSAdsBQVVfeXFMUERqajl5aERSVUItM0Z6bHhwcS00U3VialVJTUc0OEN5aEh4VzFOWGhhXzEzcEFVdGFnd0NJV2lMd3gxMGotQzZLR0QzUm5CdF9iTDRNbDZqc1Z4VG5JM1FnMjVxYTBkYldmaW1KLXNTb1ZIM3RHVjNTMlBkSGtVaVZfUkE5OE91ckVEZHFQNzhZOGZEUmdpaGZJQl9GR0JxVDQtb1liblZEN3hqS1FwT0JsYVBsbXAwa3NySXlCVmdZR2NaaHdYQUNMNGU4VXRnWGdRcFBVSjc4WTlZ?oc=5",
-      "published": "2026-12-07T13:02:25Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJoUTVMZmhUckY0VnAyWGxGRUlBeE9Qb044NUI1eHYwczF0QWtvcXRhejE0X1A0ZVlxX3RhVWRYdVdFamp4RG42WnY1MmE5V0dicThKMnVFT1RWN2lKQy01OXk2S3lxSGRHZnZveWNEUUQwczNMMUNUUmlHZWw4QXZYNVJMQnFhdHFnelQ2dVFxd25EaE1HY084TG5YZlpyOVk3RU85M3J5NkxfS2NUTU9YdlV0bnN3WDNUMnhWbHJpV3BqemtrbEFYS1c?oc=5",
-      "published": "2026-12-07T12:43:51Z"
     },
     {
       "ticker": "PARB.OL",
@@ -216,6 +216,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aREtZV3JZLWlfcmVfUzhTajAwSk91Q3RFUkVGMnZXVkNKM3BtQkZ6RVJUM0gwd0kwMzJNUnQzR29TbFFpWWp5b1dIU3h5QVNYZDdvRlY2NTRLSjZLR2ZONDVmMjY?oc=5",
       "published": "2026-12-02T08:14:32Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "After selling 23,678 shares in September, ASP Isotopes (ASPI) affiliate Ainscow proposes selling 12,486 more.",
+      "source": "Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJvNWNlSmc5QzNxaVFOaHNVZ1RoR1VDSGNCSVM5RkhQWnlSeTZEUG12UlkxemxGWTB6bHVqTFJkdzNzU0hGTGdxVkJvajRIZjdpbFlVdzRyc1h0dzR2cHdReUNyNnZ4YWc1VVJvSUp2TVhrY1J0Z0MxNnhvYUhfRi1VWWFzZ0E2d3F0SVI5LVZKV0YtVnRzcg?oc=5",
+      "published": "2026-12-01T22:25:14Z"
     },
     {
       "ticker": "KMAR.OL",

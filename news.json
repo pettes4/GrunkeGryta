@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:59:03Z",
+  "updated": "2026-12-08T15:58:50Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -16,14 +16,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BREFndzRQQWVWTWd1MTVZYUhWb3lfTmlqbGpfWEltNUtQZ21OM1EtdkJvS2dDUzNGcXEyMV9naU9nRXRYNVlFQTkzeW5WeVFqOXRPWlhQRjBJbGZ4ZGE2ZGUzUlhYVTF4MFlLMg?oc=5",
       "published": "2026-12-08T12:41:33Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Sektorrapport fra SB1: Dette er favorittene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
-      "published": "2026-12-08T12:36:28Z"
     },
     {
       "ticker": "VAR.OL",
@@ -96,6 +88,14 @@
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T02:01:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Børsbjellen: AI-fall på Wall Street, tankskipangrep løfter oljen, sjefskifte i Storebrand og Vår Energi-oppgradering",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUDAycWVPeDY4Zjkyb1NaTVRtbEFtR1poSWZ3Zkd3Y1MwaGV2Q1cwc0xrWTJHcE5HN3ZDNVFPMWlKMWNPTXAxVklGd0dkOXFubXRDLWlDaTJMLWdVaDhLZUNfS3ZPLXB0LTZPQUJIMWRFd0s1czZyMndocnpjVGxDVEhkTkN3NW41SUFROV9UNDlpaTFNaE9naThvckVCdEI1ZVlPZUxpbGwxRV9KUl8yM2Zqb3FCSU4teEtCcl92a3V5aENqWFhPeEpsdFg2S24xM3A0TFZORV93aE1KaGZObFVFN0pjd3owM04xRTlXTi1iM3lfUW5ZZHpWVQ?oc=5",
+      "published": "2026-12-07T19:35:12Z"
     },
     {
       "ticker": "PROT.OL",
@@ -298,20 +298,20 @@
       "published": "2026-12-04T07:11:20Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Norwegian økte til 1,6 millioner passasjerer",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
+      "published": "2026-12-04T07:08:51Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROT: Ny rente",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
-      "published": "2026-12-03T13:14:04Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -335,6 +335,14 @@
       "title": "Gentoo Medias vd köper aktier för 0,6 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0FZQTR4eG8wMjZSaVNqS0RQUlhyNGF2dDAxeG9jTDRCRjJBLThnZWJLRGFrZFVKM1pRREdxaU1CT0ZIazdLcmlhQnFGaWxfTDZHcU1zbkJlMXctb3RBNm45TDdaZ3ExQ2d2a2pZVlkwYkRQWGl1Rk1NWkRpRmxKbFpwOW1kLXFUT3RN?oc=5",
+      "published": "2026-12-03T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Kurskrasch i Vimab – riskerar sparkas ut från First North",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFpzTlJCeThMbGVabTl4UGIzd2VrR3E1aDlPQURxS1lkYXlBVEN6NE1pMm5PR3lCcVFEOHpvZ1lLZHdSbGlaeXc5Wk9rREVTMHpkWmhnaUl3cjNjNXp3c0MyUlFyU0lmelV4ZmtQM2FoYmw5M1A2cVhIa18tTWNuWlY3a2tFcGlQTW1NeHJGTXNsdG4tYzl1ag?oc=5",
       "published": "2026-12-03T08:00:00Z"
     },
     {
@@ -434,6 +442,14 @@
       "published": "2026-12-01T13:38:28Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "De mindre forsikringsselskapene tar større del av markedet",
+      "source": "Finans Norge",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1htQzdscTY4NHBEc2RxaWFzWWJEejlkckdvTWNJaEVoRUw2cXBLUWVCR09UQk8yTjd5QnpHbjR5S2NKXy1HRHpmc1RmRkNxNk54ZFZiRF9abVhzZWx6STUwNFdtZ0ZhSk9tYzR5bEhMcWJzclBQYTV4MThrVm4zZWg1cWduSDFtWnpqWFhUOXM1ZmFNV05kdm1IQlVVem9fY25xMzJB?oc=5",
+      "published": "2026-12-01T11:53:45Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
@@ -471,14 +487,6 @@
       "title": "Storägaren utökar innehavet i Söder Sportfiske – köper aktier för 10 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1p2SkpqRUM2Q1EtMHRTWkI2U2hVOU1zdVBndzZ1ZHFTdm10aFh3REozZUlCLVhmR2o5LV9uQU5ES0oxaFl3T3pPSUs1aUhsQ3ZLSGZOZ1lHSVgwUlFLeS1Fd0xMSUNWcnNGNGlOeGJjclY3MmFZU3Q0QWVobEM3enpaNnpidUQybDExaU4zR2Q4bnRza2dtSTd0UzNrV1MwSnd3ZUdWZGRlT1pJNmZVaWJxSQ?oc=5",
-      "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Wesports operativa chef köper aktier",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSWIxcENDM3pKa1dCWFR5elVtRENTR1BhZnRYRTJNODBrUzV2aGNhaU1iMGZTNXFCR191bWpjRlo0ZjZyclNWV2FDVGZvMFhjV0NPN2EtTm5XVkY0TjlPWkZXZlA5Sl9laTByWXU4LXJTZERyenFPLXNLeUJaWmc?oc=5",
       "published": "2026-12-01T08:00:00Z"
     },
     {
