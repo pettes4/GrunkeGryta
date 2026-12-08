@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T11:58:12Z",
+  "updated": "2026-12-08T13:11:08Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Equinor klager på nei til utslipp av kjølevæske",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BREFndzRQQWVWTWd1MTVZYUhWb3lfTmlqbGpfWEltNUtQZ21OM1EtdkJvS2dDUzNGcXEyMV9naU9nRXRYNVlFQTkzeW5WeVFqOXRPWlhQRjBJbGZ4ZGE2ZGUzUlhYVTF4MFlLMg?oc=5",
+      "published": "2026-12-08T12:41:33Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Sektorrapport fra SB1: Dette er favorittene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
+      "published": "2026-12-08T12:36:28Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -8,6 +24,14 @@
       "source": "Sokkeldirektoratet",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
       "published": "2026-12-08T10:17:27Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Europabörserna på grönt – Teknibolagen visar motståndskraft",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVNUV29yZWdvNlFELVR6WXVYczRIUFFqV2ptMDA4MlYxbDJ3S2dSaXl5ZHJNZWJqbkZmZGFmNHV5cEJnTENFVW9McXFOZ3pwdERrUDdkcFJFbGtrZFlxdkVzMlRvaVBWd3pPUXBCalNGR244MHZsZjI3T3JOcVNaLWlRTUpucy1vcHVvaVI1VFFpT2RxVFhXT3JxMA?oc=5",
+      "published": "2026-12-08T09:51:08Z"
     },
     {
       "ticker": "VAR.OL",
@@ -66,28 +90,12 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Børsbjellen: AI-fall på Wall Street, tankskipangrep løfter oljen, sjefskifte i Storebrand og Vår Energi-oppgradering",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUDAycWVPeDY4Zjkyb1NaTVRtbEFtR1poSWZ3Zkd3Y1MwaGV2Q1cwc0xrWTJHcE5HN3ZDNVFPMWlKMWNPTXAxVklGd0dkOXFubXRDLWlDaTJMLWdVaDhLZUNfS3ZPLXB0LTZPQUJIMWRFd0s1czZyMndocnpjVGxDVEhkTkN3NW41SUFROV9UNDlpaTFNaE9naThvckVCdEI1ZVlPZUxpbGwxRV9KUl8yM2Zqb3FCSU4teEtCcl92a3V5aENqWFhPeEpsdFg2S24xM3A0TFZORV93aE1KaGZObFVFN0pjd3owM04xRTlXTi1iM3lfUW5ZZHpWVQ?oc=5",
-      "published": "2026-12-07T19:35:12Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T15:58:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "KOMMENTAR: BRED OPPGANG PÅ OSLO BØRS MANDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1Rnc0puYTRRUzRwT21jY0lNQUVlMGNCLTBwNE1WZmEwZHNyYzdqX0xJc2QxS3BjbW4tMWFJakxVN25tbTN1dkhBZFNIM0tpSGcwZjFwR250dENPZ013WjF4NnhxV3RsT2F5RHdHTG1Wd2R0ZGZiR183RHpqSkJNV1AyQ1VBMzByWjFDMFBzRkJmQU54Q3VJbUNB?oc=5",
-      "published": "2026-12-07T15:36:07Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -260,6 +268,14 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
+      "published": "2026-12-04T07:56:18Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Norwegian setter novemberrekord – OpenAI-uro sender teknologibørsene ned",
       "source": "Investornytt",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWjY1b0dGRGNQUERYMEJ5eFF2NFlCa0x1WWFZb2QtbmQxMmZzcUNfV2NNWDN3dXdIYVpHcnBrOTlDRWlldTFfR2NhVTVlNHpmTE9OV1ZGRkFjRVNCQXlhbmNuelZ3UHFCWmpTVWZ6RWRVWklGcHZpM1RVN1hWbjd0TkpFLURhZzB1RmxiWGFRVUs1dGRzRjd5ekNmb3ZIWTI2TEpHWjA3VzAxazA?oc=5",
@@ -354,14 +370,6 @@
       "published": "2026-12-03T06:30:51Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "LUFTFART: UENDRET PASSASJERTRAFIKK VED SWEDAVIAS FLYPLASSER I NOVEMBER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkMtMnIzQkNUVTFYSjZaYmNLcTFnNDMyVHJ6MHhBblBxaVNtT1VncnJsTFlkZWxhMy14eFFvVFFYWEQ1RkppMEJMZl9ia21RRThNV193dENFZEl2YlZ3UC1rTDJ2OHVnUXVxRldwQnIyeTE5aWVaWTB5WHBMeUNKYjBSTWlVVU9HWjdXRlp6eGlSSEJ6YTREM0pvUHlmc2xNeUpZNmdzYzFWcTlrZ0pSM0FxTWl4aDVKclkyWFF3?oc=5",
-      "published": "2026-12-03T05:49:58Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Dagens stora test av familjespel 2026",
@@ -394,14 +402,6 @@
       "published": "2026-12-02T12:19:59Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Det viktigste de har lært av Warren Buffett: – Mer enn penger (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNemxUcXo4U2RIUUdBSjBGaUxwUmg1YXEtTlZPMXY2NDQzbkdneUZtb2d1dDRHMXlIYjc3ZnZSaXpKNEZydEp1R1AxbXlJME5ES0RSX2VJMmwtV3F6czNMbEhWTVZEV25zZXMxUlZUdGlsNkRlQXdtMDRfVVRoV29DcWpBMVNldHRNbjlQZmwzclFHaEZTUjZQQ2F2UjBRdjdhTzR0TllGOVFFNXhLU1lNb0pWZ0ZWb0xIdGdEVGI5WXEzcFlYY21ZZGlXMjA2RmM?oc=5",
-      "published": "2026-12-02T08:40:00Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
@@ -424,6 +424,14 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenBWcWJqNTc3TllRdnVOUHZUMTVRajB3dTc5eFhKM29Lc2Rpc0Z3NFItSko1Q3BmM1BGRUNKUlh3eHpnQVR4SDBhS1lyYzRSaWlOVWNFSlNEM2NtakNvTDZwNG9WaEdGYWJySmRPUnhOb3pEekVVQzJUSEpncXJzeDN0aTR4M0I4dUpFMlllYndfNWoxbFZhQTVn?oc=5",
       "published": "2026-12-01T13:38:28Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "De mindre forsikringsselskapene tar større del av markedet",
+      "source": "Finans Norge",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1htQzdscTY4NHBEc2RxaWFzWWJEejlkckdvTWNJaEVoRUw2cXBLUWVCR09UQk8yTjd5QnpHbjR5S2NKXy1HRHpmc1RmRkNxNk54ZFZiRF9abVhzZWx6STUwNFdtZ0ZhSk9tYzR5bEhMcWJzclBQYTV4MThrVm4zZWg1cWduSDFtWnpqWFhUOXM1ZmFNV05kdm1IQlVVem9fY25xMzJB?oc=5",
+      "published": "2026-12-01T11:53:45Z"
     },
     {
       "ticker": "STRO.OL",
@@ -463,14 +471,6 @@
       "title": "Storägaren utökar innehavet i Söder Sportfiske – köper aktier för 10 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1p2SkpqRUM2Q1EtMHRTWkI2U2hVOU1zdVBndzZ1ZHFTdm10aFh3REozZUlCLVhmR2o5LV9uQU5ES0oxaFl3T3pPSUs1aUhsQ3ZLSGZOZ1lHSVgwUlFLeS1Fd0xMSUNWcnNGNGlOeGJjclY3MmFZU3Q0QWVobEM3enpaNnpidUQybDExaU4zR2Q4bnRza2dtSTd0UzNrV1MwSnd3ZUdWZGRlT1pJNmZVaWJxSQ?oc=5",
-      "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Wesports operativa chef köper aktier",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSWIxcENDM3pKa1dCWFR5elVtRENTR1BhZnRYRTJNODBrUzV2aGNhaU1iMGZTNXFCR191bWpjRlo0ZjZyclNWV2FDVGZvMFhjV0NPN2EtTm5XVkY0TjlPWkZXZlA5Sl9laTByWXU4LXJTZERyenFPLXNLeUJaWmc?oc=5",
       "published": "2026-12-01T08:00:00Z"
     },
     {
