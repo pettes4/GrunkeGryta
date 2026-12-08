@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-08T02:24:12Z",
+  "updated": "2026-12-08T03:58:31Z",
   "items": [
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
+      "source": "Dagens Næringsliv",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
+      "published": "2026-12-08T02:01:00Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -50,14 +58,6 @@
       "published": "2026-12-07T09:45:02Z"
     },
     {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "A-jättarna hjälper Vita huset med cybersäkerhet",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXBBQ0NlYzFVVGt4dTE3aWlpd3hWMDlZcjRwNktWQ1Y1VWV0UUhWbnNXTEN4R0xkOENmclk2MVRSd3FIM0paTk9vbFlkWW40bl83emNhREVVZ0M1ejBoRHpCb0ZFZFhiUnh4VVdtbHhNb2lnbTdTRXd2Y1BzRFcwUVNKUEdiNjUyQzB0NXRn?oc=5",
-      "published": "2026-12-07T08:21:35Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Storbank oppgraderer Vår: Venter saftige utbytter",
@@ -66,12 +66,12 @@
       "published": "2026-12-07T07:41:09Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Storbank oppgraderer Vår: Venter saftige utbyttter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnZTalkwZnRHVEs4RGVnajdVRkNjMklfcnR6Q2dXWlBGRzl3OHl0V2NYdEFCcFJfQlhzMUtxTmdKMXZZQmdXTTZmSUN3cVB2a1RzSXlnRTdGa1dCUGFhUURxV2Fka2NFcU1UbU5XT0pNZkRlVjh3TTI2OVljNmYxdmNhbDBGakRMVlQ3TGZZY0luSzJIaW1LeWNjdXJtZTNlTWt3aGtn?oc=5",
-      "published": "2026-12-07T07:35:01Z"
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Räntorna vänder upp igen trots svaga jobbsiffror",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzR4OWNwNHNVbGc5Mjg4Rko3UzJHUEJLN0NlQzAzNndpRlpoRjZnVUhKc1l5SXpyNHU5dmNSZXRlVTRBU2loODNUbE5QeHdhR3RWNDltcFcyNjh2bzJpN3AtdVhzRDByS1lGYjBfR0hNMzZRRXNCVVVzZHBTRFlDM0VOM0tPNmd4dnhhOWdLbw?oc=5",
+      "published": "2026-12-07T07:29:05Z"
     },
     {
       "ticker": "VAR.OL",
@@ -90,12 +90,12 @@
       "published": "2026-12-07T06:25:59Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
-      "published": "2026-12-07T06:05:49Z"
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Petoro-sjefen mener antall aktører på sokkelen ikke er det viktigste",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zd0w5N2QzYUhpQ1BuY1lvR0Z1ZlVETVRMX1RzSWxDTTZIWkNJRWZNakdYMUZnNE9wMElKRno2UGFpTVJ3T2pQODM1Q1ROTUZKU3Nzc3NRN2NMSXVWa0twbWIweGZuYUhNWVkwWA?oc=5",
+      "published": "2026-12-07T05:37:56Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -416,6 +416,14 @@
       "source": "Finans Norge",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1htQzdscTY4NHBEc2RxaWFzWWJEejlkckdvTWNJaEVoRUw2cXBLUWVCR09UQk8yTjd5QnpHbjR5S2NKXy1HRHpmc1RmRkNxNk54ZFZiRF9abVhzZWx6STUwNFdtZ0ZhSk9tYzR5bEhMcWJzclBQYTV4MThrVm4zZWg1cWduSDFtWnpqWFhUOXM1ZmFNV05kdm1IQlVVem9fY25xMzJB?oc=5",
       "published": "2026-12-01T11:53:45Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
+      "published": "2026-12-01T11:26:33Z"
     },
     {
       "ticker": "NAS.OL",

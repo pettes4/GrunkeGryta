@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:24:18Z",
+  "updated": "2026-12-08T03:58:36Z",
   "items": [
     {
       "ticker": "ASML",
@@ -116,18 +116,26 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDdnLUZtVDY0ZmZaUnAwejFjT2NReGZrdjZYMkNmWkdYUVY4YnJaT2V4WjhxOGJUMlhCZTFySEZ6ZEVDTXp6Ti10dkxBcVp6R3A0OHNHdXhzMHQzQlZXXzZDYXoxYnNUNndMam1PaTRJN19CNk81dlkzT2Q0M0J3LUNiUjlaTkdWLWdGWFk4YmJMZHJaTU5BWEJUOTlFQ2QxNGNzbDlUNlEtX1J1bFNxUTlkZnR6MHN2N01qQmtzOGJnUlFlMmhIaW9tVXlfZUpRZU1qZVA5S2tuNjREa01Oa29TWG15RVlEYlBqdU52QnpHdjBramhHdmVmcF9zRDBLYnRLdkw5SQ?oc=5",
-      "published": "2026-12-04T14:50:13Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
       "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Received application for listing of bonds",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNazRMeHRBWHRCcVRaUnN1Q1d5Y0d4c0xqdTNVemxwOXFkdTdJYWVNUzYtT2thVkhrLXRXZFIyZWdpNHpGYW8yN1pBbnA1UU9FbGZwSmllU2x3LVc1R1FueXJtVjh5MWNkMVk0c3NzVG9MaE5wQzcyMzV3VVlrSTVDbmhCRmhUTWx4NjgyUllORHRTeVRObnMtbGRoNXBhTHQtTks5TzFGSXF5NjJFcFp3dlN3Sms1SkdaRWZMblFnMUtldHN0VTRRSFdhbDFHaGltbHl3X3hnYVpYR2dKSnkwZjloTGpBeHFpYUtMb1N0eVNYQjR1aGFOeWg1RGtKamVGajRv?oc=5",
       "published": "2026-12-04T14:49:01Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT19SLXRQQldjQmtJWVdJZGdabV90ZURnQWRmalVOYTFXV0ZmcWJrVWE0S0VXeHhLU19XQWVqUFVFNE9CX01tbWdmVzc5dlptcWdtSDAyU0Q3TFdKczlVeG1VTjhINDU2LVF0LVNiZkRTWjloOVpyNFJ1MnBuQm1Rc25kUHpOX19nMWVQX0NhbU1ybXl2MTcxWk5JZXh5bTZmb0JiazIxMFZaV2RhM2dpZUlIaTI2QW1nY3REcUQ0dFcya3RPc1dDNmdoYkE3Z2w0TjkzaG1PNUo1X0NUbWpiRGR6V1Z0NzR1NFpaMGxsSjZsX01TVmFtbUd1NGpRUFp2bE5HclI3QQ?oc=5",
+      "published": "2026-12-04T14:47:40Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "A U.S. lab will test enriched silicon's heat performance; ASP Isotopes expects to ship its first batch within 48 hours.",
+      "source": "Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeTVMUE5lVU10OElrSF9TQzdvWVhvQkw1QkpMSzZoQ29BVTNKMnlQNmN0MmFKOHBxRlFia1N0Z3hrTUlqTHVYNkRuQm5HNno1Y05EMDcwYWV0d2JicHJZYXpkVDdNOXlhZHdFc2E5R1VKeXRjX1lKVTF3bzN1Q3gxdFpkaUlKQmpoMTlKSklDX1JZV2w3MXpZYmNTX0M1TVRhTHRJT1lNaVg0R3gzWmUyQV9MRDBsaHhPUDR3ag?oc=5",
+      "published": "2026-12-04T13:01:00Z"
     },
     {
       "ticker": "NDRA",
@@ -152,14 +160,6 @@
       "source": "Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJvNWNlSmc5QzNxaVFOaHNVZ1RoR1VDSGNCSVM5RkhQWnlSeTZEUG12UlkxemxGWTB6bHVqTFJkdzNzU0hGTGdxVkJvajRIZjdpbFlVdzRyc1h0dzR2cHdReUNyNnZ4YWc1VVJvSUp2TVhrY1J0Z0MxNnhvYUhfRi1VWWFzZ0E2d3F0SVI5LVZKV0YtVnRzcg?oc=5",
       "published": "2026-12-01T22:25:14Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "A new CEO starts Dec. 1 at ASP Isotopes (ASPI) unit Renergen, where Jeremy Patullo became CFO Sept. 1.",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1ZvSDlESXJhSnRLQmhVdk53UmcwR1dQSC1TcmthWmpLakF1TWpvX2VVekV3TG8xajhoeEhfNktOX3FZai10dzZnM3NzdkhIQnRob052NW1yM3V3WWg1QVNnaHFOSjRrYl94ZVVzNlVEOUNfaEhvR1BxX2VUYUZ5dXZqTkF4TGwxY2w5a25PMnNXTnFlNGdFTll3dVdzZnlmNFktTVdSS1MyeHp2ZUNQM0s4bnZJZGIw?oc=5",
-      "published": "2026-12-01T21:06:11Z"
     },
     {
       "ticker": "KMAR.OL",
