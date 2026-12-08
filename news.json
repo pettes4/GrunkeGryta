@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:55:05Z",
+  "updated": "2026-12-08T23:55:57Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -36,14 +36,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Sektorrapport fra SB1: Dette er favorittene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
-      "published": "2026-12-08T12:36:28Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
       "source": "Sokkeldirektoratet",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
@@ -52,10 +44,10 @@
     {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
-      "title": "Rugvistas vd köper aktier",
+      "title": "Lisnard förbi Le Pen i ny mätning",
       "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZVG1nSXVaRVIzVjJFVy1zTm03MjZ0cVI5NWVoVjUwRFZUaVE0MENyb1VFTElvVnoyLVVESUpnOXJyQ29HTGRwSEVibUF3VEc1YXNFeGFNZE41WTJNdFQ4bTJSUk44SVJmOE9seWJJNVY?oc=5",
-      "published": "2026-12-08T09:51:12Z"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBakRHQi1fSS0wclE4dUkzcnIzNExJa1lmM2xFeTBDNkF6NGVHbFM3enRLbERrSmp5NWNINE1fMWhZTzVLYkpTbVNpWU5pTU9RUERiVHlLa2lYbnJ6MEZnZXpNSzdPdEpIa2RwSnBGRUNaNHJHVDlLeWNWbw?oc=5",
+      "published": "2026-12-08T10:07:50Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -130,6 +122,14 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Børsbjellen: AI-fall på Wall Street, tankskipangrep løfter oljen, sjefskifte i Storebrand og Vår Energi-oppgradering",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUDAycWVPeDY4Zjkyb1NaTVRtbEFtR1poSWZ3Zkd3Y1MwaGV2Q1cwc0xrWTJHcE5HN3ZDNVFPMWlKMWNPTXAxVklGd0dkOXFubXRDLWlDaTJMLWdVaDhLZUNfS3ZPLXB0LTZPQUJIMWRFd0s1czZyMndocnpjVGxDVEhkTkN3NW41SUFROV9UNDlpaTFNaE9naThvckVCdEI1ZVlPZUxpbGwxRV9KUl8yM2Zqb3FCSU4teEtCcl92a3V5aENqWFhPeEpsdFg2S24xM3A0TFZORV93aE1KaGZObFVFN0pjd3owM04xRTlXTi1iM3lfUW5ZZHpWVQ?oc=5",
+      "published": "2026-12-07T19:35:12Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
@@ -144,6 +144,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
       "published": "2026-12-07T12:41:10Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "ALM. BRAND: OPPJUSTERER 2026-GUIDING",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkZVZ3FFLW1BZW1VQUd2ZkUxS0czTGN4a0F1cF9UM2JvdDZYWkRrcTZ0X3BtVGxqR2RYN2dfUGFCUWt3R2dEck5uUDgzVGFxZjBfTlhUZFoyV3hJN0FLZUVQdkNqSzFjd0EzZmdwZzR0aEpiT1BhdUVfU0dfMnJIcnc4UG9Zd2V4X25DcTAzN0I?oc=5",
+      "published": "2026-12-07T09:37:25Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -250,14 +258,6 @@
       "published": "2026-12-04T15:39:35Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
-      "published": "2026-12-04T12:48:43Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Insiderkollen: Storsälj i kursvinnarna",
@@ -330,6 +330,14 @@
       "published": "2026-12-03T15:29:31Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROT: Ny rente",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
+      "published": "2026-12-03T13:14:04Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Oslo Børs faller: Oljefall tynger tungvekter – gruveaksje stuper",
@@ -338,27 +346,11 @@
       "published": "2026-12-03T11:38:56Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "«Protector-klubben»: Kjendisinvestorer cashet inn kultaksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVmM1I3RVVoWU5YWC1lSnNodGhxNlJOLUFoTmRJZW51TlZRSE5ac1hqdGJyMWlTSG1KWjZjTlNOQXRibS1DOEYzOS1lSkRzR25RZndYM3psQzJtSjRmOE9UMWZBYWF2UnhveHRvQVZyYXI0N0JIRWdRclFkUHQ4S3JMMkRqSkl0MzJEb2R0NGVpeDdsRjZzY2x2NG95V0R3R2p6NEZIYkVXT3cyd1VF?oc=5",
-      "published": "2026-12-03T08:14:31Z"
-    },
-    {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
       "title": "Gentoo Medias vd köper aktier för 0,6 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0FZQTR4eG8wMjZSaVNqS0RQUlhyNGF2dDAxeG9jTDRCRjJBLThnZWJLRGFrZFVKM1pRREdxaU1CT0ZIazdLcmlhQnFGaWxfTDZHcU1zbkJlMXctb3RBNm45TDdaZ3ExQ2d2a2pZVlkwYkRQWGl1Rk1NWkRpRmxKbFpwOW1kLXFUT3RN?oc=5",
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "ALM. BRAND: OPPJUSTERER 2026-GUIDING",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkZVZ3FFLW1BZW1VQUd2ZkUxS0czTGN4a0F1cF9UM2JvdDZYWkRrcTZ0X3BtVGxqR2RYN2dfUGFCUWt3R2dEck5uUDgzVGFxZjBfTlhUZFoyV3hJN0FLZUVQdkNqSzFjd0EzZmdwZzR0aEpiT1BhdUVfU0dfMnJIcnc4UG9Zd2V4X25DcTAzN0I?oc=5",
       "published": "2026-12-03T08:00:00Z"
     },
     {
@@ -376,6 +368,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
       "published": "2026-12-03T06:30:51Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "LUFTFART: UENDRET PASSASJERTRAFIKK VED SWEDAVIAS FLYPLASSER I NOVEMBER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkMtMnIzQkNUVTFYSjZaYmNLcTFnNDMyVHJ6MHhBblBxaVNtT1VncnJsTFlkZWxhMy14eFFvVFFYWEQ1RkppMEJMZl9ia21RRThNV193dENFZEl2YlZ3UC1rTDJ2OHVnUXVxRldwQnIyeTE5aWVaWTB5WHBMeUNKYjBSTWlVVU9HWjdXRlp6eGlSSEJ6YTREM0pvUHlmc2xNeUpZNmdzYzFWcTlrZ0pSM0FxTWl4aDVKclkyWFF3?oc=5",
+      "published": "2026-12-03T05:49:58Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
