@@ -1,13 +1,29 @@
 {
-  "updated": "2026-12-08T05:02:56Z",
+  "updated": "2026-12-08T06:00:37Z",
   "items": [
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML upgraded by New Street",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQkYydlRaNDF1aDlFVV8zeHJraVdnUFVsUmJYbHVabGhENEFGQ2VucC1UdHczMG01VVVxcG8zUVJBN2h5R25GaXotRjhsQUdPMEtvODd5STBqX1NTSFRDcUhQMEVEX1p2aHpGTEVCTkR6dlg1M0RkcWpn?oc=5",
-      "published": "2026-12-07T18:24:39Z"
+      "title": "ASML Holding NV (ASME.HA) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DWUVEc2pPQ0FfVzBZd040SklkWW9fYWJpTGRLZjlIQ2J4dTI3UXJzT2Y2VklyWGsxdTNPRmFIb2pYeHVKb21TWUMzX2tWRkRfSzBKNjlxYUlyRl96aC10c1ZQZWxiZw?oc=5",
+      "published": "2026-12-07T23:01:19Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "published": "2026-12-07T21:24:06Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
+      "published": "2026-12-07T17:38:52Z"
     },
     {
       "ticker": "NDRA",
@@ -16,14 +32,6 @@
       "source": "FinancialContent",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
       "published": "2026-12-07T17:02:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML reports transactions under its current share buyback program",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5",
-      "published": "2026-12-07T13:34:59Z"
     },
     {
       "ticker": "NDRA",
@@ -82,12 +90,12 @@
       "published": "2026-12-07T05:00:00Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "ENDRA Life Sciences (NDRA) Stock Chart",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jMzU3MWpTY0w1eXI5LXBiLVp1WHVNVHFHVEEzVHhqNE1KUTE4enNYNk5VNnByZTVEcUQxWkw5YTllcEkwMkFFLVJQZUJaLUtJ?oc=5",
-      "published": "2026-12-07T01:28:30Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY21pN3VpcGtBY2lBTG1rODFMY19DbEdjSEE3VG1yemlka1JPZjBvMm1TSUFtdGRlWVdSa1NMR0tKNlYyMUgtUG5xOUkyU1hYMGZNSUs4cnFlU0pHaHJqNm5FNFBSVVBORmlNcUV4Ni04ZmQ2TTR6OVRONU5ZVEhPUG1kRXlsNy1pRTZaU2tScHRzWWpuNVQ5Vm12VlhRendUUkNTZktpLW5vbVNsVUxTOFVZN3hMdklqQlpodzBMZEY?oc=5",
+      "published": "2026-12-06T16:44:01Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -156,10 +164,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "After selling 23,678 shares in September, ASP Isotopes (ASPI) affiliate Ainscow proposes selling 12,486 more.",
+      "title": "A helium producer’s new chief worked with teams that made 272 discoveries in 15 countries.",
       "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJvNWNlSmc5QzNxaVFOaHNVZ1RoR1VDSGNCSVM5RkhQWnlSeTZEUG12UlkxemxGWTB6bHVqTFJkdzNzU0hGTGdxVkJvajRIZjdpbFlVdzRyc1h0dzR2cHdReUNyNnZ4YWc1VVJvSUp2TVhrY1J0Z0MxNnhvYUhfRi1VWWFzZ0E2d3F0SVI5LVZKV0YtVnRzcg?oc=5",
-      "published": "2026-12-01T22:25:14Z"
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZi1HN1AxZTBTTkh1X0VjOEIzeHZRN2owWmwtSWs2dFowS24waFZ0T2NBbmZFdHdqdTltaFJ5Q21xNE5oS2VXc1o4U2tIVUdSLWlhc1MwYzBFd1Uxcm94Q1VuTC1mNldkeVUwRDE1STFCbkh0WGJoQmZfNnZ3dUZIRkxRdGZHX0NWdmExTmxvRUFMcGkwbm1qVHZDdVlwU1ZIQU1TclFDZGxHXy1iU1RvNTJ4SnZITVAzZGxxeQ?oc=5",
+      "published": "2026-12-01T13:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
