@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:02:48Z",
+  "updated": "2026-12-08T02:24:12Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -72,14 +72,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnZTalkwZnRHVEs4RGVnajdVRkNjMklfcnR6Q2dXWlBGRzl3OHl0V2NYdEFCcFJfQlhzMUtxTmdKMXZZQmdXTTZmSUN3cVB2a1RzSXlnRTdGa1dCUGFhUURxV2Fka2NFcU1UbU5XT0pNZkRlVjh3TTI2OVljNmYxdmNhbDBGakRMVlQ3TGZZY0luSzJIaW1LeWNjdXJtZTNlTWt3aGtn?oc=5",
       "published": "2026-12-07T07:35:01Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Räntorna vänder upp igen trots svaga jobbsiffror",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzR4OWNwNHNVbGc5Mjg4Rko3UzJHUEJLN0NlQzAzNndpRlpoRjZnVUhKc1l5SXpyNHU5dmNSZXRlVTRBU2loODNUbE5QeHdhR3RWNDltcFcyNjh2bzJpN3AtdVhzRDByS1lGYjBfR0hNMzZRRXNCVVVzZHBTRFlDM0VOM0tPNmd4dnhhOWdLbw?oc=5",
-      "published": "2026-12-07T07:29:05Z"
     },
     {
       "ticker": "VAR.OL",
@@ -322,6 +314,14 @@
       "published": "2026-12-03T07:49:10Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "NORGE: RISIKOEN FOR FINANSIELL USTABILITET INTERNASJONALT HAR ØKT -FINANSTILSYNET",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSklfVVY4UlZHWE1LY2pYeXhtWDlVNzJWMnNDd2VQbzQ4aTU5ZHA2WU5yck9GdU5EZGxWUG1udnJZeHFDVG5zX29YQWxoQ002NzV1NW9KOFlPU0RwNzVPWnJrVkR0MjR4YzdnMGp4Q01xNjNJZjNucS1lRXhNTzZNVm11RV9VRkd4ZkRhblEzVlYyZGFSTnBKbWl1OW9KamxtQmJTWS1ISVNTTXJYWjZBQ1FIakxFZTNTM1J4N2pTVzd6TXJ2UnRtemFqdw?oc=5",
+      "published": "2026-12-03T07:28:40Z"
+    },
+    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Ny USA-seier for Novo Nordisk",
@@ -442,14 +442,6 @@
       "published": "2026-12-01T08:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Dette er Nordnet-kundenes favorittaksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzJrVUFGUGg0RnZkaWJIX3RvQXBFU1drdmQ4ek53dEdLMnRmaXpuZWJjc0ZpUVVPalI2MlNXYjhGVVhFVDJWQlJ2UHYwazFQckVoelZleHVmZ0VJXy1mc3p1R0FpU1BZM0FFSWhMZmktanF0Vy05RThlUVg1NWw5aXVmRy14UzZpOVlTT0txVVBMVkViOUZKUnN3?oc=5",
-      "published": "2026-12-01T07:23:38Z"
-    },
-    {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
       "title": "Nordtech förvärvar mjukvarubolaget Real",
@@ -519,6 +511,14 @@
       "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Lägre omsättning från byggbolaget",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hM1hFM3JrUlpOcW5mSXc0UlF2N1I4OXBKdloxOC1GVXlKQWVQSjlvaWtzRE8tZXBNakRoMm4zLVljeThzcTF6TVl3Z2c4aFV1WlZOeXBlcmt2b0J4dHZYZmZ6Z24yVmE5Sld6TUJDVlBnMjN0S3BCR3c1OA?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
