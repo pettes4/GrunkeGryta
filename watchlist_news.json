@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-08T07:11:05Z",
+  "updated": "2026-12-08T09:00:42Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASME.HA) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DWUVEc2pPQ0FfVzBZd040SklkWW9fYWJpTGRLZjlIQ2J4dTI3UXJzT2Y2VklyWGsxdTNPRmFIb2pYeHVKb21TWUMzX2tWRkRfSzBKNjlxYUlyRl96aC10c1ZQZWxiZw?oc=5",
+      "published": "2026-12-07T23:01:19Z"
+    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
@@ -32,6 +40,14 @@
       "source": "FinancialContent",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
       "published": "2026-12-07T17:02:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML reports transactions under its current share buyback program",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5",
+      "published": "2026-12-07T13:34:59Z"
     },
     {
       "ticker": "NDRA",
@@ -82,28 +98,12 @@
       "published": "2026-12-07T05:00:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Weekly Recap: ASML Q3 results and China sales limits advance",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWw3UUgwUmxCRTI5eEhZMmVvNDNTM2FLZDJ4RjRPQWc2SDR1UEpjQV9oTEFOazBObVNsZktJQ0RfWWZESVlMTHVVQkhsNVlrejFObU5FT2RBYmI4SDMxdWtxc3F2WmJ3Nm54YXQzNWNXNnBBejRlRHlwZFNBMUI0Z3RFMmFrLURpX0phRVBmbTVWMVQzY2dQMUwzQlFNSGh3a0xOVHRtQnpiNjdHMTNlc3hqc29nRWlRMlZ4QUV3?oc=5",
-      "published": "2026-12-07T05:00:00Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ENDRA Life Sciences (NDRA) Stock Chart",
       "source": "Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jMzU3MWpTY0w1eXI5LXBiLVp1WHVNVHFHVEEzVHhqNE1KUTE4enNYNk5VNnByZTVEcUQxWkw5YTllcEkwMkFFLVJQZUJaLUtJ?oc=5",
       "published": "2026-12-07T01:28:30Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY21pN3VpcGtBY2lBTG1rODFMY19DbEdjSEE3VG1yemlka1JPZjBvMm1TSUFtdGRlWVdSa1NMR0tKNlYyMUgtUG5xOUkyU1hYMGZNSUs4cnFlU0pHaHJqNm5FNFBSVVBORmlNcUV4Ni04ZmQ2TTR6OVRONU5ZVEhPUG1kRXlsNy1pRTZaU2tScHRzWWpuNVQ5Vm12VlhRendUUkNTZktpLW5vbVNsVUxTOFVZN3hMdklqQlpodzBMZEY?oc=5",
-      "published": "2026-12-06T16:44:01Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -132,18 +132,18 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNDdnLUZtVDY0ZmZaUnAwejFjT2NReGZrdjZYMkNmWkdYUVY4YnJaT2V4WjhxOGJUMlhCZTFySEZ6ZEVDTXp6Ti10dkxBcVp6R3A0OHNHdXhzMHQzQlZXXzZDYXoxYnNUNndMam1PaTRJN19CNk81dlkzT2Q0M0J3LUNiUjlaTkdWLWdGWFk4YmJMZHJaTU5BWEJUOTlFQ2QxNGNzbDlUNlEtX1J1bFNxUTlkZnR6MHN2N01qQmtzOGJnUlFlMmhIaW9tVXlfZUpRZU1qZVA5S2tuNjREa01Oa29TWG15RVlEYlBqdU52QnpHdjBramhHdmVmcF9zRDBLYnRLdkw5SQ?oc=5",
-      "published": "2026-12-04T14:50:13Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
       "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Received application for listing of bonds",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNazRMeHRBWHRCcVRaUnN1Q1d5Y0d4c0xqdTNVemxwOXFkdTdJYWVNUzYtT2thVkhrLXRXZFIyZWdpNHpGYW8yN1pBbnA1UU9FbGZwSmllU2x3LVc1R1FueXJtVjh5MWNkMVk0c3NzVG9MaE5wQzcyMzV3VVlrSTVDbmhCRmhUTWx4NjgyUllORHRTeVRObnMtbGRoNXBhTHQtTks5TzFGSXF5NjJFcFp3dlN3Sms1SkdaRWZMblFnMUtldHN0VTRRSFdhbDFHaGltbHl3X3hnYVpYR2dKSnkwZjloTGpBeHFpYUtMb1N0eVNYQjR1aGFOeWg1RGtKamVGajRv?oc=5",
       "published": "2026-12-04T14:49:01Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT19SLXRQQldjQmtJWVdJZGdabV90ZURnQWRmalVOYTFXV0ZmcWJrVWE0S0VXeHhLU19XQWVqUFVFNE9CX01tbWdmVzc5dlptcWdtSDAyU0Q3TFdKczlVeG1VTjhINDU2LVF0LVNiZkRTWjloOVpyNFJ1MnBuQm1Rc25kUHpOX19nMWVQX0NhbU1ybXl2MTcxWk5JZXh5bTZmb0JiazIxMFZaV2RhM2dpZUlIaTI2QW1nY3REcUQ0dFcya3RPc1dDNmdoYkE3Z2w0TjkzaG1PNUo1X0NUbWpiRGR6V1Z0NzR1NFpaMGxsSjZsX01TVmFtbUd1NGpRUFp2bE5HclI3QQ?oc=5",
+      "published": "2026-12-04T14:47:40Z"
     },
     {
       "ticker": "NDRA",
@@ -184,14 +184,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUxhaHVOYUQxRUhab2pXTFBiMDg1V09sZWx3MWRHSzk4c1ZFUFd3Qm0zQzFQY3hYclFHODgwWk9xMERRQng1U3Brdjc1UHkxLXB2eWtKRWV6d3BsVUNkdlhuN1QyQXRDaHFLZ0xtMHJuZXVQZHpLbHdKMnhyUGp0aHlHdXZJc1RRMnh1LUZvU0lkYTZrbUVGZEhrWlJ4V0ZJYWR0TTgxcWdJcnRZOERN?oc=5",
       "published": "2026-11-27T20:19:33Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "– Vi treng fleire flinke folk",
-      "source": "vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmdKeXJVbUtEZTdQQWRpbldmMC1Vam9RSGJvTEhwdjRCcTUyd3J6STZSUlhmX1NrLThzVVU3anNNMHNvQzl1T1pneGkyanh2eFljU1NZTms4Y3FWX0RlM0tOd1lyQXJsbTdjU053OVp5NkZvVGsxVmZjRGlLb21wMDZCVUhVYXpHWm5rR19SOXpWVW9QRXV5VXF6VEhKVkhLYmZ0VmcyWko?oc=5",
-      "published": "2026-11-24T08:00:00Z"
     }
   ],
   "errors": []
