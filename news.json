@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:05:56Z",
+  "updated": "2026-12-08T18:56:00Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -16,22 +16,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjZVVXA0MlBwLWYzVnFNTzdhNENremFOT0x5VnloNWRzT3FlWEZ6YXRrbzVYLU5SREhReFhUbVBZVlgtVlBJSDVDSmpoSWdfdGhSMFZiZzJzQXZtd2lFejJPc1VxNkhTSEV1RmotamhiYjNZcnNNV19BVlJwODN2TFJwckZMcVBCWkwtY0ZJZWxvaXFHWnJzSGZ5VVU?oc=5",
       "published": "2026-12-08T15:56:20Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Equinor klager på nei til utslipp av kjølevæske",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BREFndzRQQWVWTWd1MTVZYUhWb3lfTmlqbGpfWEltNUtQZ21OM1EtdkJvS2dDUzNGcXEyMV9naU9nRXRYNVlFQTkzeW5WeVFqOXRPWlhQRjBJbGZ4ZGE2ZGUzUlhYVTF4MFlLMg?oc=5",
-      "published": "2026-12-08T12:41:33Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Sektorrapport fra SB1: Dette er favorittene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
-      "published": "2026-12-08T12:36:28Z"
     },
     {
       "ticker": "VAR.OL",
@@ -106,6 +90,14 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Børsbjellen: AI-fall på Wall Street, tankskipangrep løfter oljen, sjefskifte i Storebrand og Vår Energi-oppgradering",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUDAycWVPeDY4Zjkyb1NaTVRtbEFtR1poSWZ3Zkd3Y1MwaGV2Q1cwc0xrWTJHcE5HN3ZDNVFPMWlKMWNPTXAxVklGd0dkOXFubXRDLWlDaTJMLWdVaDhLZUNfS3ZPLXB0LTZPQUJIMWRFd0s1czZyMndocnpjVGxDVEhkTkN3NW41SUFROV9UNDlpaTFNaE9naThvckVCdEI1ZVlPZUxpbGwxRV9KUl8yM2Zqb3FCSU4teEtCcl92a3V5aENqWFhPeEpsdFg2S24xM3A0TFZORV93aE1KaGZObFVFN0pjd3owM04xRTlXTi1iM3lfUW5ZZHpWVQ?oc=5",
+      "published": "2026-12-07T19:35:12Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
@@ -114,12 +106,28 @@
       "published": "2026-12-07T15:58:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "KOMMENTAR: BRED OPPGANG PÅ OSLO BØRS MANDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1Rnc0puYTRRUzRwT21jY0lNQUVlMGNCLTBwNE1WZmEwZHNyYzdqX0xJc2QxS3BjbW4tMWFJakxVN25tbTN1dkhBZFNIM0tpSGcwZjFwR250dENPZ013WjF4NnhxV3RsT2F5RHdHTG1Wd2R0ZGZiR183RHpqSkJNV1AyQ1VBMzByWjFDMFBzRkJmQU54Q3VJbUNB?oc=5",
+      "published": "2026-12-07T15:36:07Z"
+    },
+    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Ny slankemedisin knuser bestselgeren",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
       "published": "2026-12-07T12:41:10Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
+      "published": "2026-12-07T08:07:39Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -192,14 +200,6 @@
       "source": "Teknisk Ukeblad",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
       "published": "2026-12-05T08:25:52Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norsk økonomi i dag: Gjeldskamp i Hexagon Purus – forsvarsmillioner og brasiliansk batterisatsing",
-      "source": "inyheter.no",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1czUHlkVWFZX2hmSWthRndCSXgxdzJCVVNHSE8ycVJhVWJpVlR0c0xlbTkyMTVYbHpEeFpQS2pmeDFLZGtrejBrdmdBdlp6MWlXZ1VVYXltemJCckxQQklCVVI2WTNrNFlyLU9kMl90TUl5QVRKYkx5SDJhZEFVdWVScjc1X0lsTmhib3ZGVkFBYm9obFBiV1lLMkIyeUZOWFZpekVaUk1HSENEZlhQa25Tb2I5RWgzMUtBV0ZuZjc4MTVK?oc=5",
-      "published": "2026-12-05T05:39:45Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -296,14 +296,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaml3QnFTazI3eVVWZ09rcktiMEhMWndTbnhOQnNUZzF4WFVFNGcwcnpLcjdQamMzOGpqZC1jMHdMMENLMXhXUE45dkROajFZS0Z2NGpIRzR6LWktdzkyeWpjNW4wTmNUemJLSTN0bDVOM3dOa1Y0UU1BZDBBSUFiTm96Sy1aMzNRMURxRG5yWmpkSjZ6NG1xR1JFRTN0VWFyQVhKRnc3Zw?oc=5",
       "published": "2026-12-04T07:11:20Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norwegian økte til 1,6 millioner passasjerer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
-      "published": "2026-12-04T07:08:51Z"
     },
     {
       "ticker": "ASMDEE-B.ST",

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T17:06:05Z",
+  "updated": "2026-12-08T18:56:08Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Børssuksess for Kongsberg Maritime: – Dette er en lagseier!",
+      "source": "Laagendalsposten",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmdKMjlBU3BwdXp2YU52NEVfNTU0b1dNS1lYRHlRRGdmc2Zqa21UQllwZXVTYzhXejZYRjNKZEtFRk9UVTZNTl93UmJCVWsyNWhRNl9TYW5ybkJEV3FrWnJ6UnJIdlBIWjBzM1V4ZEYzRDhmeF9hUERYZmI5akpGdS04V1hsektqdVBWMkp5NV8tOWVyS0JsdHg2UTc4ZmJ2cXdn?oc=5",
+      "published": "2026-12-08T17:30:02Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T17:00:00Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -114,14 +130,6 @@
       "published": "2026-12-07T17:38:52Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Everli, Visa, VivoSim, Polar Power and T3 Defense Put Payments, Biotech and Defense Technology in Focus",
-      "source": "FinancialContent",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
-      "published": "2026-12-07T17:02:00Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Bank of Nova Scotia Auto-Callable Notes Linked to ASML, Carvana, NVIDIA",
@@ -228,34 +236,10 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Ny tek-opptur i Asia",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aREtZV3JZLWlfcmVfUzhTajAwSk91Q3RFUkVGMnZXVkNKM3BtQkZ6RVJUM0gwd0kwMzJNUnQzR29TbFFpWWp5b1dIU3h5QVNYZDdvRlY2NTRLSjZLR2ZONDVmMjY?oc=5",
-      "published": "2026-12-02T08:14:32Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Forsvarsaksjer stuper – Kongsberg setter rekord",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2tXcE1RZTZnQnEzUmpLX1dXXzU0aVc0X1R2c1ZxMDE2LW5RZWNJTFN6eHJCSC1HMXRIQVR6eUpyMFlDOG9GclpNTTJDSXlVeXZraEt2bV9FUHJyUlRhOTlqQ3RseE1QbGhhQk9mZ1l3SlhzTmtwaGRZOGRFYnNLNTdXenBrWGE4aTB4Njl3emlOWGpQV2JTM3ZFdEV4Vzl1T3B3?oc=5",
-      "published": "2026-11-30T12:35:42Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
       "title": "Største bankkollaps på to år",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd1BwcUJETzJXZGtNSXNETnJhZXZwT1dzRGQ0amNpZkxpcXNhamkxQjVuVXZpS01jTURVSklJeG9mTzlPdGVsMjk3V0lVZU9taWVjUWdZZVZZaDhMTG5SUFNEd3RyZHFsVXRwR2IwMUxKZFQycFNNNENTN1huMUxUV2ZEa0xoX3VNSWc?oc=5",
       "published": "2026-11-28T13:50:59Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Thor Medical henter finansdirektør fra Kongsberg Maritime",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUxhaHVOYUQxRUhab2pXTFBiMDg1V09sZWx3MWRHSzk4c1ZFUFd3Qm0zQzFQY3hYclFHODgwWk9xMERRQng1U3Brdjc1UHkxLXB2eWtKRWV6d3BsVUNkdlhuN1QyQXRDaHFLZ0xtMHJuZXVQZHpLbHdKMnhyUGp0aHlHdXZJc1RRMnh1LUZvU0lkYTZrbUVGZEhrWlJ4V0ZJYWR0TTgxcWdJcnRZOERN?oc=5",
-      "published": "2026-11-27T08:00:00Z"
     }
   ],
   "errors": []
