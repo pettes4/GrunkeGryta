@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-08T09:00:42Z",
+  "updated": "2026-12-08T10:05:55Z",
   "items": [
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASME.HA) Seasonal returns chart",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DWUVEc2pPQ0FfVzBZd040SklkWW9fYWJpTGRLZjlIQ2J4dTI3UXJzT2Y2VklyWGsxdTNPRmFIb2pYeHVKb21TWUMzX2tWRkRfSzBKNjlxYUlyRl96aC10c1ZQZWxiZw?oc=5",
-      "published": "2026-12-07T23:01:19Z"
-    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
@@ -16,6 +8,14 @@
       "source": "NTB Kommunikasjon",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
       "published": "2026-12-07T21:24:06Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "The Bet ASML Holders Made",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb3JrcElydVdMMkVfRHRWMlVacjZhbEVfZTFvUndaR0U1MXkzb3Q0NmtrV2JfY3BtZnlJMHlkSHRDdVhMeVozVmVQR2dNdDhzTDh4Ymd2X01CWE8xdVUwbGxaZXF2SnNDRjA0LVlwbU5BTFBmZmhKWmFBNEtsWFM2ellTeXhoRjFqZUFCMHJjdU9OWDM4THAwaWdkcGJtb2pKcmdKQ3JBWVc1UQ?oc=5",
+      "published": "2026-12-07T20:13:03Z"
     },
     {
       "ticker": "ASML",
@@ -44,10 +44,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML reports transactions under its current share buyback program",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5",
-      "published": "2026-12-07T13:34:59Z"
+      "title": "Bank of Nova Scotia Auto-Callable Notes Linked to ASML, Carvana, NVIDIA",
+      "source": "kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVE5jSWJkRWhidGZqUlNfakNYNnYtWlI1SjI4X09hT1dMYnQ1eEhpMmZLRzR4N2NUSTlSTzVxdmU5SHk2dEJKbXI5ZWlRaUczQnpINnhFcW92Tkt6a21IbXJtZjJWYTBTZ1RpTncxb3VNOU5sd2xwR0dyTWl3OHA2LWYwdF9jMF9jWlhhSHVacW42NUVhUzRuYlNCeWtaTXpjQ0Z1azJ6VkM0czhx?oc=5",
+      "published": "2026-12-07T16:09:54Z"
     },
     {
       "ticker": "NDRA",
@@ -64,6 +64,14 @@
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN0tla0RWdHlNVlZIVzZlNjE0a185aHBxa1VEQktOZFJ3Sk91bUlfZ3lTWF9ucGs3NDlRd0F4d3hoNUxQdUsyZnJ3LW5FcUIwdUZIQlZhMGdwUVVpczdJRFZUNFdqQ2pEN3NkM2pwY01YZ0VkczdnbXV4aW96UXZybURScW5MNEZuSGdYVGl6LVpkY3JOSXhSdU41dlN6T3gxYTFpZG11elJUU3AzcjUtQU1vWGdUd2ZodHdMTkh4WnpKVVFZcDRlNFhUdFJpYlM3MHdjempLMA?oc=5",
       "published": "2026-12-07T13:20:27Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML reports transactions under its current share buyback program",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGpqOXloRFJVQi0zRnpseHBxLTRTdWJqVUlNRzQ4Q3loSHhXMU5YaGFfMTNwQVV0YWd3Q0lXaUx3eDEwai1DNktHRDNSbkJ0X2JMNE1sNmpzVnhUbkkzUWcyNXFhMGRiV2ZpbUotc1NvVkgzdEdWM1MyUGRIa1VpVl9SQTk4T3VyRURkcVA3OFk4ZkRSZ2loZklCX0ZHQnFUNC1vWWJuVkQ3eGpLUXBPQmxhUGxtcDBrc3JJeUJWZ1lHY1pod1hBQ0w0ZThVdGdYZ1FwUFVKNzhZOVnSAdsBQVVfeXFMUERqajl5aERSVUItM0Z6bHhwcS00U3VialVJTUc0OEN5aEh4VzFOWGhhXzEzcEFVdGFnd0NJV2lMd3gxMGotQzZLR0QzUm5CdF9iTDRNbDZqc1Z4VG5JM1FnMjVxYTBkYldmaW1KLXNTb1ZIM3RHVjNTMlBkSGtVaVZfUkE5OE91ckVEZHFQNzhZOGZEUmdpaGZJQl9GR0JxVDQtb1liblZEN3hqS1FwT0JsYVBsbXAwa3NySXlCVmdZR2NaaHdYQUNMNGU4VXRnWGdRcFBVSjc4WTlZ?oc=5",
+      "published": "2026-12-07T13:02:25Z"
     },
     {
       "ticker": "ASML",
@@ -88,14 +96,6 @@
       "source": "Breakingthenews.net",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzQxV2Q0bi15VllBSWk2SVFiYVNHMDE4ZWotRnRLT0NCR1BGWmtNTmtHTUc1b3BtYUx2bnRSSU02dXlPODFKX2hrdGxZY2xqZDhNdVlXNUYwTXF3UFhmbk10anMxOHdrR083dDFvbUZRTWJnTXNCclBTOFRSTjh0N2VXMnlhemJsOVFaVGdQMzZSZnJjakE?oc=5",
       "published": "2026-12-07T12:00:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "The Nvidia Scandal Is Dragging in Innocent Europeans",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGxMQ0ZFVUhad2YxV0N6a3JDQ2xpTjd4eE9URjg1Q2tvejZaMUlMYmxUR3BtRGlwbW9iRldhMnhCYWkxMFo4SFNsc0htdWl6Y21feU5pWkQya2Y3c0ZmOE1kUTZzZV8tYVQ1dlkwZ3RNOFNuOEpJbGN6bkRoOEMwTzZUVmc5N3F5SzdyN3ZFWk9lRUhOYThzbGp3elNHbmV0UVp0ZHJFNzRXbWZEWF9heWEzeUUyYkNpbGNZTQ?oc=5",
-      "published": "2026-12-07T05:00:00Z"
     },
     {
       "ticker": "NDRA",
