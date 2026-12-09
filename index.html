@@ -523,8 +523,19 @@ const EVENT_LABELS = {
   ex_dividend: "Eks utbytte (må eie aksjen dagen før)",
   dividend_payment: "Utbytte utbetales",
   birthday: "Bursdag",
+  meeting: "Møte kl. 20",
 };
-const EVENT_SHORT = { earnings: "resultatrapport", ex_dividend: "eks utbytte", dividend_payment: "utbytte utbetales", birthday: "bursdag" };
+const EVENT_SHORT = { earnings: "resultatrapport", ex_dividend: "eks utbytte", dividend_payment: "utbytte utbetales", birthday: "bursdag", meeting: "møte kl. 20" };
+
+// The gang's meeting: every other Monday at 20:00, counted from the first one
+const MEETING = { name: "Gjengen", first: "2026-12-14", everyDays: 14 };
+
+// The next meeting (today's counts until the day is over); only one, to keep the list short
+function meetingEvents() {
+  let day = localDate(MEETING.first);
+  while (daysUntil(day) < 0) day = new Date(day.getFullYear(), day.getMonth(), day.getDate() + MEETING.everyDays);
+  return [{ type: "meeting", day, name: MEETING.name, estimated: false }];
+}
 
 // "Aksel", "Aksel og Christian", "Aksel, Christian og Erik"
 function joinNames(names) {
@@ -564,13 +575,11 @@ function whenText(days) {
 }
 
 function renderCalendar() {
-  const nothingToShow = calendarEvents === null && birthdays.length === 0;
-  document.getElementById("calendar-section").hidden = nothingToShow;
+  document.getElementById("calendar-section").hidden = false;   // the meetings are always there
   const nextLine = document.getElementById("next-event");
-  if (nothingToShow) { nextLine.hidden = true; return; }
 
   const companyEvents = (calendarEvents || []).map((e) => ({ ...e, day: localDate(e.date) }));
-  const upcoming = [...companyEvents, ...birthdayEvents()]
+  const upcoming = [...companyEvents, ...birthdayEvents(), ...meetingEvents()]
     .filter((e) => daysUntil(e.day) >= 0 && daysUntil(e.day) <= CALENDAR_DAYS_AHEAD)
     .sort((a, b) => a.day - b.day);
 

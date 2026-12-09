@@ -146,6 +146,7 @@ td.name small { display: block; color: var(--mist); font-weight: 400; font-size:
 .kind i.ex_dividend { background: var(--pay-cap); }
 .kind i.dividend_payment { background: var(--gain); }
 .kind i.birthday { background: var(--birthday); }
+.kind i.meeting { background: var(--bench-dow); }
 .events .when { font-size: 0.82rem; color: var(--mist); white-space: nowrap; }
 .events .empty { display: block; color: var(--mist); }
 .next-event { color: #a9bccd; }
