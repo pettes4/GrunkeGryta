@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:13:14Z",
+  "updated": "2026-12-09T22:06:50Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -32,14 +32,6 @@
       "source": "Morgenbladet",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQekdwNXdsRTJQMG1faGE0N21RZHBNaHZxOElXN3BIQ3dlajRHSTVKX3Z2bjBydVBwS3F2a2oxa3gyOHo3U19ILWNHRmdiZkc2b0dYS1lCVUprT3pucUZMdTVCdC0xWU5HZG5EQjd4N05ZLW1zYzlJV1dnZXNXV2V0QWFJQnBYejBsNTdmLTBDREVMdnRoYzRWUWdBMUxCRFU0QXVXLWVjMEhYOWs1eWpz?oc=5",
       "published": "2026-12-09T08:58:21Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Volkswagen sänker prognoser",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKSE9PVUxra3FVVVBoM1I3V3RjY0lFcnNmY2NyaVZjQjhZTDlGcmdBSU5OU1hSTlBYVzd6VlZ2RU9ubm5Od2x3MVM3c3dROGRkSDN2Sw?oc=5",
-      "published": "2026-12-09T05:58:25Z"
     },
     {
       "ticker": "PROT.OL",
@@ -76,6 +68,14 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Sektorrapport fra SB1: Dette er favorittene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
+      "published": "2026-12-08T12:36:28Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
       "source": "Sokkeldirektoratet",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
@@ -106,14 +106,6 @@
       "published": "2026-12-08T07:25:37Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi boret tørt i Nordsjøen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
-      "published": "2026-12-08T07:13:44Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
@@ -128,14 +120,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OZkxkVWtXOVg0WE5rY2Z5UEZnNzcyZUlEMUVSeHNCX2Vfa0dvaEVEODlzcnh1aGZxcFBhOFdPUzlPVlNnZkU3NDdKaktjd2ktU3JSWFlpZ2VVU0kxbk9JMjNHbXk4X1pOWE9RY3hFRUt1SXp2bDRGMXZBNW0?oc=5",
       "published": "2026-12-07T18:23:31Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
-      "source": "Dagens Næringsliv",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
-      "published": "2026-12-07T15:58:00Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -210,12 +194,12 @@
       "published": "2026-12-05T08:25:52Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norsk økonomi i dag: Gjeldskamp i Hexagon Purus – forsvarsmillioner og brasiliansk batterisatsing",
-      "source": "inyheter.no",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1czUHlkVWFZX2hmSWthRndCSXgxdzJCVVNHSE8ycVJhVWJpVlR0c0xlbTkyMTVYbHpEeFpQS2pmeDFLZGtrejBrdmdBdlp6MWlXZ1VVYXltemJCckxQQklCVVI2WTNrNFlyLU9kMl90TUl5QVRKYkx5SDJhZEFVdWVScjc1X0lsTmhib3ZGVkFBYm9obFBiV1lLMkIyeUZOWFZpekVaUk1HSENEZlhQa25Tb2I5RWgzMUtBV0ZuZjc4MTVK?oc=5",
-      "published": "2026-12-05T05:39:45Z"
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Lojalitet går före kompetens – forskarna visar varför",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tOGRfXzR3Uk1SU2ItWUJoMWZFNjNLMEsyTFpjY3FRRkp6dGFVWl9FRUFDdXVMa056MFl3cnoyVmZEcWNqUW41YmdzbEZRMjNaalAxUEpCaGNxYm92WFQxR3lfcGJPZFRsbjM4S1NBVS11YWtF?oc=5",
+      "published": "2026-12-05T07:12:11Z"
     },
     {
       "ticker": "NAS.OL",
@@ -226,20 +210,20 @@
       "published": "2026-12-04T15:39:35Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
+      "published": "2026-12-04T12:48:43Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Insiderkollen: Storsälj i kursvinnarna",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEk2NHQtRVVOdXlQUl9qZ2ZqYVR3bUl5QXIwZWlTMDl0ZXAzNlNuMndORHQ2YXFIUFpraEE0RVBFa1hmazE3Rkx3alhiVXkzdEowYm9mcUFtT29WUHc2bFg4S0RnQmNHeEt5NTZONFc0cGtMdVltSFdQTXltczdabm9B?oc=5",
       "published": "2026-12-04T11:57:06Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: OLJE- OG GASSAKSJER TREKKER NED PÅ FLAT OSLO BØRS",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGZTSzlsM3BJODFHUjZaZTBIa0RGNTZIZE1oSjVuQk1nZC1IanpqTlRPX0NHYlFkSW4wRHVOUlhLTVpDRFd2SWo4Mm5pcHV5R3VBRWx0Umx6T3RjUEpzZ3RZMUhQSlpINXprdy1LTHE1QkdSa3BON1ZaeFVKTUFQeWFmR1ExQkpKT2ZENXAyUU00UzJWejhpaEJCM3BTbkNvMmJHbENCejduVXBLaWlJ?oc=5",
-      "published": "2026-12-04T11:18:57Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -280,14 +264,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaml3QnFTazI3eVVWZ09rcktiMEhMWndTbnhOQnNUZzF4WFVFNGcwcnpLcjdQamMzOGpqZC1jMHdMMENLMXhXUE45dkROajFZS0Z2NGpIRzR6LWktdzkyeWpjNW4wTmNUemJLSTN0bDVOM3dOa1Y0UU1BZDBBSUFiTm96Sy1aMzNRMURxRG5yWmpkSjZ6NG1xR1JFRTN0VWFyQVhKRnc3Zw?oc=5",
       "published": "2026-12-04T07:11:20Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norwegian økte til 1,6 millioner passasjerer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
-      "published": "2026-12-04T07:08:51Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -362,6 +338,14 @@
       "published": "2026-12-02T12:19:59Z"
     },
     {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Torstein Ingvald Tvenge",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2xySG1mdWo4QzVuVHR4VnZFODQ3VDAwTm5iOVp2TVkyNGxQMW5wRGdNRzFaUE44NDY3Z3JKanZNY2pYQ0lsVjdXUGhiOUJvYll6STZoc3R4eHliT09xcU9ZeWlicUFLSWpaX0Q1aWxUNzJFSGlXZ2stU2Fzb1lBNXRsbWVja3J0cGtTWVpn?oc=5",
+      "published": "2026-12-02T11:38:31Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
@@ -384,6 +368,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNYS00tcGNhYmhYNXloZXJEMnpORzZyRkR1dU85M1J0UmVEb09hVk1MaGhiTEdhdDIwcTMxRFRCelYxQXBCMWtNUVl0Z1RaYTZfR0xhS2wxeUVrVVhSM1RtSnREeEQxdzJmXzNIMTdVemtTMWtWWnFxZ09TLWllS3BxMDFyd0NBRXRuZDhXamJNaEhWREhaMw?oc=5",
       "published": "2026-12-01T17:58:55Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROTECTOR: AWC KJØPT 92.367 AKSJER, KURS 496,0",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmcwV3MxcUMxeWxDWnIwc0FFMXp6a0VEV3RGbzZzV1V1cEpoOEhNWkh4MENYWmNjQVdsdDN5Ym0tNTFWY0l5NUI3TjJZOTZCNmZlNHplSEp0MXg1dGdCWWlQOFVGQTRxUk1TWVRnR1Y2QUVxM1FzWFd0Y1lkNTV2TXl1UEFQdGNHUzdLSHhLUll2N1VkQWV2dVd5aDY?oc=5",
+      "published": "2026-12-01T14:09:39Z"
     },
     {
       "ticker": "NAS.OL",
@@ -418,6 +410,14 @@
       "published": "2026-12-01T11:01:11Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROTECTOR: AWC KJØPT 85.915 AKSJER, KURS 488,4",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU05KbUFabnVBZUNPUV9YeUhrTTdDTkNWcGhpVTl0UXZVa29KVWRQVVczQnpheFRydHJfWnpVYnVMdmFFWm91UDVWWExXcHRuYUVza3hZOWVrVU5wdXBNbUotYW93bEFNRmE2eENDTzVZZU0yQldIQng4YXoybThBX3BZTGt5NHdOZUl2WHdQYXl0dkRQZ2NVQUZXQWM?oc=5",
+      "published": "2026-12-01T05:00:11Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Søndagens aksjetips: Circio stupte – Scatec viste styrke",
@@ -448,6 +448,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG5UeG5xbHBzUGFuSVh2ZzdwVndXV1lWUFgwTkdzb0lmai1LaXFwQjRzQWlTb2dzS2x3eGxPX292dzRtZTc3bGpKR0liM0pSdkktNnRXRlJRYS1WaHBlVzM3RG1xZU9QVkpqQjEyVWJoUmZXbFlrWXFXMEVlckZsR1Nubk01S01nd0IxRmZPT1laYmd2MjVuZi13YTVYV2tDMHhJRmxXR0lxM25aOVNaTld2Y24tQmZxNDhOaQ?oc=5",
       "published": "2026-11-27T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Et nytt narrativ for mangfoldsinnsats: Trump setter mangfoldsarbeidet under press – norske selskaper merker konsekvensene",
+      "source": "Utrop",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EZ1dmWnFZM0ZSLXlnaXZXRWN0NTNhOGREOHlGeUpHRlh6bS15cnNBbXgwRUVJZWh3N2p2VHdfYWNOWU9FTDlBN3JKUDY5YmlJUkdN?oc=5",
+      "published": "2026-11-27T07:09:12Z"
     },
     {
       "ticker": "NELLY.ST",
