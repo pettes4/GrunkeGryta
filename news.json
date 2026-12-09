@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T01:12:22Z",
+  "updated": "2026-12-09T03:04:46Z",
   "items": [
+    {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Kommunikationschef lämnar Vita huset",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Sjg2REdydkpSNENvMHVyZTJUS2pqWVdXZmFEa1U4M1N4d2RTalk0ajVrV3BzU2gybHlYV1ZmQlpxek9CUjBBd0lsWHFGQ0NuaHA4WmwzOXFZS2xQN1lFeUxNLTR1TXNyQ2w1eXJveXFaUGpnMTQzdUFJOUFoRms?oc=5",
+      "published": "2026-12-08T20:54:22Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -52,10 +60,10 @@
     {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
-      "title": "Rugvistas vd köper aktier",
+      "title": "Lisnard förbi Le Pen i ny mätning",
       "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZVG1nSXVaRVIzVjJFVy1zTm03MjZ0cVI5NWVoVjUwRFZUaVE0MENyb1VFTElvVnoyLVVESUpnOXJyQ29HTGRwSEVibUF3VEc1YXNFeGFNZE41WTJNdFQ4bTJSUk44SVJmOE9seWJJNVY?oc=5",
-      "published": "2026-12-08T09:51:12Z"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBakRHQi1fSS0wclE4dUkzcnIzNExJa1lmM2xFeTBDNkF6NGVHbFM3enRLbERrSmp5NWNINE1fMWhZTzVLYkpTbVNpWU5pTU9RUERiVHlLa2lYbnJ6MEZnZXpNSzdPdEpIa2RwSnBGRUNaNHJHVDlLeWNWbw?oc=5",
+      "published": "2026-12-08T10:07:50Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -146,28 +154,12 @@
       "published": "2026-12-07T12:41:10Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "ALM. BRAND: OPPJUSTERER 2026-GUIDING",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkZVZ3FFLW1BZW1VQUd2ZkUxS0czTGN4a0F1cF9UM2JvdDZYWkRrcTZ0X3BtVGxqR2RYN2dfUGFCUWt3R2dEck5uUDgzVGFxZjBfTlhUZFoyV3hJN0FLZUVQdkNqSzFjd0EzZmdwZzR0aEpiT1BhdUVfU0dfMnJIcnc4UG9Zd2V4X25DcTAzN0I?oc=5",
-      "published": "2026-12-07T09:37:25Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
       "published": "2026-12-07T08:07:39Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Räntorna vänder upp igen trots svaga jobbsiffror",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzR4OWNwNHNVbGc5Mjg4Rko3UzJHUEJLN0NlQzAzNndpRlpoRjZnVUhKc1l5SXpyNHU5dmNSZXRlVTRBU2loODNUbE5QeHdhR3RWNDltcFcyNjh2bzJpN3AtdVhzRDByS1lGYjBfR0hNMzZRRXNCVVVzZHBTRFlDM0VOM0tPNmd4dnhhOWdLbw?oc=5",
-      "published": "2026-12-07T07:29:05Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -258,14 +250,6 @@
       "published": "2026-12-04T15:39:35Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Investorene lastet opp: Dette er ukens heteste aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa25IcllaSkRCMHMtaDdUTThfZllQM3l5S2ZVN1NoX0loaEt6bzR1QlVQOVdJbXdraUVwblVUR3pQWXdWYS0tZUhMRWppR3hBNFJmOWwzdi1XbnNMYTE3SnFQTTQzQWJYY3pmcExXZERmUFQ4NmUtVFdQTThPbUVrdmtUWDdkckRxVVhfNUZfckI5SGV2RFVNc3VJU1BYclMzMXo1aTVrUmZsUQ?oc=5",
-      "published": "2026-12-04T14:16:39Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
@@ -344,6 +328,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
       "published": "2026-12-03T13:14:04Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "«Protector-klubben»: Kjendisinvestorer cashet inn kultaksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVmM1I3RVVoWU5YWC1lSnNodGhxNlJOLUFoTmRJZW51TlZRSE5ac1hqdGJyMWlTSG1KWjZjTlNOQXRibS1DOEYzOS1lSkRzR25RZndYM3psQzJtSjRmOE9UMWZBYWF2UnhveHRvQVZyYXI0N0JIRWdRclFkUHQ4S3JMMkRqSkl0MzJEb2R0NGVpeDdsRjZzY2x2NG95V0R3R2p6NEZIYkVXT3cyd1VF?oc=5",
+      "published": "2026-12-03T08:14:31Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -426,6 +418,14 @@
       "published": "2026-12-01T20:22:07Z"
     },
     {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Vekstutsiktene for nordiske aksjer er fortsatt gode",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkJVaVBZc08tYjZ3cENmUS11eTU3djFxb0xkWVl6T1ZnVG9yWGp0NUliR1RSanhiY3RuYjY4QmtpaVJnNWVodDg0dFk1N3E1ME5mLWI2WXJ2LVR5YVpGU1J3T3pFOXo5YnNZcFdoTGFLX3hXVWlnSHpYMmRMNkZ3eTh6UFFmQU9MUlEycWt2SzJZWWJ4bERKazFiZjBGTEdSajVXVzk3cXI?oc=5",
+      "published": "2026-12-01T19:13:17Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian-utspillene tilsynet reagerer på: – Sensitivt (+)",
@@ -471,14 +471,6 @@
       "title": "Storägaren utökar innehavet i Söder Sportfiske – köper aktier för 10 miljoner",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1p2SkpqRUM2Q1EtMHRTWkI2U2hVOU1zdVBndzZ1ZHFTdm10aFh3REozZUlCLVhmR2o5LV9uQU5ES0oxaFl3T3pPSUs1aUhsQ3ZLSGZOZ1lHSVgwUlFLeS1Fd0xMSUNWcnNGNGlOeGJjclY3MmFZU3Q0QWVobEM3enpaNnpidUQybDExaU4zR2Q4bnRza2dtSTd0UzNrV1MwSnd3ZUdWZGRlT1pJNmZVaWJxSQ?oc=5",
-      "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "Wesports operativa chef köper aktier",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSWIxcENDM3pKa1dCWFR5elVtRENTR1BhZnRYRTJNODBrUzV2aGNhaU1iMGZTNXFCR191bWpjRlo0ZjZyclNWV2FDVGZvMFhjV0NPN2EtTm5XVkY0TjlPWkZXZlA5Sl9laTByWXU4LXJTZERyenFPLXNLeUJaWmc?oc=5",
       "published": "2026-12-01T08:00:00Z"
     },
     {
@@ -538,6 +530,14 @@
       "published": "2026-11-26T14:46:24Z"
     },
     {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
@@ -548,9 +548,9 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: KLART MÅL Å NÅ ØVRE DEL AV OMSETNINGSGUIDING FOR 2027 -BØ",
+      "title": "Fjord Defence Group ASA - Mandatory notification of trade",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNazItVXhWSkRkUmhwZ0FqdDNMMTVaTFczRVk1ZmtBanhxMjdNX282NmtzZXRuckJNcjgtXy1uZ2ZOZ2M5UXJrNTM3TVQ1MjBHNTM3ejlkWnlndU5TY3hQWHlHZEFoMVFYX0s4UjdnSTA2ZG5SYkI0Mlk1dllEZjhMbHdxcmZYekVVcHF3R1ZwRWVHSzNkWFZvSm5PN0dtM3hsLXhjZjlmZDR6Ql9iWkV1alVWSFhGQjQ0NjIxZVUydw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR214bk5ZTEVfV0x2VEpvSzVpdWtqdWM1c2JsNVZqcHFjekQyZENaVDZqOEx4Q3pJaHprdzZ0bnZfZklfZnNNVVFCbmU5UGJTMWZoekRLNDlqdzlFRkl6NlVqbWhmaGN0cEVXQkNURzFZUDk3N0RhZHdzQkxWc2NoLUtNRFZFeDVuTk84MkIxb2hvQjRsaUZzQ0llajF5M01mc3RxRk5BVVd5Q1lpSEhsRjFJallvQjdsaWI0M1N5YVJsMnNkQkplcjNCTlc5OURKUmgzUlRpVTZ3LVAtbnc?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
