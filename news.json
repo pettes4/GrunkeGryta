@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:06:50Z",
+  "updated": "2026-12-09T23:57:54Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -122,6 +122,14 @@
       "published": "2026-12-07T18:23:31Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
+      "source": "Dagens Næringsliv",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
+      "published": "2026-12-07T15:58:00Z"
+    },
+    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Ny slankemedisin knuser bestselgeren",
@@ -224,14 +232,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEk2NHQtRVVOdXlQUl9qZ2ZqYVR3bUl5QXIwZWlTMDl0ZXAzNlNuMndORHQ2YXFIUFpraEE0RVBFa1hmazE3Rkx3alhiVXkzdEowYm9mcUFtT29WUHc2bFg4S0RnQmNHeEt5NTZONFc0cGtMdVltSFdQTXltczdabm9B?oc=5",
       "published": "2026-12-04T11:57:06Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
-      "published": "2026-12-04T11:11:38Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -410,14 +410,6 @@
       "published": "2026-12-01T11:01:11Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROTECTOR: AWC KJØPT 85.915 AKSJER, KURS 488,4",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU05KbUFabnVBZUNPUV9YeUhrTTdDTkNWcGhpVTl0UXZVa29KVWRQVVczQnpheFRydHJfWnpVYnVMdmFFWm91UDVWWExXcHRuYUVza3hZOWVrVU5wdXBNbUotYW93bEFNRmE2eENDTzVZZU0yQldIQng4YXoybThBX3BZTGt5NHdOZUl2WHdQYXl0dkRQZ2NVQUZXQWM?oc=5",
-      "published": "2026-12-01T05:00:11Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Søndagens aksjetips: Circio stupte – Scatec viste styrke",
@@ -466,11 +458,27 @@
       "published": "2026-11-26T14:46:24Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Nelly har hittat sin nya VD – han tar över",
+      "source": "Ehandel.se",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXRqTVB4dUZIMUpJYWRsbkpHRV9yU0QtR1JTYmF5dS1FWFl4cFZyT3V0Zk1YZUZWUHRoZF9IRXEyaEVmTDhBektzb3Q3WEdEcVZ1Y2QyNmhHZmM4b3d0dXZOZEFScWZHZW9vTllyam92b21EeUJqSm8yUkhaMDViamt1TU1VU3c?oc=5",
+      "published": "2026-11-26T10:12:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSW9qaWp2NnpURzVIa0NpUy05cGdmYXlTYmRqbzBZQmFPMWY4Mm5sNmhhUm1EVlk5TzIzZFlkMElpcl9YSU11M2xBZDU5X0EweTdwak5IMUFjbk5UekFOcmFJd0JxZjdaN2hsaW5KUzVfdFNPYnI1WS1nY0JnVVFrVmIxVlpnTlNQS2Z2aHB5RXItNEd6RXo5bzllaE1nNFA2ZXlUR3hLQVFJdGhZYngweTNvMy1adkpBOG5sZld3QUw2YWlKNWdGaA?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: SER NÅ PROFORMA EBITDA I FORSVARSSEGMENTET PÅ 190-205M I 2026 (TIDL. 190-230)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc18zcjRjU0JBVjh3Nl8tX2NiR2diRTZ1NTVnUEhFT3FOc3ZCN3U3bURzWmM4WjlBMFNFemNDVnBzaWVkLXdtR1pwZ2xVUkdFZGQwLThWTWh4NWJCdy1zZDVRUXpMR18tYkEzaGpLbDhNZUZzcG5IQ3NOTFQ2LTcyRXpNZEF5YlRGQnY2Yk1GOXNhZE4yT1d6NjY4M2FMaGY4MWxhVmNpVTZBa2lkbU9IN3Q1Ynh2THcxY0FZYlllOUVqcUdTeGpWSmx5Zjdqd3VmWG9TbWwxTWQ?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {

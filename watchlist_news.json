@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T22:06:58Z",
+  "updated": "2026-12-09T23:58:02Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Is ASML Holding (ENXTAM:ASML) Below Fair Value After Export Control Warnings?",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYkpLNUhoOEJGMG8zUTl3TUVDM0llWEZhc2lPRndyNmF0T1p0bXVQOWpJWVBpMmg1aTlzWE9xQy12X2VvXy1jSEEtc1Jvbmd5dU40TTZ0QW5jQkxRY0p2NTEwNEZNZWRxN19HWVJPLWxjX3VmTEtuYmJyazZMNUVkNFZRMW04aHd1VkUzRmpGMFFFbnhUNVZVcndadWQ1aTlsODdXTWxFT0xNSTZXQ3BTUGM4YktUZWpvRDl4NFJRZnFja2l3UExQSGVlUGp3WVVlLXI0Q2Q0Q2fSAd4BQVVfeXFMUC1LS3lNWkI0YUIxcXEtcGZrSm5Qc1Q3cDBqdEw5WHp4MWo2TGpxcDZUU0UwalFoQ214TE05NWotY0FnOFJqS25zeXpKS1ljMHZmU1FLdWo1bzhpRTRCazY2Q2xGU0RTeUFKX0ozSXBGd1pyeENpNHlMUTlDb1A5a0oySWNzVXRrbHhMbVJlV2ZHUUFxbk9jV0JoT3Uzdl9uX0hmRlRBZmctVzFOX1hHSmRHWnJORWg4aG5OV2VQS2ozd0NFTEVNdE9oR3JJTFluWGJOeXVrSVFJZUZvZi1B?oc=5",
+      "published": "2026-12-09T22:10:48Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -56,14 +64,6 @@
       "source": "Taipei Times",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNlR6SXRZTF9KcTljTkZtMndVdDB4Tkkzak8xY3ZvUHZ5UWhkb2dBU1NEaXQwYVZocWF5eGtrdG1aSGRyUXpoVWU4WVRlQzRYOUhBYnlnY1BwT0hXcjNuakxKbWF2eTV4OEUxdnlGTXFxLXAtUVE?oc=5",
       "published": "2026-12-09T16:00:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Says Tighter US Chip Controls Could Trigger Retaliation by China",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM29ZS0RWYzJGMkx3WlJwa1BldGRpbFRtcVRFS3k1elRsd2dtRkxkdDdKX3p2dTV4cGM1Z2tRZTh0Q3otRlVTTkVLMFZyMnk5cGN3bTV1MGNzQTdzSFRNeTljLXozZWpfNjRzQkJLb0w2Y09teEQ2RkZsRzVYMnplTm1NT2E2em1fcDBIeGxlUnJveWU5aDRwN1ZIV0hDM2ZDUHlTaEppSU9rajFmRzZqZFdJLUZySE9zOHZCQkUtYw?oc=5",
-      "published": "2026-12-09T15:54:16Z"
     },
     {
       "ticker": "NDRA",
@@ -194,14 +194,6 @@
       "published": "2026-12-07T21:24:06Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Everli, Visa, VivoSim, Polar Power and T3 Defense Put Payments, Biotech and Defense Technology in Focus",
-      "source": "FinancialContent",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
-      "published": "2026-12-07T17:02:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
@@ -213,7 +205,7 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ENDRA Life Sciences (NDRA) Stock Chart",
-      "source": "Stock Titan",
+      "source": "StockTitan",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jMzU3MWpTY0w1eXI5LXBiLVp1WHVNVHFHVEEzVHhqNE1KUTE4enNYNk5VNnByZTVEcUQxWkw5YTllcEkwMkFFLVJQZUJaLUtJ?oc=5",
       "published": "2026-12-07T01:28:30Z"
     },
@@ -240,6 +232,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd25YU1VINVZsb2RiRWU4ZGcwWUoxaHBveFZfXzF6YURZME5RTVJIWlBmdVQ3Y0dQX2VhNjd1RW93dUpTdmRDb0lTelBFYmpYbHFXdWVrYVc0cDFhLTJJbElsdXdiSXFOOHBzeHJOYnJaMnRxXzhKUExYRU9yUnpyNFJiYkpFdE94MFJhcUU1Sm1DSHRyTF80?oc=5",
       "published": "2026-12-04T08:08:02Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ASP Isotopes postpones annual stockholder meeting to December 21",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVFfWDVtZU1vWDZHZnFsMG9xaktBQTE2YWtXRHFmMVJ3WElySGpWVzNuYzBWLWY1Tm9GUTJsNGtDVXVreGtpRDBlR1o4SXRLN0xQbDlDWElMSlg4d0hiSmVuR3FjbkJVT3hsU0I2WXVyWUZEQjRiWGtUbjdDUURIeDc2V3pWbUJBUy1ROU4tbW5MTGlkaW9oanJMRURvSkxuS3pxU1RkYm5JbUxTQWJnOEwtWExrQXpYdl96aA?oc=5",
+      "published": "2026-12-02T14:28:31Z"
     }
   ],
   "errors": []
