@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:04:46Z",
+  "updated": "2026-12-09T04:32:55Z",
   "items": [
     {
       "ticker": "ATIC.ST",
@@ -60,10 +60,10 @@
     {
       "ticker": "ATIC.ST",
       "name": "Actic Group",
-      "title": "Lisnard förbi Le Pen i ny mätning",
+      "title": "Rugvistas vd köper aktier",
       "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBakRHQi1fSS0wclE4dUkzcnIzNExJa1lmM2xFeTBDNkF6NGVHbFM3enRLbERrSmp5NWNINE1fMWhZTzVLYkpTbVNpWU5pTU9RUERiVHlLa2lYbnJ6MEZnZXpNSzdPdEpIa2RwSnBGRUNaNHJHVDlLeWNWbw?oc=5",
-      "published": "2026-12-08T10:07:50Z"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZVG1nSXVaRVIzVjJFVy1zTm03MjZ0cVI5NWVoVjUwRFZUaVE0MENyb1VFTElvVnoyLVVESUpnOXJyQ29HTGRwSEVibUF3VEc1YXNFeGFNZE41WTJNdFQ4bTJSUk44SVJmOE9seWJJNVY?oc=5",
+      "published": "2026-12-08T09:51:12Z"
     },
     {
       "ticker": "ATIC.ST",
@@ -162,6 +162,14 @@
       "published": "2026-12-07T08:07:39Z"
     },
     {
+      "ticker": "ATIC.ST",
+      "name": "Actic Group",
+      "title": "Räntorna vänder upp igen trots svaga jobbsiffror",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzR4OWNwNHNVbGc5Mjg4Rko3UzJHUEJLN0NlQzAzNndpRlpoRjZnVUhKc1l5SXpyNHU5dmNSZXRlVTRBU2loODNUbE5QeHdhR3RWNDltcFcyNjh2bzJpN3AtdVhzRDByS1lGYjBfR0hNMzZRRXNCVVVzZHBTRFlDM0VOM0tPNmd4dnhhOWdLbw?oc=5",
+      "published": "2026-12-07T07:29:05Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
@@ -224,22 +232,6 @@
       "source": "Teknisk Ukeblad",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
       "published": "2026-12-05T08:25:52Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norsk økonomi i dag: Gjeldskamp i Hexagon Purus – forsvarsmillioner og brasiliansk batterisatsing",
-      "source": "inyheter.no",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1czUHlkVWFZX2hmSWthRndCSXgxdzJCVVNHSE8ycVJhVWJpVlR0c0xlbTkyMTVYbHpEeFpQS2pmeDFLZGtrejBrdmdBdlp6MWlXZ1VVYXltemJCckxQQklCVVI2WTNrNFlyLU9kMl90TUl5QVRKYkx5SDJhZEFVdWVScjc1X0lsTmhib3ZGVkFBYm9obFBiV1lLMkIyeUZOWFZpekVaUk1HSENEZlhQa25Tb2I5RWgzMUtBV0ZuZjc4MTVK?oc=5",
-      "published": "2026-12-05T05:39:45Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Oslo Børs flatt på ukens siste handelsdag – oljeaksjene synker",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjJUWXdSVWZFMHFJY2JhQS1VX056dmRZSy1BMGtJaUlRVFFOQ2tVZ0VjbVdfN1h2MUFBVTlseWMxVG45VUk5RzhpRTNmVS05U1V3ZTRKN1dNRExxTGVMemdDWVR4M0w2V0wwSWh4QlFZLVpGdEp6cFNOUllRaXlQSV8wSmtORXdKU1F5S3lRQ2lQRkwzMm9kd2JCbFZBMnQzYkdiWThpU2NqNjF5VHZpTXYzUk0?oc=5",
-      "published": "2026-12-04T15:39:38Z"
     },
     {
       "ticker": "NAS.OL",
@@ -426,20 +418,20 @@
       "published": "2026-12-01T19:13:17Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Norwegian-utspillene tilsynet reagerer på: – Sensitivt (+)",
-      "source": "Dagens Næringsliv",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeTVULTN2Y0NXaXMzSUdWLTJaZlJZOVdzWTNWdWpRU3p5UXYyQmlmdXc1ZmRkWTRweUZSVTBRbHVMcjdYLXpPb2hUbWF4Y05jSW5oWGxWRUk0Nk04QkRQdGd0VXV3N0FnamdsbERkVW8wblM4T25HNWpGRFdtamdWQ0VLc0gtbTBheTRuelV2a1JlTDR1VllOMVhLWG5uUWFqQXd0ODB3YTJrTGZiTzVFTnUzTFd2bFRfaGdJWmtyUzYxdw?oc=5",
-      "published": "2026-12-01T13:45:00Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Pareto kastar ut kursvinnaren – tar in fyra nya aktier",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenBWcWJqNTc3TllRdnVOUHZUMTVRajB3dTc5eFhKM29Lc2Rpc0Z3NFItSko1Q3BmM1BGRUNKUlh3eHpnQVR4SDBhS1lyYzRSaWlOVWNFSlNEM2NtakNvTDZwNG9WaEdGYWJySmRPUnhOb3pEekVVQzJUSEpncXJzeDN0aTR4M0I4dUpFMlllYndfNWoxbFZhQTVn?oc=5",
       "published": "2026-12-01T13:38:28Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Konkurransetilsynet etterforsker SAS og Norwegian for ulovlig prissamarbeid",
+      "source": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0tqWmRGeV93ZmNZbGRweXlwVDlvUmJVTkxxVEFLS21vaE56WUlDLTVRUGYzSkxVUDl5VC11UURpRjM1YkV6bTJiUDZVc3QwazFvVTVsS3RMS3N1V3p3WXVzZmQ0ZXR3X1hUdUJyak8xa25faGVadWdncjN2NlpONnpEQzBURnZ3S1RBLUhrTlZSaWFJc3VoQ3ppdFJyVkpNcWpfUmdCVUVDRTNmSU1vamZqNnl0Z29mcTBydHdB?oc=5",
+      "published": "2026-12-01T12:40:06Z"
     },
     {
       "ticker": "STRO.OL",
@@ -530,14 +522,6 @@
       "published": "2026-11-26T14:46:24Z"
     },
     {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "title": "WeSports: VD-intervju med Ted Sporre om förvärvet av HSNG",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1JPSkJMbEx0VEJicVEtbXE3Y1huS1ZDUUNaOTBGYUdVV1dfemdNZGF4UGsyYTZ4X2djODNUcjB6SzdwVjlHNUtCSE5jamFDek1tdVA5TC1RSXZwajRteHFnTEItV3hReENyNDZQUWxmTDVpd3lReFc4T3FIUEJudVhZNWVnT09DWXZVZVVxWndUVTA3UmdrNDd3?oc=5",
-      "published": "2026-11-26T08:00:00Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Analytikerne spår kursfest i Fjord Defence: Har 600 millioner i tørt krutt",
@@ -551,6 +535,14 @@
       "title": "Fjord Defence Group ASA - Mandatory notification of trade",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR214bk5ZTEVfV0x2VEpvSzVpdWtqdWM1c2JsNVZqcHFjekQyZENaVDZqOEx4Q3pJaHprdzZ0bnZfZklfZnNNVVFCbmU5UGJTMWZoekRLNDlqdzlFRkl6NlVqbWhmaGN0cEVXQkNURzFZUDk3N0RhZHdzQkxWc2NoLUtNRFZFeDVuTk84MkIxb2hvQjRsaUZzQ0llajF5M01mc3RxRk5BVVd5Q1lpSEhsRjFJallvQjdsaWI0M1N5YVJsMnNkQkplcjNCTlc5OURKUmgzUlRpVTZ3LVAtbnc?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: KLART MÅL Å NÅ ØVRE DEL AV OMSETNINGSGUIDING FOR 2027 -BØ",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNazItVXhWSkRkUmhwZ0FqdDNMMTVaTFczRVk1ZmtBanhxMjdNX282NmtzZXRuckJNcjgtXy1uZ2ZOZ2M5UXJrNTM3TVQ1MjBHNTM3ejlkWnlndU5TY3hQWHlHZEFoMVFYX0s4UjdnSTA2ZG5SYkI0Mlk1dllEZjhMbHdxcmZYekVVcHF3R1ZwRWVHSzNkWFZvSm5PN0dtM3hsLXhjZjlmZDR6Ql9iWkV1alVWSFhGQjQ0NjIxZVUydw?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
