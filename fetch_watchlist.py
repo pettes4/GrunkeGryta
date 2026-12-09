@@ -23,6 +23,7 @@ On GitHub:     run every hour by .github/workflows/update-news.yml
 import csv
 import io
 import json
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -58,15 +59,25 @@ def find_column(header, *words):
     return None
 
 
-def parse_timestamp(text):
-    """Google writes the time in the sheet's locale, e.g. 06.12.2026 13:10:22 or 12/6/2026 13:10:22."""
-    text = text.strip()
-    for fmt in ("%d.%m.%Y %H:%M:%S", "%d.%m.%Y %H.%M.%S", "%m/%d/%Y %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%d/%m/%Y %H:%M:%S"):
-        try:
-            return datetime.strptime(text, fmt)
-        except ValueError:
-            pass
-    return None
+def parse_date(text):
+    """The date part of Google's answer time, which is written in the sheet's locale:
+    6.12.2026 13:10:22, 06.12.2026, 13.10.22, 2026-12-06 13:10:22, 12/6/2026 1:10:22 PM, ...
+    Returns None if no date is found."""
+    found = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", text)
+    if found:
+        year, month, day = found.groups()
+    elif found := re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", text):
+        day, month, year = found.groups()
+    elif found := re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", text):
+        first, second, year = found.groups()
+        # Google's US format is month/day; a first number above 12 can only be a day
+        month, day = (second, first) if int(first) > 12 else (first, second)
+    else:
+        return None
+    try:
+        return date(int(year), int(month), int(day))
+    except ValueError:
+        return None
 
 
 def read_suggestions(text):
@@ -85,12 +96,14 @@ def read_suggestions(text):
         cell = lambda i: row[i].strip() if i is not None and i < len(row) else ""
         if not cell(stock_col):
             continue
-        when = parse_timestamp(cell(0))
+        when = parse_date(cell(0))
+        if when is None:
+            print(f"Could not read the date in '{cell(0)}'; keeping the earlier date if there is one.")
         suggestions.append({
             "query": cell(stock_col),
             "by": cell(by_col),
             "reason": cell(why_col),
-            "date": (when.date() if when else date.today()).isoformat(),
+            "date": when.isoformat() if when else None,
         })
     return suggestions
 
@@ -157,6 +170,14 @@ def main():
         suggestions = []
     else:
         suggestions = read_suggestions(read_text(config["sheet_csv_url"]))
+
+    # A suggestion whose date couldn't be read keeps the date it got the first time it was seen
+    # (only a brand-new one gets today's date), so dates never move forward on their own.
+    earlier_dates = {(s["by"], s["reason"]): s["date"]
+                     for item in previous.get("items", []) for s in item["suggestions"]}
+    for s in suggestions:
+        if s["date"] is None:
+            s["date"] = earlier_dates.get((s["by"], s["reason"]), date.today().isoformat())
 
     # one line per stock, with every suggestion of it
     stocks = {}
