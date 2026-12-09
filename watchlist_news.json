@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-09T10:49:25Z",
+  "updated": "2026-12-09T12:33:07Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML's Washington Exposure Sharpens as MATCH Act Slips Into Defense Package",
+      "source": "ad-hoc-news.de",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUVfUVp4dUppNDJDVkNVOGxqYkV1Z2JqVUxQb1hrSkJVR2Y2U1BZZ0FSZjhBdFJ3b1U5Z1BFZ21ZLUJjWVRzaW1QMWZGdi1EeVNaeU04VEJlakxZMzZRcHE2LWx5ZUZZWEdRR2QwYjhoQWJxTHhETjY5TFlwOEpRSDhYUEdIdzk2Q3dDSUc4b0dFU0RmcmRNeW9DcjBLbEhibGpRZHQ1NGhTLVZFN0VNVW53YUQ4NzJrOWF1NHl4THhRSkVWQk80Yk5FaFBnYlk1eWZ2OXcySVdwWkNLaVdHbg?oc=5",
+      "published": "2026-12-09T12:04:38Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
+      "source": "gasworld",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUExWU51akYxaVk2SDdCakY3bUMtNlB6WXRLSFV3VVJwUThDTk5lNVVQSE45VUpGelRKellRLTQ1RFZ6Wld4WXJVZVdMR013MGY0Q0VaamZpdzVZVEpkamRPOXpEZ1YtUnZSZGpSSjhiODdPWGpzVGJfb0cwZzRNdmNpR3E1S0tBRF9SNDk4eG9SNFN4MmlzQ3VqcjUzZXFrQ1NfdnE0bnJWTUEwVV8xVDFjSkNFVFhBUEhCVUVoQ1Y5UQ?oc=5",
+      "published": "2026-12-09T11:13:40Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1lwSHFOdTFBcUVfS0hYRm92UnU0cVNtREFRVlp4Z0VKNGJwNm9ZY2JPN0lRR0dBSmNYLS11ZmRHczZobXJBVUxXMWRVSl9xbWNtSkc1UDlFTm0yT2U4ZDFTcWVUUi1NNVdiTm11YmVWU19QRUc1TW93SWpGak9IMmdNOC1uaHV0N1ZDdzhURldyZ3BfeFNvMTZpRWxrZUlud0Z5c3AzNkFFX1pFUlpRYlFJaw?oc=5",
+      "published": "2026-12-09T11:12:49Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -16,6 +40,14 @@
       "source": "cwibc.co.id",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTaU4xMkdwUDd5SzJHMDFfajZBWDgzSURxcG9FRUxHck1hRS11R3NUN2gtRTZhOHVmdElQWVVkNkxPQ0tidnpkdUQtNk9yYUVpV1NZS25lM1pMOVBOV1ROZG1FdGE4bFBrdlE?oc=5",
       "published": "2026-12-09T09:21:07Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
+      "published": "2026-12-09T08:43:42Z"
     },
     {
       "ticker": "ASML",
@@ -44,10 +76,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "US export curbs on Nvidia chips, ASML tools set to pass Congress",
-      "source": "The Edge Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DRE9jYUVIQjdxdS1wUjBDemp2XzhpRWxiR1B1bElqY3Fmck5YWlM3YUo3b19vaEtrblBsRDlmNFRJSGRYMHVQdjBxaG5aM0pu?oc=5",
-      "published": "2026-12-09T02:16:42Z"
+      "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
+      "published": "2026-12-09T00:12:00Z"
     },
     {
       "ticker": "NDRA",
@@ -82,28 +114,20 @@
       "published": "2026-12-08T17:00:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding stock: New Street sets EUR 1,899 target",
-      "source": "ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWxtODJ4X29KMG84bF9uY1cxX215X2ZwcGZZX2N1MVNiU1hWZ0IwN1NIa0VUQnVYaTNhLVY5MFhudG14V3pfdFZxaDF2RjgwcjJOMVl5VUFVWl9QUVdUYkJwSmdXdmM0azQzUkJXdHI4bFF1MlgyQWZlYy1fRERuS2tVUFlJa2JaUmRvbi1iZUlvOTBiWDU3WERLeU1wQVNHSklERE90TTk5RmxfalBDV0tic24?oc=5",
-      "published": "2026-12-08T16:25:15Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Dutch Trade Minister Heads to US to Oppose Bill Further Tightening ASML Export to China",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0VUakVWXzQwbERmWTdfRENqUjZORjVsRjJqMHcyc0tWWXJxOE9qblo0S21pZFZhRGp5NEFTbzFHQXlfV2FWVlNnMnlTMGFyekY3UGlFeWxFeE5NcE95OF9ldWJoOEI2RlVqSzl1TGlRVXN1dUNyNjd5a1BLaGNMdThaX3RyNm5Fb0czWHpNWjhsSTVmcDN5Nl9kRk5JaEZ5a19kd2xuS2trVGUtSEVWNDJ5Z01NbUUxS2FLYTVvLXloTWJ5aUhlZnlrb2lMVC01MmhYZ0MxYw?oc=5",
-      "published": "2026-12-08T16:05:26Z"
-    },
-    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AUTO: Financial calendar",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDU3TTJVcDB6dnpEc0I5NWZ4V09pa2tPQzZCZUJIMkVVaFdGUUZudjR0SVhoZWtabTFTMGhieWs4Sm1DTXBEY0pkM3JYQXhPemlwTXpfV2FtbjlkUkJZWFpwakhLUXc2RlZQblNka01HWlN5RHJHWUdyenRyNS1ZMHUtNHpYUUIwTmhuZHFoQ19PSl9qa3c5Ym1fUnFDcGVoVmxSb3VySllkUTlzQXBlUTIxOA?oc=5",
       "published": "2026-12-08T12:56:28Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Knuser konkurrentene: – Over all forventning (+)",
+      "source": "Dagens Næringsliv",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVUtRnpzRjdNUlFlN0RvT0NfRGw4eUFlZnNrNXh6SWlaWVlUYUJlTm9JR0x1TWRHdVNQS01IWHAzanVrd3lPNERfSFI3SElTdG9aanYwb1lqNTl1ZE0tTXVid3hsTFpLdXRiLUhjRTV4YzZ2OWQtY1JQeTNIYklYcWx2VlBfaXE2bk9ZRHhkb3RHR1FWdHR3VlV6cFd2TDBOVzl2Y0FLbmw4eXg2cWR6QThxcGs?oc=5",
+      "published": "2026-12-08T12:41:00Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -202,22 +226,6 @@
       "published": "2026-12-05T07:02:09Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-04T16:43:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Received application for listing of bonds",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRFIwdjllOUdFQ1d0bjVUbWtkamVZSWR0Q2h1TTVMbTUzZFVWamhXSWk0eUZLcVo4MTRwbTRjSzJWNlluV2J4R2lRTExCcVJnTXF0N1JpLTBrMGgxR3QzSzFpX1lnSW9xc0dRVG5UMFY4aVNhWjVWM0tlUlU1VVRLWUU0QzBlSkJqVDdqbmFTb2VIUkpYbHY1b094czVzdFpIeWtiN3Eyc0FYUlp5cWdoQVY1dDdjR25wa2RVLXlNem9lNGtrWG5ucUp4Qk0wTnhuOVZJTDVBak9YLS1waGtQWGtsVnloQ2daNWtrcFdrSlpmQzhyckFvb2prY3J5Z1RwYXpz?oc=5",
-      "published": "2026-12-04T14:50:13Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "A U.S. lab will test enriched silicon's heat performance; ASP Isotopes expects to ship its first batch within 48 hours.",
@@ -240,14 +248,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQdkpubmJEVGQ0dU4wbEZ3V2pNMndNMEJBVGR2MUY0c1laREYxSHhiaVVHNU5SbjBGYUYxUlZSZ3Q0M21VcmhVbk1nYmk?oc=5",
       "published": "2026-12-04T07:21:33Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes postpones annual stockholder meeting to December 21 By Investing.com",
-      "source": "Investing.com UK",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaFJvbl9waVBOb2wtMUJ1SVZHYU1ESnRDY3hsZk8xN1cwUnVaclIxT0dqbTFEdmFzeXlBcG5ta19WZHVUd0hXcUt4Q0JkYjlKRG9PYmRMNUFlOVlBdmZCeVlsc1JfNGJPc3UyT2xSR3VkSG5zRXVGWW14RDRYR0ZlNVlTdk9LZHY0czdhNDdwQzFKTkswb3dBdUpOZVBEb05EUm5MNFkycjNIbHlfSWVEVHdhWWdPdWJMd05sclE1UWRoVmM?oc=5",
-      "published": "2026-12-02T11:14:00Z"
     }
   ],
   "errors": []
