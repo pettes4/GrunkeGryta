@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-09T12:33:07Z",
+  "updated": "2026-12-09T14:53:12Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Stock Falls as Firm Warns of ‘Potential Unintended Consequences’ of U.S. Chip Curbs",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVBaTHRyU2pUMV9aWExyVXljYmFQZGpVdzFmeVZYV1g4ZjN4WklBVy1aV0RyRThJUDE1ZW81aUExNUpXeS1ISmlEU0N3Wi00dDNXUVlybTROZktCUzdXSnpmeGtLQlVzcWNuRDB1MXJFbTgzWE5WalBJVDQ3VlJBQWJsbmc2VEFyR0k3UUVfVDZRYm5vWVQ2ZV8zeDFyRGJGcHpEOWt4NFVscENqSHdtMVVEQ0VoZw?oc=5",
+      "published": "2026-12-09T14:28:16Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Is Down Nearly 20% Over 6 Months: This Massive Bank Says It Will Double in 12 Months",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNE9mLUJ6TUY0NHVJT2NvZEJKc2Rfa1drYS1fNlZhY0kzMll5VFFBRUloT25Oa2xQWXBscndEeHNXRDZnTUJsMXZCWkpSb2JmNjZMUjJNN3luOWk5Z2d5ZDhiUHhMMlcxX1JOVDBlSDFuNFh4bUh6czB1aTlkNllHZDJiLXB5eXBfd3EycUh4QW1qWUZzdDBiM0YtNkxqdVpsUk05bXZaUEV6Wmw1b2pOZU5TVm9MRU1FdlBmcWNEbEYyOV9NN3RVVy0wNA?oc=5",
+      "published": "2026-12-09T13:45:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML warns on US bill that could curb its China sales",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjJiMmxvMVctNjdkY3ZoR0t1SXpxUjZzQzI2Q04wSTViWkdJRUtnanVPVjcxUnNvb0NBVEhROHl6cnFXbjl2R2xFal9kZEhuOF9XOUpWcnE0c0ZWYmFNS1hyTUVpSFFSTlBzMmRLLWZhM1BXdVV1UEVscGdkYlRBcDJQMF81ME43dEZ1NS1xRTB1VldySnRhaHowVEI1a3pQbFhRNTJ5aENxQQ?oc=5",
+      "published": "2026-12-09T13:18:20Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1lwSHFOdTFBcUVfS0hYRm92UnU0cVNtREFRVlp4Z0VKNGJwNm9ZY2JPN0lRR0dBSmNYLS11ZmRHczZobXJBVUxXMWRVSl9xbWNtSkc1UDlFTm0yT2U4ZDFTcWVUUi1NNVdiTm11YmVWU19QRUc1TW93SWpGak9IMmdNOC1uaHV0N1ZDdzhURldyZ3BfeFNvMTZpRWxrZUlud0Z5c3AzNkFFX1pFUlpRYlFJaw?oc=5",
+      "published": "2026-12-09T13:02:28Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdGMxRmlNczVBc1lLN2VJdmUxZXM2U3Z6VlZpV3hPMmhubU9uT3lXVVVoQjNWYlFjbWJoR3RTNnRfY0FJbnZsQVZDZUJybFY4VDBuUGJiTWNvak9KazNIcUtmT2pUekZaVEhaUHo2andCX3FVd01UVGRNS0JxSnZ1cmFOV0E4SllpSzMxb1d6T29rLWRpNEFfRTJWd3o0SnUxU0FZWmpzblBNUXJuU3RTQS15ZVVLbDl3VjdjOFExOEI?oc=5",
+      "published": "2026-12-09T12:14:27Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -20,18 +60,18 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1lwSHFOdTFBcUVfS0hYRm92UnU0cVNtREFRVlp4Z0VKNGJwNm9ZY2JPN0lRR0dBSmNYLS11ZmRHczZobXJBVUxXMWRVSl9xbWNtSkc1UDlFTm0yT2U4ZDFTcWVUUi1NNVdiTm11YmVWU19QRUc1TW93SWpGak9IMmdNOC1uaHV0N1ZDdzhURldyZ3BfeFNvMTZpRWxrZUlud0Z5c3AzNkFFX1pFUlpRYlFJaw?oc=5",
-      "published": "2026-12-09T11:12:49Z"
+      "title": "Lam Research Plunges 41% in Six Months: Buy, Sell or Hold the Stock?",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjNBa3dHOWdpRWg0RmlkZU9kY1ozNEVMYlZFWEVTOGlDaElJYl8zUW5sT2xBTmc2QVA4d0oweENKMnlZMVYyUW9RY0trd3pxNVo5ckVTNHp2ektRaGwyd2FrdG5zVndMN2g0aGVZSXVlR2RkQVpXeEpNbU5ZSmVhOHlvWVB0LV94MW55RnY2d09XOExVeldjVkZRMzFiYTlpeHM2TDJ5bEVOMFhhNndIYXVPYUlWSExGV0JpRA?oc=5",
+      "published": "2026-12-09T11:12:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Braces for Congressional Showdown as MATCH Act Hitches Ride on Defense Bill",
-      "source": "ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV0xtWWJ6cWltb2hSU3Z5VUR6V2tWa0p2WmZvOHRwdV9rQXZRQTdjbGNfUzNfWjlveHJhOGN2YVZ4bGgxcFZjZWFzUGdDQ1RxWUR1d0NXN2VBWFdTLVN5SDJvZ1drZDNzaTBBQndLVURVakdxWE40Y2RVWnd5Tl9Ba0R0UUxZaWhNNlZOSmhNU3Z5Q2xXV0xWdVp4VkJwcm95UkxpNFZmVGdzU0toSnVRSW5nb3YxQ1FXQmFVYUpSZmRfSDNBQ284N0U3bkp4WjNPblpGLV9EV2NXRUJ6RUNjRnI5Z0diVzA?oc=5",
-      "published": "2026-12-09T09:53:11Z"
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Meglerhus sender aksje til værs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTRLZU9LeHRMaEFtNVhNTVZPNkZ4dVlOdTA0S0lwT29KYXBQaUphQmczaGVNMnBlaExVNEhieFY2d1JvUlIxWkx3X1U2aFZ0M2drVllVcnh2SHFCelJjOS15c1BSM3JENkFmX3NBN1FQbVNZQTRLdENQU0Z2ZzhBVGJuN0NlOTVDbmhmRDVndw?oc=5",
+      "published": "2026-12-09T10:57:33Z"
     },
     {
       "ticker": "ASML",
@@ -50,22 +90,6 @@
       "published": "2026-12-09T08:43:42Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML's Washington Headache Nears a Vote as The Hague Pushes Back",
-      "source": "ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaW1UVG9XWGh6N1VKaS1vb2FaVkFwWXRGWmh3dUxTcUxueFlDa3NLdXZHbDFaYnNFS3F6d2tjRDlSX0pXTEtFN19SbVJ6d19melBMb0plMS1hQWliSHpmVDBRcTZQVy12SkNxNEhpZUY0TTdWZlBXY3lrSXJUdDVISEFYZVZ5ZExQek5PdWtybzlBUVZ6ajJpV3BGUndCS2Q0RlVMM3dIQndadkc4UE5vZlJ6UkVOOHpqb0R5ekxSRTg0SzRzMjkwTklHR1ZkYzdJWVE?oc=5",
-      "published": "2026-12-09T08:13:01Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0RMVW85T25TT2htTER5VG4zN0ZHb2hscFFOaVdfYVk5dWlWMGREYm1DTUZQMUFWdEd6N0lzZnVUVFZFbnd6VndOUEFyVks0ZWVyeng4MGVQR1lEVHVCSlFjZTFHZmlWV3hzZVQ3R3puRUpOcXYzaHNfempzNFpzU2tzNjQ4TlR1UFk0RnJZX3hKUQ?oc=5",
-      "published": "2026-12-09T06:16:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Tidligere sjef casher inn på Kongsberg-aksjer",
@@ -74,28 +98,12 @@
       "published": "2026-12-09T05:12:07Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
-      "published": "2026-12-09T00:12:00Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "With helium output stable at Renergen, ASP Isotopes (ASPI) says the gas producer has a new CEO.",
       "source": "Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU1ZcnZnT1J2bElsekh4OE4zMVFRMlloT2plRnBPZW5mamlXTjdZWkVwNGV3VUY0ZV9fUVBCNnozaDFaTkplVkxRMk51MWk4V0RYUlhXcXVnWHgxRkkyZHl2RWRyYy1DeGhsZFZjaXBBeEU3dEJZYWozTURaM01wbHF4R3d5NGd4R2lfM3R1am9iMHNaS1hfb1RPQUxQUURlOTlMV1J4eEhoOXpYOTZpb1pBMHZBWXlf?oc=5",
       "published": "2026-12-08T22:19:37Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stocks Rise 0.77% as Congress Targets Its China Servicing in the MATCH Act",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2daczllc2FFVnhLcDJGVGtkMnh0R1UtdFgtdXNnUmxhRW1nNGszNllhRkV6OU15NW5QZW0yQkxmUWJfalBWQVVMcHFLYnBrVGExaEtWOG9OLWd2M1ljemNjd2VOOXVVcUZ6Y0pNZGpYRUp1SjJWUkN5aC1KdlpQZVNuR3ZQUDJOaVR0Q05UUERya1F4SHFEakhRbzY3NmZvcXNObTJLOVBueHQ4aXZpY0NTdndBMlcxUFllSDNTT2VYN0dUMVo2RlpMQUV0R2pZbTRPaw?oc=5",
-      "published": "2026-12-08T19:13:20Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -216,14 +224,6 @@
       "source": "Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jMzU3MWpTY0w1eXI5LXBiLVp1WHVNVHFHVEEzVHhqNE1KUTE4enNYNk5VNnByZTVEcUQxWkw5YTllcEkwMkFFLVJQZUJaLUtJ?oc=5",
       "published": "2026-12-07T01:28:30Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Eivind Reiten om fallgrubene for Kongsberg Gruppen: – Kjøper ikke missiler for å være snille med oss",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRnNXbDFuZUhnQ1ZOTDBtTG40ZFhuVWYtT2Y0N1NOYkt6eEsxWTdRbFRDNzdqV09mVUx2LXRFOEJiTVlXTjV0aFRvYnBrOXVISzZHdkhiUFBYRmQ3RXd4NWxrRWNtbWM3bWZJN2tpRGdiSDhLOGpLdGdfRTBlNGdic2NIUDBnTEF5SHlTLUVaOW43R3N4RnYzLTEzZU9rOGs4cTJEaU95VF80dVN4Tm5Ldkd6UWMzMVBYVFhWeEVPdEVWWTJmblpJRUo2OVhVb1JiYWVqRkhjRDR1MDN2c0FFbnh4MHlERHRTQUE?oc=5",
-      "published": "2026-12-05T07:02:09Z"
     },
     {
       "ticker": "NDRA",
