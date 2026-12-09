@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T04:33:03Z",
+  "updated": "2026-12-09T06:38:38Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Tidligere sjef casher inn på Kongsberg-aksjer",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
+      "published": "2026-12-09T05:12:07Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -13,7 +21,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
       "published": "2026-12-09T00:12:00Z"
     },
@@ -208,14 +216,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRFIwdjllOUdFQ1d0bjVUbWtkamVZSWR0Q2h1TTVMbTUzZFVWamhXSWk0eUZLcVo4MTRwbTRjSzJWNlluV2J4R2lRTExCcVJnTXF0N1JpLTBrMGgxR3QzSzFpX1lnSW9xc0dRVG5UMFY4aVNhWjVWM0tlUlU1VVRLWUU0QzBlSkJqVDdqbmFTb2VIUkpYbHY1b094czVzdFpIeWtiN3Eyc0FYUlp5cWdoQVY1dDdjR25wa2RVLXlNem9lNGtrWG5ucUp4Qk0wTnhuOVZJTDVBak9YLS1waGtQWGtsVnloQ2daNWtrcFdrSlpmQzhyckFvb2prY3J5Z1RwYXpz?oc=5",
       "published": "2026-12-04T14:50:13Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Euronext Oslo Børs - KONGSBERG MARITIME ASA - Mottatt søknad om notering av obligasjonslån",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT19SLXRQQldjQmtJWVdJZGdabV90ZURnQWRmalVOYTFXV0ZmcWJrVWE0S0VXeHhLU19XQWVqUFVFNE9CX01tbWdmVzc5dlptcWdtSDAyU0Q3TFdKczlVeG1VTjhINDU2LVF0LVNiZkRTWjloOVpyNFJ1MnBuQm1Rc25kUHpOX19nMWVQX0NhbU1ybXl2MTcxWk5JZXh5bTZmb0JiazIxMFZaV2RhM2dpZUlIaTI2QW1nY3REcUQ0dFcya3RPc1dDNmdoYkE3Z2w0TjkzaG1PNUo1X0NUbWpiRGR6V1Z0NzR1NFpaMGxsSjZsX01TVmFtbUd1NGpRUFp2bE5HclI3QQ?oc=5",
-      "published": "2026-12-04T14:47:40Z"
     },
     {
       "ticker": "NDRA",
