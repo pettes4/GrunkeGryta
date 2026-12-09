@@ -1,25 +1,38 @@
-# Fetches new prices every 15 minutes on weekdays during Nordic market hours
-# and commits the updated prices.json, which GitHub Pages then serves.
+# Keeps prices.json fresh during Nordic market hours on weekdays.
+#
+# GitHub delays or skips frequent scheduled runs, so instead of starting a new run every
+# 15 minutes, a run is started twice a day and stays alive, fetching and committing prices
+# at every whole quarter hour itself. A job may run for at most 6 hours, hence two starts:
+#   - the morning run starts ~07:11 UTC (08:11 Oslo in winter)
+#   - the midday run starts ~12:11 UTC and waits in the queue until the morning run is done
+# Each run stops at 17:00 UTC at the latest. If one start is delayed, the other still covers.
 name: Update prices
 
 on:
   schedule:
-    # Times are UTC: 07:07-16:52 UTC = 08:07-17:52 Oslo time (winter).
-    # Odd minutes on purpose: GitHub delays or skips many runs at :00/:15/:30/:45, when everyone's jobs start.
-    - cron: "7,22,37,52 7-16 * * 1-5"
-  workflow_dispatch: # lets you run it manually from the Actions tab
+    - cron: "11 7 * * 1-5"
+    - cron: "11 12 * * 1-5"
+  workflow_dispatch: # from the Actions tab: one update now, or tick the box to keep running
+    inputs:
+      keep_running:
+        description: "Keep updating every 15 minutes (until 17:00 UTC)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
-# Shared with the news workflow so the two never push at the same time
+# Long runs queue behind each other so only one loop runs at a time.
+# A single manual update gets its own group, so it never waits for a loop.
+# (Not in the shared "commit-data" group: holding that for hours would block news and calendar.)
 concurrency:
-  group: commit-data
+  group: ${{ (github.event_name == 'schedule' || inputs.keep_running) && 'price-loop' || github.run_id }}
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
@@ -27,15 +40,35 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch prices
-        run: python fetch_prices.py
-
-      - name: Commit prices.json and value_log.csv
+      - name: Fetch and commit prices (every 15 minutes for long runs)
+        env:
+          KEEP_RUNNING: ${{ github.event_name == 'schedule' || inputs.keep_running }}
         run: |
+          set +e   # a failed fetch or push must not stop the loop; the next round tries again
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add prices.json value_log.csv
-          git diff --cached --quiet && exit 0
-          git commit -m "Update prices"
-          git pull --rebase
-          git push
+
+          # stop at 17:00 UTC, and well before GitHub's 6-hour limit for one job
+          stop=$(( $(date +%s) + 340 * 60 ))
+          day_end=$(date -u -d "17:00" +%s)
+          if [ "$day_end" -lt "$stop" ]; then stop=$day_end; fi
+
+          update() {
+            # start from the newest commit, so changes from the other workflows are kept
+            git fetch -q origin main && git reset -q --hard origin/main
+            python fetch_prices.py
+            git add prices.json value_log.csv
+            if git diff --cached --quiet; then return; fi
+            git commit -q -m "Update prices"
+            git push -q origin HEAD:main || echo "Push failed (someone else pushed first); trying again next round"
+          }
+
+          update
+          if [ "$KEEP_RUNNING" != "true" ]; then exit 0; fi
+          while true; do
+            next=$(( ($(date +%s) / 900 + 1) * 900 ))   # next whole quarter hour
+            if [ "$next" -ge "$stop" ]; then break; fi
+            sleep $(( next - $(date +%s) ))
+            update
+          done
+          echo "Done for this run."

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06T11:18:10Z",
-  "cash": 91075.37,
+  "generated": "2026-12-09T07:30:03Z",
+  "cash": 209153.56,
   "first_date": "2021-04-28",
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-08",
   "deposits": 765788.95,
   "withdrawals": -98105.97,
   "cashflows": [
@@ -104,10 +104,22 @@
       "capital_returns": 7312.15
     }
   ],
-  "realised_total": 463175.91,
-  "brokerage_total": 12430.88,
+  "realised_total": 504304.85,
+  "brokerage_total": 12620.81,
   "platform_fees_total": -287.62,
   "closed_positions": [
+    {
+      "key": "Actic Group",
+      "name": "Actic Group",
+      "first_buy": "2025-03-05",
+      "last_sale": "2026-12-08",
+      "bought_nok": 83712.0,
+      "sold_nok": 167541.62,
+      "realised_nok": 83829.62,
+      "dividends_nok": 0.0,
+      "result_nok": 83829.62,
+      "result_pct": 100.14
+    },
     {
       "key": "Subsea 7",
       "name": "Subsea 7",
@@ -131,6 +143,18 @@
       "dividends_nok": 0.0,
       "result_nok": 71295.66,
       "result_pct": 130.51
+    },
+    {
+      "key": "SATS",
+      "name": "SATS",
+      "first_buy": "2024-04-10",
+      "last_sale": "2026-12-08",
+      "bought_nok": 92835.75,
+      "sold_nok": 147056.98,
+      "realised_nok": 58634.93,
+      "dividends_nok": 0.0,
+      "result_nok": 58634.93,
+      "result_pct": 63.16
     },
     {
       "key": "Sea1 Offshore",
@@ -2598,12 +2622,12 @@
     },
     "SATS": {
       "name": "SATS",
-      "isin": "NO0010863285",
+      "isin": "",
       "currency": "NOK",
-      "shares_now": 2185.0,
-      "cost_now": 67455.44,
+      "shares_now": 0,
+      "cost_now": 0,
       "paid": 92835.75,
-      "sold": 39934.41,
+      "sold": 147056.98,
       "dividends": 0.0,
       "other_cash": 4413.7,
       "capital_returns": 4413.7,
@@ -2687,6 +2711,16 @@
           "currency": "NOK",
           "amount": 19988.57,
           "shares_after": 2185.0
+        },
+        {
+          "date": "2026-12-08",
+          "type": "sell",
+          "name": "SATS",
+          "shares": 2185.0,
+          "price": 49.1,
+          "currency": "NOK",
+          "amount": 107122.57,
+          "shares_after": 0.0
         }
       ],
       "payouts": [
@@ -4527,12 +4561,12 @@
     },
     "Actic Group": {
       "name": "Actic Group",
-      "isin": "SE0009269467",
+      "isin": "",
       "currency": "SEK",
-      "shares_now": 452.0,
-      "cost_now": 9493.81,
+      "shares_now": 0,
+      "cost_now": 0,
       "paid": 83712.0,
-      "sold": 156586.0,
+      "sold": 167541.62,
       "dividends": 0.0,
       "other_cash": 0.0,
       "capital_returns": 0.0,
@@ -4616,6 +4650,16 @@
           "currency": "NOK",
           "amount": 40032.0,
           "shares_after": 452.0
+        },
+        {
+          "date": "2026-12-08",
+          "type": "sell",
+          "name": "Actic Group",
+          "shares": 452.0,
+          "price": 25.45,
+          "currency": "NOK",
+          "amount": 10955.62,
+          "shares_after": 0.0
         }
       ],
       "payouts": []

@@ -18,7 +18,7 @@ since 2021, and recent news. Prices update every 15 minutes on weekdays, news ev
 | `fetch_calendar.py` | Fetches upcoming report and dividend dates from Yahoo into `calendar.json`. | |
 | `holdings.csv`, `history.json`, `prices.json`, `news.json`, `calendar.json`, `market_history.json`, `value_log.csv`, `charts/` | Generated. | No |
 | `.github/workflows/update-portfolio.yml` | Runs `build_portfolio.py` + `fetch_prices.py` when `transactions.csv` or `tickers.csv` changes. | |
-| `.github/workflows/update-prices.yml` | Runs `fetch_prices.py` every 15 min on weekdays. | |
+| `.github/workflows/update-prices.yml` | Starts twice each weekday (~07:11 and ~12:11 UTC); each run stays alive and runs `fetch_prices.py` every whole quarter hour until 17:00 UTC (GitHub skips frequent scheduled runs, so one long run is more reliable). Manual run: one update, or tick "keep running". | |
 | `.github/workflows/update-news.yml` | Runs `fetch_news.py` every hour. | |
 | `.github/workflows/update-calendar.yml` | Runs `fetch_calendar.py` and `fetch_market_history.py` once a day. | |
 
@@ -68,7 +68,7 @@ Then open http://localhost:8000.
 
 ## Notes
 
-- Prices are delayed (Yahoo ~15 min + schedule). Scheduled runs can start late.
+- Prices are delayed (Yahoo ~15 min + up to 15 min until the next round). The twice-daily starts can be late; the first prices of the day may then come later.
 - The schedule is in UTC (08:00–17:45 Oslo time in winter, an hour later in summer).
 - Calendar dates come from Yahoo and are missing for some smaller companies. Dates marked
   "anslått" are Yahoo's estimates and can move.
