@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-08T05:33:42Z",
+  "updated": "2026-12-09T06:14:46Z",
   "events": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "type": "ex_dividend",
+      "date": "2026-04-10",
+      "estimated": false
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -20,6 +27,13 @@
       "name": "ASML Holding N.V.",
       "type": "earnings",
       "date": "2027-01-27",
+      "estimated": false
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "type": "earnings",
+      "date": "2027-01-28",
       "estimated": false
     },
     {
