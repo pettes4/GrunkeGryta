@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T06:38:38Z",
+  "updated": "2026-12-09T09:02:58Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML's Washington Headache Nears a Vote as The Hague Pushes Back",
+      "source": "ad-hoc-news.de",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaW1UVG9XWGh6N1VKaS1vb2FaVkFwWXRGWmh3dUxTcUxueFlDa3NLdXZHbDFaYnNFS3F6d2tjRDlSX0pXTEtFN19SbVJ6d19melBMb0plMS1hQWliSHpmVDBRcTZQVy12SkNxNEhpZUY0TTdWZlBXY3lrSXJUdDVISEFYZVZ5ZExQek5PdWtybzlBUVZ6ajJpV3BGUndCS2Q0RlVMM3dIQndadkc4UE5vZlJ6UkVOOHpqb0R5ekxSRTg0SzRzMjkwTklHR1ZkYzdJWVE?oc=5",
+      "published": "2026-12-09T08:13:01Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0RMVW85T25TT2htTER5VG4zN0ZHb2hscFFOaVdfYVk5dWlWMGREYm1DTUZQMUFWdEd6N0lzZnVUVFZFbnd6VndOUEFyVks0ZWVyeng4MGVQR1lEVHVCSlFjZTFHZmlWV3hzZVQ3R3puRUpOcXYzaHNfempzNFpzU2tzNjQ4TlR1UFk0RnJZX3hKUQ?oc=5",
+      "published": "2026-12-09T06:16:00Z"
+    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
@@ -90,22 +106,6 @@
       "published": "2026-12-08T12:56:28Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML, Onto, Teradyne in focus as GF highlights trio despite chip equipment concerns",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTVkZURhcmxtZ180ZFY5UUowdElUajlwUERuV3gtdUVZLTQ5dDQ0aUtQSU9XTmcyOERTVmVwM3gzSEpuZDRwcEdNZ0hicFhoWWdyQTkzeWhXZkxUcFdsZ284UzBXR3hMNmFWaFRzQWxZZ28wN2REZkxldkFIVE95OEpIZkU4a29ZTFBvOEVGSC1NSU0tODVQMU5zNUQyakxTYTc4RWdhSXpzZmEtVE02VkVmcE45WHIwLTVZ?oc=5",
-      "published": "2026-12-08T12:46:47Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVprbG5yUFVLdU1uTDNGMzd1NUdSWS1nQ1RVN1VkeUowdld0MlJsSXZaMzFkdzhxRE9qbWFyaHRDQjNDMzMxOHUwOGxXV2U3QVdBSEtoYmIyd25wSE43blJkTmYxRDljYTZjQzVTMFd4bkhad3VZbXJjZ3FvcnRMclZBbHJrTjc0bi05LU0yOElnN3N3Z0NYSA?oc=5",
-      "published": "2026-12-08T12:15:05Z"
-    },
-    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd. - Transactions made under the share buy-back program",
@@ -162,12 +162,12 @@
       "published": "2026-12-07T19:01:59Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Ny konsernsjef i Storebrand",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsZVRBV3BXUG5NRlVxVTJMZFk3WFpZQ04zRGwtd0pLN2JPZUF4X1lJeThaWjFWOXlMa2FqMV96TC05TUUtdzVnS3phdzM?oc=5",
-      "published": "2026-12-07T10:31:13Z"
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Everli, Visa, VivoSim, Polar Power and T3 Defense Put Payments, Biotech and Defense Technology in Focus",
+      "source": "FinancialContent",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
+      "published": "2026-12-07T17:02:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -184,6 +184,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Ny konsernsjef i Storebrand",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsZVRBV3BXUG5NRlVxVTJMZFk3WFpZQ04zRGwtd0pLN2JPZUF4X1lJeThaWjFWOXlMa2FqMV96TC05TUUtdzVnS3phdzM?oc=5",
+      "published": "2026-12-07T09:41:55Z"
     },
     {
       "ticker": "NDRA",
