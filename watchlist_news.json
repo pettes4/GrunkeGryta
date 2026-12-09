@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T14:53:12Z",
+  "updated": "2026-12-09T16:42:01Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML expresses anxieties about US export controls",
+      "source": "Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNlR6SXRZTF9KcTljTkZtMndVdDB4Tkkzak8xY3ZvUHZ5UWhkb2dBU1NEaXQwYVZocWF5eGtrdG1aSGRyUXpoVWU4WVRlQzRYOUhBYnlnY1BwT0hXcjNuakxKbWF2eTV4OEUxdnlGTXFxLXAtUVE?oc=5",
+      "published": "2026-12-09T16:00:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Says Tighter US Chip Controls Could Trigger Retaliation by China",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM29ZS0RWYzJGMkx3WlJwa1BldGRpbFRtcVRFS3k1elRsd2dtRkxkdDdKX3p2dTV4cGM1Z2tRZTh0Q3otRlVTTkVLMFZyMnk5cGN3bTV1MGNzQTdzSFRNeTljLXozZWpfNjRzQkJLb0w2Y09teEQ2RkZsRzVYMnplTm1NT2E2em1fcDBIeGxlUnJveWU5aDRwN1ZIV0hDM2ZDUHlTaEppSU9rajFmRzZqZFdJLUZySE9zOHZCQkUtYw?oc=5",
+      "published": "2026-12-09T15:54:16Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -20,10 +36,26 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML vs. INTC: Which Semiconductor Stock Holds More Promise?",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVl4a2E5d2dnWThDVG0yRG8tSk5EZmNuRWdyVWkxc3ltQXJ4NFl1SzhkLWJ6ZUI3WE1teVh4UjVEeWxiZjZtWkxGa1NPWm5jcW56emRxOXY5Vy0yOUk2bnRxc0pKUjItaF9DNnRFbTlhcnNObWxDaUJVYTJ4d1Iwc19tX0pBYWNka3pOLWFWSHF6c2h6VjNiUmlSUHZmdHdGMHRjbkdCU2RuQWdiZnBZb2RuZw?oc=5",
+      "published": "2026-12-09T13:38:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML warns on US bill that could curb its China sales",
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjJiMmxvMVctNjdkY3ZoR0t1SXpxUjZzQzI2Q04wSTViWkdJRUtnanVPVjcxUnNvb0NBVEhROHl6cnFXbjl2R2xFal9kZEhuOF9XOUpWcnE0c0ZWYmFNS1hyTUVpSFFSTlBzMmRLLWZhM1BXdVV1UEVscGdkYlRBcDJQMF81ME43dEZ1NS1xRTB1VldySnRhaHowVEI1a3pQbFhRNTJ5aENxQQ?oc=5",
       "published": "2026-12-09T13:18:20Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Raises Concerns Over US Proposed Export Curbs on China",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGN4YkNGZzVZZDJQRXVFTVFURlpRVy10RlQza1FITzVUMTBSbmRnU2h0bmVLYzRfWkl2R280TTZsLXNtTzJrZFpSVndYc19iN0Z5a19PNnU3b1AwUFhaWUVqTjlTcGpHVEEwNjBUNlhqYWVYdF9FSEx3NmJRQ1VWWk0zMk5FTVloem5rWmpqLUd3UTdZMVFXLVZCaVhOdG9FdUc4MlF3aUtWbW5NdlFwOXVB?oc=5",
+      "published": "2026-12-09T13:08:13Z"
     },
     {
       "ticker": "ASML",
@@ -34,22 +66,6 @@
       "published": "2026-12-09T13:02:28Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdGMxRmlNczVBc1lLN2VJdmUxZXM2U3Z6VlZpV3hPMmhubU9uT3lXVVVoQjNWYlFjbWJoR3RTNnRfY0FJbnZsQVZDZUJybFY4VDBuUGJiTWNvak9KazNIcUtmT2pUekZaVEhaUHo2andCX3FVd01UVGRNS0JxSnZ1cmFOV0E4SllpSzMxb1d6T29rLWRpNEFfRTJWd3o0SnUxU0FZWmpzblBNUXJuU3RTQS15ZVVLbDl3VjdjOFExOEI?oc=5",
-      "published": "2026-12-09T12:14:27Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML's Washington Exposure Sharpens as MATCH Act Slips Into Defense Package",
-      "source": "ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUVfUVp4dUppNDJDVkNVOGxqYkV1Z2JqVUxQb1hrSkJVR2Y2U1BZZ0FSZjhBdFJ3b1U5Z1BFZ21ZLUJjWVRzaW1QMWZGdi1EeVNaeU04VEJlakxZMzZRcHE2LWx5ZUZZWEdRR2QwYjhoQWJxTHhETjY5TFlwOEpRSDhYUEdIdzk2Q3dDSUc4b0dFU0RmcmRNeW9DcjBLbEhibGpRZHQ1NGhTLVZFN0VNVW53YUQ4NzJrOWF1NHl4THhRSkVWQk80Yk5FaFBnYlk1eWZ2OXcySVdwWkNLaVdHbg?oc=5",
-      "published": "2026-12-09T12:04:38Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
@@ -58,28 +74,12 @@
       "published": "2026-12-09T11:13:40Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Lam Research Plunges 41% in Six Months: Buy, Sell or Hold the Stock?",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjNBa3dHOWdpRWg0RmlkZU9kY1ozNEVMYlZFWEVTOGlDaElJYl8zUW5sT2xBTmc2QVA4d0oweENKMnlZMVYyUW9RY0trd3pxNVo5ckVTNHp2ektRaGwyd2FrdG5zVndMN2g0aGVZSXVlR2RkQVpXeEpNbU5ZSmVhOHlvWVB0LV94MW55RnY2d09XOExVeldjVkZRMzFiYTlpeHM2TDJ5bEVOMFhhNndIYXVPYUlWSExGV0JpRA?oc=5",
-      "published": "2026-12-09T11:12:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Meglerhus sender aksje til værs",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTRLZU9LeHRMaEFtNVhNTVZPNkZ4dVlOdTA0S0lwT29KYXBQaUphQmczaGVNMnBlaExVNEhieFY2d1JvUlIxWkx3X1U2aFZ0M2drVllVcnh2SHFCelJjOS15c1BSM3JENkFmX3NBN1FQbVNZQTRLdENQU0Z2ZzhBVGJuN0NlOTVDbmhmRDVndw?oc=5",
       "published": "2026-12-09T10:57:33Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Scales Back Planned Dutch Division Layoffs to 441 Jobs",
-      "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTaU4xMkdwUDd5SzJHMDFfajZBWDgzSURxcG9FRUxHck1hRS11R3NUN2gtRTZhOHVmdElQWVVkNkxPQ0tidnpkdUQtNk9yYUVpV1NZS25lM1pMOVBOV1ROZG1FdGE4bFBrdlE?oc=5",
-      "published": "2026-12-09T09:21:07Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -96,6 +96,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T05:12:07Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOdjVCV2sySlpnZm8tX09jS1VNcUYzdkttOVhDR3hNZU9qRXpfMWJDUkswcXh4RmcybGJrV1dWdDU1czRSSnpIeGY4Unl0VHB4V3c?oc=5",
+      "published": "2026-12-09T03:21:58Z"
     },
     {
       "ticker": "NDRA",
@@ -120,6 +128,14 @@
       "source": "Gjengangeren",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T17:00:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
+      "published": "2026-12-08T14:07:37Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -188,26 +204,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
-      "published": "2026-12-07T19:01:59Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
       "title": "Everli, Visa, VivoSim, Polar Power and T3 Defense Put Payments, Biotech and Defense Technology in Focus",
       "source": "FinancialContent",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyWFVFQ1ZWeW9EblRNMG9zMmF1ajhLdjM4S25ObVBsbHVoVjl1YlhKaDNVblFtNHNkYUh6bXRCTlZ4ampWcjBUUVJUYUpDN1prYTRXZE9Zek93NHRjU3RiVUNrNHl0VUdMNmRicXMtMlR2R0ZTUEEybkpVaXFmekN1QjMtbG94YU1rOEQ5MTl2VVBHWjk1UFA0NS1yN1M2UG9aS0V3SmR2LTJUa2FoVWN0T01JT1RwU3JoVlJXbHROaEFfSzdQZjZldUZZZ212WTctYTJ5WlpyS3VyZnFuTkd3c0hqRjRsdlRwX1FmRGo2cWhwSlNKQW9tMENvT0k?oc=5",
       "published": "2026-12-07T17:02:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T10:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -232,14 +232,6 @@
       "source": "Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeTVMUE5lVU10OElrSF9TQzdvWVhvQkw1QkpMSzZoQ29BVTNKMnlQNmN0MmFKOHBxRlFia1N0Z3hrTUlqTHVYNkRuQm5HNno1Y05EMDcwYWV0d2JicHJZYXpkVDdNOXlhZHdFc2E5R1VKeXRjX1lKVTF3bzN1Q3gxdFpkaUlKQmpoMTlKSklDX1JZV2w3MXpZYmNTX0M1TVRhTHRJT1lNaVg0R3gzWmUyQV9MRDBsaHhPUDR3ag?oc=5",
       "published": "2026-12-04T13:01:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) Seasonal returns chart",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oX2MtM2Fya2FJcnBTUGhxVDM4eml1Y0RXN2R4cy0wUTJGcTdiTzc2TkVYeDB2VHZaNzR1RDBjNk9BTE50c21BVkprYXpzSDdJV3FxSndtOVRBVTdGNlM1T0R3?oc=5",
-      "published": "2026-12-04T07:33:14Z"
     },
     {
       "ticker": "PARB.OL",
