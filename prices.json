@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-08T17:41:03Z",
+  "updated": "2026-12-09T07:31:27Z",
   "quotes": {
-    "ATIC.ST": {
-      "price": 24.8,
-      "previous_close": 25.4,
-      "currency": "SEK",
-      "market_time": 1796747371
-    },
     "ASMDEE-B.ST": {
       "price": 164.4,
       "previous_close": 162.9,
@@ -49,12 +43,6 @@
       "currency": "NOK",
       "market_time": 1796743642
     },
-    "SATS.OL": {
-      "price": 49.3,
-      "previous_close": 49.55,
-      "currency": "NOK",
-      "market_time": 1796743570
-    },
     "SCATC.OL": {
       "price": 91.4,
       "previous_close": 91.95,
@@ -82,9 +70,9 @@
   },
   "fx": {
     "NOK": 1.0,
-    "DKK": 1.4336,
-    "SEK": 0.9534,
-    "USD": 9.8678
+    "DKK": 1.433,
+    "SEK": 0.9524,
+    "USD": 9.873
   },
   "benchmarks": [
     {
@@ -99,17 +87,17 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "price": 7236.32,
+      "price": 7257.08,
       "previous_close": 7222.54,
-      "market_time": 1796751654
+      "market_time": 1796765268
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 50506.32,
-      "previous_close": 50420.61,
-      "market_time": 1796751662
+      "price": 50738.8,
+      "previous_close": 50420.6,
+      "market_time": 1796765437
     }
   ],
   "errors": []
