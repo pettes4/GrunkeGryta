@@ -91,3 +91,10 @@ every hour (via the Update news workflow). Links are in `config.json`.
 
 **Remove a stock:** delete its row(s) in the Google Sheet.
 **Wrong stock found:** write the ticker instead (e.g. `KOG.OL`) in the sheet.
+
+### Weekly email
+
+`weekly_email.gs` is a Google Apps Script that emails a short summary every Friday around 17:00
+(value and change since a week ago, the indices, best/worst stock, the coming week and new watchlist
+suggestions). It reads the page's own files, plus index levels from Yahoo. Setup steps are at the top
+of the file. The recipients are stored in the script's properties (`RECIPIENTS`), not in this repo.
