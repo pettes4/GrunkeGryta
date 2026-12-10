@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T11:39:42Z",
+  "updated": "2026-12-10T13:39:23Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML: Buy But Its Biggest Threat Is Not China, It's Washington",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnFPbU8yb29ENUlwOGtmX2Z2THJRTF9tSmRwWE9iODZ4SnFNOFZ6eDdyLUx2YnU1YXRkMlhnQ3oxZzVsdDFjdlhoN0NweTNMc0VkUTB2VnhMazZtV0NkTXp2QktpVmRMTWJFelExZmpEZGZEYlZLczhXV3l0THpkVUQtWDhXN0tBYU0zYU9fckpDRE1mUTFmUWc5Mm5TWnZfUmc?oc=5",
+      "published": "2026-12-10T13:12:12Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -61,17 +69,9 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Top Research Reports for ASML, AbbVie & Tencent",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kYW51NGxSeFh5UTRYVjVOZVhhWEl3OGFPQTZ1RlQwQ0w3YzhnOVVNOE1EZ1ZaREVKWWZ5ZTdDcjV1WWZhMjB6R2txM3BoMF9NU2k3QVY4dmZCT21aUXRnclhBQVc3a3FXS0dESzhvT05RaXREc3hLRUtXemc?oc=5",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVh5WnJaaDlPUUpvS3BONFQyN0gtYzFSLUxuRnJIUUtaTkE2TUVUT2ZZcXkwYUdhamlNN0RlNlNiOVVnU2RXcmVRd1RFSzRmeFN2YWRnbzdmTmkwM194M0VPa0w3R3Y4X0FIZHhhRkFkdEEwOXByZDVNU1RTVzR1YVlRVlRXSWRZeS1NQzNPT2V4NUxvNlEyaVB4MDdRdw?oc=5",
       "published": "2026-12-09T21:55:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (NASDAQ:ASML) Can Barely Keep Up As AI Chip Demand Swamps It",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc21Iakg0T25tZlFLRkRHWG9BVk1yLWVtYmplcWJQVEwzVG5rcVFnMXRMUUpPY0ZfNlBaaU1GVFFpa2R4My15YWdXcVR5M3N2RW5FNU1hd1VYc1M4RW0zcjIzUWpjeWx4LUVmcjVUQ3lzb1lfbjYzRmFOYWZ4RjZfLTJna2VBdExOWkJnVkd2TFZpa3NWUkxVeVFPa2NXWE9qQ1dVQ25kbUlLSkxQZU5pSG82OFczcXM?oc=5",
-      "published": "2026-12-09T20:29:00Z"
     },
     {
       "ticker": "NDRA",
@@ -88,6 +88,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
       "published": "2026-12-09T08:43:42Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
+      "published": "2026-12-09T08:11:53Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -162,6 +170,14 @@
       "published": "2026-12-08T08:51:13Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Endra Life Sciences Stock Price Forecast. Should You Buy NDRA?",
+      "source": "StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrblBzclIwMDhldGhwVTZnQWdXN1NNQm9pUnpNX2hWU3NWSFF4MUYzLUVOMTkyTE40NkFZd3R1ZGY2cHh5SndmNA?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime ASA: Successful listing of bonds on Euronext Oslo Børs",
@@ -202,14 +218,6 @@
       "published": "2026-12-07T01:28:30Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Eivind Reiten om fallgrubene for Kongsberg Gruppen: – Kjøper ikke missiler for å være snille med oss",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRnNXbDFuZUhnQ1ZOTDBtTG40ZFhuVWYtT2Y0N1NOYkt6eEsxWTdRbFRDNzdqV09mVUx2LXRFOEJiTVlXTjV0aFRvYnBrOXVISzZHdkhiUFBYRmQ3RXd4NWxrRWNtbWM3bWZJN2tpRGdiSDhLOGpLdGdfRTBlNGdic2NIUDBnTEF5SHlTLUVaOW43R3N4RnYzLTEzZU9rOGs4cTJEaU95VF80dVN4Tm5Ldkd6UWMzMVBYVFhWeEVPdEVWWTJmblpJRUo2OVhVb1JiYWVqRkhjRDR1MDN2c0FFbnh4MHlERHRTQUE?oc=5",
-      "published": "2026-12-05T07:02:09Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "A U.S. lab will test enriched silicon's heat performance; ASP Isotopes expects to ship its first batch within 48 hours.",
@@ -224,14 +232,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd25YU1VINVZsb2RiRWU4ZGcwWUoxaHBveFZfXzF6YURZME5RTVJIWlBmdVQ3Y0dQX2VhNjd1RW93dUpTdmRDb0lTelBFYmpYbHFXdWVrYVc0cDFhLTJJbElsdXdiSXFOOHBzeHJOYnJaMnRxXzhKUExYRU9yUnpyNFJiYkpFdE94MFJhcUU1Sm1DSHRyTF80?oc=5",
       "published": "2026-12-04T08:08:02Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) Seasonal returns chart",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oX2MtM2Fya2FJcnBTUGhxVDM4eml1Y0RXN2R4cy0wUTJGcTdiTzc2TkVYeDB2VHZaNzR1RDBjNk9BTE50c21BVkprYXpzSDdJV3FxSndtOVRBVTdGNlM1T0R3?oc=5",
-      "published": "2026-12-04T07:33:14Z"
     },
     {
       "ticker": "PARB.OL",

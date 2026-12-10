@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:39:34Z",
+  "updated": "2026-12-10T13:39:15Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -44,10 +44,10 @@
     {
       "ticker": "ATEA.OL",
       "name": "Atea",
-      "title": "ATEA: Atea Receives CDP Climate Change Score of 'A' for the Fourth Consecutive Year",
+      "title": "Atea ASA: Atea Receives CDP Climate Change Score of `A' for the Fourth Consecutive Year",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeGp4eWVicmhqem4taFNJX3RyU2xiVnd3TE13aWhoVGFDYVVXaWxZaldSbWRIcGFXdEptOVlQT3FsdzduajVfc3I2V0ZrV3JGLXZxRHIwY3lpOUs4X1RRNHdsbDY3MTNheV9JTTFFWHkzVGlCX3JjYy1CdGgzREltNGF5aXJ4SmhNaWR1dGdZU0RJanlwT05XVWpFOFIyODFNeG03aDh2Y1l5U3Z0VFp6My1oaGlTY1RPZERFTmRRVWJIaFpBOXBiS1ZiRjlKc2JzUHNrcmgydVZmMDBCVnhqNGhGbDVYd2JzQk9SMjExeGZnYlZNRHJNMExwSllIb1k?oc=5",
-      "published": "2026-12-10T06:00:12Z"
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkhEX2lzb0RETF93N25FSHJuN042ZWdhZ0NSa1NBcExNcFd4dXQ0djNtTzI0M1JHendSbGVBdG5Td0xVYjk5emlqNHRjUFFWUEg4MF9vb1FOY0tvMWd1Rktrby1zWWlWTEE5MzRxSWNSa3UzbHVsb2NpNFJTcVRqazJCQ0d5dGV2VnAzMmlJQ1VEb3pVWHRRS3BIS0VDSzNwN3F0UGF2aUJ3X19xY0hkTzRYMlFyanRwZ3pSN3U2SjFVb0ctcnU4MnU1aXFaUXowX29PdHd6ZHNhRlh2MUdFMUx3Y2xxa2g2TkJYX2xoS1o1VUlMVk5PcDhNWVc1Tjh5RjVSRA?oc=5",
+      "published": "2026-12-10T06:00:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -176,6 +176,14 @@
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T15:58:00Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Ny slankemedisin knuser bestselgeren",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
+      "published": "2026-12-07T12:41:10Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -436,18 +444,18 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "NORWEGIAN: KONKURRANSETILSYNET GJENNOMFØRER UANMELDT TILSYN",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUhUSFN1SzREaVE4TmY4a1g2VWNnTGRaUEk0SzFxT3lpVW9CbFRWc1VmUUdDUExxaC1RNXlzWHJia21UU3Y2aTl3emoyTDVZUnVBeGhZUnZ5RjFWZWxpaXJxalY3bUNWeHRua1hJR2FIcU5ZT1E4NXptc1NsYlkwa2pyeG4wNkhZcXJfM3lMNkUtREdEeEdQd3oyamZ5enkzZVV3am9XcFVNbGl4dy1V?oc=5",
+      "published": "2026-12-01T11:08:31Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Konkurransetilsynet med razzia hos Norwegian",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
       "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo Nordisk A/S - share repurchase programme",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGQxUDZmY25VOTdmeEJkangyR2NvSG9JY1hfaTg0Yzk0anFtbzMtT01FMjJYZGxkNFVUbFRoWmJxQVZNMzVlaU9DSjhaRTFpcFVCN3JjYVhlclBBNHBhblFZUXBzRzgwSGNtUGFrc0kxSVphOXd6cnN6c1FMRTBrU0k0a3d5V3AtUEw5TGdOdDhDVjJBM0JTek9LQkNkbDM1dFJGWnY4c0dGN3NZa3d5b3NuY3VVSVlKeFVQQjlmUUVHOTJfYURTRDNzZEtCdw?oc=5",
-      "published": "2026-11-30T12:15:39Z"
     },
     {
       "ticker": "NAS.OL",
@@ -471,7 +479,7 @@
       "title": "FJORD DEFENCE: PARETO SENKER KURSMÅL TIL 18 (21), GJENTAR KJØP",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0tvX3NHa1E1ZkxiZF92eHhJUkFFbWZtZFpDU3ZRbmppUFFsbEpGZWMwYlI0VnJMWWpnN0h5d2dmeDRzLUp5N1JfQzROcEg4Tzl6OFhjd2xvNXA5YVM5eG1rMTMxekRMZXJDNUlmSnEwV0xlS00xR1BnV09TaXNmLURPYktZOUdPOU42WTZDYmg5bDEzNExEN3V3eFdRNm5SaUNCSzFhTHY5VzMxTTdN?oc=5",
-      "published": "2026-11-27T10:58:25Z"
+      "published": "2026-11-27T08:00:00Z"
     },
     {
       "ticker": "DFENS.OL",
