@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T08:02:27Z",
+  "updated": "2026-12-10T08:15:09Z",
   "quotes": {
     "ASMDEE-B.ST": {
-      "price": 166.0,
+      "price": 166.1,
       "previous_close": 166.3,
       "currency": "SEK",
-      "market_time": 1796889601
+      "market_time": 1796890343
     },
     "ATEA.OL": {
       "price": 174.4,
@@ -20,10 +20,10 @@
       "market_time": 1796830120
     },
     "NELLY.ST": {
-      "price": 30.38,
-      "previous_close": 30.0,
+      "price": 30.46,
+      "previous_close": 30.38,
       "currency": "SEK",
-      "market_time": 1796833774
+      "market_time": 1796890208
     },
     "NAS.OL": {
       "price": 13.415,
@@ -32,10 +32,10 @@
       "market_time": 1796830090
     },
     "NOVO-B.CO": {
-      "price": 285.45,
+      "price": 287.55,
       "previous_close": 285.15,
       "currency": "DKK",
-      "market_time": 1796889735
+      "market_time": 1796890477
     },
     "PROT.OL": {
       "price": 533.0,
@@ -44,10 +44,10 @@
       "market_time": 1796829924
     },
     "SCATC.OL": {
-      "price": 92.15,
-      "previous_close": 91.4,
+      "price": 91.9,
+      "previous_close": 92.15,
       "currency": "NOK",
-      "market_time": 1796830087
+      "market_time": 1796889600
     },
     "SMOP.OL": {
       "price": 60.4,
@@ -70,18 +70,18 @@
   },
   "fx": {
     "NOK": 1.0,
-    "DKK": 1.427,
+    "DKK": 1.4278,
     "SEK": 0.9479,
-    "USD": 9.8317
+    "USD": 9.8389
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2152.15,
-      "previous_close": 2139.99,
-      "market_time": 1796835902
+      "price": 2149.79,
+      "previous_close": 2152.15,
+      "market_time": 1796889606
     },
     {
       "symbol": "^GSPC",
@@ -89,15 +89,15 @@
       "currency": "USD",
       "price": 7258.07,
       "previous_close": 7257.08,
-      "market_time": 1796853162
+      "market_time": 1796850000
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 50735.17,
+      "price": 50735.2,
       "previous_close": 50738.8,
-      "market_time": 1796853179
+      "market_time": 1796850000
     }
   ],
   "errors": []
