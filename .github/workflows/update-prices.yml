@@ -3,15 +3,16 @@
 # GitHub delays or skips frequent scheduled runs, so instead of starting a new run every
 # 15 minutes, a run is started twice a day and stays alive, fetching and committing prices
 # at every whole quarter hour itself. A job may run for at most 6 hours, hence two starts:
-#   - the morning run starts ~07:11 UTC (08:11 Oslo in winter)
-#   - the midday run starts ~12:11 UTC and waits in the queue until the morning run is done
-# Each run stops at 17:00 UTC at the latest. If one start is delayed, the other still covers.
+#   - the morning run is scheduled 05:11 UTC (06:11 Oslo in winter, 07:11 in summer)
+#   - the midday run is scheduled 10:11 UTC and waits in the queue until the morning run is done
+# GitHub often starts scheduled runs 1-2 hours late, so they are scheduled well before
+# the market opens. Each run stops at 17:00 UTC at the latest.
 name: Update prices
 
 on:
   schedule:
-    - cron: "11 7 * * 1-5"
-    - cron: "11 12 * * 1-5"
+    - cron: "11 5 * * 1-5"
+    - cron: "11 10 * * 1-5"
   workflow_dispatch: # from the Actions tab: one update now, or tick the box to keep running
     inputs:
       keep_running:

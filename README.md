@@ -18,7 +18,7 @@ since 2021, and recent news. Prices update every 15 minutes on weekdays, news ev
 | `fetch_calendar.py` | Fetches upcoming report and dividend dates from Yahoo into `calendar.json`. | |
 | `holdings.csv`, `history.json`, `prices.json`, `news.json`, `calendar.json`, `market_history.json`, `value_log.csv`, `charts/` | Generated. | No |
 | `.github/workflows/update-portfolio.yml` | Runs `build_portfolio.py` + `fetch_prices.py` when `transactions.csv` or `tickers.csv` changes. | |
-| `.github/workflows/update-prices.yml` | Starts twice each weekday (~07:11 and ~12:11 UTC); each run stays alive and runs `fetch_prices.py` every whole quarter hour until 17:00 UTC (GitHub skips frequent scheduled runs, so one long run is more reliable). Manual run: one update, or tick "keep running". | |
+| `.github/workflows/update-prices.yml` | Starts twice each weekday (scheduled 05:11 and 10:11 UTC, i.e. 06:11 and 11:11 Oslo in winter; GitHub often starts them 1-2 h late); each run stays alive and runs `fetch_prices.py` every whole quarter hour until 17:00 UTC (GitHub skips frequent scheduled runs, so one long run is more reliable). Manual run: one update, or tick "keep running". | |
 | `.github/workflows/update-news.yml` | Runs `fetch_news.py` every hour. | |
 | `.github/workflows/update-calendar.yml` | Runs `fetch_calendar.py` and `fetch_market_history.py` once a day. | |
 
