@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T13:39:15Z",
+  "updated": "2026-12-10T15:40:50Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Den nye iskanten kan inneholde 2,7 milliarder fat olje",
+      "source": "Document.no",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUE0dXhITm03Ql84OExSeEtIcWZqSVFpdzZfNGxxQ0xCcXNRa3RmX2VSZVJiXzNVZDNpdFdBVGhCNFUtbW5TSkhuczFuUkd1UWFMTXZyZW5WXzl2MkRJdjFnbFFOV05wbUY4dzk3UXE4X0RFdk44VWkwNHNZNWl3MEZrdEtRYklTSDZhd040NlNBZw?oc=5",
+      "published": "2026-12-10T15:12:39Z"
+    },
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
@@ -23,7 +31,7 @@
       "title": "Har spuddet Purzel",
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1VEZXejdlWFg5YmNTNnZvLUxkNzAzZm0tOE5MR0lnRTFMQ1l0eEF3dzR0Wkg5TGlSYlBLOVNoS3lRS3RUZWNrd0JrRW1ERWh6QWxmMlV3bw?oc=5",
-      "published": "2026-12-10T07:53:13Z"
+      "published": "2026-12-10T07:53:06Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -56,14 +64,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhVUJVajV0TENnTXVYekFZT0tYVm9ib3pVaGFKWDFuT0xpZVZfUVQ1VVFaZ3hQaUl4Y3JfQjR3RXRFLWV0M25XU1dKUGZQM1I0UzZMNHpwalh5c0lvWDBuT3Q3M2tadTR3X3g5RWc4YzdrWTRkdjFrQTlRbS0?oc=5",
       "published": "2026-12-09T23:02:50Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Wall Street dyker i starten – Nvidia faller",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KN21nX24tOFdKa3hlRkpOYTYtai03LTZCTmktUi1ySzZKcG04ZVBaSE14MnVaMngwYmplRzN6VGFzYWdNSno4MXlrZ1k4WGotUFpxZXlVQzJoSVpVRlR4d3cyVm1MMzA?oc=5",
-      "published": "2026-12-09T12:05:46Z"
     },
     {
       "ticker": "PROT.OL",
@@ -152,14 +152,6 @@
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
       "published": "2026-12-08T08:41:21Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Leverandøreksporten går mot nytt rekordår",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01bnBVYzhRTFA1MDVrR3AteVFIdHdvVVRtVmxyX3gyTU1yMnZLMnl0T2pxRXoxZmZMQy1jNVgzRVhDLUNBRjNXeXNubTE5ZHU0NUlLd0N3MzBVSnhyRHlCTnBaQ3BMTTBCRUtPWQ?oc=5",
-      "published": "2026-12-08T08:18:29Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -332,6 +324,14 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "Rekordfulle fly:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXlnRURKcXZlYzc0X1BKRVV2ZDJlTjE3UDFzU3ZPN0hpLURLS3ZiQlVNblBrbDFjOHhmV1VFS1FxTWxOUmVlSy14bTlNNFpxb2cwMXJfUkNxYTdrMTE2RGcxS2JRZmJLZXFkeDY5RDNHeWdnUFJiNXVmOWZmWkN3MjdLeUI?oc=5",
+      "published": "2026-12-04T07:14:11Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "NORWEGIAN: RPK +1% I NOVEMBER, ASK -0,2%, YIELD 0,86 KRONER",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaml3QnFTazI3eVVWZ09rcktiMEhMWndTbnhOQnNUZzF4WFVFNGcwcnpLcjdQamMzOGpqZC1jMHdMMENLMXhXUE45dkROajFZS0Z2NGpIRzR6LWktdzkyeWpjNW4wTmNUemJLSTN0bDVOM3dOa1Y0UU1BZDBBSUFiTm96Sy1aMzNRMURxRG5yWmpkSjZ6NG1xR1JFRTN0VWFyQVhKRnc3Zw?oc=5",
@@ -356,10 +356,10 @@
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
-      "title": "«Protector-klubben»: Kjendisinvestorer cashet inn kultaksje",
+      "title": "PROT: Ny rente",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVmM1I3RVVoWU5YWC1lSnNodGhxNlJOLUFoTmRJZW51TlZRSE5ac1hqdGJyMWlTSG1KWjZjTlNOQXRibS1DOEYzOS1lSkRzR25RZndYM3psQzJtSjRmOE9UMWZBYWF2UnhveHRvQVZyYXI0N0JIRWdRclFkUHQ4S3JMMkRqSkl0MzJEb2R0NGVpeDdsRjZzY2x2NG95V0R3R2p6NEZIYkVXT3cyd1VF?oc=5",
-      "published": "2026-12-03T08:14:31Z"
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
+      "published": "2026-12-03T13:14:04Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -450,20 +450,20 @@
       "published": "2026-12-01T11:08:31Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Paretos portfölj fylls med fyra nya aktier",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VXy03ZmFLc3AzbXlMbkNJMnFING5BMm9FTFc0bWFLbGlXNUZPRllRLUtFbk55NmRIMUpOTVVNODVWZlJudEdkdjFZM0YxdjVJZy04X1c2dkpGajY4NktFVmpCQUdKemhqTTVCRXhCaTZnalMz?oc=5",
+      "published": "2026-12-01T08:01:40Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Konkurransetilsynet med razzia hos Norwegian",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
       "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Disse flyaksjene har størst oppside",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUlZek1UQU1TZWpLYjRKNWM3dXh3dXlKaWd6MlRMRmNfTC1UeVByVDhYdl9JVENmRnkxUVhyNEM3MDJqSTZhUEFSTUdnRGV6VVhUZmYtQXEzbl9CSXlOTzNGRVI0V25GZlVOZlpZWHVidjlXZmZkbkxwMHlLMDk3cDhB?oc=5",
-      "published": "2026-11-29T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -479,7 +479,7 @@
       "title": "FJORD DEFENCE: PARETO SENKER KURSMÅL TIL 18 (21), GJENTAR KJØP",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0tvX3NHa1E1ZkxiZF92eHhJUkFFbWZtZFpDU3ZRbmppUFFsbEpGZWMwYlI0VnJMWWpnN0h5d2dmeDRzLUp5N1JfQzROcEg4Tzl6OFhjd2xvNXA5YVM5eG1rMTMxekRMZXJDNUlmSnEwV0xlS00xR1BnV09TaXNmLURPYktZOUdPOU42WTZDYmg5bDEzNExEN3V3eFdRNm5SaUNCSzFhTHY5VzMxTTdN?oc=5",
-      "published": "2026-11-27T08:00:00Z"
+      "published": "2026-11-27T10:58:25Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -496,14 +496,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG5UeG5xbHBzUGFuSVh2ZzdwVndXV1lWUFgwTkdzb0lmai1LaXFwQjRzQWlTb2dzS2x3eGxPX292dzRtZTc3bGpKR0liM0pSdkktNnRXRlJRYS1WaHBlVzM3RG1xZU9QVkpqQjEyVWJoUmZXbFlrWXFXMEVlckZsR1Nubk01S01nd0IxRmZPT1laYmd2MjVuZi13YTVYV2tDMHhJRmxXR0lxM25aOVNaTld2Y24tQmZxNDhOaQ?oc=5",
       "published": "2026-11-27T08:00:00Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "H&M-chef blir ny vd för Nelly – ”Gedigen erfarenhet”",
-      "source": "Habit",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYm5uZGFuZ0xzYVVrSDRUemlVY3dMa09XQU9iRzFMV0lZdHkyMk9mR21VZU9MemRZNkdCVkVyUnZobm9WV1dYY1lLS0xmbXlHZnlaTlJpM1RSZ2hZdGp2UXFNT1Zja21FVlVNUlI4Uk1TNkFtc2xoTnJyX2FiWVBLMV9zOEJLaXEzZGdjck9NaVg?oc=5",
-      "published": "2026-11-26T14:46:24Z"
     }
   ],
   "errors": []
