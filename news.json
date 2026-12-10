@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:28:20Z",
+  "updated": "2026-12-10T03:39:49Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -242,6 +242,14 @@
       "published": "2026-12-04T11:57:06Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
+      "published": "2026-12-04T11:11:38Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Regeringen plockar vd från Företagarna – för andra gången",
@@ -436,14 +444,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: PARETO SENKER KURSMÅL TIL 18 (21), GJENTAR KJØP",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0tvX3NHa1E1ZkxiZF92eHhJUkFFbWZtZFpDU3ZRbmppUFFsbEpGZWMwYlI0VnJMWWpnN0h5d2dmeDRzLUp5N1JfQzROcEg4Tzl6OFhjd2xvNXA5YVM5eG1rMTMxekRMZXJDNUlmSnEwV0xlS00xR1BnV09TaXNmLURPYktZOUdPOU42WTZDYmg5bDEzNExEN3V3eFdRNm5SaUNCSzFhTHY5VzMxTTdN?oc=5",
-      "published": "2026-11-27T10:58:25Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
       "title": "Innsideporteføljen tar gevinst i to aksjer – satser på forsvar og Trøim",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVS1fWHRPWDlGdHE3Q1hYd3FGdlg4bUxUZG1keG95RDNVR2ZoWU5SNnNuQWJhdU5IcC0xV291NjQtdW11bWJGcW9aQ0NhM0gxbmRFOF9JQ2ZuWkpnem9sc2R1MjUyQWFORlp2TGhPQXNjQU5VOS0tWGN6aWU1NVZUa3ZDNEdab3FzSms0UHZNeXdyYm1tclkyWmF6QVFLdEdMSUJzb3VyTVdWOXJHQjg4WU4xTjQ4cUZHbTQtRlA2amQ?oc=5",
@@ -455,6 +455,14 @@
       "title": "Ser 40 prosent oppside: Kutter kursmålet for andre gang på én uke",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG5UeG5xbHBzUGFuSVh2ZzdwVndXV1lWUFgwTkdzb0lmai1LaXFwQjRzQWlTb2dzS2x3eGxPX292dzRtZTc3bGpKR0liM0pSdkktNnRXRlJRYS1WaHBlVzM3RG1xZU9QVkpqQjEyVWJoUmZXbFlrWXFXMEVlckZsR1Nubk01S01nd0IxRmZPT1laYmd2MjVuZi13YTVYV2tDMHhJRmxXR0lxM25aOVNaTld2Y24tQmZxNDhOaQ?oc=5",
+      "published": "2026-11-27T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "EU: FORBEREDER NY MILLIARDPAKKE FOR Å REDUSERE MILITÆR AVHENGIGHET AV USA -BN",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1o1RGZpNjFMTzRVX0owcnVSSDlrZ0dVZDNoN3NEaTNydk15d1c4V1p5VFlxME04RVJESFI2WU5DT1hGM25rdTY1eW5sRmMwOXFHN19DVkJsTzFyb2poY2liTlVWcy1pT3VFR3BCbXNTZnBSS05zalY5aXMtWFZiT29takhHQzgyZmdzMC1Zc0s4QzdLeHpSWENtcDI2cWlXbE9hczZVRXU2d2lNN0VicjZ6amU0dFZaeWlEczUxSjVsQ0xObjg0?oc=5",
       "published": "2026-11-27T08:00:00Z"
     },
     {
@@ -495,14 +503,6 @@
       "title": "FJORD DEFENCE: CEO-SELSKAP KJØPT 79.000 AKSJER, KURS 11,8515",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzlRQXBnWFp2X3ZGR19ROFJac3JPOWhRZFpxNjliZHYyellzVHp4ZnhYaXkweGpFc1VBTTUzMUsySFhRdWhtRk1TSWg5YWdqR05nNmdyeDJJWlBTbE1tV2FDNWpYTDdzVGtUM0F1WGc0UUtXb2pUZkhEQjczb3NhOG90SHFTRVBUN0NFWkVHNDlud1hnbEVRckh6ZFZnaHVXNzY1RHMyajNhQm04cFFN?oc=5",
-      "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence Group ASA - Mandatory notification of trade",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR214bk5ZTEVfV0x2VEpvSzVpdWtqdWM1c2JsNVZqcHFjekQyZENaVDZqOEx4Q3pJaHprdzZ0bnZfZklfZnNNVVFCbmU5UGJTMWZoekRLNDlqdzlFRkl6NlVqbWhmaGN0cEVXQkNURzFZUDk3N0RhZHdzQkxWc2NoLUtNRFZFeDVuTk84MkIxb2hvQjRsaUZzQ0llajF5M01mc3RxRk5BVVd5Q1lpSEhsRjFJallvQjdsaWI0M1N5YVJsMnNkQkplcjNCTlc5OURKUmgzUlRpVTZ3LVAtbnc?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
