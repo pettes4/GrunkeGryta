@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T09:59:42Z",
+  "updated": "2026-12-10T11:39:42Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. : Buy rating from UBS",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmpXLTBEbkhXWlpDaVhYOU56cy1hY2UyT1NRZWdIdGt0THhGSnlyRkRpalNULWU5MHA4Si1EM3NWMDdVSHc4ckszdnQ2THpvMXlXY0F6QWE2STVHZHUxRHZTZF94RF9FLUhUMU1mc01xU2puMWpiZmQ1M05LR3paQ3QzOHBFbjQtVkFhVG56QmFsWVU?oc=5",
+      "published": "2026-12-10T10:48:22Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-10T08:29:21Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -58,14 +74,6 @@
       "published": "2026-12-09T20:29:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
-      "published": "2026-12-09T18:47:33Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
@@ -88,14 +96,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T05:12:07Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOdjVCV2sySlpnZm8tX09jS1VNcUYzdkttOVhDR3hNZU9qRXpfMWJDUkswcXh4RmcybGJrV1dWdDU1czRSSnpIeGY4Unl0VHB4V3c?oc=5",
-      "published": "2026-12-09T03:21:58Z"
     },
     {
       "ticker": "NDRA",
@@ -228,10 +228,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes postpones annual stockholder meeting to December 21 By Investing.com",
-      "source": "Investing.com UK",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaFJvbl9waVBOb2wtMUJ1SVZHYU1ESnRDY3hsZk8xN1cwUnVaclIxT0dqbTFEdmFzeXlBcG5ta19WZHVUd0hXcUt4Q0JkYjlKRG9PYmRMNUFlOVlBdmZCeVlsc1JfNGJPc3UyT2xSR3VkSG5zRXVGWW14RDRYR0ZlNVlTdk9LZHY0czdhNDdwQzFKTkswb3dBdUpOZVBEb05EUm5MNFkycjNIbHlfSWVEVHdhWWdPdWJMd05sclE1UWRoVmM?oc=5",
-      "published": "2026-12-02T11:14:00Z"
+      "title": "Myriad Genetics, Inc. (MYGN) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oX2MtM2Fya2FJcnBTUGhxVDM4eml1Y0RXN2R4cy0wUTJGcTdiTzc2TkVYeDB2VHZaNzR1RDBjNk9BTE50c21BVkprYXpzSDdJV3FxSndtOVRBVTdGNlM1T0R3?oc=5",
+      "published": "2026-12-04T07:33:14Z"
     },
     {
       "ticker": "PARB.OL",
