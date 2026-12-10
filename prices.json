@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:01:48Z",
+  "updated": "2026-12-10T08:02:27Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 166.0,
@@ -32,10 +32,10 @@
       "market_time": 1796830090
     },
     "NOVO-B.CO": {
-      "price": 285.5,
+      "price": 285.45,
       "previous_close": 285.15,
       "currency": "DKK",
-      "market_time": 1796889700
+      "market_time": 1796889735
     },
     "PROT.OL": {
       "price": 533.0,
@@ -72,7 +72,7 @@
     "NOK": 1.0,
     "DKK": 1.427,
     "SEK": 0.9479,
-    "USD": 9.8324
+    "USD": 9.8317
   },
   "benchmarks": [
     {
