@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-10T19:16:29Z",
+  "updated": "2026-12-10T21:09:06Z",
   "items": [
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Må ned­be­manne med 70 tilsette: Rammar Sunn­møre",
-      "source": "vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjI0ZjJZSFBxd3laRXNWRVV1MHFuT1BBMV9KRWRsajVVYm0weDl1Z1NrdlA3X0ZtbHlaUF81NUdXdVBacXJGeUJiS180WVYxZFd4QlZXNnN2T1FsMWVhWnBxaWJrcDR5cHVQX2o3WUhvdFlhamw1SVdQc2ZYOUtBeFl0amZoYW9YTDZpQVE0enk3bDNKWi02eWtn?oc=5",
-      "published": "2026-12-10T17:18:08Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Stock (ASML) Moved Down by 3.62% on Dec 10: Facts Behind the Movement",
+      "source": "TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3dIX3NHTzZuY1BfU0hMWUhVckVoSnNaRGxSdGMtRm9ESlBZNDlrRERNVWJ6OXNFTE9nT3FGZE13MEJBSWsxdXhveTlJT052eUVsRjdMeW9UM2ZJLUk5ZldnTUp4eUFlbWhTYkxpYVp5UTgwcGtVaHYzOWQ2YndQRkc1T1lNcXN2N1l3?oc=5",
+      "published": "2026-12-10T18:15:34Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -106,14 +106,6 @@
       "published": "2026-12-10T01:04:59Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Warns US MATCH Act Could Backfire, Putting a Fifth of Its Sales at Risk",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1VkFPWjhTellxX2Y3Tm5PaWJDU2dIc254N1dseVJzbXBDTkxkdmNLbzF3NjlsWnFuWGFpaXh6bEVrcmp0VkUxOTVQa283dHlxS2tUZklmcllsUV9uVl9CQk5fV29ydmVaUkZaRVFOTXcyZHdrTFE?oc=5",
-      "published": "2026-12-10T00:35:00Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
@@ -160,6 +152,14 @@
       "source": "Laagendalsposten",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmdKMjlBU3BwdXp2YU52NEVfNTU0b1dNS1lYRHlRRGdmc2Zqa21UQllwZXVTYzhXejZYRjNKZEtFRk9UVTZNTl93UmJCVWsyNWhRNl9TYW5ybkJEV3FrWnJ6UnJIdlBIWjBzM1V4ZEYzRDhmeF9hUERYZmI5akpGdS04V1hsektqdVBWMkp5NV8tOWVyS0JsdHg2UTc4ZmJ2cXdn?oc=5",
       "published": "2026-12-08T18:39:58Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -220,18 +220,26 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "title": "Vestas raser på København-børsen",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9McS1qei1RZXZ1UUpGVjN3R2Q1ckRqXzltU3UxZjdrV054dThIelpWMFJ3ZWw3NkVjUUhzUW1ib0lJRHp5U0VqNkg2ckY?oc=5",
+      "published": "2026-12-07T14:26:51Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T10:00:00Z"
     },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Norwegian økte til 1,6 millioner passasjerer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd25YU1VINVZsb2RiRWU4ZGcwWUoxaHBveFZfXzF6YURZME5RTVJIWlBmdVQ3Y0dQX2VhNjd1RW93dUpTdmRDb0lTelBFYmpYbHFXdWVrYVc0cDFhLTJJbElsdXdiSXFOOHBzeHJOYnJaMnRxXzhKUExYRU9yUnpyNFJiYkpFdE94MFJhcUU1Sm1DSHRyTF80?oc=5",
-      "published": "2026-12-04T08:08:02Z"
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T10:00:00Z"
     },
     {
       "ticker": "NDRA",

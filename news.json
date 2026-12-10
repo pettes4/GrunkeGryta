@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:16:21Z",
+  "updated": "2026-12-10T21:08:58Z",
   "items": [
     {
       "ticker": "NOVO-B.CO",
@@ -7,7 +7,7 @@
       "title": "Datoen klar: Wegovy-pille til Norge",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnpCdDM2WHRjdE5ac0dPUFJ2YmVQaFJkNU9JQ09GLXhkUUZYd2ZWY2R1c0QtQzZIWmJ6MWNpMEJwUlNQSFB5M0dhOHVyZkNoOGdEbmNscGtncGtMeENKYUo5RDU0Z2dFMkJXdkFZQldsTzdqWm9VVTROeVdER1duR1d1SGNNNTgycEhJ?oc=5",
-      "published": "2026-12-10T17:25:22Z"
+      "published": "2026-12-10T17:56:04Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -234,6 +234,14 @@
       "published": "2026-12-07T05:23:36Z"
     },
     {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Børsgruppen USN til topps",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
+      "published": "2026-12-06T14:35:04Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
@@ -336,14 +344,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T09:15:21Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Oslo Børs i rødt: Sjømat stiger – olje faller",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc05QdG1LT21sM1ZocUNrbGladzV1aTlTaHE3NjI3VzVES1pMb0xzRTRsWWI4UnJvTkhXSzJzQkFDeGVuQzk4RHh3bWhrQVRLUURuemhmTnFTS1BQZUV3VDM2VDl3TzN4czZxTkt6ZTV6X2dWV0c2UnVhcHpuS0FOM0FrQWxYSXVURlRPRlhiNE5lYjFkT2ZKazgwVC0?oc=5",
-      "published": "2026-12-04T08:04:35Z"
     },
     {
       "ticker": "NAS.OL",
@@ -480,6 +480,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnFOcVF5VWtENkRzaHBRSFNId2hzaEJCQ3U5RC1ZQlBpZVVJT2FQSUdJdXgyTjJJLXo4dTVPcFYweER1RkhEdXpMUkJ4NXZlTi13dDZDYWc0U3lOclk2cTZVMW5DSmdnVVhQck10VDlNWWFHTHdmbkpfeHpOcnhaX19Na0VBX0tyd2ZxZUNveFQyYzllU21TbzF5LXRHUE5EdklORWNQOGRGekE?oc=5",
       "published": "2026-11-29T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: PARETO SENKER KURSMÅL TIL 18 (21), GJENTAR KJØP",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0tvX3NHa1E1ZkxiZF92eHhJUkFFbWZtZFpDU3ZRbmppUFFsbEpGZWMwYlI0VnJMWWpnN0h5d2dmeDRzLUp5N1JfQzROcEg4Tzl6OFhjd2xvNXA5YVM5eG1rMTMxekRMZXJDNUlmSnEwV0xlS00xR1BnV09TaXNmLURPYktZOUdPOU42WTZDYmg5bDEzNExEN3V3eFdRNm5SaUNCSzFhTHY5VzMxTTdN?oc=5",
+      "published": "2026-11-27T08:00:00Z"
     },
     {
       "ticker": "DFENS.OL",
