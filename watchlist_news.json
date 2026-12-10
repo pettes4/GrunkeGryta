@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T05:40:26Z",
+  "updated": "2026-12-10T07:50:07Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDFwTEhiUUdsRkhxRjBjd1IyR05wSnczWlcxdWZyR2N3TF8zblc3MXo2cUtib1lXNjJLN29qRml5UDRNdVlFbGRSQXpzalBIZ3RoME8yT0FuT1ZZLVZfVWJrUm5wVlNmWGpGclM4el9pWnViSjh2b3YwT3FNLVhWSmFVX1RZd3BxN0NnYXc2TkFjbmhpeWdVdlcwOGtJU3JF?oc=5",
+      "published": "2026-12-10T06:23:00Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -16,6 +24,14 @@
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS0k2OGZkeHpQeFh6S0JxOVNxWVgtVDhNMWNxUXc2YXNYT21vWVZoeVRqMTgyeDktaUJFcFVTMWthWmJSaFF3OWZSdS1TRmQtdTZwVXJSZXhxRjlhM1RzU3N2dGo1Zk80X3lPVFREcmloWE9teFd0UnlXQ09tNFRwdGRTYjYzNzN2ME4wVk95ZE4xUmxySFFNQjc5RDcwek1HekZubEhkOHpjRXVLRWdSNHg5OUNtZ0hxamQxMGVZTjlGV2dudnBZYlJEVU9iT2plQ09yTGMzdk1ZQ00?oc=5",
       "published": "2026-12-10T01:04:59Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Warns US MATCH Act Could Backfire, Putting a Fifth of Its Sales at Risk",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1VkFPWjhTellxX2Y3Tm5PaWJDU2dIc254N1dseVJzbXBDTkxkdmNLbzF3NjlsWnFuWGFpaXh6bEVrcmp0VkUxOTVQa283dHlxS2tUZklmcllsUV9uVl9CQk5fV29ydmVaUkZaRVFOTXcyZHdrTFE?oc=5",
+      "published": "2026-12-10T00:35:00Z"
     },
     {
       "ticker": "ASML",
@@ -50,22 +66,6 @@
       "published": "2026-12-09T18:47:33Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Stan Wong’s Top Picks: iShares NASDAQ 100 Index ETF, ASML Holding N.V. & The Walt Disney Company",
-      "source": "BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUzhrQ0t6SjB1N1BqVjNZZVByTC1vMjJMMGZkU3I4ZU5UX1VodU9yaFRZYkpNaWVJZGVvVWFKNFQxNmZEVDQyN3FZLVJ6WXdBWmEwQUs5NG82VUFjczFmWWw1NVA5NlhOaFU1UE1mdmFWeUpUcXRUTGh3cEE0aXZPZE5SckVEWk5kVkNGNmFydmtMaUdBUTc4cU9MT3FxTGJ4WGRGejNOM0tYU2RtamFnM1NyT3c5X3lJcy1OYk9QZUxYamlqTVcteWhST3RuWmVPdlk2bTJGSUg5Z1pFTTFsbVp1cUxtb2Zp?oc=5",
-      "published": "2026-12-09T18:13:07Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML, ASM, BE Semiconductor may be impacted by MATCH Act restrictions: BofA",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUVrZml2S0tUaXVXeTRJa1QtblY2VVBNN1lwM0FWOG1BUlpUX2steVBBXzN2Y2YwRGtONWNuYWNlVU5EeEFqRUdhWTJQVHN4X2RZcF9JLThfSTU2dzZrV2lSOTNPZVBydkRjWEJwLUlEYjdPeDEtVmU3VjFsOTMweklXVmp4UVRMVVFYSWtWc3E5cXhVWUZwWGMtQXlkeml3YlQ1czUtX011TWZNajE4?oc=5",
-      "published": "2026-12-09T17:27:45Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
@@ -93,9 +93,9 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOdjVCV2sySlpnZm8tX09jS1VNcUYzdkttOVhDR3hNZU9qRXpfMWJDUkswcXh4RmcybGJrV1dWdDU1czRSSnpIeGY4Unl0VHB4V3c?oc=5",
-      "published": "2026-12-09T03:21:58Z"
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-09T03:28:14Z"
     },
     {
       "ticker": "NDRA",
@@ -232,6 +232,14 @@
       "source": "Yahoo Finance UK",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oX2MtM2Fya2FJcnBTUGhxVDM4eml1Y0RXN2R4cy0wUTJGcTdiTzc2TkVYeDB2VHZaNzR1RDBjNk9BTE50c21BVkprYXpzSDdJV3FxSndtOVRBVTdGNlM1T0R3?oc=5",
       "published": "2026-12-04T07:33:14Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Største bankkollaps på to år",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd1BwcUJETzJXZGtNSXNETnJhZXZwT1dzRGQ0amNpZkxpcXNhamkxQjVuVXZpS01jTURVSklJeG9mTzlPdGVsMjk3V0lVZU9taWVjUWdZZVZZaDhMTG5SUFNEd3RyZHFsVXRwR2IwMUxKZFQycFNNNENTN1huMUxUV2ZEa0xoX3VNSWc?oc=5",
+      "published": "2026-11-28T08:00:00Z"
     }
   ],
   "errors": []

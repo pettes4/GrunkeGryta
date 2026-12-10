@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T05:39:58Z",
+  "updated": "2026-12-10T07:49:59Z",
   "items": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVThVd3VQeHo1Sk9vTzkxaXR0Q2tWV19YN3RLNTRpX2pPdnBqekdEMlg5UDdPX2lTN1dMTXRJUEVlWGRjR013ZmxiX21xTEtzNWJ5YWpxaHF0OWhlOVB2eXVyYWF6RF9kbjJxcHRGcFA1dEl3dWJWX1FhODd5Rkh4bDI5RGR6OVQ5M3VPVmNBUlByVHlCR2JfOFFJYm9ZTXJwWW04WDBWcVdNdU1sbC0tUFFMN1FxTFpLUGlMa29zZTY0LTQtNkNqV1R3WGN1NWdIeEFRc3hmSkFHbjN0a1JtR2tkc2pUVkdteEU1alpB?oc=5",
+      "published": "2026-12-10T06:31:14Z"
+    },
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
+      "published": "2026-12-10T06:31:14Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -66,6 +82,14 @@
       "published": "2026-12-08T19:40:34Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
+      "published": "2026-12-08T16:50:33Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kjøper aksjer for 70 millioner i Protector",
@@ -76,10 +100,10 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Equinor klager på nei til utslipp av kjølevæske",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BREFndzRQQWVWTWd1MTVZYUhWb3lfTmlqbGpfWEltNUtQZ21OM1EtdkJvS2dDUzNGcXEyMV9naU9nRXRYNVlFQTkzeW5WeVFqOXRPWlhQRjBJbGZ4ZGE2ZGUzUlhYVTF4MFlLMg?oc=5",
-      "published": "2026-12-08T12:41:33Z"
+      "title": "Sektorrapport fra SB1: Dette er favorittene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
+      "published": "2026-12-08T12:36:28Z"
     },
     {
       "ticker": "VAR.OL",
@@ -108,18 +132,18 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Equinor betaler over 600.000 i skatt i minuttet",
+      "title": "Leverandøreksporten går mot nytt rekordår",
       "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVFhEeUpBZXpUWmpFY1pDeUs1Z0tvR2ZiQjhDVmJjbFhHcUZ6VFRZVmd1QUVVVUNmSFN0MkdlYW9iYV9lT3RGQkxfcFN1Zl9XY0hNcGVBeElBX2RMRFBrcDI4eEt6RGVjU051Mw?oc=5",
-      "published": "2026-12-08T07:25:37Z"
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01bnBVYzhRTFA1MDVrR3AteVFIdHdvVVRtVmxyX3gyTU1yMnZLMnl0T2pxRXoxZmZMQy1jNVgzRVhDLUNBRjNXeXNubTE5ZHU0NUlLd0N3MzBVSnhyRHlCTnBaQ3BMTTBCRUtPWQ?oc=5",
+      "published": "2026-12-08T08:18:29Z"
     },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Vår Energi boret tørt i Nordsjøen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
-      "published": "2026-12-08T07:13:44Z"
+      "title": "Equinor betaler over 600.000 i skatt i minuttet",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVFhEeUpBZXpUWmpFY1pDeUs1Z0tvR2ZiQjhDVmJjbFhHcUZ6VFRZVmd1QUVVVUNmSFN0MkdlYW9iYV9lT3RGQkxfcFN1Zl9XY0hNcGVBeElBX2RMRFBrcDI4eEt6RGVjU051Mw?oc=5",
+      "published": "2026-12-08T07:25:37Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -136,6 +160,14 @@
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T15:58:00Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Ny slankemedisin knuser bestselgeren",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
+      "published": "2026-12-07T12:41:10Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -250,6 +282,22 @@
       "published": "2026-12-04T11:57:06Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
+      "published": "2026-12-04T11:11:38Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
+      "published": "2026-12-04T11:11:38Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Stigende kreditturo truer børsene",
@@ -346,14 +394,6 @@
       "published": "2026-12-02T12:19:59Z"
     },
     {
-      "ticker": "SMOP.OL",
-      "name": "Smartoptics Group",
-      "title": "Torstein Ingvald Tvenge",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2xySG1mdWo4QzVuVHR4VnZFODQ3VDAwTm5iOVp2TVkyNGxQMW5wRGdNRzFaUE44NDY3Z3JKanZNY2pYQ0lsVjdXUGhiOUJvYll6STZoc3R4eHliT09xcU9ZeWlicUFLSWpaX0Q1aWxUNzJFSGlXZ2stU2Fzb1lBNXRsbWVja3J0cGtTWVpn?oc=5",
-      "published": "2026-12-02T11:38:31Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
@@ -378,14 +418,6 @@
       "published": "2026-12-01T17:58:55Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Pareto kastar ut kursvinnaren – tar in fyra nya aktier",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenBWcWJqNTc3TllRdnVOUHZUMTVRajB3dTc5eFhKM29Lc2Rpc0Z3NFItSko1Q3BmM1BGRUNKUlh3eHpnQVR4SDBhS1lyYzRSaWlOVWNFSlNEM2NtakNvTDZwNG9WaEdGYWJySmRPUnhOb3pEekVVQzJUSEpncXJzeDN0aTR4M0I4dUpFMlllYndfNWoxbFZhQTVn?oc=5",
-      "published": "2026-12-01T13:38:28Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
@@ -396,26 +428,10 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "NORWEGIAN: KONKURRANSETILSYNET GJENNOMFØRER UANMELDT TILSYN",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUhUSFN1SzREaVE4TmY4a1g2VWNnTGRaUEk0SzFxT3lpVW9CbFRWc1VmUUdDUExxaC1RNXlzWHJia21UU3Y2aTl3emoyTDVZUnVBeGhZUnZ5RjFWZWxpaXJxalY3bUNWeHRua1hJR2FIcU5ZT1E4NXptc1NsYlkwa2pyeG4wNkhZcXJfM3lMNkUtREdEeEdQd3oyamZ5enkzZVV3am9XcFVNbGl4dy1V?oc=5",
-      "published": "2026-12-01T11:08:31Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
       "title": "Konkurransetilsynet med razzia hos Norwegian",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
-      "published": "2026-12-01T11:01:11Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo Nordisk A/S - share repurchase programme",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGQxUDZmY25VOTdmeEJkangyR2NvSG9JY1hfaTg0Yzk0anFtbzMtT01FMjJYZGxkNFVUbFRoWmJxQVZNMzVlaU9DSjhaRTFpcFVCN3JjYVhlclBBNHBhblFZUXBzRzgwSGNtUGFrc0kxSVphOXd6cnN6c1FMRTBrU0k0a3d5V3AtUEw5TGdOdDhDVjJBM0JTek9LQkNkbDM1dFJGWnY4c0dGN3NZa3d5b3NuY3VVSVlKeFVQQjlmUUVHOTJfYURTRDNzZEtCdw?oc=5",
-      "published": "2026-11-30T12:15:39Z"
+      "published": "2026-12-01T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
@@ -424,22 +440,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUlZek1UQU1TZWpLYjRKNWM3dXh3dXlKaWd6MlRMRmNfTC1UeVByVDhYdl9JVENmRnkxUVhyNEM3MDJqSTZhUEFSTUdnRGV6VVhUZmYtQXEzbl9CSXlOTzNGRVI0V25GZlVOZlpZWHVidjlXZmZkbkxwMHlLMDk3cDhB?oc=5",
       "published": "2026-11-29T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Søndagens aksjetips: Circio stupte – Scatec viste styrke",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnFOcVF5VWtENkRzaHBRSFNId2hzaEJCQ3U5RC1ZQlBpZVVJT2FQSUdJdXgyTjJJLXo4dTVPcFYweER1RkhEdXpMUkJ4NXZlTi13dDZDYWc0U3lOclk2cTZVMW5DSmdnVVhQck10VDlNWWFHTHdmbkpfeHpOcnhaX19Na0VBX0tyd2ZxZUNveFQyYzllU21TbzF5LXRHUE5EdklORWNQOGRGekE?oc=5",
-      "published": "2026-11-29T08:00:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: PARETO SENKER KURSMÅL TIL 18 (21), GJENTAR KJØP",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0tvX3NHa1E1ZkxiZF92eHhJUkFFbWZtZFpDU3ZRbmppUFFsbEpGZWMwYlI0VnJMWWpnN0h5d2dmeDRzLUp5N1JfQzROcEg4Tzl6OFhjd2xvNXA5YVM5eG1rMTMxekRMZXJDNUlmSnEwV0xlS00xR1BnV09TaXNmLURPYktZOUdPOU42WTZDYmg5bDEzNExEN3V3eFdRNm5SaUNCSzFhTHY5VzMxTTdN?oc=5",
-      "published": "2026-11-27T10:58:25Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -503,14 +503,6 @@
       "title": "FJORD DEFENCE: CEO-SELSKAP KJØPT 79.000 AKSJER, KURS 11,8515",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzlRQXBnWFp2X3ZGR19ROFJac3JPOWhRZFpxNjliZHYyellzVHp4ZnhYaXkweGpFc1VBTTUzMUsySFhRdWhtRk1TSWg5YWdqR05nNmdyeDJJWlBTbE1tV2FDNWpYTDdzVGtUM0F1WGc0UUtXb2pUZkhEQjczb3NhOG90SHFTRVBUN0NFWkVHNDlud1hnbEVRckh6ZFZnaHVXNzY1RHMyajNhQm04cFFN?oc=5",
-      "published": "2026-11-26T08:00:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence Group ASA - Mandatory notification of trade",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR214bk5ZTEVfV0x2VEpvSzVpdWtqdWM1c2JsNVZqcHFjekQyZENaVDZqOEx4Q3pJaHprdzZ0bnZfZklfZnNNVVFCbmU5UGJTMWZoekRLNDlqdzlFRkl6NlVqbWhmaGN0cEVXQkNURzFZUDk3N0RhZHdzQkxWc2NoLUtNRFZFeDVuTk84MkIxb2hvQjRsaUZzQ0llajF5M01mc3RxRk5BVVd5Q1lpSEhsRjFJallvQjdsaWI0M1N5YVJsMnNkQkplcjNCTlc5OURKUmgzUlRpVTZ3LVAtbnc?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
