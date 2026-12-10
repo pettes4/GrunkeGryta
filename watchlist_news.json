@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T15:40:58Z",
+  "updated": "2026-12-10T17:28:20Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Må ned­be­manne med 70 tilsette: Rammar Sunn­møre",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
+      "published": "2026-12-10T17:13:54Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelAyZDBBa01ZQUFPaU9oUGg1VjhhN25LMllkU25oYkdTSmNpTEcyVUd5Z2JhTWRHMUtlZWlWbUdWcWI1WE1lZ2dKUGhrcFNoVUJkZ1lIdVV1bF9wQXpuR2owUlpzY2RJekVfWkVzMWNpMlAwOTVzVWRhbWJIZUpmZG1LY0lPQk5VV1JQYUhWN3hOUnNIcmdGSg?oc=5",
+      "published": "2026-12-10T15:33:33Z"
+    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
@@ -146,12 +162,12 @@
       "published": "2026-12-08T17:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Knuser konkurrentene: – Over all forventning (+)",
-      "source": "Dagens Næringsliv",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVUtRnpzRjdNUlFlN0RvT0NfRGw4eUFlZnNrNXh6SWlaWVlUYUJlTm9JR0x1TWRHdVNQS01IWHAzanVrd3lPNERfSFI3SElTdG9aanYwb1lqNTl1ZE0tTXVid3hsTFpLdXRiLUhjRTV4YzZ2OWQtY1JQeTNIYklYcWx2VlBfaXE2bk9ZRHhkb3RHR1FWdHR3VlV6cFd2TDBOVzl2Y0FLbmw4eXg2cWR6QThxcGs?oc=5",
-      "published": "2026-12-08T12:41:00Z"
+      "ticker": "AUTO.OL",
+      "name": "AutoStore Holdings Ltd.",
+      "title": "AUTO: Financial calendar",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDU3TTJVcDB6dnpEc0I5NWZ4V09pa2tPQzZCZUJIMkVVaFdGUUZudjR0SVhoZWtabTFTMGhieWs4Sm1DTXBEY0pkM3JYQXhPemlwTXpfV2FtbjlkUkJZWFpwakhLUXc2RlZQblNka01HWlN5RHJHWUdyenRyNS1ZMHUtNHpYUUIwTmhuZHFoQ19PSl9qa3c5Ym1fUnFDcGVoVmxSb3VySllkUTlzQXBlUTIxOA?oc=5",
+      "published": "2026-12-08T12:56:28Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -194,14 +210,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime ASA: Successful listing of bonds on Euronext Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMG5jLTZpWWNpV1UyaHN6Y1ZYRmg5Mk5RM0ZsQ0hRNU1SQU5QM3NPUWxLYkhIU3djUU02S3JINDV1ckQ1VTZFYjZla0pqV1ZQSmVnU0otamRncUVYQ2ZURm40anVsQUpDM2JHRHE4RzlVYUI2cU0teElnUGMwSDdaNDI1SHByc1BQdW9GOVNYSTZDTTBsOEFsZmY3YklVSHRya1dGWVNRNFdiSjNVQkhrdGt4LW80YmJ4aWpKbnN5UXJQTVJIbEdhRjFUV1RHLVZudjFaYUVyNmJYUzd3ekhaYUVHSUdocHNfSXJwMkxmUWNRWDJZ?oc=5",
-      "published": "2026-12-08T07:00:00Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
@@ -226,20 +234,20 @@
       "published": "2026-12-07T01:28:30Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "A U.S. lab will test enriched silicon's heat performance; ASP Isotopes expects to ship its first batch within 48 hours.",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeTVMUE5lVU10OElrSF9TQzdvWVhvQkw1QkpMSzZoQ29BVTNKMnlQNmN0MmFKOHBxRlFia1N0Z3hrTUlqTHVYNkRuQm5HNno1Y05EMDcwYWV0d2JicHJZYXpkVDdNOXlhZHdFc2E5R1VKeXRjX1lKVTF3bzN1Q3gxdFpkaUlKQmpoMTlKSklDX1JZV2w3MXpZYmNTX0M1TVRhTHRJT1lNaVg0R3gzWmUyQV9MRDBsaHhPUDR3ag?oc=5",
-      "published": "2026-12-04T13:01:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Norwegian økte til 1,6 millioner passasjerer",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd25YU1VINVZsb2RiRWU4ZGcwWUoxaHBveFZfXzF6YURZME5RTVJIWlBmdVQ3Y0dQX2VhNjd1RW93dUpTdmRDb0lTelBFYmpYbHFXdWVrYVc0cDFhLTJJbElsdXdiSXFOOHBzeHJOYnJaMnRxXzhKUExYRU9yUnpyNFJiYkpFdE94MFJhcUU1Sm1DSHRyTF80?oc=5",
       "published": "2026-12-04T08:08:02Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ASP Isotopes postpones annual stockholder meeting to December 21",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVFfWDVtZU1vWDZHZnFsMG9xaktBQTE2YWtXRHFmMVJ3WElySGpWVzNuYzBWLWY1Tm9GUTJsNGtDVXVreGtpRDBlR1o4SXRLN0xQbDlDWElMSlg4d0hiSmVuR3FjbkJVT3hsU0I2WXVyWUZEQjRiWGtUbjdDUURIeDc2V3pWbUJBUy1ROU4tbW5MTGlkaW9oanJMRURvSkxuS3pxU1RkYm5JbUxTQWJnOEwtWExrQXpYdl96aA?oc=5",
+      "published": "2026-12-02T14:28:31Z"
     },
     {
       "ticker": "PARB.OL",
