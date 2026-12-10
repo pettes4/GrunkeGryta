@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T03:39:57Z",
+  "updated": "2026-12-10T05:40:26Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML vs. INTC: Which Semiconductor Stock Holds More Promise?",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeXZKeFcwZnB6Q215eU5jVjdsOG11VnFVamVaUXBCRUFxZi1xSzEyRmFhV216LWF2QThMZGlOeklJT3dQOFZlbkZBb2Rmc2tZNDZjc0xLLUg4X0JJejdKWDRJY3h3YWxuV2YtUGxpNnZXRGo0Z0k2YUdpQ0Y5N1RaZEtvNlZPMGlZN1pwWjc1NS1MYUtpNFdZOGt4MFBaVlV5U2RRLU5Jamc1RkstWGM1TkltZm9GNUpfUlBVaWdzMU9rbW1FWnh0VlNCR2dKY05fVzdUdVh1NXZ5R0E?oc=5",
+      "published": "2026-12-10T04:06:35Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -37,7 +45,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
       "published": "2026-12-09T18:47:33Z"
     },
@@ -56,14 +64,6 @@
       "source": "Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUVrZml2S0tUaXVXeTRJa1QtblY2VVBNN1lwM0FWOG1BUlpUX2steVBBXzN2Y2YwRGtONWNuYWNlVU5EeEFqRUdhWTJQVHN4X2RZcF9JLThfSTU2dzZrV2lSOTNPZVBydkRjWEJwLUlEYjdPeDEtVmU3VjFsOTMweklXVmp4UVRMVVFYSWtWc3E5cXhVWUZwWGMtQXlkeml3YlQ1czUtX011TWZNajE4?oc=5",
       "published": "2026-12-09T17:27:45Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Says US Chip Curbs Could Backfire by Helping China",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUR0OWl3dlJmQ0hNbjVvZlJ3LVhJS1BoSlVJYzBpWG8yaElZUnhSS0xKaGZXUzI0dGFaLXJtOFFUWXUxdm4za0tBWlRQeUhfaWswdkVxRW9tMFBOYmtrVGdqQ1VueTJXbzNMb19keGNCelFyWXl6Q05hM19Nd2RKakgwSlpkajg4VnlmVnBsSFBmc0NQazlSS1B2ZWpPc1pTNGI0Z19tdy1fd0d4ejBUSGpWMDZkZw?oc=5",
-      "published": "2026-12-09T16:35:55Z"
     },
     {
       "ticker": "NDRA",
@@ -128,14 +128,6 @@
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
       "published": "2026-12-08T14:07:37Z"
-    },
-    {
-      "ticker": "AUTO.OL",
-      "name": "AutoStore Holdings Ltd.",
-      "title": "AUTO: Financial calendar",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDU3TTJVcDB6dnpEc0I5NWZ4V09pa2tPQzZCZUJIMkVVaFdGUUZudjR0SVhoZWtabTFTMGhieWs4Sm1DTXBEY0pkM3JYQXhPemlwTXpfV2FtbjlkUkJZWFpwakhLUXc2RlZQblNka01HWlN5RHJHWUdyenRyNS1ZMHUtNHpYUUIwTmhuZHFoQ19PSl9qa3c5Ym1fUnFDcGVoVmxSb3VySllkUTlzQXBlUTIxOA?oc=5",
-      "published": "2026-12-08T12:56:28Z"
     },
     {
       "ticker": "KMAR.OL",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:39:49Z",
+  "updated": "2026-12-10T05:39:58Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -8,6 +8,22 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhVUJVajV0TENnTXVYekFZT0tYVm9ib3pVaGFKWDFuT0xpZVZfUVQ1VVFaZ3hQaUl4Y3JfQjR3RXRFLWV0M25XU1dKUGZQM1I0UzZMNHpwalh5c0lvWDBuT3Q3M2tadTR3X3g5RWc4YzdrWTRkdjFrQTlRbS0?oc=5",
       "published": "2026-12-09T23:02:50Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "CMS Kluge-advokat innstilt som tingrettsdommer",
+      "source": "advokatbladet",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUZJUzhEcEdNM0IydDV6X3NVRVc3d1BzMDIzc3prVW9MZWR4dEFDZFRVNXFPOXdwVnZGdnRucWhzTWJyU2FSWFZVSlJ1LWVsajB4VnBCZGg4OTNKTDFrUS0wWm5HVlBoX19YQVBFYlNNaXBHSjRZVWQwNTR2WTJVeXRHTjIwUzN0LUJIZlBBQ3Z2dDNMc3JEeFFwaTBUSDVYVWFLbXBsWkF0LVZZWEg2NFdR?oc=5",
+      "published": "2026-12-09T14:48:56Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Wall Street dyker i starten – Nvidia faller",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KN21nX24tOFdKa3hlRkpOYTYtai03LTZCTmktUi1ySzZKcG04ZVBaSE14MnVaMngwYmplRzN6VGFzYWdNSno4MXlrZ1k4WGotUFpxZXlVQzJoSVpVRlR4d3cyVm1MMzA?oc=5",
+      "published": "2026-12-09T12:05:46Z"
     },
     {
       "ticker": "PROT.OL",
@@ -68,14 +84,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Sektorrapport fra SB1: Dette er favorittene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
-      "published": "2026-12-08T12:36:28Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
       "source": "Sokkeldirektoratet",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
@@ -106,20 +114,20 @@
       "published": "2026-12-08T07:25:37Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi boret tørt i Nordsjøen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
+      "published": "2026-12-08T07:13:44Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T02:01:00Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Ericssons återköp passerar milstolpe – nytt guldregn hägrar",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OZkxkVWtXOVg0WE5rY2Z5UEZnNzcyZUlEMUVSeHNCX2Vfa0dvaEVEODlzcnh1aGZxcFBhOFdPUzlPVlNnZkU3NDdKaktjd2ktU3JSWFlpZ2VVU0kxbk9JMjNHbXk4X1pOWE9RY3hFRUt1SXp2bDRGMXZBNW0?oc=5",
-      "published": "2026-12-07T18:23:31Z"
     },
     {
       "ticker": "PROT.OL",
@@ -130,20 +138,20 @@
       "published": "2026-12-07T15:58:00Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Ny slankemedisin knuser bestselgeren",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
-      "published": "2026-12-07T12:41:10Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
       "published": "2026-12-07T08:07:39Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
+      "published": "2026-12-07T06:05:49Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -242,22 +250,6 @@
       "published": "2026-12-04T11:57:06Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
-      "published": "2026-12-04T11:11:38Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Regeringen plockar vd från Företagarna – för andra gången",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrbWN2cnFxZmVVbUh2RVlCQ09ZOF8xRjZocTJIdHd2Qm9fSzN4YTVZS0FSNWcwdlgxaUNkZzNIQ2pSX0xUQ3B3TFFodHRtMExWVVFCOE9MMDdfXzl0djBSbTA3cUFxb3FtZ3BPMTE5blRxa01JT1JfeEJ3?oc=5",
-      "published": "2026-12-04T09:32:05Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Stigende kreditturo truer børsene",
@@ -282,14 +274,6 @@
       "published": "2026-12-04T07:11:20Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norwegian økte til 1,6 millioner passasjerer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
-      "published": "2026-12-04T07:08:51Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Flygresandet på samma nivå som i fjol",
@@ -304,14 +288,6 @@
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROT: Ny rente",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
-      "published": "2026-12-03T13:14:04Z"
     },
     {
       "ticker": "PROT.OL",
@@ -402,6 +378,14 @@
       "published": "2026-12-01T17:58:55Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Pareto kastar ut kursvinnaren – tar in fyra nya aktier",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenBWcWJqNTc3TllRdnVOUHZUMTVRajB3dTc5eFhKM29Lc2Rpc0Z3NFItSko1Q3BmM1BGRUNKUlh3eHpnQVR4SDBhS1lyYzRSaWlOVWNFSlNEM2NtakNvTDZwNG9WaEdGYWJySmRPUnhOb3pEekVVQzJUSEpncXJzeDN0aTR4M0I4dUpFMlllYndfNWoxbFZhQTVn?oc=5",
+      "published": "2026-12-01T13:38:28Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
@@ -426,6 +410,14 @@
       "published": "2026-12-01T11:01:11Z"
     },
     {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Novo Nordisk A/S - share repurchase programme",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGQxUDZmY25VOTdmeEJkangyR2NvSG9JY1hfaTg0Yzk0anFtbzMtT01FMjJYZGxkNFVUbFRoWmJxQVZNMzVlaU9DSjhaRTFpcFVCN3JjYVhlclBBNHBhblFZUXBzRzgwSGNtUGFrc0kxSVphOXd6cnN6c1FMRTBrU0k0a3d5V3AtUEw5TGdOdDhDVjJBM0JTek9LQkNkbDM1dFJGWnY4c0dGN3NZa3d5b3NuY3VVSVlKeFVQQjlmUUVHOTJfYURTRDNzZEtCdw?oc=5",
+      "published": "2026-11-30T12:15:39Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Disse flyaksjene har størst oppside",
@@ -444,6 +436,14 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: PARETO SENKER KURSMÅL TIL 18 (21), GJENTAR KJØP",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0tvX3NHa1E1ZkxiZF92eHhJUkFFbWZtZFpDU3ZRbmppUFFsbEpGZWMwYlI0VnJMWWpnN0h5d2dmeDRzLUp5N1JfQzROcEg4Tzl6OFhjd2xvNXA5YVM5eG1rMTMxekRMZXJDNUlmSnEwV0xlS00xR1BnV09TaXNmLURPYktZOUdPOU42WTZDYmg5bDEzNExEN3V3eFdRNm5SaUNCSzFhTHY5VzMxTTdN?oc=5",
+      "published": "2026-11-27T10:58:25Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
       "title": "Innsideporteføljen tar gevinst i to aksjer – satser på forsvar og Trøim",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVS1fWHRPWDlGdHE3Q1hYd3FGdlg4bUxUZG1keG95RDNVR2ZoWU5SNnNuQWJhdU5IcC0xV291NjQtdW11bWJGcW9aQ0NhM0gxbmRFOF9JQ2ZuWkpnem9sc2R1MjUyQWFORlp2TGhPQXNjQU5VOS0tWGN6aWU1NVZUa3ZDNEdab3FzSms0UHZNeXdyYm1tclkyWmF6QVFLdEdMSUJzb3VyTVdWOXJHQjg4WU4xTjQ4cUZHbTQtRlA2amQ?oc=5",
@@ -458,20 +458,20 @@
       "published": "2026-11-27T08:00:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "EU: FORBEREDER NY MILLIARDPAKKE FOR Å REDUSERE MILITÆR AVHENGIGHET AV USA -BN",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1o1RGZpNjFMTzRVX0owcnVSSDlrZ0dVZDNoN3NEaTNydk15d1c4V1p5VFlxME04RVJESFI2WU5DT1hGM25rdTY1eW5sRmMwOXFHN19DVkJsTzFyb2poY2liTlVWcy1pT3VFR3BCbXNTZnBSS05zalY5aXMtWFZiT29takhHQzgyZmdzMC1Zc0s4QzdLeHpSWENtcDI2cWlXbE9hczZVRXU2d2lNN0VicjZ6amU0dFZaeWlEczUxSjVsQ0xObjg0?oc=5",
-      "published": "2026-11-27T08:00:00Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "H&M-chef blir ny vd för Nelly – ”Gedigen erfarenhet”",
       "source": "Habit",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYm5uZGFuZ0xzYVVrSDRUemlVY3dMa09XQU9iRzFMV0lZdHkyMk9mR21VZU9MemRZNkdCVkVyUnZobm9WV1dYY1lLS0xmbXlHZnlaTlJpM1RSZ2hZdGp2UXFNT1Zja21FVlVNUlI4Uk1TNkFtc2xoTnJyX2FiWVBLMV9zOEJLaXEzZGdjck9NaVg?oc=5",
       "published": "2026-11-26T14:46:24Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Nelly utser ny vd – kommer från H&M",
+      "source": "Dagens Handel",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXA2ZFo3M0tfUVhuTkVIMFJHOHBicWRzRjM0bVVELXF5SVNqR1A5SFAzSXc5TFg1czAyYm12cW4ySE1fNk1iNVREMzNwclQ0ZG5nY2RsZkg3SUVMNjRlNmhuNnZjbjBkcHN5b2VxTWJwaFVZQ1JCazFRMmdUdXpaVmtObExiSXRX?oc=5",
+      "published": "2026-11-26T10:49:13Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -503,6 +503,14 @@
       "title": "FJORD DEFENCE: CEO-SELSKAP KJØPT 79.000 AKSJER, KURS 11,8515",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzlRQXBnWFp2X3ZGR19ROFJac3JPOWhRZFpxNjliZHYyellzVHp4ZnhYaXkweGpFc1VBTTUzMUsySFhRdWhtRk1TSWg5YWdqR05nNmdyeDJJWlBTbE1tV2FDNWpYTDdzVGtUM0F1WGc0UUtXb2pUZkhEQjczb3NhOG90SHFTRVBUN0NFWkVHNDlud1hnbEVRckh6ZFZnaHVXNzY1RHMyajNhQm04cFFN?oc=5",
+      "published": "2026-11-26T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence Group ASA - Mandatory notification of trade",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR214bk5ZTEVfV0x2VEpvSzVpdWtqdWM1c2JsNVZqcHFjekQyZENaVDZqOEx4Q3pJaHprdzZ0bnZfZklfZnNNVVFCbmU5UGJTMWZoekRLNDlqdzlFRkl6NlVqbWhmaGN0cEVXQkNURzFZUDk3N0RhZHdzQkxWc2NoLUtNRFZFeDVuTk84MkIxb2hvQjRsaUZzQ0llajF5M01mc3RxRk5BVVd5Q1lpSEhsRjFJallvQjdsaWI0M1N5YVJsMnNkQkplcjNCTlc5OURKUmgzUlRpVTZ3LVAtbnc?oc=5",
       "published": "2026-11-26T08:00:00Z"
     },
     {
