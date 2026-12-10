@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:08:58Z",
+  "updated": "2026-12-10T23:13:35Z",
   "items": [
     {
       "ticker": "NOVO-B.CO",
@@ -24,14 +24,6 @@
       "source": "TV 2",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtcEtFeU1ram9falNNVGNGcDk0UXM2cmtFcGw0REdqVjFvbE05TEcxUE1idjRkUVNsVHhqb0lQZFpiaHBHTnhQWGlpUTVpR0RTeUhRMmhHVVlCa0FzQjlxbjFtTU1LVDd3SVVicGRTcWxVZXZmWHZhelFXeS1iOU9mNXlOOHl5S3B4R2pZVEJvMkU?oc=5",
       "published": "2026-12-10T16:59:53Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
-      "published": "2026-12-10T10:07:46Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -148,14 +140,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Sektorrapport fra SB1: Dette er favorittene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
-      "published": "2026-12-08T12:36:28Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
       "source": "Sokkeldirektoratet",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
@@ -180,10 +164,18 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Leverandøreksporten går mot nytt rekordår",
+      "title": "Equinor betaler over 600.000 i skatt i minuttet",
       "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01bnBVYzhRTFA1MDVrR3AteVFIdHdvVVRtVmxyX3gyTU1yMnZLMnl0T2pxRXoxZmZMQy1jNVgzRVhDLUNBRjNXeXNubTE5ZHU0NUlLd0N3MzBVSnhyRHlCTnBaQ3BMTTBCRUtPWQ?oc=5",
-      "published": "2026-12-08T08:18:29Z"
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVFhEeUpBZXpUWmpFY1pDeUs1Z0tvR2ZiQjhDVmJjbFhHcUZ6VFRZVmd1QUVVVUNmSFN0MkdlYW9iYV9lT3RGQkxfcFN1Zl9XY0hNcGVBeElBX2RMRFBrcDI4eEt6RGVjU051Mw?oc=5",
+      "published": "2026-12-08T07:25:37Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi boret tørt i Nordsjøen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
+      "published": "2026-12-08T07:13:44Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -208,6 +200,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDBtbXIyRHFmUnhzTzlVNl84ZTRFaXY3ZmdNaUh1WGpTSWRJUGRVaGY3OHpFOVluY0tIZFBGSG5CWDJsUmZrX0pEUlBOVU9zZ2Jwa3F1YlV3bmM5ckh6c0VPQVpJQnBwV2w2MXBnZXY5WnNScThkLU9XVXJTVDRJdVZDVE05MnJGQU84UHN1YUdROXJIdVhvSEVfekw1dzRVaUpMQVhlNXl1Mk4zNFpCal9kd2hZLTJPMHdyWXp3Ymtza1ZIbzNjWEZ0Q2pEdw?oc=5",
       "published": "2026-12-07T11:38:25Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "ALM. BRAND: OPPJUSTERER 2026-GUIDING",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkZVZ3FFLW1BZW1VQUd2ZkUxS0czTGN4a0F1cF9UM2JvdDZYWkRrcTZ0X3BtVGxqR2RYN2dfUGFCUWt3R2dEck5uUDgzVGFxZjBfTlhUZFoyV3hJN0FLZUVQdkNqSzFjd0EzZmdwZzR0aEpiT1BhdUVfU0dfMnJIcnc4UG9Zd2V4X25DcTAzN0I?oc=5",
+      "published": "2026-12-07T09:37:25Z"
     },
     {
       "ticker": "SCATC.OL",

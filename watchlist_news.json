@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T21:09:06Z",
+  "updated": "2026-12-10T23:13:43Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Trump forlenger våpenhvilen i handelskrigen med Kina",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOU1MTDN6MlFPZ283elZtQk5oRG1JanZkdEt2NC1iUm1tQkQ3elhxcG1LREZkYjl6dHNmNkZCWWFPcExnUl9acGlJQzFHMjJQVmVMaWNfeG5FTThfdVRWM0RKVHdCQUlIdWdCejJOZzExNk9kVUk2NzVLMTZpSVFmcXE3c2M1X291UXl0MXVza0VyTF9iTTNZejYwMFAxbFRETnc?oc=5",
+      "published": "2026-12-10T21:51:12Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -240,14 +248,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes postpones annual stockholder meeting to December 21",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVFfWDVtZU1vWDZHZnFsMG9xaktBQTE2YWtXRHFmMVJ3WElySGpWVzNuYzBWLWY1Tm9GUTJsNGtDVXVreGtpRDBlR1o4SXRLN0xQbDlDWElMSlg4d0hiSmVuR3FjbkJVT3hsU0I2WXVyWUZEQjRiWGtUbjdDUURIeDc2V3pWbUJBUy1ROU4tbW5MTGlkaW9oanJMRURvSkxuS3pxU1RkYm5JbUxTQWJnOEwtWExrQXpYdl96aA?oc=5",
-      "published": "2026-12-02T14:28:31Z"
     },
     {
       "ticker": "PARB.OL",
