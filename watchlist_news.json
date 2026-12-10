@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:58:02Z",
+  "updated": "2026-12-10T01:28:28Z",
   "items": [
     {
       "ticker": "ASML",
@@ -8,6 +8,14 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYkpLNUhoOEJGMG8zUTl3TUVDM0llWEZhc2lPRndyNmF0T1p0bXVQOWpJWVBpMmg1aTlzWE9xQy12X2VvXy1jSEEtc1Jvbmd5dU40TTZ0QW5jQkxRY0p2NTEwNEZNZWRxN19HWVJPLWxjX3VmTEtuYmJyazZMNUVkNFZRMW04aHd1VkUzRmpGMFFFbnhUNVZVcndadWQ1aTlsODdXTWxFT0xNSTZXQ3BTUGM4YktUZWpvRDl4NFJRZnFja2l3UExQSGVlUGp3WVVlLXI0Q2Q0Q2fSAd4BQVVfeXFMUC1LS3lNWkI0YUIxcXEtcGZrSm5Qc1Q3cDBqdEw5WHp4MWo2TGpxcDZUU0UwalFoQ214TE05NWotY0FnOFJqS25zeXpKS1ljMHZmU1FLdWo1bzhpRTRCazY2Q2xGU0RTeUFKX0ozSXBGd1pyeENpNHlMUTlDb1A5a0oySWNzVXRrbHhMbVJlV2ZHUUFxbk9jV0JoT3Uzdl9uX0hmRlRBZmctVzFOX1hHSmRHWnJORWg4aG5OV2VQS2ozd0NFTEVNdE9oR3JJTFluWGJOeXVrSVFJZUZvZi1B?oc=5",
       "published": "2026-12-09T22:10:48Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Top Research Reports for ASML, AbbVie & Tencent",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kYW51NGxSeFh5UTRYVjVOZVhhWEl3OGFPQTZ1RlQwQ0w3YzhnOVVNOE1EZ1ZaREVKWWZ5ZTdDcjV1WWZhMjB6R2txM3BoMF9NU2k3QVY4dmZCT21aUXRnclhBQVc3a3FXS0dESzhvT05RaXREc3hLRUtXemc?oc=5",
+      "published": "2026-12-09T21:55:00Z"
     },
     {
       "ticker": "ASML",
@@ -56,14 +64,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUR0OWl3dlJmQ0hNbjVvZlJ3LVhJS1BoSlVJYzBpWG8yaElZUnhSS0xKaGZXUzI0dGFaLXJtOFFUWXUxdm4za0tBWlRQeUhfaWswdkVxRW9tMFBOYmtrVGdqQ1VueTJXbzNMb19keGNCelFyWXl6Q05hM19Nd2RKakgwSlpkajg4VnlmVnBsSFBmc0NQazlSS1B2ZWpPc1pTNGI0Z19tdy1fd0d4ejBUSGpWMDZkZw?oc=5",
       "published": "2026-12-09T16:35:55Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML expresses anxieties about US export controls",
-      "source": "Taipei Times",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNlR6SXRZTF9KcTljTkZtMndVdDB4Tkkzak8xY3ZvUHZ5UWhkb2dBU1NEaXQwYVZocWF5eGtrdG1aSGRyUXpoVWU4WVRlQzRYOUhBYnlnY1BwT0hXcjNuakxKbWF2eTV4OEUxdnlGTXFxLXAtUVE?oc=5",
-      "published": "2026-12-09T16:00:00Z"
     },
     {
       "ticker": "NDRA",
@@ -236,10 +236,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes postpones annual stockholder meeting to December 21",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVFfWDVtZU1vWDZHZnFsMG9xaktBQTE2YWtXRHFmMVJ3WElySGpWVzNuYzBWLWY1Tm9GUTJsNGtDVXVreGtpRDBlR1o4SXRLN0xQbDlDWElMSlg4d0hiSmVuR3FjbkJVT3hsU0I2WXVyWUZEQjRiWGtUbjdDUURIeDc2V3pWbUJBUy1ROU4tbW5MTGlkaW9oanJMRURvSkxuS3pxU1RkYm5JbUxTQWJnOEwtWExrQXpYdl96aA?oc=5",
-      "published": "2026-12-02T14:28:31Z"
+      "title": "Myriad Genetics, Inc. (MYGN) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oX2MtM2Fya2FJcnBTUGhxVDM4eml1Y0RXN2R4cy0wUTJGcTdiTzc2TkVYeDB2VHZaNzR1RDBjNk9BTE50c21BVkprYXpzSDdJV3FxSndtOVRBVTdGNlM1T0R3?oc=5",
+      "published": "2026-12-04T07:33:14Z"
     }
   ],
   "errors": []
