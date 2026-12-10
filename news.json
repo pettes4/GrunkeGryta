@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T17:28:12Z",
+  "updated": "2026-12-10T19:16:21Z",
   "items": [
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Datoen klar: Wegovy-pille til Norge",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnpCdDM2WHRjdE5ac0dPUFJ2YmVQaFJkNU9JQ09GLXhkUUZYd2ZWY2R1c0QtQzZIWmJ6MWNpMEJwUlNQSFB5M0dhOHVyZkNoOGdEbmNscGtncGtMeENKYUo5RDU0Z2dFMkJXdkFZQldsTzdqWm9VVTROeVdER1duR1d1SGNNNTgycEhJ?oc=5",
+      "published": "2026-12-10T17:25:22Z"
+    },
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
@@ -18,12 +26,12 @@
       "published": "2026-12-10T16:59:53Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Den nye iskanten kan inneholde 2,7 milliarder fat olje",
-      "source": "Document.no",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUE0dXhITm03Ql84OExSeEtIcWZqSVFpdzZfNGxxQ0xCcXNRa3RmX2VSZVJiXzNVZDNpdFdBVGhCNFUtbW5TSkhuczFuUkd1UWFMTXZyZW5WXzl2MkRJdjFnbFFOV05wbUY4dzk3UXE4X0RFdk44VWkwNHNZNWl3MEZrdEtRYklTSDZhd040NlNBZw?oc=5",
-      "published": "2026-12-10T15:12:39Z"
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
+      "published": "2026-12-10T10:07:46Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -168,6 +176,14 @@
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
       "published": "2026-12-08T08:41:21Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Leverandøreksporten går mot nytt rekordår",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01bnBVYzhRTFA1MDVrR3AteVFIdHdvVVRtVmxyX3gyTU1yMnZLMnl0T2pxRXoxZmZMQy1jNVgzRVhDLUNBRjNXeXNubTE5ZHU0NUlLd0N3MzBVSnhyRHlCTnBaQ3BMTTBCRUtPWQ?oc=5",
+      "published": "2026-12-08T08:18:29Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -322,6 +338,14 @@
       "published": "2026-12-04T09:15:21Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Oslo Børs i rødt: Sjømat stiger – olje faller",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc05QdG1LT21sM1ZocUNrbGladzV1aTlTaHE3NjI3VzVES1pMb0xzRTRsWWI4UnJvTkhXSzJzQkFDeGVuQzk4RHh3bWhrQVRLUURuemhmTnFTS1BQZUV3VDM2VDl3TzN4czZxTkt6ZTV6X2dWV0c2UnVhcHpuS0FOM0FrQWxYSXVURlRPRlhiNE5lYjFkT2ZKazgwVC0?oc=5",
+      "published": "2026-12-04T08:04:35Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
@@ -360,14 +384,6 @@
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROT: Ny rente",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEdoQ0EtOFZ2bGVJTG52ckhhQThzbFZSRFR2M2J4Ty0wMjRzRGRhNUNnV00zYVhZME5CcWk1T2xkM0tkVF9VUndGZ1hFSlEwOFV3OVk3WDJROWlsMmJrcHIydzNTUmRvOHdjWE1TMm5zUHU5dlZOY1ZTOVhCLURlYTUxRzFvWkE2U1BFTE9ub2JDOW9kZnB4WGd5ZUdEZTlHdUl1NVdB?oc=5",
-      "published": "2026-12-03T13:14:04Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -410,14 +426,6 @@
       "published": "2026-12-02T13:42:04Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo sier opp ansatte igjen i Danmark",
-      "source": "MEDWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
-      "published": "2026-12-02T12:19:59Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Torstein Ingvald Tvenge",
@@ -432,14 +440,6 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2h1NHdheElVSFB6SVZmQk1lVlg4anM3Wjg5MEVFUV9Jb0hxNzFFUXlPcWNoMm8tX1plMzRoZFBwWDJ0bFQ5NnBIeXZrT2daaUM2X291Ul8tUE80Smpyb0RCRmxxX0o5ZmN3REswWkxNTDlBZlRaMkV1a2M4d2toV2lnZjhPR1ZPUDV3WTJzNzl2VC05UDItYk5B?oc=5",
       "published": "2026-12-02T07:43:05Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "SCATEC: ARCTIC OPPJUSTERER FILIPPINENE-ESTIMATER, ØKER KURSMÅL",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09vZEJEdkNRX0pRcFUweDhzMG84WjFRRjJlVU03amR3bnV6NVpMWXlBWFpwM0dMZmNjd3ZHUUZqYmhJS200aEk1WVFrU2YwVHZXM3huWWctS0Q2d1AzcWtNUDJfVmcyT2g3T3RwNktiT1kyUzhNUFJFaUFEZlNJaWlGenNydXVYUnRJbGhleFk2aThfbzRjRGxsNXU3UmpLMDZScmY1RmgyVUJacEh1N1Fn?oc=5",
-      "published": "2026-12-02T07:19:36Z"
     },
     {
       "ticker": "STRO.OL",
@@ -474,6 +474,14 @@
       "published": "2026-11-29T08:00:00Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Søndagens aksjetips: Circio stupte – Scatec viste styrke",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnFOcVF5VWtENkRzaHBRSFNId2hzaEJCQ3U5RC1ZQlBpZVVJT2FQSUdJdXgyTjJJLXo4dTVPcFYweER1RkhEdXpMUkJ4NXZlTi13dDZDYWc0U3lOclk2cTZVMW5DSmdnVVhQck10VDlNWWFHTHdmbkpfeHpOcnhaX19Na0VBX0tyd2ZxZUNveFQyYzllU21TbzF5LXRHUE5EdklORWNQOGRGekE?oc=5",
+      "published": "2026-11-29T08:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Innsideporteføljen tar gevinst i to aksjer – satser på forsvar og Trøim",
@@ -487,14 +495,6 @@
       "title": "Ser 40 prosent oppside: Kutter kursmålet for andre gang på én uke",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG5UeG5xbHBzUGFuSVh2ZzdwVndXV1lWUFgwTkdzb0lmai1LaXFwQjRzQWlTb2dzS2x3eGxPX292dzRtZTc3bGpKR0liM0pSdkktNnRXRlJRYS1WaHBlVzM3RG1xZU9QVkpqQjEyVWJoUmZXbFlrWXFXMEVlckZsR1Nubk01S01nd0IxRmZPT1laYmd2MjVuZi13YTVYV2tDMHhJRmxXR0lxM25aOVNaTld2Y24tQmZxNDhOaQ?oc=5",
-      "published": "2026-11-27T08:00:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "EU: FORBEREDER NY MILLIARDPAKKE FOR Å REDUSERE MILITÆR AVHENGIGHET AV USA -BN",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1o1RGZpNjFMTzRVX0owcnVSSDlrZ0dVZDNoN3NEaTNydk15d1c4V1p5VFlxME04RVJESFI2WU5DT1hGM25rdTY1eW5sRmMwOXFHN19DVkJsTzFyb2poY2liTlVWcy1pT3VFR3BCbXNTZnBSS05zalY5aXMtWFZiT29takhHQzgyZmdzMC1Zc0s4QzdLeHpSWENtcDI2cWlXbE9hczZVRXU2d2lNN0VicjZ6amU0dFZaeWlEczUxSjVsQ0xObjg0?oc=5",
       "published": "2026-11-27T08:00:00Z"
     }
   ],

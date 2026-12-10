@@ -1,13 +1,29 @@
 {
-  "updated": "2026-12-10T17:28:20Z",
+  "updated": "2026-12-10T19:16:29Z",
   "items": [
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Må ned­be­manne med 70 tilsette: Rammar Sunn­møre",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjI0ZjJZSFBxd3laRXNWRVV1MHFuT1BBMV9KRWRsajVVYm0weDl1Z1NrdlA3X0ZtbHlaUF81NUdXdVBacXJGeUJiS180WVYxZFd4QlZXNnN2T1FsMWVhWnBxaWJrcDR5cHVQX2o3WUhvdFlhamw1SVdQc2ZYOUtBeFl0amZoYW9YTDZpQVE0enk3bDNKWi02eWtn?oc=5",
+      "published": "2026-12-10T17:18:08Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nedbe­mannar med 70 tilsette: Flest på Sunnmøre",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
       "published": "2026-12-10T17:13:54Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Netherlands Rallies European Allies Against US Law on ASML",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcndHNE51Ynp4X0g2WjZxSV9mRkpwZUFOSUdEa1hJVGRlb1VSM2JVNTVOYmtCckpFYmtZMHRZVGJQeGpFM2N2cXkxb040ZGNCbDZsMHVlSWp5Q1c1cy1BT0pUS0ZRYjNtSXU1WjU0QTROWGN1ckpEV2RoalBpZGhXQWJGR3o1MjAyZldkcnR4b3pOU0hKSlNnUkl4UE1VU3VQWnUtWUZwSFN4NG41NHc?oc=5",
+      "published": "2026-12-10T16:46:09Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -98,14 +114,6 @@
       "published": "2026-12-10T00:35:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Is ASML Holding (ENXTAM:ASML) Below Fair Value After Export Control Warnings?",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYkpLNUhoOEJGMG8zUTl3TUVDM0llWEZhc2lPRndyNmF0T1p0bXVQOWpJWVBpMmg1aTlzWE9xQy12X2VvXy1jSEEtc1Jvbmd5dU40TTZ0QW5jQkxRY0p2NTEwNEZNZWRxN19HWVJPLWxjX3VmTEtuYmJyazZMNUVkNFZRMW04aHd1VkUzRmpGMFFFbnhUNVZVcndadWQ1aTlsODdXTWxFT0xNSTZXQ3BTUGM4YktUZWpvRDl4NFJRZnFja2l3UExQSGVlUGp3WVVlLXI0Q2Q0Q2fSAd4BQVVfeXFMUC1LS3lNWkI0YUIxcXEtcGZrSm5Qc1Q3cDBqdEw5WHp4MWo2TGpxcDZUU0UwalFoQ214TE05NWotY0FnOFJqS25zeXpKS1ljMHZmU1FLdWo1bzhpRTRCazY2Q2xGU0RTeUFKX0ozSXBGd1pyeENpNHlMUTlDb1A5a0oySWNzVXRrbHhMbVJlV2ZHUUFxbk9jV0JoT3Uzdl9uX0hmRlRBZmctVzFOX1hHSmRHWnJORWg4aG5OV2VQS2ozd0NFTEVNdE9oR3JJTFluWGJOeXVrSVFJZUZvZi1B?oc=5",
-      "published": "2026-12-09T22:10:48Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
@@ -152,14 +160,6 @@
       "source": "Laagendalsposten",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmdKMjlBU3BwdXp2YU52NEVfNTU0b1dNS1lYRHlRRGdmc2Zqa21UQllwZXVTYzhXejZYRjNKZEtFRk9UVTZNTl93UmJCVWsyNWhRNl9TYW5ybkJEV3FrWnJ6UnJIdlBIWjBzM1V4ZEYzRDhmeF9hUERYZmI5akpGdS04V1hsektqdVBWMkp5NV8tOWVyS0JsdHg2UTc4ZmJ2cXdn?oc=5",
       "published": "2026-12-08T18:39:58Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -224,14 +224,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "ENDRA Life Sciences (NDRA) Stock Chart",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jMzU3MWpTY0w1eXI5LXBiLVp1WHVNVHFHVEEzVHhqNE1KUTE4enNYNk5VNnByZTVEcUQxWkw5YTllcEkwMkFFLVJQZUJaLUtJ?oc=5",
-      "published": "2026-12-07T01:28:30Z"
     },
     {
       "ticker": "PARB.OL",
