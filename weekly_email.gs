@@ -19,6 +19,9 @@
 const SITE = "https://pettes4.github.io/GrunkeGryta/";
 const DAY_MS = 24 * 3600 * 1000;
 
+// The meeting every other Monday at 20:00 (same as on the page), counted from the first one
+const MEETING = { name: "GrunkeGryta", first: "2026-12-14", everyDays: 14 };
+
 function sendWeeklySummary() {
   const recipients = PropertiesService.getScriptProperties().getProperty("RECIPIENTS");
   if (!recipients) throw new Error("Add the script property RECIPIENTS first (Project settings).");
@@ -121,6 +124,9 @@ function buildSummary(data) {
     const date = nextBirthday(Number(b.day), Number(b.month), today);
     if (date <= weekAhead) coming.push({ date, text: `${b.name} har bursdag 🎂` });
   }
+  let meeting = new Date(MEETING.first + "T12:00:00Z");
+  while (osloDate(meeting) <= today) meeting = new Date(meeting.getTime() + MEETING.everyDays * DAY_MS);
+  if (osloDate(meeting) <= weekAhead) coming.push({ date: osloDate(meeting), text: `${MEETING.name}: møte kl. 20` });
   coming.sort((a, b) => a.date.localeCompare(b.date));
 
   // new watchlist suggestions this week
