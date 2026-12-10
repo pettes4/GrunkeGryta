@@ -1,18 +1,11 @@
 {
-  "updated": "2026-12-09T06:14:42Z",
+  "updated": "2026-12-10T06:22:42Z",
   "events": [
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "type": "ex_dividend",
       "date": "2018-12-20",
-      "estimated": false
-    },
-    {
-      "ticker": "ATIC.ST",
-      "name": "Actic Group",
-      "type": "ex_dividend",
-      "date": "2019-05-17",
       "estimated": false
     },
     {
@@ -55,13 +48,6 @@
       "name": "Novo Nordisk B",
       "type": "ex_dividend",
       "date": "2026-08-14",
-      "estimated": false
-    },
-    {
-      "ticker": "SATS.OL",
-      "name": "SATS",
-      "type": "ex_dividend",
-      "date": "2026-08-24",
       "estimated": false
     },
     {
@@ -119,13 +105,6 @@
       "type": "earnings",
       "date": "2027-02-09",
       "estimated": true
-    },
-    {
-      "ticker": "SATS.OL",
-      "name": "SATS",
-      "type": "earnings",
-      "date": "2027-02-09",
-      "estimated": false
     },
     {
       "ticker": "VAR.OL",
