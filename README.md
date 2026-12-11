@@ -15,7 +15,7 @@ since 2021, and recent news. Prices update every 15 minutes on weekdays, news ev
 | `fetch_prices.py` | Fetches prices, exchange rates to NOK and the comparison indices (OSEBX, S&P 500, Dow Jones) into `prices.json`, and logs today's total value in `value_log.csv`. | |
 | `fetch_market_history.py` | Daily: price history from Yahoo for every security ever owned (checked against your own trade prices), exchange rates and the comparison indices. Writes `market_history.json` (index comparisons, value week by week since 2021, value on 31 Dec) and one price file per stock in `charts/`. | |
 | `fetch_news.py` | Fetches headlines from Google News into `news.json`. Search words in `NEWS_QUERIES`. | Tune searches |
-| `fetch_calendar.py` | Fetches upcoming report and dividend dates from Yahoo into `calendar.json`. | |
+| `fetch_calendar.py` | Fetches upcoming report and dividend dates and key figures (P/E, EV/EBITDA, ...) from Yahoo into `calendar.json`. | |
 | `holdings.csv`, `history.json`, `prices.json`, `news.json`, `calendar.json`, `market_history.json`, `value_log.csv`, `charts/` | Generated. | No |
 | `.github/workflows/update-portfolio.yml` | Runs `build_portfolio.py` + `fetch_prices.py` when `transactions.csv` or `tickers.csv` changes. | |
 | `.github/workflows/update-prices.yml` | Starts twice each weekday (scheduled 05:11 and 10:11 UTC, i.e. 06:11 and 11:11 Oslo in winter; GitHub often starts them 1-2 h late); each run stays alive and runs `fetch_prices.py` every whole quarter hour until 17:00 UTC (GitHub skips frequent scheduled runs, so one long run is more reliable). Manual run: one update, or tick "keep running". | |
