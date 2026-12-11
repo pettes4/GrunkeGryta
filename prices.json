@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T13:00:09Z",
+  "updated": "2026-12-11T13:15:09Z",
   "quotes": {
     "ASMDEE-B.ST": {
-      "price": 165.7,
+      "price": 165.9,
       "previous_close": 164.3,
       "currency": "SEK",
-      "market_time": 1796993907
+      "market_time": 1796994854
     },
     "ATEA.OL": {
       "price": 171.8,
@@ -17,37 +17,37 @@
       "price": 14.95,
       "previous_close": 14.9,
       "currency": "NOK",
-      "market_time": 1796993094
+      "market_time": 1796993710
     },
     "NELLY.ST": {
-      "price": 30.6,
+      "price": 30.64,
       "previous_close": 30.7,
       "currency": "SEK",
-      "market_time": 1796993397
+      "market_time": 1796994096
     },
     "NAS.OL": {
-      "price": 14.2,
+      "price": 14.175,
       "previous_close": 13.725,
       "currency": "NOK",
-      "market_time": 1796993092
+      "market_time": 1796993980
     },
     "NOVO-B.CO": {
-      "price": 286.1,
+      "price": 286.5,
       "previous_close": 286.2,
       "currency": "DKK",
-      "market_time": 1796993999
+      "market_time": 1796994877
     },
     "PROT.OL": {
-      "price": 525.5,
+      "price": 524.0,
       "previous_close": 527.5,
       "currency": "NOK",
-      "market_time": 1796993032
+      "market_time": 1796993913
     },
     "SCATC.OL": {
-      "price": 94.4,
+      "price": 93.3,
       "previous_close": 92.0,
       "currency": "NOK",
-      "market_time": 1796992926
+      "market_time": 1796993905
     },
     "SMOP.OL": {
       "price": 59.4,
@@ -62,26 +62,26 @@
       "market_time": 1796989234
     },
     "VAR.OL": {
-      "price": 42.94,
+      "price": 42.92,
       "previous_close": 45.0,
       "currency": "NOK",
-      "market_time": 1796993095
+      "market_time": 1796994002
     }
   },
   "fx": {
     "NOK": 1.0,
-    "DKK": 1.434,
+    "DKK": 1.4343,
     "SEK": 0.9509,
-    "USD": 9.9095
+    "USD": 9.9226
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2091.29,
+      "price": 2091.37,
       "previous_close": 2132.67,
-      "market_time": 1796993102
+      "market_time": 1796994007
     },
     {
       "symbol": "^GSPC",
