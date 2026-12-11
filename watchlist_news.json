@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:07:22Z",
+  "updated": "2026-12-11T23:59:34Z",
   "items": [
     {
       "ticker": "ASML",
@@ -8,6 +8,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2piMnZBU3lNb2xqdzFDRjRWT05Rb3Q3LUZPS0w3cFVkaGhqSUozTzM3UnVEZkZnR1VBWE0zR2VmMVIxcWk0eF9QdVZpVGQzM2QtSHZmQnVjUktLNE1WcGU3dTg1LW1OdkdQOHFIUTlvT3ZoVXh5NGhUeW02ME5hQ2toaEkxU2dWSmVRd3I3OG5IRUdJ?oc=5",
       "published": "2026-12-11T19:15:35Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "NeoGenomics, Inc. (NEO) stock price, news, quote and history",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xSXNoTFpZTnNyQ3pKX3MxMkRZT2Zjd1dUeVFib0hWbjd5YVlzMm5KZERYUExGVXhFY0R5NVpzYk1SRVUweHRXNDBLc1dXV3JS?oc=5",
+      "published": "2026-12-11T19:04:10Z"
     },
     {
       "ticker": "ASML",
@@ -108,18 +116,18 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-10T08:29:21Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
       "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
       "source": "gasworld",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUExWU51akYxaVk2SDdCakY3bUMtNlB6WXRLSFV3VVJwUThDTk5lNVVQSE45VUpGelRKellRLTQ1RFZ6Wld4WXJVZVdMR013MGY0Q0VaamZpdzVZVEpkamRPOXpEZ1YtUnZSZGpSSjhiODdPWGpzVGJfb0cwZzRNdmNpR3E1S0tBRF9SNDk4eG9SNFN4MmlzQ3VqcjUzZXFrQ1NfdnE0bnJWTUEwVV8xVDFjSkNFVFhBUEhCVUVoQ1Y5UQ?oc=5",
       "published": "2026-12-09T11:13:40Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Meglerhus sender aksje til værs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTRLZU9LeHRMaEFtNVhNTVZPNkZ4dVlOdTA0S0lwT29KYXBQaUphQmczaGVNMnBlaExVNEhieFY2d1JvUlIxWkx3X1U2aFZ0M2drVllVcnh2SHFCelJjOS15c1BSM3JENkFmX3NBN1FQbVNZQTRLdENQU0Z2ZzhBVGJuN0NlOTVDbmhmRDVndw?oc=5",
-      "published": "2026-12-09T10:57:33Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -136,14 +144,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
       "published": "2026-12-09T08:11:53Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMzNMS1RHa2hxM01sTFZIX1pfTFdoXzluYnpkSmYwYTVUUTZ3dk8ydE1oLVFXNzRpRWh2V2FrQ1ZSWjdILUZMV1VoZklKTzM2ZVE?oc=5",
-      "published": "2026-12-09T07:25:55Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -168,6 +168,14 @@
       "source": "Laagendalsposten",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmdKMjlBU3BwdXp2YU52NEVfNTU0b1dNS1lYRHlRRGdmc2Zqa21UQllwZXVTYzhXejZYRjNKZEtFRk9UVTZNTl93UmJCVWsyNWhRNl9TYW5ybkJEV3FrWnJ6UnJIdlBIWjBzM1V4ZEYzRDhmeF9hUERYZmI5akpGdS04V1hsektqdVBWMkp5NV8tOWVyS0JsdHg2UTc4ZmJ2cXdn?oc=5",
       "published": "2026-12-08T18:39:58Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "AUTO.OL",
