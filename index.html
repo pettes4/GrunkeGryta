@@ -200,6 +200,11 @@
     <p class="note" id="sd-chart-note"></p>
   </div>
   <dl class="breakdown" id="sd-breakdown"></dl>
+  <div id="sd-figures-block" hidden>
+    <h3>Nøkkeltall</h3>
+    <dl class="figures" id="sd-figures"></dl>
+    <p class="note">Fra Yahoo Finance, oppdatert hver morgen. Pek på et tall for en kort forklaring.</p>
+  </div>
   <h3>Handler</h3>
   <div class="closed-scroll">
     <table class="sd-table">
@@ -218,6 +223,7 @@
   </div>
 </dialog>
 
+<script src="key_figures.js"></script>
 <script>
 // ---------- Settings ----------
 const REFRESH_SECONDS = 60;      // how often the page re-reads prices.json
@@ -243,6 +249,7 @@ let newsFilter = null;            // ticker to show news for, or null for all
 const MAX_NEWS_SHOWN = 20;
 let historyData = null;           // all-time figures from history.json
 let calendarEvents = null;        // upcoming company dates from calendar.json
+let keyFigures = {};              // P/E, EV/EBITDA, ... per ticker, also from calendar.json
 let marketHistory = null;         // index comparisons and value at year start, from market_history.json
 let valueLog = [];                // [date, value] per day, from value_log.csv
 let latestPrices = null;          // the last prices.json
@@ -281,7 +288,10 @@ async function loadNews() {
 
 async function loadCalendar() {
   const response = await fetch("calendar.json?t=" + Date.now(), { cache: "no-store" });
-  return response.ok ? (await response.json()).events : null;   // no calendar.json: section hidden
+  if (!response.ok) return null;   // no calendar.json: section hidden
+  const data = await response.json();
+  keyFigures = data.figures || {};
+  return data.events;
 }
 
 async function loadBirthdays() {
@@ -1185,6 +1195,7 @@ function openStock(key) {
       line("Herav realisert og utbetalt", realised + s.dividends, "muted sign"));
   }
   document.getElementById("sd-breakdown").innerHTML = parts.join("");
+  renderKeyFigures("sd-figures-block", "sd-figures", row ? keyFigures[row.ticker] : null);
 
   // label swaps/spin-offs by whether they added or removed shares of that security
   const heldBefore = {};

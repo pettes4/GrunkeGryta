@@ -98,3 +98,11 @@ every hour (via the Update news workflow). Links are in `config.json`.
 (value and change since a week ago, the indices, best/worst stock, the coming week and new watchlist
 suggestions). It reads the page's own files, plus index levels from Yahoo. Setup steps are at the top
 of the file. The recipients are stored in the script's properties (`RECIPIENTS`), not in this repo.
+
+### Key figures
+
+Each stock's detail view (portfolio and watchlist) shows key figures from Yahoo: market value, P/E,
+forward P/E, EV/EBITDA, EBITDA, revenue, profit margin, P/B, dividend yield, debt/equity and the
+analysts' average price target. `fetch_calendar.py` fetches them every morning together with the
+dates (stored as `figures` in `calendar.json` / `watchlist_calendar.json`); `key_figures.js` shows
+them. Figures Yahoo doesn't have (e.g. P/E for a company with a loss) are left out.

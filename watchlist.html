@@ -165,6 +165,11 @@
   </div>
   <h3>Forslag</h3>
   <ul class="reasons" id="sd-reasons"></ul>
+  <div id="sd-figures-block" hidden>
+    <h3>Nøkkeltall</h3>
+    <dl class="figures" id="sd-figures"></dl>
+    <p class="note">Fra Yahoo Finance, oppdatert hver morgen. Pek på et tall for en kort forklaring.</p>
+  </div>
   <div id="sd-events-block">
     <h3>Kommende</h3>
     <ul class="events" id="sd-events"></ul>
@@ -176,6 +181,7 @@
   <p class="note"><a id="sd-yahoo" href="#" target="_blank" rel="noopener">Se aksjen på Yahoo Finance</a></p>
 </dialog>
 
+<script src="key_figures.js"></script>
 <script>
 // ---------- Settings ----------
 const REFRESH_SECONDS = 300;
@@ -209,6 +215,7 @@ async function loadJson(file) {
 let config = null;
 let watchlist = null;
 let calendarEvents = [];
+let keyFigures = {};      // P/E, EV/EBITDA, ... per ticker, from watchlist_calendar.json
 let news = [];
 let newsFilter = null;
 let sortKey = "newest";
@@ -434,6 +441,8 @@ function openItem(ticker) {
     <li>${s.reason ? `<q>${escapeHtml(s.reason)}</q>` : "<span>Uten begrunnelse</span>"}
       <small>${escapeHtml(s.by || "Ukjent")}, ${formatDate(s.date)}</small></li>`).join("");
 
+  renderKeyFigures("sd-figures-block", "sd-figures", keyFigures[ticker]);
+
   const upcoming = calendarEvents.filter((e) => e.ticker === ticker && daysUntil(localDate(e.date)) >= 0);
   document.getElementById("sd-events-block").hidden = upcoming.length === 0;
   document.getElementById("sd-events").innerHTML = upcoming.map((e) => {
@@ -607,6 +616,7 @@ async function refresh() {
   ]);
   watchlist = list;
   calendarEvents = (calendar && calendar.events) || [];
+  keyFigures = (calendar && calendar.figures) || {};
   news = (latestNews && latestNews.items) || [];
   renderCards();
   renderCalendar();
