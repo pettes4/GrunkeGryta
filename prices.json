@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-11T15:00:09Z",
+  "updated": "2026-12-11T15:15:10Z",
   "quotes": {
     "ASMDEE-B.ST": {
-      "price": 164.9,
+      "price": 164.7,
       "previous_close": 164.3,
       "currency": "SEK",
-      "market_time": 1797001199
+      "market_time": 1797002087
     },
     "ATEA.OL": {
-      "price": 171.2,
+      "price": 171.0,
       "previous_close": 173.4,
       "currency": "NOK",
-      "market_time": 1796999401
+      "market_time": 1797000864
     },
     "DFENS.OL": {
       "price": 14.8,
@@ -23,37 +23,37 @@
       "price": 30.66,
       "previous_close": 30.7,
       "currency": "SEK",
-      "market_time": 1797000994
+      "market_time": 1797001832
     },
     "NAS.OL": {
-      "price": 14.195,
+      "price": 14.23,
       "previous_close": 13.725,
       "currency": "NOK",
-      "market_time": 1797000236
+      "market_time": 1797001182
     },
     "NOVO-B.CO": {
-      "price": 284.2,
+      "price": 284.65,
       "previous_close": 286.2,
       "currency": "DKK",
-      "market_time": 1797001203
+      "market_time": 1797002103
     },
     "PROT.OL": {
-      "price": 522.5,
+      "price": 521.5,
       "previous_close": 527.5,
       "currency": "NOK",
-      "market_time": 1797000293
+      "market_time": 1797000848
     },
     "SCATC.OL": {
-      "price": 93.0,
+      "price": 92.6,
       "previous_close": 92.0,
       "currency": "NOK",
-      "market_time": 1797000287
+      "market_time": 1797001192
     },
     "SMOP.OL": {
-      "price": 59.0,
+      "price": 58.8,
       "previous_close": 60.8,
       "currency": "NOK",
-      "market_time": 1797000194
+      "market_time": 1797001117
     },
     "STRO.OL": {
       "price": 11.4,
@@ -62,42 +62,42 @@
       "market_time": 1796999675
     },
     "VAR.OL": {
-      "price": 42.59,
+      "price": 42.36,
       "previous_close": 45.0,
       "currency": "NOK",
-      "market_time": 1797000294
+      "market_time": 1797001204
     }
   },
   "fx": {
     "NOK": 1.0,
-    "DKK": 1.4386,
-    "SEK": 0.9538,
-    "USD": 9.9801
+    "DKK": 1.4379,
+    "SEK": 0.954,
+    "USD": 9.9648
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2081.7,
+      "price": 2074.97,
       "previous_close": 2132.67,
-      "market_time": 1797000307
+      "market_time": 1797001207
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "price": 7029.57,
+      "price": 7048.4,
       "previous_close": 7046.57,
-      "market_time": 1797001208
+      "market_time": 1797002107
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 49117.16,
+      "price": 49179.56,
       "previous_close": 49148.59,
-      "market_time": 1797001201
+      "market_time": 1797002109
     }
   ],
   "errors": []
