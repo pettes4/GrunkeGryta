@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-11T19:12:48Z",
+  "updated": "2026-12-11T21:02:46Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "What Does ASML Holding (ENXTAM:ASML) Risk From New US Chip Curbs?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2piMnZBU3lNb2xqdzFDRjRWT05Rb3Q3LUZPS0w3cFVkaGhqSUozTzM3UnVEZkZnR1VBWE0zR2VmMVIxcWk0eF9QdVZpVGQzM2QtSHZmQnVjUktLNE1WcGU3dTg1LW1OdkdQOHFIUTlvT3ZoVXh5NGhUeW02ME5hQ2toaEkxU2dWSmVRd3I3OG5IRUdJ?oc=5",
+      "published": "2026-12-11T19:15:35Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -90,20 +98,20 @@
       "published": "2026-12-10T14:57:21Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML: Buy But Its Biggest Threat Is Not China, It's Washington",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnFPbU8yb29ENUlwOGtmX2Z2THJRTF9tSmRwWE9iODZ4SnFNOFZ6eDdyLUx2YnU1YXRkMlhnQ3oxZzVsdDFjdlhoN0NweTNMc0VkUTB2VnhMazZtV0NkTXp2QktpVmRMTWJFelExZmpEZGZEYlZLczhXV3l0THpkVUQtWDhXN0tBYU0zYU9fckpDRE1mUTFmUWc5Mm5TWnZfUmc?oc=5",
-      "published": "2026-12-10T13:12:12Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "PARB: Rentefastsettelse",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlZvU3dJemJwNE9SQ2NyQXFnUUNCeXcyV1E5UTRWWDJ3N2ZJLUdLSUt2anRmZUlaa1dOQ3NjNEN0S3M3bGRjbUxCdU9RWG9ZZXVyTnpRc053a0hqMjZYYU1MVnJQMEU0VFVpc0NzQmNPcWVfTXgzc3AwN2NqdnZqdllPRDRZZEhvOGFPZDV0ZGpBeDBRQmdBei1FN1pwNVRla1Yya0xiTFEyWC1xNWxSdUt3?oc=5",
       "published": "2026-12-10T12:13:15Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-10T08:29:21Z"
     },
     {
       "ticker": "NDRA",
@@ -136,14 +144,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
       "published": "2026-12-09T08:11:53Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMzNMS1RHa2hxM01sTFZIX1pfTFdoXzluYnpkSmYwYTVUUTZ3dk8ydE1oLVFXNzRpRWh2V2FrQ1ZSWjdILUZMV1VoZklKTzM2ZVE?oc=5",
-      "published": "2026-12-09T07:25:55Z"
     },
     {
       "ticker": "KMAR.OL",
