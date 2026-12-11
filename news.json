@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:02:39Z",
+  "updated": "2026-12-11T22:07:14Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -24,6 +24,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNk5iNENDc0pKa0tCUXEyU1lzc085cnRxcnUwN19OS1FoSV84RG50T3ZmdU4tWFpyRDlKcGxSbW5EZTAyMUZ4REVVS2FNZEIwLVNFODg1RXc3cTlQM2hIVHlQNGhCTWQ1UURuZF9GTVBJdVBpQ0p5cXNKcHdhSENXM0I3V2JQbDAtdTV0dkpTNUYxckV0NzI4S3NkZmtWM2NybDZOY1U5bTJmaVdhdWpXU2p6dGpwdU9RWmdxRXVHS0J5NFBTT3cxX2JkMkpieWFTRWFOd1lkSXRmWWNUSS1XSGp3?oc=5",
       "published": "2026-12-11T15:30:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROTECTOR: AWC KJØPT 88.000 AKSJER, KURS 522,1",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT0s2UkJzSTlwZC0wNlR5S3BUUnA3bXlpRnBXWUFTZ1RkMTVHU1BRQ2J3U0ZLMVp0VUY1VkNhdjlPNllUcmVjN0FDVVFVelJ6Y0pGUTRjVUNjMVRTbmNjWVhGUkVoRnkybXkwXzVVbzk1NWlBUF9kdVNjUTBxelJxdFJxdVppRC1tYlBlV25NQTludHVjWGtqSEJOMjk?oc=5",
+      "published": "2026-12-11T14:40:01Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -152,14 +160,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkhEX2lzb0RETF93N25FSHJuN042ZWdhZ0NSa1NBcExNcFd4dXQ0djNtTzI0M1JHendSbGVBdG5Td0xVYjk5emlqNHRjUFFWUEg4MF9vb1FOY0tvMWd1Rktrby1zWWlWTEE5MzRxSWNSa3UzbHVsb2NpNFJTcVRqazJCQ0d5dGV2VnAzMmlJQ1VEb3pVWHRRS3BIS0VDSzNwN3F0UGF2aUJ3X19xY0hkTzRYMlFyanRwZ3pSN3U2SjFVb0ctcnU4MnU1aXFaUXowX29PdHd6ZHNhRlh2MUdFMUx3Y2xxa2g2TkJYX2xoS1o1VUlMVk5PcDhNWVc1Tjh5RjVSRA?oc=5",
       "published": "2026-12-10T06:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROTECTOR: NÆRSTÅENDE TIL STYRETS NESTLEDER KJØPER 50.000 AKSJER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXFJM3gzQ1lKT25XY1plTUxvOVB3djFFc0YtQUZEMDRjVG8zbVVTbmVaRERmX2U2bmM1NkhUeUlnd0M2TnpUOEp1NzBUUE1pdnpUc2dGUHlsUWtRdVhpcmtSOUp1WFBTVXdyZ0VESW9qOVh6cFM3ZlJWRjc3OFlXRS16R05PWGphYmJrd24tb3F3aHF6eHJvdWxCU0twRXJEVlhEeGthMHdLNEN6X08wNERyXzNqakU?oc=5",
-      "published": "2026-12-10T05:10:23Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -434,6 +434,14 @@
       "published": "2026-12-04T07:14:11Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "NORWEGIAN: RPK +1% I NOVEMBER, ASK -0,2%, YIELD 0,86 KRONER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaml3QnFTazI3eVVWZ09rcktiMEhMWndTbnhOQnNUZzF4WFVFNGcwcnpLcjdQamMzOGpqZC1jMHdMMENLMXhXUE45dkROajFZS0Z2NGpIRzR6LWktdzkyeWpjNW4wTmNUemJLSTN0bDVOM3dOa1Y0UU1BZDBBSUFiTm96Sy1aMzNRMURxRG5yWmpkSjZ6NG1xR1JFRTN0VWFyQVhKRnc3Zw?oc=5",
+      "published": "2026-12-04T07:11:20Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Flygresandet på samma nivå som i fjol",
@@ -496,14 +504,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
       "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Disse flyaksjene har størst oppside",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUlZek1UQU1TZWpLYjRKNWM3dXh3dXlKaWd6MlRMRmNfTC1UeVByVDhYdl9JVENmRnkxUVhyNEM3MDJqSTZhUEFSTUdnRGV6VVhUZmYtQXEzbl9CSXlOTzNGRVI0V25GZlVOZlpZWHVidjlXZmZkbkxwMHlLMDk3cDhB?oc=5",
-      "published": "2026-11-29T08:00:00Z"
     }
   ],
   "errors": []
