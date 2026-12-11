@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:15:08Z",
+  "updated": "2026-12-11T12:15:26Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 165.5,
@@ -29,13 +29,13 @@
       "price": 14.255,
       "previous_close": 13.725,
       "currency": "NOK",
-      "market_time": 1796990378
+      "market_time": 1796990413
     },
     "NOVO-B.CO": {
-      "price": 285.6,
+      "price": 285.55,
       "previous_close": 286.2,
       "currency": "DKK",
-      "market_time": 1796991290
+      "market_time": 1796991305
     },
     "PROT.OL": {
       "price": 523.0,
@@ -65,23 +65,23 @@
       "price": 43.15,
       "previous_close": 45.0,
       "currency": "NOK",
-      "market_time": 1796990401
+      "market_time": 1796990421
     }
   },
   "fx": {
     "NOK": 1.0,
     "DKK": 1.4338,
     "SEK": 0.9514,
-    "USD": 9.9145
+    "USD": 9.9142
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2096.74,
+      "price": 2096.68,
       "previous_close": 2132.67,
-      "market_time": 1796990405
+      "market_time": 1796990423
     },
     {
       "symbol": "^GSPC",
