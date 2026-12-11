@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T09:46:57Z",
+  "updated": "2026-12-11T11:29:43Z",
   "items": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
+      "published": "2026-12-11T11:14:47Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aasulv Tveitereid nesten dobler posisjonen – hamstrer aksjer for 76 millioner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
+      "published": "2026-12-11T09:49:55Z"
+    },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
@@ -205,17 +221,9 @@
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
-      "source": "Dagens Næringsliv",
+      "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T15:58:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "ALM. BRAND: OPPJUSTERER 2026-GUIDING",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkZVZ3FFLW1BZW1VQUd2ZkUxS0czTGN4a0F1cF9UM2JvdDZYWkRrcTZ0X3BtVGxqR2RYN2dfUGFCUWt3R2dEck5uUDgzVGFxZjBfTlhUZFoyV3hJN0FLZUVQdkNqSzFjd0EzZmdwZzR0aEpiT1BhdUVfU0dfMnJIcnc4UG9Zd2V4X25DcTAzN0I?oc=5",
-      "published": "2026-12-07T09:37:25Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -436,18 +444,18 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "(+) Novo felles for Wegovy– reklame",
-      "source": "Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzdxUndraG9sUXdOQnotUVhzT3dHNmpTTUJlc21URWJITFBNY1oybnRVSS16ZndOTDB6dWNSajJoMEZUU1czOGFGTWtqLXZCcExjRXBBd1FTNndUcFA3dm9hQVY5eW9tZmVRbXRMZ3dSNUZYdkM4Y1dlTFVLbkNrLThtVG5fMXUtQkZfX0hCdXRWODVqT0hHRFptQ0E5MjV3YXkxWGVyS1FkTTBzTlo4Wg?oc=5",
-      "published": "2026-12-02T14:54:43Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
       "title": "Novo Nordisk åpner autonomt KI-laboratorium og global bioteknologisk inkubator",
       "source": "Unite.AI",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
       "published": "2026-12-02T13:42:04Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Novo sier opp ansatte igjen i Danmark",
+      "source": "MEDWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
+      "published": "2026-12-02T12:19:59Z"
     },
     {
       "ticker": "SMOP.OL",
