@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-11T17:22:16Z",
+  "updated": "2026-12-11T19:12:40Z",
   "items": [
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "22 tips på julklappar till husägaren",
+      "source": "Byggahus.se",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcUJSZE1leV9VZlJSYzJnRVlrMTljS3F3Rktra3g1YU1FN3NiQ1B2QXFjT1pldkhrYW93bmM3b0doaTl2eEtBVnN2T0J5RU9RT3hWa2hiclJzVUFMMVY3SWVSbUlEMjcz?oc=5",
+      "published": "2026-12-11T16:17:08Z"
+    },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
@@ -186,14 +194,6 @@
       "published": "2026-12-09T05:00:19Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Børsbjellen: Nvidia-uro, Tesla-stup, oljeprisen ned 2 dollar, Kitron-mål og redningsaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZVpNWlFrRnpla0tEWXhObGNkZ1hmZW40NGV5NC03M2c3TDRsYlVwcURhXy1uRmo1S2FBZlk0aUJrRm1iclM2N1RfU0xDdHZjUXh0bWhFeGVxWW9IUVV5LVZTSVFlTGZwZ2lLXzEyTzVhM2thMzNOd0dYWm9YdktYb0c1NnhOc3NfR3dEWTZSRXd1eU94MWFST0VEdUMtLVE0TTdVandpN1dYeXR6VlJYNzhyWEtyUDlsZDA1MndsWmJoRmZHUHpfdUJuOU14WWo0MHRLU2xWY3RSUQ?oc=5",
-      "published": "2026-12-08T19:40:34Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kjøper aksjer for 70 millioner i Protector",
@@ -208,6 +208,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
       "published": "2026-12-08T13:38:11Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Sektorrapport fra SB1: Dette er favorittene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
+      "published": "2026-12-08T12:36:28Z"
     },
     {
       "ticker": "VAR.OL",
@@ -237,7 +245,7 @@
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
-      "source": "Dagens Næringsliv | DN",
+      "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T02:01:00Z"
     },
@@ -248,6 +256,14 @@
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T15:58:00Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Novo Nordisk A/S - share repurchase programme",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDBtbXIyRHFmUnhzTzlVNl84ZTRFaXY3ZmdNaUh1WGpTSWRJUGRVaGY3OHpFOVluY0tIZFBGSG5CWDJsUmZrX0pEUlBOVU9zZ2Jwa3F1YlV3bmM5ckh6c0VPQVpJQnBwV2w2MXBnZXY5WnNScThkLU9XVXJTVDRJdVZDVE05MnJGQU84UHN1YUdROXJIdVhvSEVfekw1dzRVaUpMQVhlNXl1Mk4zNFpCal9kd2hZLTJPMHdyWXp3Ymtza1ZIbzNjWEZ0Q2pEdw?oc=5",
+      "published": "2026-12-07T11:38:25Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -410,14 +426,6 @@
       "published": "2026-12-04T07:14:11Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "NORWEGIAN: RPK +1% I NOVEMBER, ASK -0,2%, YIELD 0,86 KRONER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaml3QnFTazI3eVVWZ09rcktiMEhMWndTbnhOQnNUZzF4WFVFNGcwcnpLcjdQamMzOGpqZC1jMHdMMENLMXhXUE45dkROajFZS0Z2NGpIRzR6LWktdzkyeWpjNW4wTmNUemJLSTN0bDVOM3dOa1Y0UU1BZDBBSUFiTm96Sy1aMzNRMURxRG5yWmpkSjZ6NG1xR1JFRTN0VWFyQVhKRnc3Zw?oc=5",
-      "published": "2026-12-04T07:11:20Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Flygresandet på samma nivå som i fjol",
@@ -466,12 +474,12 @@
       "published": "2026-12-02T13:42:04Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo sier opp ansatte igjen i Danmark",
-      "source": "MEDWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
-      "published": "2026-12-02T12:19:59Z"
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Torstein Ingvald Tvenge",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2xySG1mdWo4QzVuVHR4VnZFODQ3VDAwTm5iOVp2TVkyNGxQMW5wRGdNRzFaUE44NDY3Z3JKanZNY2pYQ0lsVjdXUGhiOUJvYll6STZoc3R4eHliT09xcU9ZeWlicUFLSWpaX0Q1aWxUNzJFSGlXZ2stU2Fzb1lBNXRsbWVja3J0cGtTWVpn?oc=5",
+      "published": "2026-12-02T11:38:31Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -490,20 +498,20 @@
       "published": "2026-12-01T11:26:33Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Paretos portfölj fylls med fyra nya aktier",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VXy03ZmFLc3AzbXlMbkNJMnFING5BMm9FTFc0bWFLbGlXNUZPRllRLUtFbk55NmRIMUpOTVVNODVWZlJudEdkdjFZM0YxdjVJZy04X1c2dkpGajY4NktFVmpCQUdKemhqTTVCRXhCaTZnalMz?oc=5",
-      "published": "2026-12-01T08:01:40Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Konkurransetilsynet med razzia hos Norwegian",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
       "published": "2026-12-01T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Disse flyaksjene har størst oppside",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUlZek1UQU1TZWpLYjRKNWM3dXh3dXlKaWd6MlRMRmNfTC1UeVByVDhYdl9JVENmRnkxUVhyNEM3MDJqSTZhUEFSTUdnRGV6VVhUZmYtQXEzbl9CSXlOTzNGRVI0V25GZlVOZlpZWHVidjlXZmZkbkxwMHlLMDk3cDhB?oc=5",
+      "published": "2026-11-29T08:00:00Z"
     }
   ],
   "errors": []
