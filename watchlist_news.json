@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-11T15:31:48Z",
+  "updated": "2026-12-11T17:22:24Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML rises as chip stocks rebound and investors look past export-control pressure",
+      "source": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2MwdHhqVzRYT2lLNkxJSEpvdFBqSEZMU2lrR01EU204WVU3QzN6NDFkc1dLLXh6TjZyMmQtT1lZQXA5RHJEYWw3UEZNWUlmMC14c3hpOWRiNElnOXo4aGZFMlZiejhvSjNHMlRqTkRUQzJVUzVuQktfLTU5Y1RXSTZyd0JibmZ4SmVRamlWODN0Njlvcl83dWk3TnRhWktsRnF6cVk1RV9VT0NoNVozZzBlTG0?oc=5",
+      "published": "2026-12-11T16:21:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Stock (ASML) Moved Up by 4.13% on Dec 11: Facts Behind the Movement",
+      "source": "TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGlDS20xTW5ldU95UF83MFFxXzU5UWR4a25NOVdjMFcyVi1oaWpNM0UzSlFKRVc5R2kzN0xKMkgzbWZLblBPV0hHOGVLZjBwSzNpZWdkMDdJU1Z2UjhfYnVuTThrNVpaYjR6TXdidkNGSVAwMTl0dGNFUG96QmRQLWd2XzJWVnNuNVhF?oc=5",
+      "published": "2026-12-11T16:15:31Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Why is ASML stock sliding today?",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdmNOREJBbVphYkRITHdSNzVpNWZoc3BQMEMtMmg1YUxDd0JXM0VjZzhGR21lTl8tWlJPRnVUUDQ0b1UtbFdSakdsbDFjSFhNRURuNzNiU0UybVR2dGMwZUpCbE5oeGtvaEI0RmI3QUc0RDEza3JfVDh0WlVnRnNtQXdVdHBPeHNZcEhrRTF0MzFRMUI0TXR4VA?oc=5",
+      "published": "2026-12-11T09:33:37Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -45,7 +69,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Netherlands Rallies European Allies Against US Law on ASML",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcndHNE51Ynp4X0g2WjZxSV9mRkpwZUFOSUdEa1hJVGRlb1VSM2JVNTVOYmtCckpFYmtZMHRZVGJQeGpFM2N2cXkxb040ZGNCbDZsMHVlSWp5Q1c1cy1BT0pUS0ZRYjNtSXU1WjU0QTROWGN1ckpEV2RoalBpZGhXQWJGR3o1MjAyZldkcnR4b3pOU0hKSlNnUkl4UE1VU3VQWnUtWUZwSFN4NG41NHc?oc=5",
       "published": "2026-12-10T16:46:09Z"
     },
@@ -74,14 +98,6 @@
       "published": "2026-12-10T13:12:12Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock: Buy But Its Biggest Threat Is Not China, It's Washington (NASDAQ:ASML)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdG5Fc3N2bFRYMmNtaUtsTFdWTmNLVHFhcnBCZXZ3Q3JlaS1WNXQ1czhuT2xfMzFvOWowS2hWWHU5MktiMUpONllVTloyYXNZZjlRZFdMcDY0S2NfNlVjeDN2RjFWZXVfS1NFZG9VMWJwOU5wbm8yRTcwVDl6Mmo4S2dyMGVZSVdkRGpQRUQ0NkhRYzNYTnI5N0pZZEdZd1BqUV9MZm8zd2ZrZ0RNUHZVNVhoV2tETU1MTDFF?oc=5",
-      "published": "2026-12-10T13:12:12Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "PARB: Rentefastsettelse",
@@ -90,28 +106,12 @@
       "published": "2026-12-10T12:13:15Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. : Buy rating from UBS",
-      "source": "www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmpXLTBEbkhXWlpDaVhYOU56cy1hY2UyT1NRZWdIdGt0THhGSnlyRkRpalNULWU5MHA4Si1EM3NWMDdVSHc4ckszdnQ2THpvMXlXY0F6QWE2STVHZHUxRHZTZF94RF9FLUhUMU1mc01xU2puMWpiZmQ1M05LR3paQ3QzOHBFbjQtVkFhVG56QmFsWVU?oc=5",
-      "published": "2026-12-10T10:48:22Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
       "source": "Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
       "published": "2026-12-10T08:29:21Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDFwTEhiUUdsRkhxRjBjd1IyR05wSnczWlcxdWZyR2N3TF8zblc3MXo2cUtib1lXNjJLN29qRml5UDRNdVlFbGRSQXpzalBIZ3RoME8yT0FuT1ZZLVZfVWJrUm5wVlNmWGpGclM4el9pWnViSjh2b3YwT3FNLVhWSmFVX1RZd3BxN0NnYXc2TkFjbmhpeWdVdlcwOGtJU3JF?oc=5",
-      "published": "2026-12-10T06:23:00Z"
     },
     {
       "ticker": "NDRA",
