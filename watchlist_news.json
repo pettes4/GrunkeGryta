@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:27:32Z",
+  "updated": "2026-12-11T15:31:48Z",
   "items": [
     {
       "ticker": "ASML",
@@ -45,7 +45,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Netherlands Rallies European Allies Against US Law on ASML",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcndHNE51Ynp4X0g2WjZxSV9mRkpwZUFOSUdEa1hJVGRlb1VSM2JVNTVOYmtCckpFYmtZMHRZVGJQeGpFM2N2cXkxb040ZGNCbDZsMHVlSWp5Q1c1cy1BT0pUS0ZRYjNtSXU1WjU0QTROWGN1ckpEV2RoalBpZGhXQWJGR3o1MjAyZldkcnR4b3pOU0hKSlNnUkl4UE1VU3VQWnUtWUZwSFN4NG41NHc?oc=5",
       "published": "2026-12-10T16:46:09Z"
     },
@@ -98,6 +98,14 @@
       "published": "2026-12-10T10:48:22Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-10T08:29:21Z"
+    },
+    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
@@ -136,14 +144,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
       "published": "2026-12-09T08:11:53Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMzNMS1RHa2hxM01sTFZIX1pfTFdoXzluYnpkSmYwYTVUUTZ3dk8ydE1oLVFXNzRpRWh2V2FrQ1ZSWjdILUZMV1VoZklKTzM2ZVE?oc=5",
-      "published": "2026-12-09T07:25:55Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -200,14 +200,6 @@
       "source": "StockInvest.us",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrblBzclIwMDhldGhwVTZnQWdXN1NNQm9pUnpNX2hWU3NWSFF4MUYzLUVOMTkyTE40NkFZd3R1ZGY2cHh5SndmNA?oc=5",
       "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
-      "published": "2026-12-08T06:58:51Z"
     },
     {
       "ticker": "PARB.OL",

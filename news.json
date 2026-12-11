@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-11T13:26:43Z",
+  "updated": "2026-12-11T15:31:00Z",
   "items": [
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint: First tranche of investment in the StrongPoint CashGuard Connect project closed",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVEVPTXI5VC0ySXZQV08zeks1RUliblZuanlLRWxwUXBvMUpScnFHUE5zRmpGSklQN1VKNTUtVlBMMU5WNnoxcEFzZmpzcU9XUUVlYkNEaFFRWmdDWjFTZGpKcTN0SVpjeWY1ZlM5ZVRDNmFJVGQ4OTIwMkFja2swSkM0TkRDcWk1QkxwV0tmb2xXUjhjaFpFMElGT0JESDh3RVUyMFJ2Qm40T0Z3Uk92UzBkMDVBZlFXb2ZzeFJtMXRfN3RacjlYTmlfSmxXREFnOFRFS3h0aUFyMDBkZUFEaWlBT3lpdVhsVVU5RFNpRnZ1QVRiS2hzaWYyZ2ZGV29ZNzRyNzNoM1FRM3AwLUE?oc=5",
+      "published": "2026-12-11T11:52:09Z"
+    },
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
@@ -24,6 +32,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
       "published": "2026-12-11T09:49:55Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "BØRS: PARETO ERSTATTER SAAB MED FJORD DEFENCE BLANT FAVORITTAKSJER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWHVGQVMxeXZrQUdmVVhHN3czaHV0Rmw4cE8tdVRjbUx6M0V1QUhGTWM5UlVmTFdUWnV4WUtqZE4zVVlUc2ZMbUJKUXNjZFRWa0lGMjhhTHk2TDFjWHREeEtFSDNCMVlPX2hhanExcDI1aElkVC1tUF9HeXQyQmlRTS1JS3ZVVThFT2luZEhxWjdoNzJfV1hQZXJZSFU3TWdtUmlITXNCd05ZX2g2WTJrUXJCNjNBSmFH?oc=5",
+      "published": "2026-12-11T09:39:55Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -178,14 +194,6 @@
       "published": "2026-12-08T19:40:34Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
-      "published": "2026-12-08T16:50:33Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kjøper aksjer for 70 millioner i Protector",
@@ -229,9 +237,17 @@
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
-      "source": "Dagens Næringsliv | DN",
+      "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T15:58:00Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Novo Nordisk A/S - share repurchase programme",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDBtbXIyRHFmUnhzTzlVNl84ZTRFaXY3ZmdNaUh1WGpTSWRJUGRVaGY3OHpFOVluY0tIZFBGSG5CWDJsUmZrX0pEUlBOVU9zZ2Jwa3F1YlV3bmM5ckh6c0VPQVpJQnBwV2w2MXBnZXY5WnNScThkLU9XVXJTVDRJdVZDVE05MnJGQU84UHN1YUdROXJIdVhvSEVfekw1dzRVaUpMQVhlNXl1Mk4zNFpCal9kd2hZLTJPMHdyWXp3Ymtza1ZIbzNjWEZ0Q2pEdw?oc=5",
+      "published": "2026-12-07T11:38:25Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -426,14 +442,6 @@
       "published": "2026-12-03T11:38:56Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: SB1 MARKETS NEDJUSTERER KURSMÅL TIL 20 (21)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEg2TWNYQ1BsNEd1djNSZ2xGYXlVRGpldW9WbGJ6NlNpMEp5ajFXeGx0ZTNwR1BDZUl4Y2VnLXhTZ1pVNUFfYWh5YmV2QTE1WDBtcVdrQ19HQ0xQOHp4Ukhydjl6cU0zclBZLV8tRHhkR01na1FYZ3QxekFTTTg2NGFfZnc4akVYYWNkNFlwLWhxa28xRHFmajlRSE12ZGFHeXdGejRZTFRnRlE?oc=5",
-      "published": "2026-12-03T07:49:10Z"
-    },
-    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Ny USA-seier for Novo Nordisk",
@@ -456,14 +464,6 @@
       "source": "Unite.AI",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
       "published": "2026-12-02T13:42:04Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo sier opp ansatte igjen i Danmark",
-      "source": "MEDWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
-      "published": "2026-12-02T12:19:59Z"
     },
     {
       "ticker": "SMOP.OL",
