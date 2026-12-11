@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T08:00:10Z",
+  "updated": "2026-12-11T08:15:08Z",
   "quotes": {
     "ASMDEE-B.ST": {
-      "price": 162.4,
+      "price": 161.9,
       "previous_close": 164.3,
       "currency": "SEK",
-      "market_time": 1796976000
+      "market_time": 1796976717
     },
     "ATEA.OL": {
       "price": 173.4,
@@ -20,10 +20,10 @@
       "market_time": 1796916536
     },
     "NELLY.ST": {
-      "price": 30.56,
+      "price": 30.4,
       "previous_close": 30.7,
       "currency": "SEK",
-      "market_time": 1796976000
+      "market_time": 1796976835
     },
     "NAS.OL": {
       "price": 13.725,
@@ -32,16 +32,16 @@
       "market_time": 1796916560
     },
     "NOVO-B.CO": {
-      "price": 281.9,
+      "price": 281.85,
       "previous_close": 286.2,
       "currency": "DKK",
-      "market_time": 1796976002
+      "market_time": 1796976900
     },
     "PROT.OL": {
-      "price": 527.5,
-      "previous_close": 533.0,
+      "price": 519.0,
+      "previous_close": 527.5,
       "currency": "NOK",
-      "market_time": 1796916318
+      "market_time": 1796976003
     },
     "SCATC.OL": {
       "price": 92.0,
@@ -70,18 +70,18 @@
   },
   "fx": {
     "NOK": 1.0,
-    "DKK": 1.4378,
-    "SEK": 0.9526,
-    "USD": 9.9544
+    "DKK": 1.4414,
+    "SEK": 0.9542,
+    "USD": 9.969
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2132.67,
-      "previous_close": 2152.15,
-      "market_time": 1796922302
+      "price": 2126.14,
+      "previous_close": 2132.67,
+      "market_time": 1796976006
     },
     {
       "symbol": "^GSPC",
@@ -89,15 +89,15 @@
       "currency": "USD",
       "price": 7046.57,
       "previous_close": 7258.07,
-      "market_time": 1796938007
+      "market_time": 1796936400
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 49148.59,
+      "price": 49148.6,
       "previous_close": 50735.2,
-      "market_time": 1796938274
+      "market_time": 1796936400
     }
   ],
   "errors": []
