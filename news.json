@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:01:59Z",
+  "updated": "2026-12-12T17:59:25Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -244,14 +244,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Tørr brønn i Nordsjøen (35/6-7 S)",
-      "source": "Sokkeldirektoratet",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlZoTDhTUTc2dnE2a3J5cFhPcHFxSUdobVoyWDlPcTZNYlQxUm9YWEI3ZXg5R01QTi1OTG12d0lzRFJtVlh1azFKcTZVZlZQWkF6Ul8wNUstc3BDdXBEeG95aUdhLWFpdXdENDhLbGRVTzdiMi1zTmVOZlZweXFZVDBQWldldmsyYXNoM2tMbFNPeFVObFN5QUFoRjM?oc=5",
-      "published": "2026-12-08T10:17:27Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Boret tørt i Anabelle",
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
@@ -264,6 +256,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
       "published": "2026-12-08T07:13:44Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI: BORET TØRT I «ANABELLE»-PROSPEKTET I NORDSJØEN",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTh0Q1k4UF9VZVJ5ZEhWUGlQYjFVOXkyNVNCRmpZM3dOWGRIS2dsS1ZyaFpnVmhEZ3NCWWhuemhGd3FkNDdVTnZTanl6d1gwcTJGMXdES3BqR0pxb2RtM3dzQ0hnRnpQTENfU1BPbENnUVd5ZzhMMDJGblBHNWFZQVpPbGhwanJKa1lQZk1kQjBjVDlrc3NaSnl1LUs0R1h1VmdDUjF4ZmlVT28?oc=5",
+      "published": "2026-12-08T07:00:34Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -312,14 +312,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWh3TFpDekZKNHUzZTIwa0xBVmFHX1JZNmtYaTJkQ3FxVGRLQ1BwV2ZRSVh0d3g4UFNIaWNpZjByVXlxSHNHbEtyRllNdE5PcGdObXhETnRONnpJdlBCWnVpSzdaRzhqMFA4UnlxcGtfWVhFZWFRUjE2UzdGTW1pMHlzRmVVbkxJeWplNWtSRzBSZU9Ydmw0QXV2TmtOQTNqQ3h6eTJHU1ZiMUE?oc=5",
       "published": "2026-12-07T05:23:36Z"
-    },
-    {
-      "ticker": "SMOP.OL",
-      "name": "Smartoptics Group",
-      "title": "Børsgruppen USN til topps",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
-      "published": "2026-12-06T14:35:04Z"
     },
     {
       "ticker": "PROT.OL",
@@ -384,6 +376,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
       "published": "2026-12-04T11:11:38Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
+      "published": "2026-12-04T07:56:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
