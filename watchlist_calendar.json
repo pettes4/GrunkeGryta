@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:13:58Z",
+  "updated": "2026-12-12T06:05:20Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -44,5 +44,96 @@
       "estimated": false
     }
   ],
+  "figures": {
+    "PARB.OL": {
+      "market_cap": 3608773888,
+      "pe": 17.216118,
+      "forward_pe": 9.178271,
+      "revenue": 544323968,
+      "profit_margin": 0.47932997,
+      "price_to_book": 0.6892203,
+      "dividend_yield": 0.1702,
+      "target_price": 52.5,
+      "analysts": 2,
+      "currency": "NOK",
+      "financial_currency": "NOK"
+    },
+    "DDRIL.OL": {
+      "market_cap": 1114516736,
+      "forward_pe": 14.626532,
+      "ev_ebitda": -202.18,
+      "ebitda": -2349000,
+      "revenue": 179415008,
+      "profit_margin": -0.21513,
+      "price_to_book": 2.1197872,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 125.937,
+      "target_price": 3.1076875,
+      "analysts": 2,
+      "currency": "NOK",
+      "financial_currency": "USD"
+    },
+    "NDRA": {
+      "market_cap": 6141836,
+      "forward_pe": -1.3470395,
+      "ev_ebitda": -0.682,
+      "ebitda": -6958493,
+      "profit_margin": 0.0,
+      "price_to_book": 1.1807958,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 7.623,
+      "target_price": 25.0,
+      "analysts": 1,
+      "currency": "USD",
+      "financial_currency": "USD"
+    },
+    "ASML": {
+      "market_cap": 506095861760,
+      "pe": 32.406464,
+      "forward_pe": 20.512772,
+      "ev_ebitda": 1639.562,
+      "ebitda": 16181000192,
+      "revenue": 39473500160,
+      "profit_margin": 0.34135,
+      "price_to_book": 1127.5005,
+      "dividend_yield": 0.0070999996,
+      "debt_to_equity": 8.897,
+      "target_price": 2064.4194,
+      "analysts": 16,
+      "currency": "USD",
+      "financial_currency": "EUR"
+    },
+    "KMAR.OL": {
+      "pe": 20.59864,
+      "forward_pe": 17.444204,
+      "ev_ebitda": 15.06,
+      "ebitda": 3422000128,
+      "revenue": 27505999872,
+      "profit_margin": 0.091000006,
+      "price_to_book": 6.071178,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 50.12,
+      "target_price": 70.25,
+      "analysts": 8,
+      "currency": "NOK",
+      "financial_currency": "NOK"
+    },
+    "AUTO.OL": {
+      "market_cap": 51534516224,
+      "pe": 32.270832,
+      "forward_pe": 24.352213,
+      "ev_ebitda": 203.482,
+      "ebitda": 256200000,
+      "revenue": 729600000,
+      "profit_margin": 0.23259,
+      "price_to_book": 3.6266642,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 11.309,
+      "target_price": 20.198378,
+      "analysts": 11,
+      "currency": "NOK",
+      "financial_currency": "USD"
+    }
+  },
   "errors": []
 }
