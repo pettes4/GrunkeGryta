@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:03:37Z",
+  "updated": "2026-12-12T23:02:40Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -154,14 +154,6 @@
       "published": "2026-12-10T16:59:53Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
-      "published": "2026-12-10T10:07:46Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Har spuddet Purzel",
@@ -226,12 +218,12 @@
       "published": "2026-12-09T05:40:46Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
-      "published": "2026-12-08T13:38:11Z"
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Kjøper aksjer for 70 millioner i Protector",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjZVVXA0MlBwLWYzVnFNTzdhNENremFOT0x5VnloNWRzT3FlWEZ6YXRrbzVYLU5SREhReFhUbVBZVlgtVlBJSDVDSmpoSWdfdGhSMFZiZzJzQXZtd2lFejJPc1VxNkhTSEV1RmotamhiYjNZcnNNV19BVlJwODN2TFJwckZMcVBCWkwtY0ZJZWxvaXFHWnJzSGZ5VVU?oc=5",
+      "published": "2026-12-08T15:56:20Z"
     },
     {
       "ticker": "VAR.OL",
@@ -306,6 +298,14 @@
       "published": "2026-12-07T05:23:36Z"
     },
     {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Børsgruppen USN til topps",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
+      "published": "2026-12-06T14:35:04Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
@@ -348,10 +348,10 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
+      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
-      "published": "2026-12-04T12:48:43Z"
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
+      "published": "2026-12-04T15:39:35Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -384,14 +384,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc05QdG1LT21sM1ZocUNrbGladzV1aTlTaHE3NjI3VzVES1pMb0xzRTRsWWI4UnJvTkhXSzJzQkFDeGVuQzk4RHh3bWhrQVRLUURuemhmTnFTS1BQZUV3VDM2VDl3TzN4czZxTkt6ZTV6X2dWV0c2UnVhcHpuS0FOM0FrQWxYSXVURlRPRlhiNE5lYjFkT2ZKazgwVC0?oc=5",
       "published": "2026-12-04T08:04:35Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
-      "published": "2026-12-04T07:56:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -442,6 +434,14 @@
       "published": "2026-12-01T11:26:33Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Paretos portfölj fylls med fyra nya aktier",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VXy03ZmFLc3AzbXlMbkNJMnFING5BMm9FTFc0bWFLbGlXNUZPRllRLUtFbk55NmRIMUpOTVVNODVWZlJudEdkdjFZM0YxdjVJZy04X1c2dkpGajY4NktFVmpCQUdKemhqTTVCRXhCaTZnalMz?oc=5",
+      "published": "2026-12-01T08:01:40Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian-utspillene tilsynet reagerer på: – Sensitivt (+)",
@@ -474,5 +474,7 @@
       "published": "2026-11-29T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "NOVO-B.CO: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
+  ]
 }
