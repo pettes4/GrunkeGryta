@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:24:04Z",
+  "updated": "2026-12-12T09:19:22Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -32,6 +32,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSmwzb1lEWmI5cGgtY193MzZfMGFYNVNwOFc2NW5Oa0lEaU1EZ2VJSC1yRE96UGwza2stb2Q4VVRQZ21kc0hqME1ydkpRUzZjQ2cwQklyVTBMVEM1dmk0dlhkbmtqbkdyMHd3bzQza2hzYTM2WExxMkFoZXpqSzBuRmJ6T0RnRUNjcGpYODI3OE0tLU1BeHNBcm1NRjhPT0lTWUNCeUxqVlhYdDZ3c1k4eTBCY3VCM3FUOG50QmxTZWFSaDlQemY3MWtjdDhxQzdLTWt0MmFpenlOX3JTcnpF?oc=5",
       "published": "2026-12-11T14:37:00Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Afv-portföljen i maj: Bättre än index",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
+      "published": "2026-12-11T12:04:49Z"
     },
     {
       "ticker": "STRO.OL",
@@ -90,14 +98,6 @@
       "published": "2026-12-11T07:29:02Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "(+) Nå er datoen klar: Wegovy-pillen kommer til Norge",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09fSmlEak95SXZ3aVdjUm1FejJudGc2WVUtMFhnM3NDeTBia0t5ZldFUzYwX1BNVlJ6VmMtOW5EVTk5anFpdktxTjRxR1NTRnR6Qm1oZ1FfSnMwSmlSX3gwUXVmeGRqMlZmLTYyWG4xVTh2WHNYdzVLYTJUUXVoVm16V1UtcS1WcGpoOVduZw?oc=5",
-      "published": "2026-12-11T07:06:51Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Analytiker Andreas Grimsmo mener fornybaraksje har 130 prosent oppside",
@@ -112,6 +112,14 @@
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnpCdDM2WHRjdE5ac0dPUFJ2YmVQaFJkNU9JQ09GLXhkUUZYd2ZWY2R1c0QtQzZIWmJ6MWNpMEJwUlNQSFB5M0dhOHVyZkNoOGdEbmNscGtncGtMeENKYUo5RDU0Z2dFMkJXdkFZQldsTzdqWm9VVTROeVdER1duR1d1SGNNNTgycEhJ?oc=5",
       "published": "2026-12-10T17:56:04Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "(+) Nå er datoen klar: Wegovy-pillen kommer til Norge",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09fSmlEak95SXZ3aVdjUm1FejJudGc2WVUtMFhnM3NDeTBia0t5ZldFUzYwX1BNVlJ6VmMtOW5EVTk5anFpdktxTjRxR1NTRnR6Qm1oZ1FfSnMwSmlSX3gwUXVmeGRqMlZmLTYyWG4xVTh2WHNYdzVLYTJUUXVoVm16V1UtcS1WcGpoOVduZw?oc=5",
+      "published": "2026-12-10T17:00:00Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -418,6 +426,14 @@
       "published": "2026-12-03T15:29:31Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: SB1 MARKETS NEDJUSTERER KURSMÅL TIL 20 (21)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEg2TWNYQ1BsNEd1djNSZ2xGYXlVRGpldW9WbGJ6NlNpMEp5ajFXeGx0ZTNwR1BDZUl4Y2VnLXhTZ1pVNUFfYWh5YmV2QTE1WDBtcVdrQ19HQ0xQOHp4Ukhydjl6cU0zclBZLV8tRHhkR01na1FYZ3QxekFTTTg2NGFfZnc4akVYYWNkNFlwLWhxa28xRHFmajlRSE12ZGFHeXdGejRZTFRnRlE?oc=5",
+      "published": "2026-12-03T07:49:10Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Dagens stora test av familjespel 2026",
@@ -448,14 +464,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
       "published": "2026-12-01T11:26:33Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Paretos portfölj fylls med fyra nya aktier",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VXy03ZmFLc3AzbXlMbkNJMnFING5BMm9FTFc0bWFLbGlXNUZPRllRLUtFbk55NmRIMUpOTVVNODVWZlJudEdkdjFZM0YxdjVJZy04X1c2dkpGajY4NktFVmpCQUdKemhqTTVCRXhCaTZnalMz?oc=5",
-      "published": "2026-12-01T08:01:40Z"
     },
     {
       "ticker": "NAS.OL",
