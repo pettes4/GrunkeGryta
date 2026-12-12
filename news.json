@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-12T13:15:03Z",
+  "updated": "2026-12-12T14:59:33Z",
   "items": [
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec bygger nytt batteriprosjekt til 1,2 milliarder i Sør-Afrika",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2wwRGNEWkV2bnUySnpFa0NIVzNpSTl4dEF0Y3EwUGMteW9EU2xsbXpZS1pKeFNDbDJRRGRXcGg5ZGtVbThLTHlBaUpNRkIyeDNlTi1jdE9xS3JsNkRBZGdUQ0tkSkl2V0czWktKekxuVzNsNlZLMDFOeGxGdENsbzlfUFkzMkFRdmhoRXJ2eFQzNWJLWlFpTm9fNUQycDMzZTY5LUItY2F4SHJZMC1LenBENGpUSEExVFNGRA?oc=5",
+      "published": "2026-12-12T14:48:56Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -58,6 +66,14 @@
       "published": "2026-12-11T11:14:47Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
+      "published": "2026-12-11T11:14:47Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "LUFTFART: PASSASJERTRAFIKKEN +2,8% ÅR/ÅR PÅ AVINORS LUFTHAVNER I NOVEMBER",
@@ -104,6 +120,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHF4QjJfZ2c3QmFjWGJOY2V2Z2x2Q2N0NURjU0wwRWNDR2JVandpRHZMckVUbG92SnlYZ3VLaFI4andNa2g1bVpRYjlKenVEbi1GLXVwc19OaDNGRzlYaEJ3UzZ4eElOMmowaENOeEp6Wjk0ZF9CLTBxVHhjRm50amtIaE1QYmx5blB3NGM5Zm0yS1Rmcmg2ZW9vaHhLTGV6Q3RHc3FHTWdjLUNfdnRWbVJlaEdVampGam10eXU0YjFTZw?oc=5",
       "published": "2026-12-11T05:27:51Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Slankemedisinen Wegovy kommer som pille i januar",
+      "source": "adressa.no",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUJiWk9FSU9nWG50MXEtbmxrR1Z0SUM2T2V2MHAweGN0QWY0Y1dBTHR2VkdmZEJkOGZUb1JJa3I5NUF1Y1E4SzRWZjU1MnQ1aVZ0aGpjMjR1SGEyWEIwQUpoNVBacGdqcHFsN2tfdjgzT2V1V0FXdkdKSWdRLUkwdFc0QjV5cWNPYl9ZSXEwbTNNNmF4eE5vYmMwd3hBdXM?oc=5",
+      "published": "2026-12-10T18:08:59Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -202,14 +226,6 @@
       "published": "2026-12-09T05:40:46Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Kjøper aksjer for 70 millioner i Protector",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjZVVXA0MlBwLWYzVnFNTzdhNENremFOT0x5VnloNWRzT3FlWEZ6YXRrbzVYLU5SREhReFhUbVBZVlgtVlBJSDVDSmpoSWdfdGhSMFZiZzJzQXZtd2lFejJPc1VxNkhTSEV1RmotamhiYjNZcnNNV19BVlJwODN2TFJwckZMcVBCWkwtY0ZJZWxvaXFHWnJzSGZ5VVU?oc=5",
-      "published": "2026-12-08T15:56:20Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
@@ -306,6 +322,14 @@
       "published": "2026-12-07T06:05:49Z"
     },
     {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Børsgruppen USN til topps",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
+      "published": "2026-12-06T14:35:04Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
@@ -338,20 +362,20 @@
       "published": "2026-12-05T08:25:52Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norsk økonomi i dag: Gjeldskamp i Hexagon Purus – forsvarsmillioner og brasiliansk batterisatsing",
-      "source": "inyheter.no",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1czUHlkVWFZX2hmSWthRndCSXgxdzJCVVNHSE8ycVJhVWJpVlR0c0xlbTkyMTVYbHpEeFpQS2pmeDFLZGtrejBrdmdBdlp6MWlXZ1VVYXltemJCckxQQklCVVI2WTNrNFlyLU9kMl90TUl5QVRKYkx5SDJhZEFVdWVScjc1X0lsTmhib3ZGVkFBYm9obFBiV1lLMkIyeUZOWFZpekVaUk1HSENEZlhQa25Tb2I5RWgzMUtBV0ZuZjc4MTVK?oc=5",
-      "published": "2026-12-05T05:39:45Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Oslo Børs flatt på ukens siste handelsdag – oljeaksjene synker",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjJUWXdSVWZFMHFJY2JhQS1VX056dmRZSy1BMGtJaUlRVFFOQ2tVZ0VjbVdfN1h2MUFBVTlseWMxVG45VUk5RzhpRTNmVS05U1V3ZTRKN1dNRExxTGVMemdDWVR4M0w2V0wwSWh4QlFZLVpGdEp6cFNOUllRaXlQSV8wSmtORXdKU1F5S3lRQ2lQRkwzMm9kd2JCbFZBMnQzYkdiWThpU2NqNjF5VHZpTXYzUk0?oc=5",
       "published": "2026-12-04T15:39:38Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
+      "published": "2026-12-04T15:39:35Z"
     },
     {
       "ticker": "NAS.OL",
@@ -376,14 +400,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
       "published": "2026-12-04T11:11:38Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
-      "published": "2026-12-04T07:56:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -412,26 +428,10 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "Novo Nordisk åpner autonomt KI-laboratorium og global bioteknologisk inkubator",
-      "source": "Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
-      "published": "2026-12-02T13:42:04Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
       "title": "Novo sier opp ansatte igjen i Danmark",
       "source": "MEDWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
       "published": "2026-12-02T12:19:59Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2h1NHdheElVSFB6SVZmQk1lVlg4anM3Wjg5MEVFUV9Jb0hxNzFFUXlPcWNoMm8tX1plMzRoZFBwWDJ0bFQ5NnBIeXZrT2daaUM2X291Ul8tUE80Smpyb0RCRmxxX0o5ZmN3REswWkxNTDlBZlRaMkV1a2M4d2toV2lnZjhPR1ZPUDV3WTJzNzl2VC05UDItYk5B?oc=5",
-      "published": "2026-12-02T07:43:05Z"
     },
     {
       "ticker": "STRO.OL",
