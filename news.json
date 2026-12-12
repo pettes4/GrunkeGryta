@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:03:20Z",
+  "updated": "2026-12-12T13:15:03Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -196,14 +196,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "OLJE: EIA SER BRENT-PRIS PÅ RUNDT USD 95 FATET I DESEMBER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHhWWmt6d2dBZmgzTFhiSmRpUGhFclFiU3hiNjRJaHNIX3llSTFIVUd6ZnVfQ0YxUVlMWUswb0ZXRnBFRGNuQ1lsNEJOZ0pwVS1TOUM1Y1RJZ2NsRlVHSlNuc2pHMk1wVE9lWFpWc1R5b2J5TTBUaTNMR05UMEphRF84bWFWUTNDTWh4ZDQxTXBiSGhQeFc0UktxSmY2bVBhX2FJM18zc0JPc1RV?oc=5",
-      "published": "2026-12-09T05:56:19Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Aker BP får oljearbeidere ut i Nordsjøen med båt etter lønnsavtale",
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Bc25hMHY1eEg1Q3FuMC1PR0hUbzZKS1c4bm1kZms4dUZ4N2Z3Umg1b2ZvZ2JFNVhnN29fcEE0OC1qYmlLS1dmbW96VG5aSExrdFRrT0VFMi1USDFCMnRLcTVRWW9HdUlyTUY0bA?oc=5",
@@ -248,6 +240,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
       "published": "2026-12-08T07:13:44Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI: BORET TØRT I «ANABELLE»-PROSPEKTET I NORDSJØEN",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTh0Q1k4UF9VZVJ5ZEhWUGlQYjFVOXkyNVNCRmpZM3dOWGRIS2dsS1ZyaFpnVmhEZ3NCWWhuemhGd3FkNDdVTnZTanl6d1gwcTJGMXdES3BqR0pxb2RtM3dzQ0hnRnpQTENfU1BPbENnUVd5ZzhMMDJGblBHNWFZQVpPbGhwanJKa1lQZk1kQjBjVDlrc3NaSnl1LUs0R1h1VmdDUjF4ZmlVT28?oc=5",
+      "published": "2026-12-08T07:00:34Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -306,22 +306,6 @@
       "published": "2026-12-07T06:05:49Z"
     },
     {
-      "ticker": "SMOP.OL",
-      "name": "Smartoptics Group",
-      "title": "Børsgruppen USN til topps",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
-      "published": "2026-12-06T14:35:04Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Når slankekultur pakkes inn i gavepapir",
-      "source": "Aftenposten",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
-      "published": "2026-12-06T07:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
@@ -354,14 +338,6 @@
       "published": "2026-12-05T08:25:52Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Lojalitet går före kompetens – forskarna visar varför",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tOGRfXzR3Uk1SU2ItWUJoMWZFNjNLMEsyTFpjY3FRRkp6dGFVWl9FRUFDdXVMa056MFl3cnoyVmZEcWNqUW41YmdzbEZRMjNaalAxUEpCaGNxYm92WFQxR3lfcGJPZFRsbjM4S1NBVS11YWtF?oc=5",
-      "published": "2026-12-05T07:12:11Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Norsk økonomi i dag: Gjeldskamp i Hexagon Purus – forsvarsmillioner og brasiliansk batterisatsing",
@@ -376,14 +352,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjJUWXdSVWZFMHFJY2JhQS1VX056dmRZSy1BMGtJaUlRVFFOQ2tVZ0VjbVdfN1h2MUFBVTlseWMxVG45VUk5RzhpRTNmVS05U1V3ZTRKN1dNRExxTGVMemdDWVR4M0w2V0wwSWh4QlFZLVpGdEp6cFNOUllRaXlQSV8wSmtORXdKU1F5S3lRQ2lQRkwzMm9kd2JCbFZBMnQzYkdiWThpU2NqNjF5VHZpTXYzUk0?oc=5",
       "published": "2026-12-04T15:39:38Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
-      "published": "2026-12-04T15:39:35Z"
     },
     {
       "ticker": "NAS.OL",
@@ -408,6 +376,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
       "published": "2026-12-04T11:11:38Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
+      "published": "2026-12-04T07:56:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -436,6 +412,14 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
+      "title": "Novo Nordisk åpner autonomt KI-laboratorium og global bioteknologisk inkubator",
+      "source": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
+      "published": "2026-12-02T13:42:04Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
       "title": "Novo sier opp ansatte igjen i Danmark",
       "source": "MEDWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
@@ -456,6 +440,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
       "published": "2026-12-01T11:26:33Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Paretos portfölj fylls med fyra nya aktier",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VXy03ZmFLc3AzbXlMbkNJMnFING5BMm9FTFc0bWFLbGlXNUZPRllRLUtFbk55NmRIMUpOTVVNODVWZlJudEdkdjFZM0YxdjVJZy04X1c2dkpGajY4NktFVmpCQUdKemhqTTVCRXhCaTZnalMz?oc=5",
+      "published": "2026-12-01T08:01:40Z"
     },
     {
       "ticker": "NAS.OL",
@@ -482,7 +474,5 @@
       "published": "2026-11-29T08:00:00Z"
     }
   ],
-  "errors": [
-    "NAS.OL: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
