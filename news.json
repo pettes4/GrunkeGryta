@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:59:08Z",
+  "updated": "2026-12-12T12:03:20Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -436,10 +436,10 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "Novo Nordisk åpner autonomt KI-laboratorium og global bioteknologisk inkubator",
-      "source": "Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
-      "published": "2026-12-02T13:42:04Z"
+      "title": "Novo sier opp ansatte igjen i Danmark",
+      "source": "MEDWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
+      "published": "2026-12-02T12:19:59Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -482,5 +482,7 @@
       "published": "2026-11-29T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "NAS.OL: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
+  ]
 }
