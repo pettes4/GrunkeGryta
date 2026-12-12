@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:18:13Z",
+  "updated": "2026-12-12T07:24:04Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -104,14 +104,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHF4QjJfZ2c3QmFjWGJOY2V2Z2x2Q2N0NURjU0wwRWNDR2JVandpRHZMckVUbG92SnlYZ3VLaFI4andNa2g1bVpRYjlKenVEbi1GLXVwc19OaDNGRzlYaEJ3UzZ4eElOMmowaENOeEp6Wjk0ZF9CLTBxVHhjRm50amtIaE1QYmx5blB3NGM5Zm0yS1Rmcmg2ZW9vaHhLTGV6Q3RHc3FHTWdjLUNfdnRWbVJlaEdVampGam10eXU0YjFTZw?oc=5",
       "published": "2026-12-11T05:27:51Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Slankemedisinen Wegovy kommer som pille i januar",
-      "source": "adressa.no",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUJiWk9FSU9nWG50MXEtbmxrR1Z0SUM2T2V2MHAweGN0QWY0Y1dBTHR2VkdmZEJkOGZUb1JJa3I5NUF1Y1E4SzRWZjU1MnQ1aVZ0aGpjMjR1SGEyWEIwQUpoNVBacGdqcHFsN2tfdjgzT2V1V0FXdkdKSWdRLUkwdFc0QjV5cWNPYl9ZSXEwbTNNNmF4eE5vYmMwd3hBdXM?oc=5",
-      "published": "2026-12-10T18:08:59Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -253,7 +245,7 @@
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
-      "source": "Dagens Næringsliv",
+      "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T02:01:00Z"
     },
@@ -312,6 +304,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
       "published": "2026-12-06T14:35:04Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Når slankekultur pakkes inn i gavepapir",
+      "source": "Aftenposten",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
+      "published": "2026-12-06T07:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -402,14 +402,6 @@
       "published": "2026-12-04T07:56:18Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "NORWEGIAN: RPK +1% I NOVEMBER, ASK -0,2%, YIELD 0,86 KRONER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaml3QnFTazI3eVVWZ09rcktiMEhMWndTbnhOQnNUZzF4WFVFNGcwcnpLcjdQamMzOGpqZC1jMHdMMENLMXhXUE45dkROajFZS0Z2NGpIRzR6LWktdzkyeWpjNW4wTmNUemJLSTN0bDVOM3dOa1Y0UU1BZDBBSUFiTm96Sy1aMzNRMURxRG5yWmpkSjZ6NG1xR1JFRTN0VWFyQVhKRnc3Zw?oc=5",
-      "published": "2026-12-04T07:11:20Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Flygresandet på samma nivå som i fjol",
@@ -424,14 +416,6 @@
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: SB1 MARKETS NEDJUSTERER KURSMÅL TIL 20 (21)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEg2TWNYQ1BsNEd1djNSZ2xGYXlVRGpldW9WbGJ6NlNpMEp5ajFXeGx0ZTNwR1BDZUl4Y2VnLXhTZ1pVNUFfYWh5YmV2QTE1WDBtcVdrQ19HQ0xQOHp4Ukhydjl6cU0zclBZLV8tRHhkR01na1FYZ3QxekFTTTg2NGFfZnc4akVYYWNkNFlwLWhxa28xRHFmajlRSE12ZGFHeXdGejRZTFRnRlE?oc=5",
-      "published": "2026-12-03T07:49:10Z"
     },
     {
       "ticker": "ASMDEE-B.ST",

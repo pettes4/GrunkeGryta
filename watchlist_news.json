@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:18:21Z",
+  "updated": "2026-12-12T07:24:32Z",
   "items": [
     {
       "ticker": "ASML",
@@ -232,6 +232,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "100 norske banker: Disse har lavest kapitalkrav",
+      "source": "FinansWatch.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fSjJvZWR6M3BoeU9hWnRqb2NIRWRGT0ZhY2VacnZHSVFjYzVSWlBSRkdnVFVvN1pIaTBDbjFOa2kzOGtRc0Q5RDc3Ty1BTTJZeURyY0hDZ0hqTXNJZVcwOHBRcmJGUQ?oc=5",
+      "published": "2026-11-30T06:13:54Z"
     },
     {
       "ticker": "PARB.OL",
