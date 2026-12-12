@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:59:26Z",
+  "updated": "2026-12-12T01:22:35Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -236,18 +236,18 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Tredje tørre brønn på fem uker for Vår Energi",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoTmtxa0NGTDlzLXVwWGJfcGd1R0owQkFVVHlqMzZUX1B6S3pnUVVBTzd5NGxjSFJOT2Z0OU5UMVZTX3UxbEJURFl6Sk5yaUdxRFVTWjdLdlJ6YzdORXdWbGZIWC1RYUZPeUtaQQ?oc=5",
-      "published": "2026-12-08T08:58:55Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Boret tørt i Anabelle",
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
       "published": "2026-12-08T08:41:21Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Equinor betaler over 600.000 i skatt i minuttet",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVFhEeUpBZXpUWmpFY1pDeUs1Z0tvR2ZiQjhDVmJjbFhHcUZ6VFRZVmd1QUVVVUNmSFN0MkdlYW9iYV9lT3RGQkxfcFN1Zl9XY0hNcGVBeElBX2RMRFBrcDI4eEt6RGVjU051Mw?oc=5",
+      "published": "2026-12-08T07:25:37Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -392,14 +392,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
       "published": "2026-12-04T11:11:38Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Oljeaksjene faller på Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFd1YXdfMDVreTJUXzJkWWpTbzhreG5oWEtYVVNmN1A1Tmp2SExtdVJOSHdmSGtyVlNBTENTMWpCb2t1c2l6UFhld3IzeUs2Wk1fdENfd0dNSFZadmhKV1BFdVpacWotbVplaFhyYWRZTkJ0bmFfZllJZTZrR1JQZnNwaVFIcXBibjN1V0VR?oc=5",
-      "published": "2026-12-04T10:55:58Z"
     },
     {
       "ticker": "NAS.OL",
