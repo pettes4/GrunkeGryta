@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:19:22Z",
+  "updated": "2026-12-12T10:59:08Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -380,6 +380,14 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
+      "published": "2026-12-04T15:39:35Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
@@ -402,14 +410,6 @@
       "published": "2026-12-04T11:11:38Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
-      "published": "2026-12-04T07:56:18Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Flygresandet på samma nivå som i fjol",
@@ -426,14 +426,6 @@
       "published": "2026-12-03T15:29:31Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: SB1 MARKETS NEDJUSTERER KURSMÅL TIL 20 (21)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEg2TWNYQ1BsNEd1djNSZ2xGYXlVRGpldW9WbGJ6NlNpMEp5ajFXeGx0ZTNwR1BDZUl4Y2VnLXhTZ1pVNUFfYWh5YmV2QTE1WDBtcVdrQ19HQ0xQOHp4Ukhydjl6cU0zclBZLV8tRHhkR01na1FYZ3QxekFTTTg2NGFfZnc4akVYYWNkNFlwLWhxa28xRHFmajlRSE12ZGFHeXdGejRZTFRnRlE?oc=5",
-      "published": "2026-12-03T07:49:10Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Dagens stora test av familjespel 2026",
@@ -444,10 +436,10 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "Novo sier opp ansatte igjen i Danmark",
-      "source": "MEDWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
-      "published": "2026-12-02T12:19:59Z"
+      "title": "Novo Nordisk åpner autonomt KI-laboratorium og global bioteknologisk inkubator",
+      "source": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
+      "published": "2026-12-02T13:42:04Z"
     },
     {
       "ticker": "NELLY.ST",
