@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:23:27Z",
+  "updated": "2026-12-12T05:18:13Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -32,14 +32,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSmwzb1lEWmI5cGgtY193MzZfMGFYNVNwOFc2NW5Oa0lEaU1EZ2VJSC1yRE96UGwza2stb2Q4VVRQZ21kc0hqME1ydkpRUzZjQ2cwQklyVTBMVEM1dmk0dlhkbmtqbkdyMHd3bzQza2hzYTM2WExxMkFoZXpqSzBuRmJ6T0RnRUNjcGpYODI3OE0tLU1BeHNBcm1NRjhPT0lTWUNCeUxqVlhYdDZ3c1k4eTBCY3VCM3FUOG50QmxTZWFSaDlQemY3MWtjdDhxQzdLTWt0MmFpenlOX3JTcnpF?oc=5",
       "published": "2026-12-11T14:37:00Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Afv-portföljen i maj: Bättre än index",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
-      "published": "2026-12-11T12:04:49Z"
     },
     {
       "ticker": "STRO.OL",
@@ -112,6 +104,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHF4QjJfZ2c3QmFjWGJOY2V2Z2x2Q2N0NURjU0wwRWNDR2JVandpRHZMckVUbG92SnlYZ3VLaFI4andNa2g1bVpRYjlKenVEbi1GLXVwc19OaDNGRzlYaEJ3UzZ4eElOMmowaENOeEp6Wjk0ZF9CLTBxVHhjRm50amtIaE1QYmx5blB3NGM5Zm0yS1Rmcmg2ZW9vaHhLTGV6Q3RHc3FHTWdjLUNfdnRWbVJlaEdVampGam10eXU0YjFTZw?oc=5",
       "published": "2026-12-11T05:27:51Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Slankemedisinen Wegovy kommer som pille i januar",
+      "source": "adressa.no",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUJiWk9FSU9nWG50MXEtbmxrR1Z0SUM2T2V2MHAweGN0QWY0Y1dBTHR2VkdmZEJkOGZUb1JJa3I5NUF1Y1E4SzRWZjU1MnQ1aVZ0aGpjMjR1SGEyWEIwQUpoNVBacGdqcHFsN2tfdjgzT2V1V0FXdkdKSWdRLUkwdFc0QjV5cWNPYl9ZSXEwbTNNNmF4eE5vYmMwd3hBdXM?oc=5",
+      "published": "2026-12-10T18:08:59Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -244,10 +244,10 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Equinor betaler over 600.000 i skatt i minuttet",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVFhEeUpBZXpUWmpFY1pDeUs1Z0tvR2ZiQjhDVmJjbFhHcUZ6VFRZVmd1QUVVVUNmSFN0MkdlYW9iYV9lT3RGQkxfcFN1Zl9XY0hNcGVBeElBX2RMRFBrcDI4eEt6RGVjU051Mw?oc=5",
-      "published": "2026-12-08T07:25:37Z"
+      "title": "Vår Energi boret tørt i Nordsjøen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
+      "published": "2026-12-08T07:13:44Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -444,14 +444,6 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "Novo Nordisk åpner autonomt KI-laboratorium og global bioteknologisk inkubator",
-      "source": "Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDJSWklHdVI1Z2tTSjlrUUtJYzA1X0V1c3hHNFZKYUNsSU0xVDluUXdSbi05dDJRM2FPOTE3YkNZOEdValBfUkVtcWxpVXRvNnRqcWVmYml0VEZtOW1lamFfLXhVb1JNMWhIcXZSWFpZQ2VJU18tWDFmOE5tbkxYV3FlUzFadEgyc1FRU2hjbXdFUlZJ?oc=5",
-      "published": "2026-12-02T13:42:04Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
       "title": "Novo sier opp ansatte igjen i Danmark",
       "source": "MEDWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaG1ibEs1U085NnNvM0ZUN2gtTmhqRWlmWk9uUm1YY1lJTzVBc3ZIZUlCSU95NUE2a1RlMHZzT2hWd2hXWUdpYS1TRF9mSWh1Z21MQjhEeGR1Ul9UcVFJZmloU3hUT3N1SmdaTm12TXA1R1ZrUHc?oc=5",
@@ -472,6 +464,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
       "published": "2026-12-01T11:26:33Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Paretos portfölj fylls med fyra nya aktier",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VXy03ZmFLc3AzbXlMbkNJMnFING5BMm9FTFc0bWFLbGlXNUZPRllRLUtFbk55NmRIMUpOTVVNODVWZlJudEdkdjFZM0YxdjVJZy04X1c2dkpGajY4NktFVmpCQUdKemhqTTVCRXhCaTZnalMz?oc=5",
+      "published": "2026-12-01T08:01:40Z"
     },
     {
       "ticker": "NAS.OL",
