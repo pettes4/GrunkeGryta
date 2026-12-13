@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:14:41Z",
+  "updated": "2026-12-13T13:11:29Z",
   "items": [
     {
       "ticker": "ASML",
@@ -226,5 +226,12 @@
       "published": "2026-11-30T06:13:54Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "PARB.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "DDRIL.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "NDRA: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "ASML: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "KMAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "AUTO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
+  ]
 }

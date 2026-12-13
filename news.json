@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:14:33Z",
+  "updated": "2026-12-13T13:10:39Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -482,5 +482,17 @@
       "published": "2026-12-01T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "ASMDEE-B.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "ATEA.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "DFENS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "NELLY.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "NAS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "NOVO-B.CO: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "PROT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "SCATC.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "SMOP.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "STRO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "VAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
+  ]
 }
