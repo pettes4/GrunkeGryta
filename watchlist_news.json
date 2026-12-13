@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:32:40Z",
+  "updated": "2026-12-13T03:40:34Z",
   "items": [
     {
       "ticker": "ASML",
@@ -10,20 +10,20 @@
       "published": "2026-12-12T16:12:02Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Houston vs Washington: 4th Quarter Both Teams to Score",
-      "source": "Coinbase",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FNG1HZnE4T3ZiUG9LeW5pRXEwWVVlSU5PeGJSNEpPV2dIbjRBQ1RDVWRDNXJJUEJ4bnp5TW9odVdSUkpMdVdsUTQwcjhLc2lweGk3bU9BbEtYSFk4ak1oMDZGcXA0M3VNU21qaTFvM29vWjMtT0Y0?oc=5",
-      "published": "2026-12-12T13:55:43Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Netherlands Urges EU to Oppose U.S. Match Act Threatening ASML China Sales",
       "source": "Briefs Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYk9ocFhKTHRKMU1WQnplczdlTWVTUWpuYlJocjR0clFRQTJHdEdYMEFuZU9uVTRhTWNNUmJ2dnVIVEtVdVBYeVVjRHEwQWFmVG1TTlhkMW5aVkhyWFdmZE5uZ1hpX0JvWHZhb2tZeUtUOXFDTU1zZFJHek83RWtOVmdDZXlJNnBwRjJzTXJQM3R2Zw?oc=5",
       "published": "2026-12-11T22:42:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASML) Stock Up 5.3% and Still Undervalued -- GF Score: 98/100",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWRNdUItcFgwdlU1TkoyZlBBVkxuaDdEQ09jVXREaUlHMzUzLVdTLTlzREc3YzhaeWhNU2x4a0p5Q185TDJsRmhFWnVYTUNJaU1tZ1dQajNiUTJnZU1kQk1ZeDg3bk9VSlZsUWV2SldQWTNuNnQtSVQzcENYTnpHR3RDZFcwZnpGczNXczk5cmtBcWhqWGx6cGc5ZWowMURRWUg4al9WMnduUWFW?oc=5",
+      "published": "2026-12-11T22:34:52Z"
     },
     {
       "ticker": "ASML",
@@ -80,14 +80,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOU1MTDN6MlFPZ283elZtQk5oRG1JanZkdEt2NC1iUm1tQkQ3elhxcG1LREZkYjl6dHNmNkZCWWFPcExnUl9acGlJQzFHMjJQVmVMaWNfeG5FTThfdVRWM0RKVHdCQUlIdWdCejJOZzExNk9kVUk2NzVLMTZpSVFmcXE3c2M1X291UXl0MXVza0VyTF9iTTNZejYwMFAxbFRETnc?oc=5",
       "published": "2026-12-10T21:51:12Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML (ASML) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdjRmVjdvWU9UTi1vN3JULUdUTjdaN2ZVR3RPQWFGbnNYVWduTnpodGFteFVySWlUVTJVQm5sLWZyUmZSRTE0bmxtTzFMSmFfVTkwSVRmc1BOQ2VHa3VqSjZTYnp2RDFhakIyaUFGZjEyOEpsTXNwSDYtWDlFZm92cUdmemx6YjA1ak8zenk3cEFZMnRpTU9GWmtkaTI?oc=5",
-      "published": "2026-12-10T21:50:03Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -212,17 +204,17 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
     },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T10:00:00Z"
     },
     {
