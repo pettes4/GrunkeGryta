@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:05:20Z",
+  "updated": "2026-12-13T06:45:25Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -76,7 +76,7 @@
     "NDRA": {
       "market_cap": 6141836,
       "forward_pe": -1.3470395,
-      "ev_ebitda": -0.682,
+      "ev_ebitda": -0.722,
       "ebitda": -6958493,
       "profit_margin": 0.0,
       "price_to_book": 1.1807958,
@@ -91,20 +91,20 @@
       "market_cap": 506095861760,
       "pe": 32.406464,
       "forward_pe": 20.512772,
-      "ev_ebitda": 1639.562,
+      "ev_ebitda": 1726.506,
       "ebitda": 16181000192,
       "revenue": 39473500160,
       "profit_margin": 0.34135,
       "price_to_book": 1127.5005,
       "dividend_yield": 0.0070999996,
       "debt_to_equity": 8.897,
-      "target_price": 2064.4194,
+      "target_price": 2066.925,
       "analysts": 16,
       "currency": "USD",
       "financial_currency": "EUR"
     },
     "KMAR.OL": {
-      "pe": 20.59864,
+      "pe": 21.323944,
       "forward_pe": 17.444204,
       "ev_ebitda": 15.06,
       "ebitda": 3422000128,

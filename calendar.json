@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:05:16Z",
+  "updated": "2026-12-13T06:45:22Z",
   "events": [
     {
       "ticker": "DFENS.OL",
@@ -138,7 +138,7 @@
   "figures": {
     "ASMDEE-B.ST": {
       "market_cap": 39366782976,
-      "pe": 32.996033,
+      "pe": 32.607845,
       "ev_ebitda": 120.59,
       "ebitda": 330492000,
       "revenue": 1905062016,
@@ -146,7 +146,7 @@
       "price_to_book": 20.077267,
       "dividend_yield": 0.0109,
       "debt_to_equity": 35.904,
-      "target_price": 209.23747,
+      "target_price": 209.15015,
       "analysts": 8,
       "currency": "SEK",
       "financial_currency": "EUR"
@@ -169,12 +169,12 @@
     },
     "DFENS.OL": {
       "market_cap": 1719844736,
-      "forward_pe": 11.442706,
+      "forward_pe": 12.137311,
       "ev_ebitda": -1927.292,
       "ebitda": -1027000,
       "revenue": 257204000,
       "profit_margin": -0.62488,
-      "price_to_book": 0.71631855,
+      "price_to_book": 1.0610174,
       "dividend_yield": 0.0,
       "debt_to_equity": 28.937,
       "target_price": 18.0,
@@ -184,7 +184,7 @@
     },
     "NELLY.ST": {
       "market_cap": 913954112,
-      "pe": 7.5362325,
+      "pe": 7.518072,
       "forward_pe": 11.818182,
       "ev_ebitda": 6.973,
       "ebitda": 140100000,
@@ -199,7 +199,7 @@
     "NAS.OL": {
       "market_cap": 14920360960,
       "pe": 16.511627,
-      "forward_pe": 9.828078,
+      "forward_pe": 9.966031,
       "ev_ebitda": 6.274,
       "ebitda": 3348000000,
       "revenue": 38593998848,
@@ -230,7 +230,7 @@
     },
     "PROT.OL": {
       "market_cap": 43009495040,
-      "pe": 17.545332,
+      "pe": 17.711864,
       "forward_pe": 18.039013,
       "ev_ebitda": 5.249,
       "ebitda": 3585250048,
@@ -261,7 +261,7 @@
     },
     "SMOP.OL": {
       "market_cap": 5784685568,
-      "pe": 56.19048,
+      "pe": 55.66038,
       "forward_pe": 28.568264,
       "ev_ebitda": 335.4,
       "ebitda": 17243000,
@@ -292,8 +292,8 @@
     },
     "VAR.OL": {
       "market_cap": 115547561984,
-      "pe": 7.489324,
-      "forward_pe": 7.1586924,
+      "pe": 7.2319584,
+      "forward_pe": 7.4269147,
       "ev_ebitda": 10.63,
       "ebitda": 10196899840,
       "revenue": 12118299648,
