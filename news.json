@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-13T13:10:39Z",
+  "updated": "2026-12-13T15:00:28Z",
   "items": [
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Søndagens aksjetips: Gyllent kryss i Protector Forsikring",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1k0cXlBcGowNzZiWjdUZGdBUTFCZHl2emVFVU0zZzEzaUZKeThlcURKOUFENk5ocU1oRVQ3ZEhYRmcyT2JFNGRfa3hkRGJPNW11VVdCaWM4cHJuNHNpMFZkeWhjODFHdmU1ZFlTZ1BkRGJ4NWVsVXhja3J3cnFYLXdBN2pXTE5XVFluWTRINlRjcTllcHFzbEZ1a3YtZ1ByNUo0U0N6M2s3Ujhxc05n?oc=5",
+      "published": "2026-12-13T14:01:55Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -76,14 +84,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
-      "published": "2026-12-11T11:14:47Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
       "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
@@ -356,6 +356,14 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
+      "published": "2026-12-04T15:39:35Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
@@ -482,17 +490,5 @@
       "published": "2026-12-01T08:00:00Z"
     }
   ],
-  "errors": [
-    "ASMDEE-B.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "ATEA.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "DFENS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NELLY.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NAS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NOVO-B.CO: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "PROT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SCATC.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SMOP.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "STRO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "VAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
