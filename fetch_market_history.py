@@ -7,7 +7,7 @@ Fetch price history and write market_history.json + one chart file per stock in 
   portfolio_curve  The portfolio's value every week since the first deposit:
                    shares held that day x closing price x exchange rate + cash.
   year_start       The value on 31 December last year, for "Gain this year".
-  charts           Stock name -> chart file with daily prices, for the detail view.
+  charts           Stock name -> chart file with daily prices for the last 5 years, for the detail view.
 
 Where prices come from, per security:
   1. Yahoo Finance, using the ticker in tickers.csv, or else found by searching Yahoo for the ISIN.
@@ -39,6 +39,7 @@ from fetch_prices import BENCHMARKS, FX_SYMBOLS
 
 OUTPUT_FILE = "market_history.json"
 CHARTS_DIR = "charts"
+CHART_YEARS = 5          # how far back the price chart of each stock goes
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
 HISTORY_URL = ("https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
                "?period1={start}&period2={end}&interval=1d&events=div%2Csplit")
@@ -247,10 +248,10 @@ def main():
     prices, dividends = {}, {}
     for key, s in secs.items():
         held_now = s["shares"][-1][1] > 0
-        start = s["shares"][0][0] - timedelta(days=40)
-        if held_now:
-            start = min(start, today - timedelta(days=400))   # a full year of dividends, even if bought recently
-        end = today if held_now else min(today, s["shares"][-1][0] + timedelta(days=40))
+        # The chart in the detail view shows the last 5 years (longer if the first buy was earlier),
+        # up to today, also for stocks we have sold
+        start = min(s["shares"][0][0] - timedelta(days=40), today - timedelta(days=CHART_YEARS * 365))
+        end = today
         if not s["ticker"]:
             notes.append(f"{s['name']}: ingen ticker, bruker handelskurser")
             continue
