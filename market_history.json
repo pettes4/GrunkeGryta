@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:39:28Z",
+ "updated": "2026-12-14T19:33:34Z",
  "benchmarks": [
   {
    "symbol": "OSEBX.OL",
@@ -1478,9 +1478,14 @@
      1067737
     ],
     [
-     "2026-12-11",
+     "2026-12-14",
      667683,
-     1031660
+     1042089
+    ],
+    [
+     "2026-12-14",
+     667683,
+     1042089
     ]
    ]
   },
@@ -2961,9 +2966,14 @@
      975372
     ],
     [
-     "2026-12-11",
+     "2026-12-14",
      667683,
-     956541
+     962427
+    ],
+    [
+     "2026-12-14",
+     667683,
+     962427
     ]
    ]
   },
@@ -4444,9 +4454,14 @@
      871756
     ],
     [
-     "2026-12-11",
+     "2026-12-14",
      667683,
-     849118
+     854394
+    ],
+    [
+     "2026-12-14",
+     667683,
+     854394
     ]
    ]
   }
@@ -5262,7 +5277,7 @@
   ],
   [
    "2025-03-14",
-   826603
+   825743
   ],
   [
    "2025-03-21",
@@ -5675,6 +5690,7 @@
   "Grieg Seafood": "charts/grieg-seafood.json",
   "Actic Group": "charts/actic-group.json",
   "NRC Group": "charts/nrc-group.json",
+  "EAM SOLAR ASA": "charts/eam-solar-asa.json",
   "Eutelsat Communications SA": "charts/eutelsat-communications-sa.json",
   "Salmon Evolution": "charts/salmon-evolution.json",
   "Equinor": "charts/equinor.json",
@@ -5708,6 +5724,34 @@
   "Protector Forsikring": {
    "currency": "NOK",
    "per_share": [
+    [
+     "2022-02-09",
+     3.0
+    ],
+    [
+     "2022-04-08",
+     7.0
+    ],
+    [
+     "2022-05-04",
+     1.5
+    ],
+    [
+     "2023-02-08",
+     6.0
+    ],
+    [
+     "2023-05-03",
+     2.0
+    ],
+    [
+     "2023-07-13",
+     2.0
+    ],
+    [
+     "2024-02-07",
+     5.0
+    ],
     [
      "2024-05-02",
      2.0
@@ -5753,6 +5797,38 @@
   "Vår Energi": {
    "currency": "NOK",
    "per_share": [
+    [
+     "2022-05-05",
+     0.827
+    ],
+    [
+     "2022-08-04",
+     1.025
+    ],
+    [
+     "2022-11-02",
+     1.225
+    ],
+    [
+     "2023-02-24",
+     1.226
+    ],
+    [
+     "2023-05-03",
+     1.148
+    ],
+    [
+     "2023-08-04",
+     1.091
+    ],
+    [
+     "2023-11-03",
+     1.204
+    ],
+    [
+     "2024-02-19",
+     1.136
+    ],
     [
      "2024-04-29",
      1.192
@@ -5803,6 +5879,26 @@
    "currency": "DKK",
    "per_share": [
     [
+     "2022-03-25",
+     3.45
+    ],
+    [
+     "2022-08-12",
+     2.125
+    ],
+    [
+     "2023-03-24",
+     4.075
+    ],
+    [
+     "2023-08-18",
+     3.0
+    ],
+    [
+     "2024-03-22",
+     6.4
+    ],
+    [
      "2024-08-15",
      3.5
     ],
@@ -5829,7 +5925,7 @@
    "per_share": [
     [
      "2026-09-25",
-     0.563756
+     0.566285
     ]
    ]
   },
@@ -5840,6 +5936,34 @@
   "Atea": {
    "currency": "NOK",
    "per_share": [
+    [
+     "2022-04-29",
+     2.75
+    ],
+    [
+     "2022-11-15",
+     2.75
+    ],
+    [
+     "2023-04-28",
+     3.125
+    ],
+    [
+     "2023-11-20",
+     3.125
+    ],
+    [
+     "2024-05-22",
+     3.5
+    ],
+    [
+     "2024-11-20",
+     3.5
+    ],
+    [
+     "2025-05-21",
+     3.5
+    ],
     [
      "2025-11-19",
      3.5
@@ -5858,6 +5982,18 @@
    "currency": "NOK",
    "per_share": [
     [
+     "2023-05-12",
+     0.5
+    ],
+    [
+     "2024-05-10",
+     0.5
+    ],
+    [
+     "2025-05-09",
+     0.6
+    ],
+    [
      "2026-05-08",
      0.6
     ]
@@ -5865,15 +6001,38 @@
   },
   "Nelly Group": {
    "currency": "SEK",
-   "per_share": []
+   "per_share": [
+    [
+     "2024-12-13",
+     0.83
+    ]
+   ]
   },
   "Scatec": {
    "currency": "NOK",
-   "per_share": []
+   "per_share": [
+    [
+     "2022-05-02",
+     2.54
+    ],
+    [
+     "2023-04-19",
+     1.94
+    ]
+   ]
   },
   "StrongPoint": {
    "currency": "NOK",
-   "per_share": []
+   "per_share": [
+    [
+     "2022-04-29",
+     0.8
+    ],
+    [
+     "2023-04-28",
+     0.9
+    ]
+   ]
   }
  },
  "found_tickers": {
@@ -5944,7 +6103,6 @@
   "Archer Limited Tegnignsrett: ingen ticker, bruker handelskurser",
   "Gram Car Carriers: ingen ticker, bruker handelskurser",
   "ENSURGE TEGNINGSRETT: ingen ticker, bruker handelskurser",
-  "EAM SOLAR ASA (EAM.OL): Yahoo-kurs stemmer ikke med handelskurser, bruker handelskurser",
   "Morrow Bank (MOBA.OL): HTTP Error 404: Not Found",
   "thyssenkrupp AG (TKA.DE): Yahoo-kurs stemmer ikke med handelskurser, bruker handelskurser",
   "MORROW BANK ASA ACCEPT: ingen ticker, bruker handelskurser"
