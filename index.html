@@ -221,6 +221,10 @@
       </table>
     </div>
   </div>
+  <div id="sd-news-block" hidden>
+    <h3>Nyheter</h3>
+    <ul class="news-list" id="sd-news"></ul>
+  </div>
 </dialog>
 
 <script src="key_figures.js"></script>
@@ -1196,6 +1200,13 @@ function openStock(key) {
   }
   document.getElementById("sd-breakdown").innerHTML = parts.join("");
   renderKeyFigures("sd-figures-block", "sd-figures", row ? keyFigures[row.ticker] : null);
+
+  // the newest headlines about this stock (news is only fetched for stocks we own)
+  const headlines = row ? news.filter((n) => n.ticker === row.ticker).slice(0, 6) : [];
+  document.getElementById("sd-news-block").hidden = headlines.length === 0;
+  document.getElementById("sd-news").innerHTML = headlines.map((n) => `
+    <li><a href="${safeLink(n.link)}" target="_blank" rel="noopener">${escapeHtml(n.title)}</a>
+      <div class="news-meta"><span>${escapeHtml(n.source)}</span><span>${timeAgo(new Date(n.published))}</span></div></li>`).join("");
 
   // label swaps/spin-offs by whether they added or removed shares of that security
   const heldBefore = {};
