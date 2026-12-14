@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:38:05Z",
+  "updated": "2026-12-14T14:52:49Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -7,7 +7,15 @@
       "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZG03MFNOaHRmNFpCRWF5bno2ZWFZeEc2a25qZWV1VFhaWWxnZTEzcF9MdmZ3X1EzeXNpM2NTV1JEUnNhRWVLMEtJNG13ZXZHdURSTmo2aGtDc0oybDY3VFp2U19jT1Z1MlY5bGRGR1ZSV2dqdnFqc1Ywbm1wUlNkYlQyc1hfTEVQU1ZYRmpEZy1pOTY3Mzh0WjJIZGVtWnN6LW4zd1lPaDlGWkdzOHBkS1h1b3R1YUlSRW51bk1vOHFBZ05DUVlaSWwtNERKcXRyY0Y1N3JaN2lBZw?oc=5",
-      "published": "2026-12-14T10:44:18Z"
+      "published": "2026-12-14T13:26:24Z"
+    },
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Børsmilliardær satser på årelangt tapsprosjekt: – Jeg elsker teknologien",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
+      "published": "2026-12-14T13:00:39Z"
     },
     {
       "ticker": "NAS.OL",
@@ -26,12 +34,52 @@
       "published": "2026-12-14T10:12:14Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "NORWEGIAN: VENTER NÅ Å FULLFØRE NLTG-OPPKJØPET I 1.KV 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnRjTjE2Y3BXMjh1MVJUU2k4UDZfbWxqMFNfTENCcU9MRFhSQ0hsUHQ1OUNkYXpDYnlEMl9EM2J5T0huNHhYVWNrR1Z3QVlyRzVjck5hYjgxRE5ZRU9FM0tMRVctMks1N2RreUI1T1luSlVGcjdkaE54RXJKMFFwNi1yUmVRdS1yYktmUUFJZXhRblNGS3BVQXppMGo2eExVTVlBOE1hNk92Skx5blE?oc=5",
+      "published": "2026-12-14T10:06:51Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Proposed acquisition of Nordic Leisure Travel Group (NLTG): European Commission filing and consideration shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
+      "published": "2026-12-14T10:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Hammerfest, Økonomi og næringsliv | Inger (45) er selskapets eneste pendler: – Vi vil knuse myten om «pendlerbyen»",
+      "source": "iFinnmark",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlFjaE84R1RLM3lTQlJiLUZVMWQydnFZM2tCWVU5WEpOLTFQR2N4cEdLOGFxMERUNnU0NTlqVVVQYWd3M2RJWkVwUWtIbTU2QXZISVd0aG8zVkRrbDBESTJTVnFxLVlKeGJNWGh0dGJEakV5WHh3UXdoUW5YTWZzNjE1bFJmRnM0UlFfLXl5V25DUDVaOUpNTWR6X25ia1Fqd3BVMDJCeGJrRzFHYnFr?oc=5",
+      "published": "2026-12-14T08:55:40Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Forvalter Arne Simensen anbefaler fire nordiske teknologiaksjer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRrNHpUN3psRGN3RHBJRUMwbUp0S2szaWxBSFBVQWdxSmVCNGh3UEdrdEx0SGNBcTdkNDVtOW40YTRkby1ZVHRLZWFIc3FueHp4V0NpR1BfZHF2ZUNHVllKYXBnOFd3Q3JiSUtFdzBYSFBialNYSXpvMlJ5S1NTSF9LYXY3RUdldVE4MmdnOE80S0dUX002dGFkcUlJNjMwcl9hVEY2azVZbTJQYWRUZW5sNDRzeFJ1?oc=5",
       "published": "2026-12-14T08:40:53Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: VEBJØRN ULSERØD UTNEVNT SOM VISE-CEO",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTliTnhRUm9iMTZjTU1QcFZvZjBQMjQxaENLQm5ReDNBdF92dkVVblhtb0lHSGh1bllneXlNb0RGd3ZyY01icUJUaG5pUHBsTEZLSFB4SjBJX05SWjFuTGd1ZVR1bnMxaHpfLW1JUlNjeS1aazRsZFNCVU0zaTFxNy14WWFkUjlYZWk2LVlrWW54b0draFdZWldOakF2S25pajNNMw?oc=5",
+      "published": "2026-12-14T07:37:23Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "DFENS: Fjord Defence Group appoints Vebjørn Ulserød as Deputy CEO",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLTZHRkhRLWRFcXg0aGdhd0FzcGdnSnVuQWt2U1l6d2docVNuNUtBajVwbEZPUmFDVmdjd2MzQlVodHpDUUlWckYzVmhyWUQzYXAxYUpZN2plZzYzSlpPaUp6bll5TVF6eVQzSjRuWnhuXzU5Qmhzb3hpTlcyaWZBaVJQaVNIeFF1Ym1mZnBlYXBtWVl2TlhwNDk4NlhoMmgtU1JhS0hOc0xsREFmQXc5dFZIUXpfRWJWMFp4cjVnVngzc3hsazZ5VWxfdUZrdldBQmN6cGdYc3hnckxLMzRhRV96Uk5tVXZTdVE?oc=5",
+      "published": "2026-12-14T07:33:01Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -120,6 +168,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSmwzb1lEWmI5cGgtY193MzZfMGFYNVNwOFc2NW5Oa0lEaU1EZ2VJSC1yRE96UGwza2stb2Q4VVRQZ21kc0hqME1ydkpRUzZjQ2cwQklyVTBMVEM1dmk0dlhkbmtqbkdyMHd3bzQza2hzYTM2WExxMkFoZXpqSzBuRmJ6T0RnRUNjcGpYODI3OE0tLU1BeHNBcm1NRjhPT0lTWUNCeUxqVlhYdDZ3c1k4eTBCY3VCM3FUOG50QmxTZWFSaDlQemY3MWtjdDhxQzdLTWt0MmFpenlOX3JTcnpF?oc=5",
       "published": "2026-12-11T14:37:00Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Afv-portföljen i maj: Bättre än index",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
+      "published": "2026-12-11T12:04:49Z"
     },
     {
       "ticker": "STRO.OL",
@@ -290,28 +346,12 @@
       "published": "2026-12-08T08:41:21Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi boret tørt i Nordsjøen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
-      "published": "2026-12-08T07:13:44Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
       "source": "Dagens Næringsliv",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T02:01:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
-      "source": "Dagens Næringsliv",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
-      "published": "2026-12-07T15:58:00Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -396,14 +436,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "Oljeaksjene faller på Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFd1YXdfMDVreTJUXzJkWWpTbzhreG5oWEtYVVNmN1A1Tmp2SExtdVJOSHdmSGtyVlNBTENTMWpCb2t1c2l6UFhld3IzeUs2Wk1fdENfd0dNSFZadmhKV1BFdVpacWotbVplaFhyYWRZTkJ0bmFfZllJZTZrR1JQZnNwaVFIcXBibjN1V0VR?oc=5",
-      "published": "2026-12-04T10:55:58Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
       "title": "FJORD DEFENCE: STARTER AKSJETILBAKEKJØPSPROGRAM PÅ INNTIL 10M",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGE3bVdtUnhyR3JQeUFfaHdQLVdZdUJfWFE3ZXJoQmV1YnU3Y3pKSFZwMXZJcFBYQ2c4MlNFeV9uVy16X21pSy11dFh4bVN5TGVyUVlIRWFpYXEzVnpSbjZLTFBlbVgtVUZKajdLWWEyOTFKRUIzZVdXdGp2Y1J2cTJwSmduc3daTXppdEkydmI1VXd3aFVzcDBNRXRXYy1lem1rWlU1ekRkVlVrWVVGNjNn?oc=5",
@@ -418,14 +450,6 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Oslo Børs flatt på ukens siste handelsdag – oljeaksjene synker",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjJUWXdSVWZFMHFJY2JhQS1VX056dmRZSy1BMGtJaUlRVFFOQ2tVZ0VjbVdfN1h2MUFBVTlseWMxVG45VUk5RzhpRTNmVS05U1V3ZTRKN1dNRExxTGVMemdDWVR4M0w2V0wwSWh4QlFZLVpGdEp6cFNOUllRaXlQSV8wSmtORXdKU1F5S3lRQ2lQRkwzMm9kd2JCbFZBMnQzYkdiWThpU2NqNjF5VHZpTXYzUk0?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
@@ -434,12 +458,12 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Rekordfulle fly:",
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Stigende kreditturo truer børsene",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXlnRURKcXZlYzc0X1BKRVV2ZDJlTjE3UDFzU3ZPN0hpLURLS3ZiQlVNblBrbDFjOHhmV1VFS1FxTWxOUmVlSy14bTlNNFpxb2cwMXJfUkNxYTdrMTE2RGcxS2JRZmJLZXFkeDY5RDNHeWdnUFJiNXVmOWZmWkN3MjdLeUI?oc=5",
-      "published": "2026-12-04T07:14:11Z"
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
+      "published": "2026-12-04T08:00:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -472,14 +496,6 @@
       "source": "Dagen",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2M2IyMVR4b3RTQ254eXdBN2xmMnZOYVlCcm9FZXdtb0NBYVhiVnFhQ3ViR2RIRnA4WTZBYWRXLVljNU1LbkhjY1BvX0JpdHhoWlppYkNyM1JjTlRHOUZfTXd2cFJyRHdHejd2VlNFa2dSeGJjWU0zWkhGckpwNDA?oc=5",
       "published": "2026-12-03T05:01:03Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Konkurransetilsynet med razzia hos Norwegian",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnlOWUhwV0pBUEktYzdhNGFBaXJXR3kwZ2k3TjBPX043cEtwUE9XVFRlVlhKMDNfS3psb3NCWG5QWXFxWEt3NWJ5d0RTMnp0NEJhbWszVzRCQVhpX2xCUXBncGp3eFdsa2EwVWdQMU9sdUROVmlyTWlZM0JSeFd4cHVUQmo3SnMyQ3VFZWl1M0xITXRHRXVCcmdyblVQQlZZOUgzbXlEeTV1LUU?oc=5",
-      "published": "2026-12-01T08:00:00Z"
     }
   ],
   "errors": []
