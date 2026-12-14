@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:45:25Z",
+  "updated": "2026-12-14T06:38:57Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -68,7 +68,7 @@
       "price_to_book": 2.1197872,
       "dividend_yield": 0.0,
       "debt_to_equity": 125.937,
-      "target_price": 3.1076875,
+      "target_price": 3.114303,
       "analysts": 2,
       "currency": "NOK",
       "financial_currency": "USD"
@@ -98,7 +98,7 @@
       "price_to_book": 1127.5005,
       "dividend_yield": 0.0070999996,
       "debt_to_equity": 8.897,
-      "target_price": 2066.925,
+      "target_price": 2065.3652,
       "analysts": 16,
       "currency": "USD",
       "financial_currency": "EUR"
@@ -129,7 +129,7 @@
       "price_to_book": 3.6266642,
       "dividend_yield": 0.0,
       "debt_to_equity": 11.309,
-      "target_price": 20.198378,
+      "target_price": 20.241375,
       "analysts": 11,
       "currency": "NOK",
       "financial_currency": "USD"

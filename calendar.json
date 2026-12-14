@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:45:22Z",
+  "updated": "2026-12-14T06:38:54Z",
   "events": [
     {
       "ticker": "DFENS.OL",
@@ -146,7 +146,7 @@
       "price_to_book": 20.077267,
       "dividend_yield": 0.0109,
       "debt_to_equity": 35.904,
-      "target_price": 209.15015,
+      "target_price": 209.29291,
       "analysts": 8,
       "currency": "SEK",
       "financial_currency": "EUR"
@@ -169,12 +169,12 @@
     },
     "DFENS.OL": {
       "market_cap": 1719844736,
-      "forward_pe": 12.137311,
+      "forward_pe": 11.442706,
       "ev_ebitda": -1927.292,
       "ebitda": -1027000,
       "revenue": 257204000,
       "profit_margin": -0.62488,
-      "price_to_book": 1.0610174,
+      "price_to_book": 0.71631855,
       "dividend_yield": 0.0,
       "debt_to_equity": 28.937,
       "target_price": 18.0,
@@ -184,7 +184,7 @@
     },
     "NELLY.ST": {
       "market_cap": 913954112,
-      "pe": 7.518072,
+      "pe": 7.5362325,
       "forward_pe": 11.818182,
       "ev_ebitda": 6.973,
       "ebitda": 140100000,
@@ -199,7 +199,7 @@
     "NAS.OL": {
       "market_cap": 14920360960,
       "pe": 16.511627,
-      "forward_pe": 9.966031,
+      "forward_pe": 9.828078,
       "ev_ebitda": 6.274,
       "ebitda": 3348000000,
       "revenue": 38593998848,
@@ -261,7 +261,7 @@
     },
     "SMOP.OL": {
       "market_cap": 5784685568,
-      "pe": 55.66038,
+      "pe": 56.19048,
       "forward_pe": 28.568264,
       "ev_ebitda": 335.4,
       "ebitda": 17243000,
@@ -270,7 +270,7 @@
       "price_to_book": 18.418179,
       "dividend_yield": 0.010199999,
       "debt_to_equity": 18.287,
-      "target_price": 73.57343,
+      "target_price": 73.73006,
       "analysts": 3,
       "currency": "NOK",
       "financial_currency": "USD"
@@ -292,8 +292,8 @@
     },
     "VAR.OL": {
       "market_cap": 115547561984,
-      "pe": 7.2319584,
-      "forward_pe": 7.4269147,
+      "pe": 7.489324,
+      "forward_pe": 7.1586924,
       "ev_ebitda": 10.63,
       "ebitda": 10196899840,
       "revenue": 12118299648,
@@ -301,7 +301,7 @@
       "price_to_book": 71.32785,
       "dividend_yield": 0.13,
       "debt_to_equity": 422.607,
-      "target_price": 54.70405,
+      "target_price": 54.8205,
       "analysts": 16,
       "currency": "NOK",
       "financial_currency": "USD"
