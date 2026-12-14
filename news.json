@@ -1,18 +1,34 @@
 {
-  "updated": "2026-12-14T14:52:49Z",
+  "updated": "2026-12-14T16:34:29Z",
   "items": [
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "SAS har funnet ny toppsjef",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX21hZDhmakdhdWlMY3BEbVdmZTBsX0NUM3BXajBWck1NS0RfUWxTY3dPeEVuTGIzdjhpempzeC04b25YQnNDZkxtTU5FckJyVkVpOXRoeklCQldLYnlmQWFMWDZGMmN1UGlYVUdSTUVaU0ZLNjBmSURnODVFTmcxWl9NanJIVmt2SGZJUHNfUG9tZTg?oc=5",
+      "published": "2026-12-14T15:28:52Z"
+    },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZG03MFNOaHRmNFpCRWF5bno2ZWFZeEc2a25qZWV1VFhaWWxnZTEzcF9MdmZ3X1EzeXNpM2NTV1JEUnNhRWVLMEtJNG13ZXZHdURSTmo2aGtDc0oybDY3VFp2U19jT1Z1MlY5bGRGR1ZSV2dqdnFqc1Ywbm1wUlNkYlQyc1hfTEVQU1ZYRmpEZy1pOTY3Mzh0WjJIZGVtWnN6LW4zd1lPaDlGWkdzOHBkS1h1b3R1YUlSRW51bk1vOHFBZ05DUVlaSWwtNERKcXRyY0Y1N3JaN2lBZw?oc=5",
-      "published": "2026-12-14T13:26:24Z"
+      "published": "2026-12-14T15:27:21Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Kjendisaksje til værs: Hele Blystad-familien deltar",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW9HNXNuM29EUGpZWHpKX1hFZUJSc0lFSnIyTTlqRHZGR05TX0g4MXZXTHUzQlZlWUtUdjRDMzVZZk02b2J3cFRQYmxnN25VWVdXaDlsbHN5U1dzci15WXBkUU9WaEQ2dVEtOTVxRm5JZ0UzcThlMFVaWmQ0dU53UlVrZldsTjZGTk1INlJLNnVVaTJjRlpQUHZNamNtRlAyYUE3dFFFT2ZzQ2c?oc=5",
+      "published": "2026-12-14T15:15:34Z"
     },
     {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
-      "title": "Børsmilliardær satser på årelangt tapsprosjekt: – Jeg elsker teknologien",
+      "title": "Børsmilliardær Thomas Ramm satser på årelangt tapsprosjekt",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
@@ -364,14 +380,6 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
-      "published": "2026-12-07T08:07:39Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
       "title": "SCATEC: TILDELT 180 MW BATTERILAGRINGSKAPASITET I BRASIL",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWh3TFpDekZKNHUzZTIwa0xBVmFHX1JZNmtYaTJkQ3FxVGRLQ1BwV2ZRSVh0d3g4UFNIaWNpZjByVXlxSHNHbEtyRllNdE5PcGdObXhETnRONnpJdlBCWnVpSzdaRzhqMFA4UnlxcGtfWVhFZWFRUjE2UzdGTW1pMHlzRmVVbkxJeWplNWtSRzBSZU9Ydmw0QXV2TmtOQTNqQ3h6eTJHU1ZiMUE?oc=5",
@@ -386,20 +394,20 @@
       "published": "2026-12-06T07:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Norwegian-sjef Karlsen om Ving-oppkjøpet: «Går det i dass, går det i dass»",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1RpcjRnckxWX2JVMXQxVEd2Sks4NXljek55a2NybFJLbm9CZjhiZEtmMVRkb0lpX25INVNGRkRScmg2bldOVlhBUEJ3QUNPMDFQQWFWYjNwNVF2MTZYLTVBTVFxa3pNb1gxNkRGVFdMUVBxRGxuVWxsREhlRXZBX3dkaFJmYk5SdHpPRllfQXNHTXhDeE1vNE1TWi1DY1RqUnNvUnNrY3BXZ0NBNEcybGdmQWlpMDdzWGNaOGZiZy1iUjFQYkluVVRVOHFzdw?oc=5",
-      "published": "2026-12-05T10:59:37Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Scatec: Sikrer sin første batteriavtale i Brasil",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
       "published": "2026-12-05T09:43:27Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Norwegian-sjef Karlsen om Ving-oppkjøpet: «Går det i dass, går det i dass»",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1RpcjRnckxWX2JVMXQxVEd2Sks4NXljek55a2NybFJLbm9CZjhiZEtmMVRkb0lpX25INVNGRkRScmg2bldOVlhBUEJ3QUNPMDFQQWFWYjNwNVF2MTZYLTVBTVFxa3pNb1gxNkRGVFdMUVBxRGxuVWxsREhlRXZBX3dkaFJmYk5SdHpPRllfQXNHTXhDeE1vNE1TWi1DY1RqUnNvUnNrY3BXZ0NBNEcybGdmQWlpMDdzWGNaOGZiZy1iUjFQYkluVVRVOHFzdw?oc=5",
+      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -410,12 +418,12 @@
       "published": "2026-12-05T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
-      "published": "2026-12-04T15:39:35Z"
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec vant kontrakt for batterilagring i Brasil",
+      "source": "Teknisk Ukeblad",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
+      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
@@ -442,11 +450,11 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Stigende kreditturo truer børsene",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {
@@ -455,15 +463,7 @@
       "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Stigende kreditturo truer børsene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
-      "published": "2026-12-04T08:00:00Z"
+      "published": "2026-12-04T07:56:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
