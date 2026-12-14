@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:16:09Z",
+  "updated": "2026-12-14T21:57:45Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -74,20 +74,20 @@
       "published": "2026-12-14T10:00:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Hammerfest, Økonomi og næringsliv | Inger (45) er selskapets eneste pendler: – Vi vil knuse myten om «pendlerbyen»",
-      "source": "iFinnmark",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlFjaE84R1RLM3lTQlJiLUZVMWQydnFZM2tCWVU5WEpOLTFQR2N4cEdLOGFxMERUNnU0NTlqVVVQYWd3M2RJWkVwUWtIbTU2QXZISVd0aG8zVkRrbDBESTJTVnFxLVlKeGJNWGh0dGJEakV5WHh3UXdoUW5YTWZzNjE1bFJmRnM0UlFfLXl5V25DUDVaOUpNTWR6X25ia1Fqd3BVMDJCeGJrRzFHYnFr?oc=5",
-      "published": "2026-12-14T08:55:40Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Forvalter Arne Simensen anbefaler fire nordiske teknologiaksjer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRrNHpUN3psRGN3RHBJRUMwbUp0S2szaWxBSFBVQWdxSmVCNGh3UEdrdEx0SGNBcTdkNDVtOW40YTRkby1ZVHRLZWFIc3FueHp4V0NpR1BfZHF2ZUNHVllKYXBnOFd3Q3JiSUtFdzBYSFBialNYSXpvMlJ5S1NTSF9LYXY3RUdldVE4MmdnOE80S0dUX002dGFkcUlJNjMwcl9hVEY2azVZbTJQYWRUZW5sNDRzeFJ1?oc=5",
       "published": "2026-12-14T08:40:53Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "BP selger Nordsjø-virksomheten for opptil 36 milliarder",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLbWJjeEwxaU5vQ2JNQ2xpb1o3S0txR2xnLWdTVmt2LVVhczVIX1Y2TTNudFNpckhEUkxzY2dNbkJHRnNiUUJDVDBiRGVFdExodDhGdUktWkZURFM4Z05vblNnbnNQeDJSODAtUA?oc=5",
+      "published": "2026-12-14T08:40:27Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -216,14 +216,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
       "published": "2026-12-11T11:14:47Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "LUFTFART: PASSASJERTRAFIKKEN +2,8% ÅR/ÅR PÅ AVINORS LUFTHAVNER I NOVEMBER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEZmTVJNZnY3ckh5ei1uWkp1a2luYUQ3U1VRaDRFODlTU0xiR3dYVXIxdVEtczU5eW84R1FjQUhMdzNoTDVneFFhYWVuZkYzSnRYS1NTZ2pLXy1DdGp3U0k3c2J2Q2tYc3JzYV9jVXFSM3NXOEpVZk1XcHlKUDJrOXRWN1NtUTk0TWJ0VkJ2eDZLSmRzb0Y2alBaNUJJZHl3djRrcjdmV2x1TV9BUWJOMlhyQy0tVFFWblJfNDBvYw?oc=5",
-      "published": "2026-12-11T10:03:18Z"
     },
     {
       "ticker": "PROT.OL",
@@ -364,10 +356,10 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Sektorrapport fra SB1: Dette er favorittene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
-      "published": "2026-12-08T12:36:28Z"
+      "title": "Boret tørt i Anabelle",
+      "source": "Petro.no",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
+      "published": "2026-12-08T08:41:21Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -436,6 +428,14 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
+      "published": "2026-12-04T15:39:35Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
@@ -458,20 +458,20 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
+      "published": "2026-12-04T08:00:00Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Stigende kreditturo truer børsene",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
-      "published": "2026-12-04T07:56:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",

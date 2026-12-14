@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-14T20:16:21Z",
+  "updated": "2026-12-14T21:57:58Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Stock (ASML) Closed Down by 3.16% on Dec 14: A Full Analysis",
+      "source": "TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcmNTd2dUb1A1M1NxQ2NsZXZ3YWstVHNSTDJRamlld2ZWM2FRRjJZODJuaUtUUGxQc29MSGJNbWtrT1lRM2ZqX2k4QWtTVnpjbzJFNlRJaFNmay1KVWREWWI2aTZYM2laRG9GbW1KMEZTcy10bzQ3XzVEemRIekhSX1lvR182RXNpOUY4?oc=5",
+      "published": "2026-12-14T21:15:25Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -64,14 +72,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGUkEtZjdpM1lFWW1Ec0dtMXhLbkRFZkVmXzVBQ1hJRXNpWVVUMHBkQU9ORmY2aHNXYjJqdndDVEp3c2YydWVvaktHWnpGTVRja1E0bG1hSUhYRE1IM0J5Z2NKVUxVUmo0ZUlsdHZtNA?oc=5",
       "published": "2026-12-14T12:31:40Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
-      "published": "2026-12-14T10:22:18Z"
     },
     {
       "ticker": "BOL.ST",
@@ -154,12 +154,28 @@
       "published": "2026-12-11T13:04:21Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Ukens mest populære aksjer: Traderfavoritt fikk 1.000 nye aksjonærer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnFBeW5sSDdfZlNkTzJPRTdsTFYwZnpUZmNiSUktejRjdktfNWdUMXIyclZ1Rk9NeE1Na2NOcEVzOXMtQTRDbzZWM184amh6S2ZMazNGX01BY25HVEY0c18wZkNyc1k4cXZUcW9LVjlSaGpDeUkzUWVySENzWUFJUVJRZjA4TGVaam91MWh1YldKVnNpYnl1XzlvMXl0Vm54eVBmbzBYU1NBc3pGNHpYdzYzWHRKWWdHczVVRmxIWTY?oc=5",
+      "published": "2026-12-11T12:42:20Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Arctics analytiker om Boliden: ”Förtroendet har minskat”",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1R2w2dFJxLXZNMmdBWG9rMFh3UWM3NUVfVG5ocXlPSDRoN1E1ekM2TlB4cmN4VGg2OHMyZU5XVThLX2xiWDl4b1k0OWJPNGs2MWdVVHlJLXZ5bFpNWjEtai1oTjlDUUZOT1ZhTjJ4VEo2V2RaOEFz?oc=5",
       "published": "2026-12-11T10:32:58Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Aasulv Tveitereid nesten dobler posisjonen – hamstrer aksjer for 76 millioner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
+      "published": "2026-12-11T09:49:55Z"
     },
     {
       "ticker": "BOL.ST",
@@ -196,6 +212,14 @@
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
+      "title": "Humanoida robotar utforskas för framtidens omsorg",
+      "source": "Medicinsk Access",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjU5T0EwYldhSGJlcnNOYmY2MUE5ampsMTh6NTFKZG8zVy1KbVFOM1kxR3o4d0tKdVFoT21ycWUxRVl4VFhMMmJ5TnZiNEllR29abS1WeGVTZi1RSnM4UHZ5T28zV2dlNjVGRlMyUXN3NlhDR1p5VHNKT2Nka3JYdXVZZnBGLTBJc095TXk3LWJTMTFTVnRfbmt4cXR5Z3o1?oc=5",
+      "published": "2026-12-10T19:09:32Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
       "title": "”Dansk modell kan lyfta svensk äldreomsorg”",
       "source": "Svenska Dagbladet",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFBiSDhTN3dmZTJBTjZWbGQtMVY1dU1ZM3IwNjA4U0swYlpfZ0tBRUlzelZkZzF3S095NnY3bmMzU1VoVUVHZ3JtQmQ5d2dnRWxNZUdVU0VOVXppWXdVbWZDVy1nWFVoR2JtU25wU2UyeEVBeklvbzlURUVNSVhRQ2dIaVdXbkZuaGZMd3RBT1Vnczg0WHlDNS1NY2lqQVFLUnBucQ?oc=5",
@@ -210,12 +234,12 @@
       "published": "2026-12-10T17:13:54Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Humanoida robotar utforskas för framtidens omsorg",
-      "source": "Medicinsk Access",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR2xLemxhZ05TeWFqRlY0N2MwTXlTZVNKZURjSmdFdXhXLXhndUdSeUdtakVMdXpRVzVpZnFINnZ6RktyLWUtaDJ3THBrTUhtUzNEdE9zOEU2bHNSWlF3TzA0S2Y5YXc4TWdKVmV3SGh5UmVPWERleHF5SnlNQjBPVGwtUU1zemk0ajJOM19oZTU?oc=5",
-      "published": "2026-12-10T17:02:02Z"
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Aviva Investors Glbl Eq Endur Ry GBP Acc (0P00019AYN.L) Seasonal Returns Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80eWdYSUpVZ1JscFphXzJHcWRqXy1wNGd4dVRUaEdrTnhEMlBvQ0VmRmFhenJ2WHptOVFpNnRjNy1hRUllQ1VxcTd3aFhnTkwydHBTd1NpLUJ5cmxIekxMcHZxaHZKTkdDMHBXRw?oc=5",
+      "published": "2026-12-10T16:30:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -282,6 +306,14 @@
       "published": "2026-12-09T08:11:53Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXhvM1V2eExTNGhsQ0JWZHdUVnIwNlZmQnhLZGNDejhQczBSWkRDT1lkVkI4NFE2S0tIeVNpV1VSTkRwemtESzRuamRXUGpGbF9Jckh1R011Q3BJaC1QeF96OUE5bnpZYWFKUTNWUlljV2pIY3hGVHktT2FRMGNFc0REN2lJS3VWYkRyTng0VmdsaUlUN1E2Wl9RQWVpbEtURTk4eWpEVUFRMlBBUl84NUc2WEhoMnJRcFpJR3g2bHE?oc=5",
+      "published": "2026-12-09T07:40:49Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Tidligere sjef casher inn på Kongsberg-aksjer",
@@ -314,6 +346,14 @@
       "published": "2026-12-08T22:19:37Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Marius Borthen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE44RFQ5Yy1jNVBCS1d2YWIxS0JFRGhJNE1nNFREbXNMZFcxSFZQVVRrN3kzMEVWZFdSRnBvcUZnNGJYTTZ4V3RxbDlGdGxfWU1SR1BpUHcya1JMVlEtSDlPS3Z1Q3E4RHBZekJJYTFiVWIydE92UHJlVDBKRmFaWFdaSVl4RTZOY3UwdU52SFpucGhfRzNYMXhSOGE5WU9UemZB?oc=5",
+      "published": "2026-12-08T20:54:22Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Børssuksess for Kongsberg Maritime: – Dette er en lagseier!",
@@ -328,6 +368,14 @@
       "source": "Gjengangeren",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T17:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Ny rekord på Oslo Børs: Aksje svinger voldsomt etter funn på havbunnen — Kitron faller etter nye mål",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOamcxZ0NST3ZYUHFOZmlDWXdsOGN3X3lESnNwSmVreGNhZ2luRmQ4eGZxbDVfZjZvX0daa0RMdmNEMTZZcUdZQVFFS0h4WlZvRmcwcUJuZTNidi1zSEtCTThFLVdZVTF6LWo3a3VwMmR4Wk5RQ1BSYmpfd2UzcXZ5YVVDdzQ3WUtyb0VHQjlrWXQzMmw3dlZza2oybjduX05kcE94eDNONVBRNUtxWHF0b0Y4dVlJcmduR3JlUGRsbklqYk00cUdzeTNrQlpVeFpJRVY0SVpRaG5tbUFnY0ZVMG5mYXk2dw?oc=5",
+      "published": "2026-12-08T11:36:02Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -346,6 +394,30 @@
       "published": "2026-12-08T09:04:09Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Kitron falt etter lavere inntektsanslag",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOd0pTbmplSFZmazNSdy03Ukl3dF9kdXdiU1lRQWpuTk5HbGNXR0NudGpuYV8wYnpUUjVSenFNQk5oM1hkd21lSHZRamJJemVGZnM5NXpwczE2emZqQlhEcUJheDJ2T0UzOG5PNm1B?oc=5",
+      "published": "2026-12-08T08:00:41Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "KITRON: VIL TA BESLUTNING OM ØKT KAPASITET I USA I 1H 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0M1RjIyVmRYTGpPSG95dFdwc0I0WUtvTERnM1hGbUNjcDZIeXVoNmpuM2VKbEszOXY4SHQ3M1hNVmNUd1I4bkgxT3FuemJ2VlRRb1ozV2g0S1JZZzlROHNaZk9YVlRONVFDV3cwQkI0UXhtQTFYZ3UxR2JKVkJLVUZQQjBGeTlnTlBDWUZGZnNHdFBjMDlETDB2U1M4b1M0bmZfOWxVVjh1YWhSNHc?oc=5",
+      "published": "2026-12-08T06:53:45Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "KITRON: MÅL OM DRIFTSINNTEKTER PÅ EUR 1.250-1.350M OG MARGIN OVER 9% I 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY1pfa3dnWjluNHNia2poZ1h5M2xlZlAwcWthMzBEdTNuYkd5c2c0UDJKZXEzSXB6RVhqS1R2QXFnWWtGZ2o4V01XbDJNUW5Ib0k5YjB5SWlUNUY1ZWszMmF1UEJacjlSRWlZTGxpcTlTUjNpYzluNjFhTlh2bVM0cEhTM253dnBJYmhlQVV5RXpsS01VUGN3akRTajEyZzdZVFBZLXhuUlctb3FJdTN5S3d3U2hra0NsQVJwZnVHQWF6RWM?oc=5",
+      "published": "2026-12-08T06:20:17Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
@@ -360,6 +432,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Camso Powersports Brings Back the Camoplast Name for ATV and UTV Tracks",
+      "source": "UTV Guide",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84cWNNTlY1RkpJbUVkNlBjdXVpaW1UT1RJTTFSVDFMdVFkbGdSd0hKNFBSSFJWRjUtSzNzc2JNa0pXNXdMZ2ZvLWZSNk9wRlRGYURXSnQtcHltQkZtc1NqUFlVUXdoeGw4c2VwMg?oc=5",
+      "published": "2026-12-05T02:58:08Z"
     },
     {
       "ticker": "SALME.OL",
