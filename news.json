@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-14T05:44:14Z",
+  "updated": "2026-12-14T08:09:16Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Program og resultater verdenscup skøyter Stavanger 2026",
+      "source": "Sportsidioten.no",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
+      "published": "2026-12-14T07:46:09Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZG03MFNOaHRmNFpCRWF5bno2ZWFZeEc2a25qZWV1VFhaWWxnZTEzcF9MdmZ3X1EzeXNpM2NTV1JEUnNhRWVLMEtJNG13ZXZHdURSTmo2aGtDc0oybDY3VFp2U19jT1Z1MlY5bGRGR1ZSV2dqdnFqc1Ywbm1wUlNkYlQyc1hfTEVQU1ZYRmpEZy1pOTY3Mzh0WjJIZGVtWnN6LW4zd1lPaDlGWkdzOHBkS1h1b3R1YUlSRW51bk1vOHFBZ05DUVlaSWwtNERKcXRyY0Y1N3JaN2lBZw?oc=5",
+      "published": "2026-12-14T07:24:26Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Norsk økonomi i dag: Scatec sikrer storprosjekt – oppdrettsselskap får grønt lys for restrukturering",
+      "source": "inyheter.no",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTRGcHN0d3RscU5wVEM5TmQyVDZ3X3hsOEtWUFU4TFN4ckVHVG5XSWNGYXpPTUx0a3IySmxWcmpIcWU2QjJvN1VHd2IxVDZqcUpGRXdPQmlLWXp5T3NaQ052M3VuWGdqRVVBbm5hX1Q3QkVEdWt2U0YwRk1keVdPdjRZbXlTZ1d2VDZ1eUt6VU1ucjdVbHlZNVViVEx3ZmFMVUxDcFkwcmdPbEkzOXBwemVXdjR0Z3dVNFpyQ0MwYTlDWUkwRzZJTg?oc=5",
+      "published": "2026-12-14T05:44:22Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -10,12 +34,12 @@
       "published": "2026-12-14T05:40:32Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Program og resultater verdenscup skøyter Stavanger 2026",
-      "source": "Sportsidioten.no",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
-      "published": "2026-12-13T22:22:06Z"
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "SCATEC: SIKRET FINANSIERING OG STARTER BYGGING AV BATTERIPROSJEKT I SØR-AFRIKA",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVZkWWVlQk5nNHlyd3VWQzBaRXc3TTNUS1hmOFNQZmdlRVB1cFhKTWRwUkdNOEl3b051aWEtT2hXemE2M0wtU1FSXzM4eU5kWUJJU2RrTFVfZGtHNk42NzlBdVJrRlB2NGdOZXluajhkQllfWEFURWc5Vkg5NlM0UEtVQXlqZ0VMUUNXanBjZ1FvREhrLTIyVUZZV3QxOGpzYWtKbW9COERLRlNZb1VrMHZPNFFkT3ZkUkdXWVlJempOXzNLaHh6Zw?oc=5",
+      "published": "2026-12-14T05:11:52Z"
     },
     {
       "ticker": "VAR.OL",
@@ -140,14 +164,6 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
-      "published": "2026-12-11T09:29:26Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
       "title": "Analytiker Helene Kvihaug Brøndbo liker sol og slam",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjBXazZBaEdGN0pmRFZ6ZzlsTi1lQTlxSVhmNmhnazIxSEhVNEZadjhORGxsVTJEam53Q0NOOElFZ3hMS3NrY3JUTF9CQnljalRMNnhRaklqYzZxdW4xLWJsNVBOLVFtTmpYUVd4TEpfVmRUNkxIVVlSRjJNaHJQODhvLTZyY0U4NFpqazJZa0FweG9KcEhQY1JSLUxERHA1MHluMw?oc=5",
@@ -242,14 +258,6 @@
       "published": "2026-12-09T08:58:21Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Aker BP får oljearbeidere ut i Nordsjøen med båt etter lønnsavtale",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Bc25hMHY1eEg1Q3FuMC1PR0hUbzZKS1c4bm1kZms4dUZ4N2Z3Umg1b2ZvZ2JFNVhnN29fcEE0OC1qYmlLS1dmbW96VG5aSExrdFRrT0VFMi1USDFCMnRLcTVRWW9HdUlyTUY0bA?oc=5",
-      "published": "2026-12-09T05:40:46Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "PROTECTOR: NÆRSTÅENDE TIL STYRETS NESTLEDER KJØPT 132.500 AKSJER",
@@ -272,6 +280,14 @@
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
       "published": "2026-12-08T08:41:21Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi boret tørt i Nordsjøen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
+      "published": "2026-12-08T07:13:44Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -336,14 +352,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
       "published": "2026-12-05T09:43:27Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec vant kontrakt for batterilagring i Brasil",
-      "source": "Teknisk Ukeblad",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
-      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
@@ -456,22 +464,6 @@
       "source": "Dagen",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2M2IyMVR4b3RTQ254eXdBN2xmMnZOYVlCcm9FZXdtb0NBYVhiVnFhQ3ViR2RIRnA4WTZBYWRXLVljNU1LbkhjY1BvX0JpdHhoWlppYkNyM1JjTlRHOUZfTXd2cFJyRHdHejd2VlNFa2dSeGJjWU0zWkhGckpwNDA?oc=5",
       "published": "2026-12-03T05:01:03Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "SCATEC: ARCTIC OPPJUSTERER FILIPPINENE-ESTIMATER, ØKER KURSMÅL",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09vZEJEdkNRX0pRcFUweDhzMG84WjFRRjJlVU03amR3bnV6NVpMWXlBWFpwM0dMZmNjd3ZHUUZqYmhJS200aEk1WVFrU2YwVHZXM3huWWctS0Q2d1AzcWtNUDJfVmcyT2g3T3RwNktiT1kyUzhNUFJFaUFEZlNJaWlGenNydXVYUnRJbGhleFk2aThfbzRjRGxsNXU3UmpLMDZScmY1RmgyVUJacEh1N1Fn?oc=5",
-      "published": "2026-12-02T07:19:36Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "STRO: Spanish Grocery Retailer Partners with StrongPoint to Bring Vusion Connected Store Solutions to Its Stores",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDk0T0NteUh0aGJRQzRwWl9xSVB6MnRCOHByeWhHSjJEMGJpSkNLNTdLXzZnWGJ1aTlTUGJrWEZ1OGtKNmRkelozYlpZdG1WTXZOV1BpRGZKT3dPZDJIZjhLNzl2emd1ajlDU0VzQmc3MVUxUlFNMlZNOGc5V2k5VnMzbWxzZkFEYjlvVGFSaDFYckd2NFdHQjFSOC1XVDFna0ZOT0VreHZpVXdNSjBiVTFGdHJ6cExUVVpPcmhGcmNYOFhhT3ltaFBDcTcwQjJTeUZGQjJlb3d0OWhyTzQ4Y3ZtWXJmX2lzZVJnU0lyVmRqaDhNTmloSXhSQjRRVzdOdVZia0tOaWpnNlJ3dm5HT2NPejgwdElrU3Y5bERfUzd6RlJRMFFIcw?oc=5",
-      "published": "2026-12-01T11:26:33Z"
     },
     {
       "ticker": "NAS.OL",
