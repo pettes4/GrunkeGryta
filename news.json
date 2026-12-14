@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-14T18:15:22Z",
+  "updated": "2026-12-14T20:16:09Z",
   "items": [
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZG03MFNOaHRmNFpCRWF5bno2ZWFZeEc2a25qZWV1VFhaWWxnZTEzcF9MdmZ3X1EzeXNpM2NTV1JEUnNhRWVLMEtJNG13ZXZHdURSTmo2aGtDc0oybDY3VFp2U19jT1Z1MlY5bGRGR1ZSV2dqdnFqc1Ywbm1wUlNkYlQyc1hfTEVQU1ZYRmpEZy1pOTY3Mzh0WjJIZGVtWnN6LW4zd1lPaDlGWkdzOHBkS1h1b3R1YUlSRW51bk1vOHFBZ05DUVlaSWwtNERKcXRyY0Y1N3JaN2lBZw?oc=5",
+      "published": "2026-12-14T19:26:24Z"
+    },
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
@@ -8,14 +16,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX21hZDhmakdhdWlMY3BEbVdmZTBsX0NUM3BXajBWck1NS0RfUWxTY3dPeEVuTGIzdjhpempzeC04b25YQnNDZkxtTU5FckJyVkVpOXRoeklCQldLYnlmQWFMWDZGMmN1UGlYVUdSTUVaU0ZLNjBmSURnODVFTmcxWl9NanJIVmt2SGZJUHNfUG9tZTg?oc=5",
       "published": "2026-12-14T15:28:52Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZG03MFNOaHRmNFpCRWF5bno2ZWFZeEc2a25qZWV1VFhaWWxnZTEzcF9MdmZ3X1EzeXNpM2NTV1JEUnNhRWVLMEtJNG13ZXZHdURSTmo2aGtDc0oybDY3VFp2U19jT1Z1MlY5bGRGR1ZSV2dqdnFqc1Ywbm1wUlNkYlQyc1hfTEVQU1ZYRmpEZy1pOTY3Mzh0WjJIZGVtWnN6LW4zd1lPaDlGWkdzOHBkS1h1b3R1YUlSRW51bk1vOHFBZ05DUVlaSWwtNERKcXRyY0Y1N3JaN2lBZw?oc=5",
-      "published": "2026-12-14T15:27:21Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -32,6 +32,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Veckans vinnare - Vecka 50",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVENnMjVoM013bGNZQnBIMDE2SnBJenQySXlWY0JHM3d0VFA5dE5ZNXhPQ2s5R0ZuN0xKaXNEUjQ3WjRmV2pDS1ZQWVlvTVJfWEZSTDlNVDdsQXpnLUJHX1dycGdxZEdFTXJKYnpJazlUMDlmU0d0S1RVTUtGMHVCMDdQZVgzaEZOQzRV?oc=5",
+      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -356,10 +364,10 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Boret tørt i Anabelle",
-      "source": "Petro.no",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRG1hUGc5ZUpOYXhhcXlXUjNVQ29fdU9kSWFoQUlCcWVSTGtkWHJGWGV6d2hzTVU1VjJ2aWR6T24xQkZFTGpwU0ZZQjdLbVdObGpVcjF6X0Z5Ylk?oc=5",
-      "published": "2026-12-08T08:41:21Z"
+      "title": "Sektorrapport fra SB1: Dette er favorittene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDNiSGdSak4zRDZpWlRTLURjd1ZlZmo1eXpVSXQ2MW14QnlOa3dGYlVMRU1yVTNnYUVlU2hDUy1DMWNvN09tT0dpR3pNb0pReHJ0c29QMTVSRVMwdFBic2Q2VHQ1c3hlTVVfUzNvQUV5amdJMGMzMC1XOFRtdlhlNE1jX3M3bkxzTHJjSVpmTjRPWUFSSThXY2puQXA?oc=5",
+      "published": "2026-12-08T12:36:28Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -450,20 +458,20 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Stigende kreditturo truer børsene",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
+      "published": "2026-12-04T07:56:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -488,14 +496,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
       "published": "2026-12-03T08:00:00Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Dagens stora test av familjespel 2026",
-      "source": "Dagen",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2M2IyMVR4b3RTQ254eXdBN2xmMnZOYVlCcm9FZXdtb0NBYVhiVnFhQ3ViR2RIRnA4WTZBYWRXLVljNU1LbkhjY1BvX0JpdHhoWlppYkNyM1JjTlRHOUZfTXd2cFJyRHdHejd2VlNFa2dSeGJjWU0zWkhGckpwNDA?oc=5",
-      "published": "2026-12-03T05:01:03Z"
     }
   ],
   "errors": []
