@@ -1,21 +1,37 @@
 {
-  "updated": "2026-12-14T08:09:16Z",
+  "updated": "2026-12-14T10:50:43Z",
   "items": [
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Program og resultater verdenscup skøyter Stavanger 2026",
-      "source": "Sportsidioten.no",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
-      "published": "2026-12-14T07:46:09Z"
-    },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZG03MFNOaHRmNFpCRWF5bno2ZWFZeEc2a25qZWV1VFhaWWxnZTEzcF9MdmZ3X1EzeXNpM2NTV1JEUnNhRWVLMEtJNG13ZXZHdURSTmo2aGtDc0oybDY3VFp2U19jT1Z1MlY5bGRGR1ZSV2dqdnFqc1Ywbm1wUlNkYlQyc1hfTEVQU1ZYRmpEZy1pOTY3Mzh0WjJIZGVtWnN6LW4zd1lPaDlGWkdzOHBkS1h1b3R1YUlSRW51bk1vOHFBZ05DUVlaSWwtNERKcXRyY0Y1N3JaN2lBZw?oc=5",
-      "published": "2026-12-14T07:24:26Z"
+      "published": "2026-12-14T10:44:18Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
+      "published": "2026-12-14T10:13:02Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkhHMXA3OWFIZk55NDJGY21mSHJkWnFQVEg3UzFOODgyQmpySzhRSFVSTXRxRFZDVjRTV21LWm1PVHYyN01zZ0ZRTnJHbU1TaXdHOUR3TjczVE9RcXh3WVpibmJhd0RDbmxMZEdDalFwdDRjSl8zdWpuY0RoM1NuUHM1cnhYNGkzOGgxekowZWJOYnZaWVNZVHBHUzZiR21UOW8yN3VhWlU1QWRyMUJRSg?oc=5",
+      "published": "2026-12-14T10:12:14Z"
+    },
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Forvalter Arne Simensen anbefaler fire nordiske teknologiaksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRrNHpUN3psRGN3RHBJRUMwbUp0S2szaWxBSFBVQWdxSmVCNGh3UEdrdEx0SGNBcTdkNDVtOW40YTRkby1ZVHRLZWFIc3FueHp4V0NpR1BfZHF2ZUNHVllKYXBnOFd3Q3JiSUtFdzBYSFBialNYSXpvMlJ5S1NTSF9LYXY3RUdldVE4MmdnOE80S0dUX002dGFkcUlJNjMwcl9hVEY2azVZbTJQYWRUZW5sNDRzeFJ1?oc=5",
+      "published": "2026-12-14T08:40:53Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -162,6 +178,14 @@
       "published": "2026-12-11T09:39:55Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Program og resultater verdenscup skøyter Stavanger 2026",
+      "source": "Sportsidioten.no",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
+      "published": "2026-12-11T08:58:21Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Analytiker Helene Kvihaug Brøndbo liker sol og slam",
@@ -282,14 +306,6 @@
       "published": "2026-12-08T08:41:21Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi boret tørt i Nordsjøen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjVMTzYyOHRSV05RVHRJcnVyS0h3WHdDN2RPQi1pblNSbkJSVjRnSlpUbTVoWFFpdGhBdTY0RjZYSEN2bk1IRHdkY3pITl9fZkg2a1RrQzlQZnNOckwyMDdyMmJBQkxpejQ1Vk5iTk8tZVE0UGxPV2FPT2FfREloT3VsTzdSckdWbmtSZTJxS2E?oc=5",
-      "published": "2026-12-08T07:13:44Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
@@ -298,20 +314,20 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
+      "source": "Dagens Næringsliv",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
+      "published": "2026-12-07T15:58:00Z"
+    },
+    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Novo Nordisk A/S - share repurchase programme",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDBtbXIyRHFmUnhzTzlVNl84ZTRFaXY3ZmdNaUh1WGpTSWRJUGRVaGY3OHpFOVluY0tIZFBGSG5CWDJsUmZrX0pEUlBOVU9zZ2Jwa3F1YlV3bmM5ckh6c0VPQVpJQnBwV2w2MXBnZXY5WnNScThkLU9XVXJTVDRJdVZDVE05MnJGQU84UHN1YUdROXJIdVhvSEVfekw1dzRVaUpMQVhlNXl1Mk4zNFpCal9kd2hZLTJPMHdyWXp3Ymtza1ZIbzNjWEZ0Q2pEdw?oc=5",
       "published": "2026-12-07T11:38:25Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
-      "published": "2026-12-07T08:07:39Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -330,14 +346,6 @@
       "published": "2026-12-06T07:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZOR0N4Z3pnQ1BQV3djcGsyNG1vbWZ0NmFqRWRyMVExUXZnS2J4MGJIRFdtT3JONExhei1yRHc1dkpGYU5obW9ZLVBGOG5jcGtUai1tbVI1dThVM05jZFZWOVlEX2dtQlY5b0F2TjRBeEtPVzU2c1pETVVrZnE4enBBaHFaNldhb1BUQnRWc3IxU0NBUFQtaWtES2tOUjNLYWpMd055V0VVLXMyZU1mRQ?oc=5",
-      "published": "2026-12-05T16:39:12Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian-sjef Karlsen om Ving-oppkjøpet: «Går det i dass, går det i dass»",
@@ -352,6 +360,22 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
       "published": "2026-12-05T09:43:27Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZOR0N4Z3pnQ1BQV3djcGsyNG1vbWZ0NmFqRWRyMVExUXZnS2J4MGJIRFdtT3JONExhei1yRHc1dkpGYU5obW9ZLVBGOG5jcGtUai1tbVI1dThVM05jZFZWOVlEX2dtQlY5b0F2TjRBeEtPVzU2c1pETVVrZnE4enBBaHFaNldhb1BUQnRWc3IxU0NBUFQtaWtES2tOUjNLYWpMd055V0VVLXMyZU1mRQ?oc=5",
+      "published": "2026-12-05T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec vant kontrakt for batterilagring i Brasil",
+      "source": "Teknisk Ukeblad",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
+      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
@@ -380,14 +404,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
-      "published": "2026-12-04T11:11:38Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
       "title": "Oljeaksjene faller på Oslo Børs",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFd1YXdfMDVreTJUXzJkWWpTbzhreG5oWEtYVVNmN1A1Tmp2SExtdVJOSHdmSGtyVlNBTENTMWpCb2t1c2l6UFhld3IzeUs2Wk1fdENfd0dNSFZadmhKV1BFdVpacWotbVplaFhyYWRZTkJ0bmFfZllJZTZrR1JQZnNwaVFIcXBibjN1V0VR?oc=5",
@@ -396,9 +412,17 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: STARTER AKSJETILBAKEKJØPSPROGRAM PÅ INNTIL 10M",
+      "title": "Oslo Børs i rødt: Sjømat stiger – olje faller",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGE3bVdtUnhyR3JQeUFfaHdQLVdZdUJfWFE3ZXJoQmV1YnU3Y3pKSFZwMXZJcFBYQ2c4MlNFeV9uVy16X21pSy11dFh4bVN5TGVyUVlIRWFpYXEzVnpSbjZLTFBlbVgtVUZKajdLWWEyOTFKRUIzZVdXdGp2Y1J2cTJwSmduc3daTXppdEkydmI1VXd3aFVzcDBNRXRXYy1lem1rWlU1ekRkVlVrWVVGNjNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc05QdG1LT21sM1ZocUNrbGladzV1aTlTaHE3NjI3VzVES1pMb0xzRTRsWWI4UnJvTkhXSzJzQkFDeGVuQzk4RHh3bWhrQVRLUURuemhmTnFTS1BQZUV3VDM2VDl3TzN4czZxTkt6ZTV6X2dWV0c2UnVhcHpuS0FOM0FrQWxYSXVURlRPRlhiNE5lYjFkT2ZKazgwVC0?oc=5",
+      "published": "2026-12-04T08:04:35Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {
@@ -407,14 +431,6 @@
       "title": "Oslo Børs flatt på ukens siste handelsdag – oljeaksjene synker",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjJUWXdSVWZFMHFJY2JhQS1VX056dmRZSy1BMGtJaUlRVFFOQ2tVZ0VjbVdfN1h2MUFBVTlseWMxVG45VUk5RzhpRTNmVS05U1V3ZTRKN1dNRExxTGVMemdDWVR4M0w2V0wwSWh4QlFZLVpGdEp6cFNOUllRaXlQSV8wSmtORXdKU1F5S3lRQ2lQRkwzMm9kd2JCbFZBMnQzYkdiWThpU2NqNjF5VHZpTXYzUk0?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Stigende kreditturo truer børsene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {
