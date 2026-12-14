@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-14T10:50:51Z",
+  "updated": "2026-12-14T12:38:12Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. (ASML) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xYTJNLWlrdEl5bkZ5REJDbzVqREU2amNmcFY1bXp3TU5fQjJfaWtlTUN2NHViZUVtTmIxV18zWUZ5QWx4Y0lRWTJmcHhXQTREcHc?oc=5",
+      "published": "2026-12-14T11:05:01Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -13,7 +21,7 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
       "published": "2026-12-14T10:22:18Z"
     },
@@ -40,14 +48,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd09zMHlUM05MbkQzQXFzbS1wOW5rUm5yY3dKcmZRX2lWNTJIZFpuckhZU2RGV2JfZTdSVEdIVmdhQWRlV0Fjcm1uZVhnTS1TeVNfVnVSbHdpNnl3ZW1RdTFTZGZqcEFpRmFNQ1hfY3R0NTE0OVRzM0lQZks2RFVWb1gydW90R3FJaGVENGV6dVNKcmpxdnMtalZNTFRNd0pVSkItVnp6aGZEY2pEbVFBUW1SQ2VyOFh6UWxhOHJuQWlxa0xDeUE?oc=5",
       "published": "2026-12-14T05:00:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xYTJNLWlrdEl5bkZ5REJDbzVqREU2amNmcFY1bXp3TU5fQjJfaWtlTUN2NHViZUVtTmIxV18zWUZ5QWx4Y0lRWTJmcHhXQTREcHc?oc=5",
-      "published": "2026-12-12T23:56:31Z"
     },
     {
       "ticker": "ASML",
@@ -124,6 +124,14 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-10T08:29:21Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
       "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
       "source": "gasworld",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUExWU51akYxaVk2SDdCakY3bUMtNlB6WXRLSFV3VVJwUThDTk5lNVVQSE45VUpGelRKellRLTQ1RFZ6Wld4WXJVZVdMR013MGY0Q0VaamZpdzVZVEpkamRPOXpEZ1YtUnZSZGpSSjhiODdPWGpzVGJfb0cwZzRNdmNpR3E1S0tBRF9SNDk4eG9SNFN4MmlzQ3VqcjUzZXFrQ1NfdnE0bnJWTUEwVV8xVDFjSkNFVFhBUEhCVUVoQ1Y5UQ?oc=5",
@@ -144,14 +152,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
       "published": "2026-12-09T08:11:53Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMzNMS1RHa2hxM01sTFZIX1pfTFdoXzluYnpkSmYwYTVUUTZ3dk8ydE1oLVFXNzRpRWh2V2FrQ1ZSWjdILUZMV1VoZklKTzM2ZVE?oc=5",
-      "published": "2026-12-09T07:25:55Z"
     },
     {
       "ticker": "KMAR.OL",
