@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:35:09Z",
+  "updated": "2026-12-15T05:37:36Z",
   "items": [
     {
       "ticker": "ASML",
@@ -85,7 +85,7 @@
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Längsta röda sviten på två år i Boliden",
-      "source": "DI",
+      "source": "Dagens industri",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weVkwNThKazdNYjRWcFpqWUZVZDZFdFlzcE56Sk9EWG96ZGRsODE0Ml82clJ1MEI1Skh5bUliaUhIZDVXZmtsM0QxRHVEbWlrcjlyUVhtWWNXWUFBVmJXQ3ktWGNOOHNmTllwSHBFaVE?oc=5",
       "published": "2026-12-14T09:13:48Z"
     },
@@ -112,14 +112,6 @@
       "source": "TV4 Nyheterna",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
       "published": "2026-12-12T03:03:41Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Skrällseger när Boliden besegrade Lejon",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5TS01T0Z2SXUzZkYtN25zRldVaWNkXzc2TV9Qb190SVpSekRXdndYMXZzbjROQjZsSUNIS2JvT1c2RjRLS1BRQ1V4bHQ3Y0pVcXR5OE1FZHZZQVBmdGNzdmJ0T29MR21nVW00VWVEQ25UUkxpYnp6dWFFeW5nQ1E?oc=5",
-      "published": "2026-12-11T18:30:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -178,6 +170,14 @@
       "published": "2026-12-11T09:38:40Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Skrällseger när Boliden besegrade Lejon",
+      "source": "Västerbotten | Folkbladet",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjJQcGZEX0hlUkJWdy1SN2ZtS0hDc3FfSFpnTGoyVkQ1blpDTzNfMnFYSlFIY2VObjlrZW5nQUFwX1JIY1B6R2hHQVItWkdrdTIzaHRkVFphQWN1dmZRMk9KMm9DWmNZZ2dtVzluUkpCWFR6STV1MjA1enhtVkg3R3ZuNklPN012bWc?oc=5",
+      "published": "2026-12-11T02:39:05Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Trump forlenger våpenhvilen i handelskrigen med Kina",
@@ -200,6 +200,14 @@
       "source": "Dagens Samhälle",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVZLY1ZOXy11UU1Oa0VPU3lSdHV1TklWLTRRbFJYUVdEVUJ6ZExmd2cyVjBvdm9xU0JIV01ra19OeU53RUtQQW01U0QzT0ZXSkt2QlJtZEY0M0pLRnBtOWg0LVh1dG4tc0lHUGRzckVQV0JGODlXaXlkZE5STnJidmFYZm5xbFl4aDkydmFVamxoSk92Wmp4NkRmeTdWTzYyemtVc0EybGNQQQ?oc=5",
       "published": "2026-12-10T20:20:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Humanoida robotar utforskas för framtidens omsorg",
+      "source": "Medicinsk Access",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjU5T0EwYldhSGJlcnNOYmY2MUE5ampsMTh6NTFKZG8zVy1KbVFOM1kxR3o4d0tKdVFoT21ycWUxRVl4VFhMMmJ5TnZiNEllR29abS1WeGVTZi1RSnM4UHZ5T28zV2dlNjVGRlMyUXN3NlhDR1p5VHNKT2Nka3JYdXVZZnBGLTBJc095TXk3LWJTMTFTVnRfbmt4cXR5Z3o1?oc=5",
+      "published": "2026-12-10T19:09:32Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -264,6 +272,14 @@
       "source": "Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
       "published": "2026-12-10T08:29:21Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Renergen eyes nameplate capacity at South African helium project by year-end",
+      "source": "gasworld",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUExWU51akYxaVk2SDdCakY3bUMtNlB6WXRLSFV3VVJwUThDTk5lNVVQSE45VUpGelRKellRLTQ1RFZ6Wld4WXJVZVdMR013MGY0Q0VaamZpdzVZVEpkamRPOXpEZ1YtUnZSZGpSSjhiODdPWGpzVGJfb0cwZzRNdmNpR3E1S0tBRF9SNDk4eG9SNFN4MmlzQ3VqcjUzZXFrQ1NfdnE0bnJWTUEwVV8xVDFjSkNFVFhBUEhCVUVoQ1Y5UQ?oc=5",
+      "published": "2026-12-09T11:13:40Z"
     },
     {
       "ticker": "SALME.OL",
@@ -362,14 +378,6 @@
       "published": "2026-12-08T11:36:02Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Kitron fastholder finansielle mål og ser tidligere omsetningsløft",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2tudC1jWWV2RXRwLUhJNlJpRGdXdnRYRTZtZy10Z0FBcTlSV0pPN0stSC1fTTBtMEstRGlCNTUxNC1JRXB4d09TaThVN1Y5R3NkamtJZlpHeWVYMm5aU3RVY1M0QjU2VkdvcFBSQU44TjdQMExROGU2ZTMxWEZaZ193bWxqd2hsRVdFRWQxSE53dEREVkRmQTBB?oc=5",
-      "published": "2026-12-08T11:11:36Z"
-    },
-    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd. - Transactions made under the share buy-back program",
@@ -384,6 +392,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
       "published": "2026-12-08T09:04:09Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Kitron: Mål om driftsinntekter på EUR 1.250-1.350m og margin over 9% i 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX25xWFdFYXM4cDF4WlNwa3J1M2t5eW0yU2xKVEpQRk1tRWFKQzhvNkp5WXpCNFlTWEFRajdsOWlZRVpYRjBmZUc0cUV3RVh1blNhWVQySlNYa1JvcUg2Wjh4UnpaS0gxd21jYk8zTGVFNnlVc0dnb1UtT3NYNWowNjdYcHlobHdRNlVCelFPSURCeHV6Q0xnbDNlNGY2QU5kNGgzcnQ2V0Zhdm1odnpUbzQyZUhMaGJLNndjUG9MUzJhQWM?oc=5",
+      "published": "2026-12-08T08:11:54Z"
     },
     {
       "ticker": "KIT.OL",
