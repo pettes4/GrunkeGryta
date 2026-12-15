@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T09:56:34Z",
+  "updated": "2026-12-15T11:35:22Z",
   "items": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Kursfest og kontraktsrush for forsvarsfavoritt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDBNR0tLQ3NHbEVWbVBsaVRyOTIzWTN5SW5OZmRFa0hPNFZITGg1MS1NLUxFR1lrSTlRZzBTdWlSZG1Ta3BMSl9FVHVfU3Y3UEFrWVowbk1DcnplcGVBZzM1UGsxOXdsWnVHcWlLeDRtZVUxYTM0aFZZd0l3RkZDdktPUGdXbXYyS0Y0bzVsMzZmTjRIdmF3bWxfb3o2a2ZNbDlkcQ?oc=5",
+      "published": "2026-12-15T10:42:32Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Nelly Group utser Josefin Dalum till tillförordnad VD fram till Lars Gezeli",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzB1VmVQS2F1ZVREakYzLTFPVFRWbGdzTmRhWXZjcnJ0NnJZMzBGeFliTm5aZlJQZEdLOTdUdDJTLXBNNG9EaEZXYkZLZGhDZFhQazc3YkkxNmhtSlJpY2FVWDk4NlVJRjVPcXR2dHM5VnRGblRFYXozMlVrclZmdmJWTTJFdEp4NmV5NFJ6Ym91c1hJLUhZa1dZYlkwV2laRm9tdlM0ZlhBd0NHQlR6MFZwTDdBUHJwR3lFU0RLLTRsSG8?oc=5",
+      "published": "2026-12-15T09:57:18Z"
+    },
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
@@ -210,6 +226,14 @@
       "published": "2026-12-11T11:14:47Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aasulv Tveitereid nesten dobler posisjonen – hamstrer aksjer for 76 millioner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
+      "published": "2026-12-11T09:49:55Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Program og resultater verdenscup skøyter Stavanger 2026",
@@ -298,14 +322,6 @@
       "published": "2026-12-10T06:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROTECTOR: NÆRSTÅENDE TIL STYRETS NESTLEDER KJØPER 50.000 AKSJER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXFJM3gzQ1lKT25XY1plTUxvOVB3djFFc0YtQUZEMDRjVG8zbVVTbmVaRERmX2U2bmM1NkhUeUlnd0M2TnpUOEp1NzBUUE1pdnpUc2dGUHlsUWtRdVhpcmtSOUp1WFBTVXdyZ0VESW9qOVh6cFM3ZlJWRjc3OFlXRS16R05PWGphYmJrd24tb3F3aHF6eHJvdWxCU0twRXJEVlhEeGthMHdLNEN6X08wNERyXzNqakU?oc=5",
-      "published": "2026-12-10T05:10:23Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Embracer bland börsens vinnare: ”Vill delta i avknoppningen”",
@@ -380,10 +396,10 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
+      "title": "SCATEC: TILDELT 180 MW BATTERILAGRINGSKAPASITET I BRASIL",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
-      "published": "2026-12-07T07:17:57Z"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWh3TFpDekZKNHUzZTIwa0xBVmFHX1JZNmtYaTJkQ3FxVGRLQ1BwV2ZRSVh0d3g4UFNIaWNpZjByVXlxSHNHbEtyRllNdE5PcGdObXhETnRONnpJdlBCWnVpSzdaRzhqMFA4UnlxcGtfWVhFZWFRUjE2UzdGTW1pMHlzRmVVbkxJeWplNWtSRzBSZU9Ydmw0QXV2TmtOQTNqQ3h6eTJHU1ZiMUE?oc=5",
+      "published": "2026-12-07T05:23:36Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -439,14 +455,6 @@
       "title": "FJORD DEFENCE: STARTER AKSJETILBAKEKJØPSPROGRAM PÅ INNTIL 10M",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGE3bVdtUnhyR3JQeUFfaHdQLVdZdUJfWFE3ZXJoQmV1YnU3Y3pKSFZwMXZJcFBYQ2c4MlNFeV9uVy16X21pSy11dFh4bVN5TGVyUVlIRWFpYXEzVnpSbjZLTFBlbVgtVUZKajdLWWEyOTFKRUIzZVdXdGp2Y1J2cTJwSmduc3daTXppdEkydmI1VXd3aFVzcDBNRXRXYy1lem1rWlU1ekRkVlVrWVVGNjNn?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Årsbeste for Innsideporteføljen - suser forbi Oslo Børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3VRMmptbGFNWW5GcmUyLUdZZnpVa2VfOVlOemZvX1BkalVrb2FsbjNkeGxDZlQ5M1BXME1hVGpFaW1EbXBRQTdCREY2OXFBQk9LYXpJMThPbFE3djNiQTZ0QUNsa1JmY2pqaXAyV1pzT09QUUdETUszWUt5ZHlmM2pDLUtrUXUyYUJBUWkyemJrUVRiQ0kzdVFlMG00WU5OLXJaQjg4UGpRQ2c?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {

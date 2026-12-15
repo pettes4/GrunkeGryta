@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-15T09:56:49Z",
+  "updated": "2026-12-15T11:35:36Z",
   "items": [
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Egil Dahl inn i Kongsberg-aksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
+      "published": "2026-12-15T10:09:34Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Egil Dahl inn i Kongsberg-aksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
+      "published": "2026-12-15T10:09:34Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Ledig stilling: Journalist",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41bEt6dmVnUGpqZGRZcmF6SFo3Z3RwMGp1b0VxaFFyRHdvUnZ4RFhpNjc1ZWFiZlpGdFNQekwzMi04SWZ0S2VuS3JuaDR3OGRmVFhsNjBzZXRsWksyTndYY294eVFlSXlnT2M4?oc=5",
+      "published": "2026-12-15T08:47:51Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -52,14 +76,6 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML.VI) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WTnVjNjMxVFYxV3VxYTllSXY5aXlFQU9MY0Z1SUdzbzZWQzl4V1I5SFdQV3RWbTJvVnpYaXh0MEtHS1N3RWpmY3R4Mi1kcG9DRnNvbFRnQU9sMFJKaFgtVU14cV9WZw?oc=5",
-      "published": "2026-12-14T16:32:23Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
       "title": "ASML's China export fight reaches Trump's G20 as MATCH Act vote nears",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORmNvWVEzU2wySnFTMHpTUUM0MlRvamU1dmkzTnBDb1EzelJ4czA4LUlvbFgtMjZEYlV4OFRqYXloS1MzNzJnekhDMWFxdl9GWUFqYWxuVFk3WFVBaFVaUmdfWjZIeUZCUTFsN25HbjR0cHZKZHdOQ1FaZEJxNWNsVFZYcEI3Q2lVNFZSclZ0cl9GZw?oc=5",
@@ -84,6 +100,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. (ASML) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xYTJNLWlrdEl5bkZ5REJDbzVqREU2amNmcFY1bXp3TU5fQjJfaWtlTUN2NHViZUVtTmIxV18zWUZ5QWx4Y0lRWTJmcHhXQTREcHc?oc=5",
+      "published": "2026-12-14T13:56:44Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML Holding N.V. (ASML) Repurchased 440,452 Shares for €528.2M",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSnhib09wSTFINHh1aTdpbGt0YlZFNENzd3JTVGJUZW8wa2xWLTdJT1VUeEZBa0R3ZzZaRVR0eDZrQUpSbjRDZW9MQURXWmgtYmkyQ3ZfcGwwOUpBMk1tVkZKdUlwdlJyUDZkcGtIRG1VY1hETlVBMXR4MEM2aXMydjQ1eWhnb3VaOWpoMEdXWnBCNjJid0t0WjBTRGZYcUxUdG9KcUhyWGJKRnFtZmhONGhmYWp3REEza3hKYjNB?oc=5",
@@ -96,6 +120,14 @@
       "source": "Dagens industri",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weVkwNThKazdNYjRWcFpqWUZVZDZFdFlzcE56Sk9EWG96ZGRsODE0Ml82clJ1MEI1Skh5bUliaUhIZDVXZmtsM0QxRHVEbWlrcjlyUVhtWWNXWUFBVmJXQ3ktWGNOOHNmTllwSHBFaVE?oc=5",
       "published": "2026-12-14T09:13:48Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Serviceverft rigger seg for større båter",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekxvS0tRU0l3bEtrU2I1dXNrTk9fLU9OUC1GbXJ5TDhkcXdRQ1BBcjB3cDBSQmRTOE8yTjRGeFhSTVRwV01YSXNPT3JCd09VWDlQMjQwVWgyeGZyLUl6OXpWOF9PQzdwU2xiaDFjNkUwRU1ZdFQ3ZTlaQjA1TndSUzlWb3ZwVlhPaFNFVzZR?oc=5",
+      "published": "2026-12-14T07:05:13Z"
     },
     {
       "ticker": "NDRA",
@@ -226,14 +258,6 @@
       "published": "2026-12-10T16:30:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -248,14 +272,6 @@
       "source": "Laagendalsposten",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
       "published": "2026-12-10T14:57:21Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "PARB: Rentefastsettelse",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlZvU3dJemJwNE9SQ2NyQXFnUUNCeXcyV1E5UTRWWDJ3N2ZJLUdLSUt2anRmZUlaa1dOQ3NjNEN0S3M3bGRjbUxCdU9RWG9ZZXVyTnpRc053a0hqMjZYYU1MVnJQMEU0VFVpc0NzQmNPcWVfTXgzc3AwN2NqdnZqdllPRDRZZEhvOGFPZDV0ZGpBeDBRQmdBei1FN1pwNVRla1Yya0xiTFEyWC1xNWxSdUt3?oc=5",
-      "published": "2026-12-10T12:13:15Z"
     },
     {
       "ticker": "NDRA",
@@ -346,14 +362,6 @@
       "published": "2026-12-08T18:39:58Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T17:00:00Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Ny rekord på Oslo Børs: Aksje svinger voldsomt etter funn på havbunnen — Kitron faller etter nye mål",
@@ -392,14 +400,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0M1RjIyVmRYTGpPSG95dFdwc0I0WUtvTERnM1hGbUNjcDZIeXVoNmpuM2VKbEszOXY4SHQ3M1hNVmNUd1I4bkgxT3FuemJ2VlRRb1ozV2g0S1JZZzlROHNaZk9YVlRONVFDV3cwQkI0UXhtQTFYZ3UxR2JKVkJLVUZQQjBGeTlnTlBDWUZGZnNHdFBjMDlETDB2U1M4b1M0bmZfOWxVVjh1YWhSNHc?oc=5",
       "published": "2026-12-08T06:53:45Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "KITRON: MÅL OM DRIFTSINNTEKTER PÅ EUR 1.250-1.350M OG MARGIN OVER 9% I 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY1pfa3dnWjluNHNia2poZ1h5M2xlZlAwcWthMzBEdTNuYkd5c2c0UDJKZXEzSXB6RVhqS1R2QXFnWWtGZ2o4V01XbDJNUW5Ib0k5YjB5SWlUNUY1ZWszMmF1UEJacjlSRWlZTGxpcTlTUjNpYzluNjFhTlh2bVM0cEhTM253dnBJYmhlQVV5RXpsS01VUGN3akRTajEyZzdZVFBZLXhuUlctb3FJdTN5S3d3U2hra0NsQVJwZnVHQWF6RWM?oc=5",
-      "published": "2026-12-08T06:20:17Z"
     },
     {
       "ticker": "PARB.OL",
