@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:20:54Z",
+  "updated": "2026-12-15T19:17:20Z",
   "items": [
     {
       "ticker": "ASML",
@@ -20,10 +20,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Kitron expands group management",
+      "title": "KIT: Kitron expands group management",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVFHT0pyelYzMExCWXFIbTN2b2FENmdUMmtZa2FfTDF4dlc0cy1oZ21hVHREZmVTVU1fYzJnS2h5NDNjdm5NRmdBWDRiQUpzMHlYTG9tT295dHRIQTlTa1RHYWtSSHZpcmhINUcyVmxudkNHaHJWTlBQSEZNdWJ6aHo1QTE4SmVJX3p4bE14RGRieG1HeDFjX01fZXVCRWloWmxaaUVMVEZ0a29Ya3p1QUNmSUVta0FhRU51Wk93?oc=5",
-      "published": "2026-12-15T13:00:00Z"
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFY4X0NaMjN0UXJQRzFVeDdENlItSVdqWjVBcUI3TDhqa0w1ZklOd2Z1c0xsTUY0Z3RxUUMwcEktMHVrM0JmZHliUmFlQ3Y4NXdIOE5jZzBLU09vMHBGanByZ25zWDdISmFPUkdOTnppYndhNmhDS2UyMmwyYzdVQ01RMEZnNVJqcHNFLXg2WmcwcERFVDMzUGJ6NzY1Ni1jSVdfQjFZWmd6SDFzM0hnSzNfNkk4V0dnLU14WUs3alVsdWc?oc=5",
+      "published": "2026-12-15T13:00:01Z"
     },
     {
       "ticker": "BOL.ST",
@@ -90,20 +90,20 @@
       "published": "2026-12-15T08:47:51Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Konkurs etter rekordår",
-      "source": "Intrafish",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSMXRLWWRTQl90TzRxNjNSLVFMU3lUQzJ2SnlOSFNfc3NnYXoxakhIZlJJU0hsWURyZ0dsTEVCQlBoTUN0eVpYWEpyaU1HVWptSU9nTkUtTWpkQVZYMWc2UlhMODBZdXNKS3hvcW9ZWkhQLVhreGhVaA?oc=5",
-      "published": "2026-12-15T06:42:29Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Stora produktivitetsvinster när ABB hjälper Boliden att optimera sitt gruvspel i Garpenberg",
       "source": "ABB",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRW5ONFdFMmNUanVRdFFnNWFoMDZHT0l1WEZWdHpHUVd6Mmc4amhkUjBncU5XTDdZa1dxc2lEczluQjNxVmpJUk5OWlJMa0h4eTYtbk1hVjZHMHdrT1RlMm82YUVrOXRoeGttWEY0ZnFTMlhIN2V6TTZCZXd5ell2V2Rlb21mQXlhdXZBUEFRZVA2Zmh2bE1SV0dlNGY0bHJmRmZaekQ2WGtxb3RHUnJ3aHJKekFVT3pmV0stUHFMOU1oaS1UNnBldExxS3lKQQ?oc=5",
       "published": "2026-12-15T06:42:10Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASML) Stock Down 3.2% -- Now Undervalued? GF Score: 98/100",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORHVqQkZqN215V3VnV2ZGT3Qxbm5WSlMta0tDc2MxUmk1NEx0Y1RsbHZJbjY0ZTJGdGlKOWtzREYtX0p1WjZnMklJSXdBa0lsT0k0SVp4R2otQzRSN0Q4cW0wQ29CbXM3cUpNNG91TzAzTUstNHlXbXdYSTQ1VnBrbWR5ZWh0d0dyMWNHRmhNNXZvX2xjaEZPZW5CVHFzVFZLTHFQTlVsbw?oc=5",
+      "published": "2026-12-14T22:31:56Z"
     },
     {
       "ticker": "ASML",
@@ -136,14 +136,6 @@
       "source": "StockTitan",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81Mkh6RWNhRlRJQVU1X1JpYkJLd0xLWkN6YUtVT3ktRHJ2ZFM3YS1KdjVVLUJ0TGRvLVA2TGYtWUJydWFuRTdqOURrbks0NkJD?oc=5",
       "published": "2026-12-14T16:41:09Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML.VI) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WTnVjNjMxVFYxV3VxYTllSXY5aXlFQU9MY0Z1SUdzbzZWQzl4V1I5SFdQV3RWbTJvVnpYaXh0MEtHS1N3RWpmY3R4Mi1kcG9DRnNvbFRnQU9sMFJKaFgtVU14cV9WZw?oc=5",
-      "published": "2026-12-14T16:32:23Z"
     },
     {
       "ticker": "BOL.ST",
@@ -404,10 +396,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Kitron falt etter lavere inntektsanslag",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOd0pTbmplSFZmazNSdy03Ukl3dF9kdXdiU1lRQWpuTk5HbGNXR0NudGpuYV8wYnpUUjVSenFNQk5oM1hkd21lSHZRamJJemVGZnM5NXpwczE2emZqQlhEcUJheDJ2T0UzOG5PNm1B?oc=5",
-      "published": "2026-12-08T08:00:41Z"
+      "title": "Kitron: Mål om driftsinntekter på EUR 1.250-1.350m og margin over 9% i 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX25xWFdFYXM4cDF4WlNwa3J1M2t5eW0yU2xKVEpQRk1tRWFKQzhvNkp5WXpCNFlTWEFRajdsOWlZRVpYRjBmZUc0cUV3RVh1blNhWVQySlNYa1JvcUg2Wjh4UnpaS0gxd21jYk8zTGVFNnlVc0dnb1UtT3NYNWowNjdYcHlobHdRNlVCelFPSURCeHV6Q0xnbDNlNGY2QU5kNGgzcnQ2V0Zhdm1odnpUbzQyZUhMaGJLNndjUG9MUzJhQWM?oc=5",
+      "published": "2026-12-08T08:11:54Z"
     },
     {
       "ticker": "PARB.OL",

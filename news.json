@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-15T17:20:40Z",
+  "updated": "2026-12-15T19:17:06Z",
   "items": [
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Geir Karlsen: – Norse var ikke et alternativ",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
+      "published": "2026-12-15T15:38:25Z"
+    },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
@@ -80,6 +88,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHZrRzdhTW5ka2xxS1dsY2xYTXlhX0xpMDZocmpCeWZDYko4MGp1VEU3QU1fdXVjMnpmTlFZRGtVSzJENHhMVl9mcmVOMDQ1VWZUYXNyeVlUWGg5QW9uRC1rZ243eDFGbGtBcERzWFlmaTdGVTN1ak9LVHZ5SmFZdGVfbEJrbGFRR0g0NWFOWXFtTTJzS0ZEQ2pDaERMd25OY1JV?oc=5",
       "published": "2026-12-15T07:46:11Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
+      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -274,22 +290,6 @@
       "published": "2026-12-11T16:36:12Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence Group ASA - Share buy-back programme completed",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNk5iNENDc0pKa0tCUXEyU1lzc085cnRxcnUwN19OS1FoSV84RG50T3ZmdU4tWFpyRDlKcGxSbW5EZTAyMUZ4REVVS2FNZEIwLVNFODg1RXc3cTlQM2hIVHlQNGhCTWQ1UURuZF9GTVBJdVBpQ0p5cXNKcHdhSENXM0I3V2JQbDAtdTV0dkpTNUYxckV0NzI4S3NkZmtWM2NybDZOY1U5bTJmaVdhdWpXU2p6dGpwdU9RWmdxRXVHS0J5NFBTT3cxX2JkMkpieWFTRWFOd1lkSXRmWWNUSS1XSGp3?oc=5",
-      "published": "2026-12-11T15:30:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Mandatory notification of trade - Protector Forsikring ASA",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSmwzb1lEWmI5cGgtY193MzZfMGFYNVNwOFc2NW5Oa0lEaU1EZ2VJSC1yRE96UGwza2stb2Q4VVRQZ21kc0hqME1ydkpRUzZjQ2cwQklyVTBMVEM1dmk0dlhkbmtqbkdyMHd3bzQza2hzYTM2WExxMkFoZXpqSzBuRmJ6T0RnRUNjcGpYODI3OE0tLU1BeHNBcm1NRjhPT0lTWUNCeUxqVlhYdDZ3c1k4eTBCY3VCM3FUOG50QmxTZWFSaDlQemY3MWtjdDhxQzdLTWt0MmFpenlOX3JTcnpF?oc=5",
-      "published": "2026-12-11T14:37:00Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Afv-portföljen i maj: Bättre än index",
@@ -468,10 +468,18 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "SCATEC: TILDELT 180 MW BATTERILAGRINGSKAPASITET I BRASIL",
+      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWh3TFpDekZKNHUzZTIwa0xBVmFHX1JZNmtYaTJkQ3FxVGRLQ1BwV2ZRSVh0d3g4UFNIaWNpZjByVXlxSHNHbEtyRllNdE5PcGdObXhETnRONnpJdlBCWnVpSzdaRzhqMFA4UnlxcGtfWVhFZWFRUjE2UzdGTW1pMHlzRmVVbkxJeWplNWtSRzBSZU9Ydmw0QXV2TmtOQTNqQ3h6eTJHU1ZiMUE?oc=5",
-      "published": "2026-12-07T05:23:36Z"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
+      "published": "2026-12-07T07:17:57Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
+      "published": "2026-12-07T06:05:49Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -498,14 +506,6 @@
       "published": "2026-12-05T08:00:00Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec vant kontrakt for batterilagring i Brasil",
-      "source": "Teknisk Ukeblad",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
-      "published": "2026-12-05T08:00:00Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Insiderkollen: Storsälj i kursvinnarna",
@@ -514,11 +514,19 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: STARTER AKSJETILBAKEKJØPSPROGRAM PÅ INNTIL 10M",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGE3bVdtUnhyR3JQeUFfaHdQLVdZdUJfWFE3ZXJoQmV1YnU3Y3pKSFZwMXZJcFBYQ2c4MlNFeV9uVy16X21pSy11dFh4bVN5TGVyUVlIRWFpYXEzVnpSbjZLTFBlbVgtVUZKajdLWWEyOTFKRUIzZVdXdGp2Y1J2cTJwSmduc3daTXppdEkydmI1VXd3aFVzcDBNRXRXYy1lem1rWlU1ekRkVlVrWVVGNjNn?oc=5",
+      "published": "2026-12-04T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Stigende kreditturo truer børsene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {
@@ -538,20 +546,12 @@
       "published": "2026-12-03T08:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "«Protector-klubben»: Kjendisinvestorer cashet inn kultaksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVmM1I3RVVoWU5YWC1lSnNodGhxNlJOLUFoTmRJZW51TlZRSE5ac1hqdGJyMWlTSG1KWjZjTlNOQXRibS1DOEYzOS1lSkRzR25RZndYM3psQzJtSjRmOE9UMWZBYWF2UnhveHRvQVZyYXI0N0JIRWdRclFkUHQ4S3JMMkRqSkl0MzJEb2R0NGVpeDdsRjZzY2x2NG95V0R3R2p6NEZIYkVXT3cyd1VF?oc=5",
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2h1NHdheElVSFB6SVZmQk1lVlg4anM3Wjg5MEVFUV9Jb0hxNzFFUXlPcWNoMm8tX1plMzRoZFBwWDJ0bFQ5NnBIeXZrT2daaUM2X291Ul8tUE80Smpyb0RCRmxxX0o5ZmN3REswWkxNTDlBZlRaMkV1a2M4d2toV2lnZjhPR1ZPUDV3WTJzNzl2VC05UDItYk5B?oc=5",
-      "published": "2026-12-02T07:43:05Z"
+      "published": "2026-12-02T08:00:00Z"
     }
   ],
   "errors": []
