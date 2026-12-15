@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:45:08Z",
+  "updated": "2026-12-15T08:00:09Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 166.5,
@@ -20,10 +20,10 @@
       "market_time": 1797261905
     },
     "NELLY.ST": {
-      "price": 30.22,
-      "previous_close": 31.2,
+      "price": 30.3,
+      "previous_close": 30.22,
       "currency": "SEK",
-      "market_time": 1797265785
+      "market_time": 1797321600
     },
     "NAS.OL": {
       "price": 14.295,
@@ -32,10 +32,10 @@
       "market_time": 1797262111
     },
     "NOVO-B.CO": {
-      "price": 278.9,
-      "previous_close": 286.55,
+      "price": 275.75,
+      "previous_close": 278.9,
       "currency": "DKK",
-      "market_time": 1797263999
+      "market_time": 1797321602
     },
     "PROT.OL": {
       "price": 527.0,
@@ -70,9 +70,9 @@
   },
   "fx": {
     "NOK": 1.0,
-    "DKK": 1.4416,
-    "SEK": 0.9529,
-    "USD": 10.0446
+    "DKK": 1.4402,
+    "SEK": 0.9519,
+    "USD": 10.0383
   },
   "benchmarks": [
     {
