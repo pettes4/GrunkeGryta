@@ -74,6 +74,10 @@ and the update routine; this file explains the *why*.
 - S&P 500 and Dow Jones are price indices without dividends, so they look about 1.5–2 % a year
   worse than OSEBX on equal terms. A dividend-included S&P 500 (`^SP500TR`) is an option if a
   like-for-like comparison is wanted.
+- In the value chart, a period shorter than "Alt" restarts the comparison: each index line starts
+  at our value on the first day shown, then moves like the index (deposits in the period are added
+  as if put into the index). So all lines start at the same point. This needs the index level per
+  day, which `market_history.json` stores (daily for the last 400 days, weekly before).
 - The annual return is money-weighted (XIRR), because money was paid in at different times.
 
 ## Dividends
