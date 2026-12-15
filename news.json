@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-15T11:35:22Z",
+  "updated": "2026-12-15T13:30:38Z",
   "items": [
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Tankaksjer tynger: Nyttårsraketter til værs på rød børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1JwdlR1eGtjazdyN21uSHhKTXBuTVB5ZG1IaWVZNi10RjdFQWY2Mk16N1JHTjFubWVMT1pOMXpjZ2lKZHQ5Ql9veDFLc18xQmpBSW9OQVRfbzBBUnFTeWxSUEw4MHdURXkyeWRCLVB0SFNhaGNCY25ENmd6RWRTQ2xkWE5zMWh1bW4tSXFpT3N2TVRRYWJtT09sN3BpVDUwMnd4VTNYNDZYWWFMRlE?oc=5",
+      "published": "2026-12-15T11:53:44Z"
+    },
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
@@ -26,12 +34,28 @@
       "published": "2026-12-15T09:48:09Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence: Kontrakt med Oslo politidistrikt og PST, verdi 30-60m",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWx2NE5zYllUSEt3OERNMkY4eEIyaFJWY1JiRGdrRkxtb3U3MlJXcGdhcUlFQ01WSEc5VFRBN1hUXzQ5ME04QTdfZDZFMFBYZldSYkFwUUQ1bVVnSzl0T1pMeUYtd01ma1ZSblhOSnp6RnV6bXY3OVBVUkl6LU9zbTRqOGVQWGViMUNhYUtKR19XeUhsWmtqUG5aZi1Lb1NkZXpRZ3l3bmxyYkRZeVNHbGEtSXFrT0dLWFE?oc=5",
+      "published": "2026-12-15T07:20:24Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
       "published": "2026-12-15T06:13:06Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3ZQVE1UdHhSd2VxZkhHYWN5dW9mclVkc0plbTZHVzBWSGRvOTJURmRkdXhSalRpSm9LTzNTWUVReFhRVGVCQnNGN1hJUWJFUnMtZjhyQ2RDaC11ZGJWVW5RZ25jVWZUaTBpem5uOXN0WHlsSGdZSVRaNmNHcndHLUFhMHBlbHM1aW13?oc=5",
+      "published": "2026-12-15T03:26:27Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -234,6 +258,14 @@
       "published": "2026-12-11T09:49:55Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
+      "published": "2026-12-11T09:29:26Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Program og resultater verdenscup skøyter Stavanger 2026",
@@ -296,14 +328,6 @@
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1VEZXejdlWFg5YmNTNnZvLUxkNzAzZm0tOE5MR0lnRTFMQ1l0eEF3dzR0Wkg5TGlSYlBLOVNoS3lRS3RUZWNrd0JrRW1ERWh6QWxmMlV3bw?oc=5",
       "published": "2026-12-10T07:53:06Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
-      "published": "2026-12-10T06:31:14Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -373,7 +397,7 @@
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
-      "source": "Dagens Næringsliv",
+      "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T02:01:00Z"
     },
@@ -396,10 +420,10 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "SCATEC: TILDELT 180 MW BATTERILAGRINGSKAPASITET I BRASIL",
+      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWh3TFpDekZKNHUzZTIwa0xBVmFHX1JZNmtYaTJkQ3FxVGRLQ1BwV2ZRSVh0d3g4UFNIaWNpZjByVXlxSHNHbEtyRllNdE5PcGdObXhETnRONnpJdlBCWnVpSzdaRzhqMFA4UnlxcGtfWVhFZWFRUjE2UzdGTW1pMHlzRmVVbkxJeWplNWtSRzBSZU9Ydmw0QXV2TmtOQTNqQ3h6eTJHU1ZiMUE?oc=5",
-      "published": "2026-12-07T05:23:36Z"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
+      "published": "2026-12-07T07:17:57Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -428,18 +452,18 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Scatec: Sikrer sin første batteriavtale i Brasil",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
-      "published": "2026-12-05T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
       "title": "Scatec vant kontrakt for batterilagring i Brasil",
       "source": "Teknisk Ukeblad",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
       "published": "2026-12-05T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
+      "published": "2026-12-04T12:48:43Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -447,7 +471,7 @@
       "title": "Insiderkollen: Storsälj i kursvinnarna",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEk2NHQtRVVOdXlQUl9qZ2ZqYVR3bUl5QXIwZWlTMDl0ZXAzNlNuMndORHQ2YXFIUFpraEE0RVBFa1hmazE3Rkx3alhiVXkzdEowYm9mcUFtT29WUHc2bFg4S0RnQmNHeEt5NTZONFc0cGtMdVltSFdQTXltczdabm9B?oc=5",
-      "published": "2026-12-04T11:57:06Z"
+      "published": "2026-12-04T08:00:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -463,22 +487,6 @@
       "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Rekordfulle fly:",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXlnRURKcXZlYzc0X1BKRVV2ZDJlTjE3UDFzU3ZPN0hpLURLS3ZiQlVNblBrbDFjOHhmV1VFS1FxTWxOUmVlSy14bTlNNFpxb2cwMXJfUkNxYTdrMTE2RGcxS2JRZmJLZXFkeDY5RDNHeWdnUFJiNXVmOWZmWkN3MjdLeUI?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {

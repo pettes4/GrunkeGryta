@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-15T11:35:36Z",
+  "updated": "2026-12-15T13:30:53Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5",
+      "published": "2026-12-15T13:07:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Högsta blankningen på över ett år i Boliden",
+      "source": "Dagens industri",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ScnBnZHFCeVlRWWxFemZXSWl5c18wNGpiZ00xVk53ZFJhSGJhLWVxV2NLdWdSZnR2UVZSTS1OQ3ZUOEJmRnZRUm1wYzJjbmxtbW13NVBfMjV4VG84VVduWHlCaDF2Q3lsMW5QMnk2ZHVBOElMLWc?oc=5",
+      "published": "2026-12-15T11:55:50Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. : UBS remains its Buy rating",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEUyLUtLMnZWc0hTRzRTcUdOcktQa3p0NG8xc2lSVHA3ZVBVV1NmeWQ3LWE0ZUVCWjM4c2E1Y181Znh3OWw4N2tDZ1diTTAtVC1QOW9uNjJ5aEQ4WGJzSmw5M1dTSWxvb1p2ZlpTcGRaSEU1UFVYZjFGbHJzQUlidjlSSXlJdHYzcF92ZzlwYWFRcXBxOVNmZTFQQ3E?oc=5",
+      "published": "2026-12-15T11:16:41Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "KONGSBERG MARITIME: INNGÅR STRATEGISK SAMARBEID MED NORMA CYBER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDBKWm52WUtHcnR3clo5U2Z2cjBiTUpBMXkyWE8yanAxYW1FNEZtZWt2UFJhcmF2aDNQMlFScUlXM2d2SFVubW1lWXpsd0hZVGVQUFpaZ1lfbWJWci1LWEFkSHNiVzU2S0lYZ2VsUnptR1g5Z2laYjJSeDYwNW1kbm1hOGR0Nm0xdkZPT3BCNENsRk9fZ0tMdjNPV1hPTWhrUWlZNm9icXhsamk0Snd1aGcyYWk?oc=5",
+      "published": "2026-12-15T10:16:53Z"
+    },
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
@@ -96,22 +128,6 @@
       "source": "ETF Database",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObW81RWtHeTVyZ0ZSY1VuRmZYaWgxSDU1T3pPalZtbEF3bXFwdGV6VXpmVzFLOW5sQmQxMjFJNVJXVEJwWjFzTjJQbjY2bEpVSVhPRDZnZkp6WU5jSFdXM0owZzlEbkRJcmoxYVRLM0JiYzdFS3RzM0hyeTJscUtENUtMaTB2WmRSeFBoMndkNG9VcjJJalYwS2NnenhJQQ?oc=5",
       "published": "2026-12-14T14:13:41Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xYTJNLWlrdEl5bkZ5REJDbzVqREU2amNmcFY1bXp3TU5fQjJfaWtlTUN2NHViZUVtTmIxV18zWUZ5QWx4Y0lRWTJmcHhXQTREcHc?oc=5",
-      "published": "2026-12-14T13:56:44Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML) Repurchased 440,452 Shares for €528.2M",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSnhib09wSTFINHh1aTdpbGt0YlZFNENzd3JTVGJUZW8wa2xWLTdJT1VUeEZBa0R3ZzZaRVR0eDZrQUpSbjRDZW9MQURXWmgtYmkyQ3ZfcGwwOUpBMk1tVkZKdUlwdlJyUDZkcGtIRG1VY1hETlVBMXR4MEM2aXMydjQ1eWhnb3VaOWpoMEdXWnBCNjJid0t0WjBTRGZYcUxUdG9KcUhyWGJKRnFtZmhONGhmYWp3REEza3hKYjNB?oc=5",
-      "published": "2026-12-14T13:11:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -226,14 +242,6 @@
       "published": "2026-12-10T21:51:12Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Jätteskräll när Boliden besegrade Lejon",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kcmtoczlrbFIxcmFHZ0RELXg3ZUxKc2RfcFJEenBtUWhjM25MOVdYWmFaYzVDWTUyMEdSZWFtTVBsSkl2ejRHSmJIQy1KUzM1R2g0Z1RDbGswM3A3VWhtYTE4a0Z6eEg1VGlwRnNmcnQ4dng5T0NWNEFwcFJlYjQ?oc=5",
-      "published": "2026-12-10T20:53:06Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "”Dansk modell kan lyfta svensk äldreomsorg”",
@@ -256,6 +264,14 @@
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80eWdYSUpVZ1JscFphXzJHcWRqXy1wNGd4dVRUaEdrTnhEMlBvQ0VmRmFhenJ2WHptOVFpNnRjNy1hRUllQ1VxcTd3aFhnTkwydHBTd1NpLUJ5cmxIekxMcHZxaHZKTkdDMHBXRw?oc=5",
       "published": "2026-12-10T16:30:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
+      "source": "News55",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
+      "published": "2026-12-10T16:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -352,14 +368,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE44RFQ5Yy1jNVBCS1d2YWIxS0JFRGhJNE1nNFREbXNMZFcxSFZQVVRrN3kzMEVWZFdSRnBvcUZnNGJYTTZ4V3RxbDlGdGxfWU1SR1BpUHcya1JMVlEtSDlPS3Z1Q3E4RHBZekJJYTFiVWIydE92UHJlVDBKRmFaWFdaSVl4RTZOY3UwdU52SFpucGhfRzNYMXhSOGE5WU9UemZB?oc=5",
       "published": "2026-12-08T20:54:22Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Børssuksess for Kongsberg Maritime: – Dette er en lagseier!",
-      "source": "Laagendalsposten",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmdKMjlBU3BwdXp2YU52NEVfNTU0b1dNS1lYRHlRRGdmc2Zqa21UQllwZXVTYzhXejZYRjNKZEtFRk9UVTZNTl93UmJCVWsyNWhRNl9TYW5ybkJEV3FrWnJ6UnJIdlBIWjBzM1V4ZEYzRDhmeF9hUERYZmI5akpGdS04V1hsektqdVBWMkp5NV8tOWVyS0JsdHg2UTc4ZmJ2cXdn?oc=5",
-      "published": "2026-12-08T18:39:58Z"
     },
     {
       "ticker": "KIT.OL",
