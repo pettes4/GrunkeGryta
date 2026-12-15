@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:26:30Z",
+  "updated": "2026-12-15T03:34:56Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -120,14 +120,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEc3cE53R3BTS3VRcjhxaG9kNUxTamNGdHRuU0VKenJwcWE2R0lScEhKelFySHVPdE5DMjJNOW51V3cwT01FaTdtYzlMSV9hdGJjcXZOaE5tM3liR3ota0JqZTNvWDd0QnZ0TnVBeDN3aEpSVi1KTzY3T3ZJT19XSHNWOVpZZGphblZmTDllNk5nWVY5RG9LVWtHbw?oc=5",
       "published": "2026-12-14T05:40:32Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "SCATEC: SIKRET FINANSIERING OG STARTER BYGGING AV BATTERIPROSJEKT I SØR-AFRIKA",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVZkWWVlQk5nNHlyd3VWQzBaRXc3TTNUS1hmOFNQZmdlRVB1cFhKTWRwUkdNOEl3b051aWEtT2hXemE2M0wtU1FSXzM4eU5kWUJJU2RrTFVfZGtHNk42NzlBdVJrRlB2NGdOZXluajhkQllfWEFURWc5Vkg5NlM0UEtVQXlqZ0VMUUNXanBjZ1FvREhrLTIyVUZZV3QxOGpzYWtKbW9COERLRlNZb1VrMHZPNFFkT3ZkUkdXWVlJempOXzNLaHh6Zw?oc=5",
-      "published": "2026-12-14T05:11:52Z"
     },
     {
       "ticker": "PROT.OL",
@@ -276,6 +268,14 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
+      "published": "2026-12-10T10:07:46Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "Har spuddet Purzel",
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1VEZXejdlWFg5YmNTNnZvLUxkNzAzZm0tOE5MR0lnRTFMQ1l0eEF3dzR0Wkg5TGlSYlBLOVNoS3lRS3RUZWNrd0JrRW1ERWh6QWxmMlV3bw?oc=5",
@@ -312,14 +312,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhVUJVajV0TENnTXVYekFZT0tYVm9ib3pVaGFKWDFuT0xpZVZfUVQ1VVFaZ3hQaUl4Y3JfQjR3RXRFLWV0M25XU1dKUGZQM1I0UzZMNHpwalh5c0lvWDBuT3Q3M2tadTR3X3g5RWc4YzdrWTRkdjFrQTlRbS0?oc=5",
       "published": "2026-12-09T11:58:20Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "VÅR ENERGI: EU-KOMMISJONEN GODKJENT TRANSAKSJON MED BLUENORD",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjJNRll2RVpUSVFKYkh1cUk3bmItU19LOEp5ZG9mZE54TGlWYXVaS1BHS2pSS3ZFSV9BNC1TdXp1MGtkTWtHZkJiSjFNdFQ1dWI0YlhLWGVHbDZ0Wm00WnFoeDdjZGJ2cWVXVktEZWFGOVJZYm5fX0dBbm9TOFRXUkE1Q09lN2twWjg5c0ItS29WWmt1cmxxaE5aQU9QUEc3ZmZxWThJY3FOM2pPOXNURA?oc=5",
-      "published": "2026-12-09T09:05:04Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -378,14 +370,6 @@
       "published": "2026-12-06T07:00:00Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec: Sikrer sin første batteriavtale i Brasil",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
-      "published": "2026-12-05T09:43:27Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian-sjef Karlsen om Ving-oppkjøpet: «Går det i dass, går det i dass»",
@@ -408,6 +392,22 @@
       "source": "Teknisk Ukeblad",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
       "published": "2026-12-05T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec: Sikrer sin første batteriavtale i Brasil",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
+      "published": "2026-12-05T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Kommentar: Olje- og gassaksjer trekker ned på flat Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXNxdGVlNUgtQTloTDMwQ3RNWE02UlJQdlVSWU1GbHZ6U2lqU0NuZVhlRkRxM1hJZ3hoT3BtSzFxVGphc0RjeHlMMHNVX1U0amNGR0dYNFBBLWNzOWcxbklZTXo0NDczSkxhUzNJbzFXOXdrQURQMEVKbXFWQmoxemV6REpnVzZBMHdvNWxvZVUyQlBmMU1jcGVKSVpvcWVuUHhDU1ZzanBKYzc0WVpB?oc=5",
+      "published": "2026-12-04T12:48:43Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -458,14 +458,6 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: FLAT UTVIKLING PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzlXMzAtbXpNX0tvSU95YXl0dGd0UXJTTU9WemlvcTBiNmUtV0MxSmRnT2c4RENkWFNFQ0VhWVdkN2szLUxmYkNqU3NZNlBGa0h5a2FDeDEtWTk4U0FwMmZTZDg1Tm5qQWlhbmNWV3pqaUE0dVhDU3pwbVpXejZkbzlKLVRUWVJPajZzNW10Y3RPVGlPTmlHQUtZMks?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Stigende kreditturo truer børsene",
@@ -496,6 +488,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
       "published": "2026-12-03T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "SCATEC: ARCTIC OPPJUSTERER FILIPPINENE-ESTIMATER, ØKER KURSMÅL",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09vZEJEdkNRX0pRcFUweDhzMG84WjFRRjJlVU03amR3bnV6NVpMWXlBWFpwM0dMZmNjd3ZHUUZqYmhJS200aEk1WVFrU2YwVHZXM3huWWctS0Q2d1AzcWtNUDJfVmcyT2g3T3RwNktiT1kyUzhNUFJFaUFEZlNJaWlGenNydXVYUnRJbGhleFk2aThfbzRjRGxsNXU3UmpLMDZScmY1RmgyVUJacEh1N1Fn?oc=5",
+      "published": "2026-12-02T08:00:00Z"
     }
   ],
   "errors": []

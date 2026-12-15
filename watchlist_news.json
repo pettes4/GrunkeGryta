@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:26:46Z",
+  "updated": "2026-12-15T03:35:09Z",
   "items": [
     {
       "ticker": "ASML",
@@ -16,6 +16,14 @@
       "source": "TradingKey",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcmNTd2dUb1A1M1NxQ2NsZXZ3YWstVHNSTDJRamlld2ZWM2FRRjJZODJuaUtUUGxQc29MSGJNbWtrT1lRM2ZqX2k4QWtTVnpjbzJFNlRJaFNmay1KVWREWWI2aTZYM2laRG9GbW1KMEZTcy10bzQ3XzVEemRIekhSX1lvR182RXNpOUY4?oc=5",
       "published": "2026-12-14T21:15:25Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Mister jobben som toppsjef i landbasert-selskapet (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOXlBWFFFc0hOMFZ3RkVhei1QRldJSXBSOGN0SXplQnczYzlIbUZyU0QySmFfZGR1MXhkUUl4T3Vad3ZKaUhRNHZmM0I3MkltbVhoTXhqWVNMQ0cwU0RHd1l3N0dDaFFrcjE2bTZxcjlGOGpMc1J6dm5WQlVOckVBZlBOd2dYMVdJc1NHaFZzQzZXWmdDRVNla2lvSHZzdw?oc=5",
+      "published": "2026-12-14T18:18:53Z"
     },
     {
       "ticker": "BOL.ST",
@@ -44,6 +52,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASMH.NE) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YdFFGVXlhcFlqQUh3NU5EOEo3NWMyYVpjekpXV0dTdXNPT0pnX3FTeldSSlJXSmFCVTBUYld4VDdjLXUtLTZVY3JHR1R0YmpUbWJUazln?oc=5",
+      "published": "2026-12-14T15:21:13Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "An Adventurous ETF for a Heartbeat of the Semiconductor Industry",
       "source": "ETF Database",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObW81RWtHeTVyZ0ZSY1VuRmZYaWgxSDU1T3pPalZtbEF3bXFwdGV6VXpmVzFLOW5sQmQxMjFJNVJXVEJwWjFzTjJQbjY2bEpVSVhPRDZnZkp6WU5jSFdXM0owZzlEbkRJcmoxYVRLM0JiYzdFS3RzM0hyeTJscUtENUtMaTB2WmRSeFBoMndkNG9VcjJJalYwS2NnenhJQQ?oc=5",
@@ -66,28 +82,12 @@
       "published": "2026-12-14T13:11:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Live ASML Holding N.V. (ASML) Technical Analysis",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGUkEtZjdpM1lFWW1Ec0dtMXhLbkRFZkVmXzVBQ1hJRXNpWVVUMHBkQU9ORmY2aHNXYjJqdndDVEp3c2YydWVvaktHWnpGTVRja1E0bG1hSUhYRE1IM0J5Z2NKVUxVUmo0ZUlsdHZtNA?oc=5",
-      "published": "2026-12-14T12:31:40Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Längsta röda sviten på två år i Boliden",
       "source": "DI",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weVkwNThKazdNYjRWcFpqWUZVZDZFdFlzcE56Sk9EWG96ZGRsODE0Ml82clJ1MEI1Skh5bUliaUhIZDVXZmtsM0QxRHVEbWlrcjlyUVhtWWNXWUFBVmJXQ3ktWGNOOHNmTllwSHBFaVE?oc=5",
       "published": "2026-12-14T09:13:48Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Fleire har takka nei til unntaksvekst (+)",
-      "source": "Intrafish",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3JOY0gwaWZhWUlFeHhWSU1pcldVQmh5ZU5TdU9Vb3RsendDaTNobFRmSnpzSWwwRC1LdFppNWctUzFnRG83NXNWbzYtN2NZaVdRWEFEbnpmMXVVWG5IMElGUU9EREw3cGJpN0tLLU1ZaG83YTNXcFZTdGh2U3NVOFlqQkpfTjBkOFE?oc=5",
-      "published": "2026-12-14T04:15:00Z"
     },
     {
       "ticker": "NDRA",
@@ -114,28 +114,12 @@
       "published": "2026-12-12T03:03:41Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Endra Life Sciences Stock Price Forecast. Should You Buy NDRA?",
-      "source": "StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrblBzclIwMDhldGhwVTZnQWdXN1NNQm9pUnpNX2hWU3NWSFF4MUYzLUVOMTkyTE40NkFZd3R1ZGY2cHh5SndmNA?oc=5",
-      "published": "2026-12-11T22:34:05Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Skrällseger när Boliden besegrade Lejon",
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5TS01T0Z2SXUzZkYtN25zRldVaWNkXzc2TV9Qb190SVpSekRXdndYMXZzbjROQjZsSUNIS2JvT1c2RjRLS1BRQ1V4bHQ3Y0pVcXR5OE1FZHZZQVBmdGNzdmJ0T29MR21nVW00VWVEQ25UUkxpYnp6dWFFeW5nQ1E?oc=5",
       "published": "2026-12-11T18:30:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Rättegång mot Boliden – 800 arbetare insjuknade",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1J3YzVVMGtjRWU1eVR6YUNnYzQyRFY2SzNLS1BHemU4aTRGVDVLeG9YZXF6c1lzeDAxS3NuSGNORnJRV19zODk3OGxJcVZXYlVlNWJ5UWdlZmRibWtQRHFHbkV2eXVtOVhFVXNORVk1ZFZ0ODllTkV0eE40WFhiblZnRzJoaS13a0txVkVLR1Vaanh4R0pndHRB?oc=5",
-      "published": "2026-12-11T17:08:36Z"
     },
     {
       "ticker": "BOL.ST",
@@ -202,20 +186,20 @@
       "published": "2026-12-10T21:51:12Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Jätteskräll när Boliden besegrade Lejon",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kcmtoczlrbFIxcmFHZ0RELXg3ZUxKc2RfcFJEenBtUWhjM25MOVdYWmFaYzVDWTUyMEdSZWFtTVBsSkl2ejRHSmJIQy1KUzM1R2g0Z1RDbGswM3A3VWhtYTE4a0Z6eEg1VGlwRnNmcnQ4dng5T0NWNEFwcFJlYjQ?oc=5",
+      "published": "2026-12-10T20:53:06Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Debattsvepet: ”Dansk modell kan lyfta svensk äldreomsorg”",
       "source": "Dagens Samhälle",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVZLY1ZOXy11UU1Oa0VPU3lSdHV1TklWLTRRbFJYUVdEVUJ6ZExmd2cyVjBvdm9xU0JIV01ra19OeU53RUtQQW01U0QzT0ZXSkt2QlJtZEY0M0pLRnBtOWg0LVh1dG4tc0lHUGRzckVQV0JGODlXaXlkZE5STnJidmFYZm5xbFl4aDkydmFVamxoSk92Wmp4NkRmeTdWTzYyemtVc0EybGNQQQ?oc=5",
       "published": "2026-12-10T20:20:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Humanoida robotar utforskas för framtidens omsorg",
-      "source": "Medicinsk Access",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjU5T0EwYldhSGJlcnNOYmY2MUE5ampsMTh6NTFKZG8zVy1KbVFOM1kxR3o4d0tKdVFoT21ycWUxRVl4VFhMMmJ5TnZiNEllR29abS1WeGVTZi1RSnM4UHZ5T28zV2dlNjVGRlMyUXN3NlhDR1p5VHNKT2Nka3JYdXVZZnBGLTBJc095TXk3LWJTMTFTVnRfbmt4cXR5Z3o1?oc=5",
-      "published": "2026-12-10T19:09:32Z"
     },
     {
       "ticker": "AMBEA.ST",
