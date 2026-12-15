@@ -40,6 +40,7 @@ from fetch_prices import BENCHMARKS, FX_SYMBOLS
 OUTPUT_FILE = "market_history.json"
 CHARTS_DIR = "charts"
 CHART_YEARS = 5          # how far back the price chart of each stock goes
+DAILY_BENCHMARK_DAYS = 400   # index comparison: daily points this far back, weekly before
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
 HISTORY_URL = ("https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
                "?period1={start}&period2={end}&interval=1d&events=div%2Csplit")
@@ -168,21 +169,25 @@ def matches_trades(points, trade_prices):
 # ---------- Building the outputs ----------
 
 def benchmark(cashflows, points):
-    """Put each deposit into the index (and take each withdrawal out) on the same day."""
+    """Put each deposit into the index (and take each withdrawal out) on the same day.
+    Curve points: [date, net deposits, value of the index alternative, index level (in NOK)].
+    The level lets the page restart the comparison at any date (e.g. "last 3 months")."""
     units = deposits = 0.0
     curve, flows, i, last_week = [], sorted(cashflows), 0, None
+    daily_from = date.today() - timedelta(days=DAILY_BENCHMARK_DAYS)
     for day, close in points:
         while i < len(flows) and flows[i][0] <= day:
             units += flows[i][1] / (close_on(points, flows[i][0]) or close)
             deposits += flows[i][1]
             i += 1
         week = day.isocalendar()[:2]
-        if units and week != last_week:            # one point per week keeps the file small
-            curve.append([day.isoformat(), round(deposits), round(units * close)])
+        # one point per week keeps the file small; every day recently, for the short periods
+        if units and (week != last_week or day >= daily_from):
+            curve.append([day.isoformat(), round(deposits), round(units * close), round(close, 4)])
             last_week = week
-    if points and units:
+    if points and units and curve[-1][0] != points[-1][0].isoformat():
         day, close = points[-1]
-        curve.append([day.isoformat(), round(deposits), round(units * close)])
+        curve.append([day.isoformat(), round(deposits), round(units * close), round(close, 4)])
     return {"units": units, "curve": curve}
 
 

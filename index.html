@@ -812,10 +812,12 @@ function renderBenchmark() {
 function chartData() {
   const today = new Date();
   // the index alternatives: weekly points from market_history.json, then right now
+  // (level = the index level in NOK; missing in older files)
   const benches = benchmarks().map((b) => ({
     ...b,
-    points: [...b.curve.map(([d, , v]) => ({ t: localDate(d), v })),
-             ...(b.valueNow !== null ? [{ t: today, v: b.valueNow }] : [])],
+    points: [...b.curve.map(([d, deposits, v, level]) => ({ t: localDate(d), v, deposits, level })),
+             ...(b.valueNow !== null
+               ? [{ t: today, v: b.valueNow, deposits: netDepositsToday(), level: b.valueNow / b.units }] : [])],
   }));
 
   // net deposits: from the first index curve (it has them weekly), or from the cash flows
@@ -837,6 +839,29 @@ function chartData() {
     .filter((p) => p.t < logStart);
   const ours = [...history, ...logged, { t: today, v: valueToday() }];
   return { curve, ours, benches };
+}
+
+// For a chosen period: the index line starts at our value on its first day in the period, then
+// moves like the index, and deposits made during the period are added as if put into the index.
+// So all lines start at the same point. (Without index levels, the line is left as it was.)
+function startAtOurValue(points, ours, t0) {
+  const first = points.findIndex((p) => p.t.getTime() >= t0);
+  if (first < 0 || points.slice(first).some((p) => !p.level)) return points;
+  const start = points[first];
+  let units = valueOn(ours, start.t) / start.level;
+  return points.slice(first).map((p, i, list) => {
+    if (i) units += (p.deposits - list[i - 1].deposits) / p.level;
+    return { ...p, v: units * p.level };
+  });
+}
+
+// Our value on a day, read off the line between the points around it (our history is weekly
+// before the daily log starts)
+function valueOn(ours, t) {
+  const after = ours.findIndex((p) => p.t >= t);
+  if (after <= 0) return (ours[after] || ours[ours.length - 1]).v;
+  const a = ours[after - 1], b = ours[after];
+  return a.v + (b.v - a.v) * (t - a.t) / (b.t - a.t);
 }
 
 // ----- Time horizon buttons (shared by both charts) -----
@@ -905,15 +930,18 @@ function renderValueChart() {
   const width = Math.max(svg.clientWidth, 300), height = svg.clientHeight || 280;
   svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
   const pad = { left: 74, right: 12, top: 10, bottom: 26 };
-  const { curve, ours, benches } = chartData();
+  const data = chartData();
+  const { curve, ours } = data;
 
   document.getElementById("value-legend").innerHTML =
     `<span><i class="swatch line ours"></i>Grunkegryta</span>` +
-    benches.map((b) => `<span><i class="swatch line" style="background:${b.color}"></i>${escapeHtml(b.name)}</span>`).join("") +
+    data.benches.map((b) => `<span><i class="swatch line" style="background:${b.color}"></i>${escapeHtml(b.name)}</span>`).join("") +
     `<span><i class="swatch line deposits"></i>Netto innskudd</span>`;
 
   const from = rangeStart(valueRange);
   const t0 = Math.max(from ? from.getTime() : 0, curve[0].t.getTime()), t1 = Date.now();
+  // "Alt": every deposit into the index from the start. A shorter period: start where we were.
+  const benches = data.benches.map((b) => ({ ...b, points: from ? startAtOurValue(b.points, ours, t0) : b.points }));
   const visible = (p) => p.t.getTime() >= t0;
   const shown = [...curve.filter(visible).map((p) => p.deposits),
                  ...benches.flatMap((b) => b.points.filter(visible).map((p) => p.v)),
@@ -942,8 +970,8 @@ function renderValueChart() {
       ${benches.map((b) => `<path class="series" style="stroke:${b.color}" d="${line(b.points, (p) => p.v)}"/>`).join("")}
       <path class="series ours" d="${line(ours, (p) => p.v)}"/>
     </g>
-    ${benches.filter((b) => b.valueNow !== null).map((b) =>
-      `<circle class="dot" style="fill:${b.color}" cx="${x(t1)}" cy="${y(b.valueNow)}" r="4"/>`).join("")}
+    ${benches.filter((b) => b.valueNow !== null && b.points.length).map((b) =>
+      `<circle class="dot" style="fill:${b.color}" cx="${x(t1)}" cy="${y(b.points[b.points.length - 1].v)}" r="4"/>`).join("")}
     <circle class="dot ours" cx="${x(t1)}" cy="${y(last.v)}" r="4.5"/>
     <line class="cursor" id="chart-cursor" y1="${pad.top}" y2="${height - pad.bottom}" visibility="hidden"/>
     <rect id="chart-hit" x="${pad.left}" y="0" width="${width - pad.left - pad.right}" height="${height}" fill="transparent"/>`;
@@ -986,6 +1014,7 @@ function renderValueChart() {
         `(${dec2.format(share)} % med markedskurser, resten anslått fra kursene dere handlet til). Fra ${logDate} lagres verdien hver dag. `
       : `Grunkegryta-linjen starter ${logDate}: verdien lagres én gang om dagen fra da av. `) +
     `Indekslinjene viser hva innskuddene ville vært verdt om hver krone var satt i indeksen samme dag. ` +
+    `Velger du en kortere periode enn «Alt», starter de på vår verdi første dag i perioden, så alle linjene starter likt. ` +
     `OSEBX er med utbytte reinvestert. S&P 500 og Dow Jones er uten utbytte, og er regnet om til kroner ` +
     `med dollarkursen hver dag, så kronekursen påvirker dem.`;
 }
