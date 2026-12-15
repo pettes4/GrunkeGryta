@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:16:05Z",
+  "updated": "2026-12-15T01:26:46Z",
   "items": [
     {
       "ticker": "ASML",
@@ -36,14 +36,6 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Holding stock: BofA cuts target to EUR 2,039",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYTJwMkxVLThwclNQWjhwRlNGOFk3cFV4aXFDWi15MEJ6MGE3REhrVm01SEExVXFma0M3WDRyTE9RNkFkUE5la0d1ZjNTRnV3WWEzcXFhOUhpQ0d3UVFKTkU2UUJyVExSNjhScjlrRURZbnhocmhLNkNuV0FOZE9kR2Q5cm1NZVo0M08wS0RtS3l1SFhLZWhJRlZyTWRHM09ZSXBiY19JTTZ2T00tQVYxMg?oc=5",
-      "published": "2026-12-14T16:24:26Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
       "title": "ASML's China export fight reaches Trump's G20 as MATCH Act vote nears",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORmNvWVEzU2wySnFTMHpTUUM0MlRvamU1dmkzTnBDb1EzelJ4czA4LUlvbFgtMjZEYlV4OFRqYXloS1MzNzJnekhDMWFxdl9GWUFqYWxuVFk3WFVBaFVaUmdfWjZIeUZCUTFsN25HbjR0cHZKZHdOQ1FaZEJxNWNsVFZYcEI3Q2lVNFZSclZ0cl9GZw?oc=5",
@@ -72,6 +64,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPREoxeHA1b0ZVNUNmeTZZWnRZUUs1VG5pYTd6aU1OaGNzMkxnUWQ3M0RtNkZWUk14UVdoZng2RXZHZnNQZWpUeWpjNU1pcjFHaWpLd2xfR0h6QXFTUEFRQ3JKZkZiTDJpZHU4VnlUci1kMk9neWM4S1NzazloU0hjUnNRQUViQ2xDZ2R4RnJIXzVkNWh5VE90dWRCRWM0anNHUk1IM2FCVQ?oc=5",
       "published": "2026-12-14T13:11:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Live ASML Holding N.V. (ASML) Technical Analysis",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGUkEtZjdpM1lFWW1Ec0dtMXhLbkRFZkVmXzVBQ1hJRXNpWVVUMHBkQU9ORmY2aHNXYjJqdndDVEp3c2YydWVvaktHWnpGTVRja1E0bG1hSUhYRE1IM0J5Z2NKVUxVUmo0ZUlsdHZtNA?oc=5",
+      "published": "2026-12-14T12:31:40Z"
     },
     {
       "ticker": "BOL.ST",
@@ -128,6 +128,14 @@
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5TS01T0Z2SXUzZkYtN25zRldVaWNkXzc2TV9Qb190SVpSekRXdndYMXZzbjROQjZsSUNIS2JvT1c2RjRLS1BRQ1V4bHQ3Y0pVcXR5OE1FZHZZQVBmdGNzdmJ0T29MR21nVW00VWVEQ25UUkxpYnp6dWFFeW5nQ1E?oc=5",
       "published": "2026-12-11T18:30:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Rättegång mot Boliden – 800 arbetare insjuknade",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1J3YzVVMGtjRWU1eVR6YUNnYzQyRFY2SzNLS1BHemU4aTRGVDVLeG9YZXF6c1lzeDAxS3NuSGNORnJRV19zODk3OGxJcVZXYlVlNWJ5UWdlZmRibWtQRHFHbkV2eXVtOVhFVXNORVk1ZFZ0ODllTkV0eE40WFhiblZnRzJoaS13a0txVkVLR1Vaanh4R0pndHRB?oc=5",
+      "published": "2026-12-11T17:08:36Z"
     },
     {
       "ticker": "BOL.ST",
@@ -192,14 +200,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOU1MTDN6MlFPZ283elZtQk5oRG1JanZkdEt2NC1iUm1tQkQ3elhxcG1LREZkYjl6dHNmNkZCWWFPcExnUl9acGlJQzFHMjJQVmVMaWNfeG5FTThfdVRWM0RKVHdCQUlIdWdCejJOZzExNk9kVUk2NzVLMTZpSVFmcXE3c2M1X291UXl0MXVza0VyTF9iTTNZejYwMFAxbFRETnc?oc=5",
       "published": "2026-12-10T21:51:12Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Jätteskräll när Boliden besegrade Lejon",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kcmtoczlrbFIxcmFHZ0RELXg3ZUxKc2RfcFJEenBtUWhjM25MOVdYWmFaYzVDWTUyMEdSZWFtTVBsSkl2ejRHSmJIQy1KUzM1R2g0Z1RDbGswM3A3VWhtYTE4a0Z6eEg1VGlwRnNmcnQ4dng5T0NWNEFwcFJlYjQ?oc=5",
-      "published": "2026-12-10T20:53:06Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -440,6 +440,14 @@
       "source": "UTV Guide",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84cWNNTlY1RkpJbUVkNlBjdXVpaW1UT1RJTTFSVDFMdVFkbGdSd0hKNFBSSFJWRjUtSzNzc2JNa0pXNXdMZ2ZvLWZSNk9wRlRGYURXSnQtcHltQkZtc1NqUFlVUXdoeGw4c2VwMg?oc=5",
       "published": "2026-12-05T02:58:08Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "🚨🇺🇸 Trump says he inherited a CRISIS when returning to office “Under Joe Biden, Americans endured the nightmare of 21% cumulative inflation.” Hey, let's break that down! Americans DID face a 21% increase in prices during Biden's presidency. But inflation",
+      "source": "X",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xa0JSYVRnbUZiZXo3TTB5cGpkYTV4cTV5V0xBdXlOU3ZGZW56ZHZ6S3FCM2tSQUV0ZW9lckFyc09ESmtwbjE3aDFPamUtem1vb2gwMnE3RjFNSmxIeXN1T2UtRWNuNk5wdm5Xcg?oc=5",
+      "published": "2026-12-05T02:15:09Z"
     },
     {
       "ticker": "SALME.OL",
