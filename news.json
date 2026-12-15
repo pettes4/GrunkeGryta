@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-15T19:17:06Z",
+  "updated": "2026-12-15T21:03:16Z",
   "items": [
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Geir Karlsen: – Norse var ikke et alternativ",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
-      "published": "2026-12-15T15:38:25Z"
-    },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
@@ -122,6 +114,14 @@
       "published": "2026-12-15T06:13:06Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3ZQVE1UdHhSd2VxZkhHYWN5dW9mclVkc0plbTZHVzBWSGRvOTJURmRkdXhSalRpSm9LTzNTWUVReFhRVGVCQnNGN1hJUWJFUnMtZjhyQ2RDaC11ZGJWVW5RZ25jVWZUaTBpem5uOXN0WHlsSGdZSVRaNmNHcndHLUFhMHBlbHM1aW13?oc=5",
+      "published": "2026-12-15T03:26:27Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
@@ -154,14 +154,6 @@
       "published": "2026-12-14T13:00:39Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Veckans vinnare - Vecka 50",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGRhbmdNSzQzUlA1Y0ZMbGl6aWh5ODhIV09LQkpXVUpVa0VFeWZiUkpsOVhGcFA4SlNSdndRRklPWTJ6b2p1czVHZldmYlVfZld4TC1QYVoySzkyOTVlT2Z4RUxJTldnUW9qNE9qRWJtQlV4TXExYTdRMGM3QnczYQ?oc=5",
-      "published": "2026-12-14T11:21:20Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
@@ -176,14 +168,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
       "published": "2026-12-14T10:13:02Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkhHMXA3OWFIZk55NDJGY21mSHJkWnFQVEg3UzFOODgyQmpySzhRSFVSTXRxRFZDVjRTV21LWm1PVHYyN01zZ0ZRTnJHbU1TaXdHOUR3TjczVE9RcXh3WVpibmJhd0RDbmxMZEdDalFwdDRjSl8zdWpuY0RoM1NuUHM1cnhYNGkzOGgxekowZWJOYnZaWVNZVHBHUzZiR21UOW8yN3VhWlU1QWRyMUJRSg?oc=5",
-      "published": "2026-12-14T10:12:14Z"
     },
     {
       "ticker": "NAS.OL",
@@ -410,6 +394,22 @@
       "published": "2026-12-09T11:58:20Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Mandatory notification of trade - Protector Forsikring ASA",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaFJlMU5GYTMzTDg2VVg1TEdWb3dYN2locjBxb25UczJZMGxtbGN2UG1QZ0pTYU9IZGVNOWd6ZHZJVnBPWHN6czBSdDhPVGFKNEl0b2tlcUtUNUxvWXBfcDAtVWlRS280bnl1VkVxVkxINVh6ZmhSQTVzbG5ZaXNRdHNKRVRROE1nSWt2MHU0NEgwN3h0RFNwX2hJZ3hqV084aHpndGtnMTFmejZwVElwS1JUMTRIZWJ6b3hWSFVuWUkzSG5IamhqTHlzeE1ZUGNmQ2Q5Y2Z3a25ueGtobHBZ?oc=5",
+      "published": "2026-12-09T09:25:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "VÅR ENERGI: EU-KOMMISJONEN GODKJENT TRANSAKSJON MED BLUENORD",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjJNRll2RVpUSVFKYkh1cUk3bmItU19LOEp5ZG9mZE54TGlWYXVaS1BHS2pSS3ZFSV9BNC1TdXp1MGtkTWtHZkJiSjFNdFQ1dWI0YlhLWGVHbDZ0Wm00WnFoeDdjZGJ2cWVXVktEZWFGOVJZYm5fX0dBbm9TOFRXUkE1Q09lN2twWjg5c0ItS29WWmt1cmxxaE5aQU9QUEc3ZmZxWThJY3FOM2pPOXNURA?oc=5",
+      "published": "2026-12-09T09:05:04Z"
+    },
+    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "(+) FHI er kritiske til Glimts ­samarbeid med Novo Nordisk",
@@ -450,14 +450,6 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Stillinger – Spennende nøkkelrolle innen finansiell rapportering, konsolidering og skatt i et børsnotert selskap i vekst!",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQam9zaW1nZWNQNk01dGQ2QlNpY3JsUkVmUDN6UzE2SnExeXItSGVSY283VU1HRTBnSVpha1c3bHpfc2VTMU9uOTFnb2s3Tmx2WjQ2YkdBMzhSU05xcXBkeXk3SmJ1R2JHd0pVX2lwMWQzZk9aRGxXdExlLWhpX3NaeFRJeHhWTnFDYjVUOUVYRWNWQ0VUQVBmdGo4bm1PYmdxQl93ekNnTVYwb0QxSzF6Qzh0Q0pOSG1sWDBRQzUxcmV0eXdOUjlYVlByU2w4ci1GejBpeFJxajBCVjYxVXJMV3lTUUpKN3VZVU5LblptbHk?oc=5",
-      "published": "2026-12-07T11:43:05Z"
-    },
-    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Novo Nordisk A/S - share repurchase programme",
@@ -468,18 +460,18 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
-      "published": "2026-12-07T07:17:57Z"
+      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
+      "published": "2026-12-07T08:07:39Z"
     },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
+      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
-      "published": "2026-12-07T06:05:49Z"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
+      "published": "2026-12-07T07:17:57Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -536,6 +528,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hbDhvRlEzVUsydm9EYVpRRFY4Qnk3VHROZmhfVDdVdGNTUXdzNzU2SGFBZEREa1g5SlZadngzS2xvLWpfUXQyaW5CLUxFZ2JpM28wRS14TFVBeEpfcTZXbklB?oc=5",
       "published": "2026-12-03T18:26:58Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
+      "source": "testix.se",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
+      "published": "2026-12-03T15:29:31Z"
     },
     {
       "ticker": "NOVO-B.CO",
