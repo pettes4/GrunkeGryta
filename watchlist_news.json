@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-15T21:03:30Z",
+  "updated": "2026-12-15T22:15:12Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3V1WE11WjcyaWNtbVI0V3ZKSTVVNFBqU2pTa0Vnc196bkZPd3RIRlV1S2Y2YjVCNTRHVnozMDJhZnFnelh3NHZXZldGYVd0b1VNM2hkTnA5SXJQWmRxLTM3U1Z0SDB3d29ZbGFKUXIycmtwbzFQWmNXbWxIcnRlSjFfWkd3eEs4MGl4MTNpbGVfOEwyRUJfVEw5aXdvNkk?oc=5",
+      "published": "2026-12-15T21:50:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Seger för Vännäs mot Boliden",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzb01ka0VVTUVMRVJNTnoxenNoSTBBU21HUEZTMWpONUxMeWltZFJhXzF1YlRoUUI1S3E0QmYwYTY3aU5rSlNCRURhakdkeEFEakhYZGhKVWJaclNRSUp5NmNmLTVSZ3c5SWp1UHE1UU8?oc=5",
+      "published": "2026-12-15T20:52:15Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Vännäs segerrad fortsätter",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1NtZVV5elhuZllxTENKLVl4ai0wcjB5TmI4ejBLN2pRTXkwMUctS2E3NUhCOVBiaHFMVmpTSlNjNmFWblRQcDZKaUh3YVdWQmFQSFQ2RzJVbVRHNEJNVGlCMVRaMF9Md0RkYXNkaVZ3V1JBMmNJOG42OEM5NTktRHRSUi1BSTA?oc=5",
+      "published": "2026-12-15T20:45:40Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Brand i flerfamiljshus i Boliden – boende evakuerades",
       "source": "Sveriges Radio",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjE3dHhGeGxwV3NwRDhuR1hZVjlCaHpWVlhfVzJ3dEFTdExoTzVFeU50YXIxaENzTzlJcVVzMm4yeFhLZVVMcUg1cWM3V2dSb0NNUGhVTTl0dTJ0N2J4bkJEa1BfUkgxdjVtNTg0ektPOTdvOVItUWFQQVZyZTFKaDBNVG0zMmJuX2Q5MW5WMldVZw?oc=5",
-      "published": "2026-12-15T20:03:31Z"
+      "published": "2026-12-15T20:26:59Z"
     },
     {
       "ticker": "BOL.ST",
@@ -42,12 +66,12 @@
       "published": "2026-12-15T14:16:47Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Seger för Vännäs mot Boliden",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzb01ka0VVTUVMRVJNTnoxenNoSTBBU21HUEZTMWpONUxMeWltZFJhXzF1YlRoUUI1S3E0QmYwYTY3aU5rSlNCRURhakdkeEFEakhYZGhKVWJaclNRSUp5NmNmLTVSZ3c5SWp1UHE1UU8?oc=5",
-      "published": "2026-12-15T14:16:35Z"
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Alfred Berg Nordic Small Cap ökade 1,84 procent i november - Ambea och ISS bidrog positivt",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlktcEotTjZoZXNvMDIycTRXVlJDWnFnOElGRGoySG9VV2lYVlVvY0J2QmFteHNQRmJOMHc0Mldueno5OUdURG9oV05ab2ZxOGdpUkdyYjB1YXNTWU4zbzRvWWNHb05fMzA3bGhfMlRzQlFkMVpoSWd3blhnQjhVV2hJUkg1UjFreDU0X0hnOGowN3M0ZDRQZnV6MUo1UDNCbVNEVkFsU3Faajd1V09LcmNLaWhSUUxSSjNCUk5lXzRxQQ?oc=5",
+      "published": "2026-12-15T13:50:08Z"
     },
     {
       "ticker": "ASML",
@@ -88,6 +112,14 @@
       "source": "www.marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEUyLUtLMnZWc0hTRzRTcUdOcktQa3p0NG8xc2lSVHA3ZVBVV1NmeWQ3LWE0ZUVCWjM4c2E1Y181Znh3OWw4N2tDZ1diTTAtVC1QOW9uNjJ5aEQ4WGJzSmw5M1dTSWxvb1p2ZlpTcGRaSEU1UFVYZjFGbHJzQUlidjlSSXlJdHYzcF92ZzlwYWFRcXBxOVNmZTFQQ3E?oc=5",
       "published": "2026-12-15T11:16:41Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Fishglobe saksøker Bluegreen – vil hente ut uferdig globe (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEg4Qk9zaGRTc2UxX2dKaHlPMTNfMGM4dXhDcmJQWndQQmt1dVdaS3IzRUo0T18wTS0zbTB2NEloMTFSbk8tMVJfRXR1bk5MZ0NMTHRmYnhMdEZEaFdrWUhoaDJSMVZnYWZ3NXd2VnlrRWhuMXZvbFpqY3J0ZGJadk1TcGVUSGZoUEJRVHlyQzZLdDNfTjNfMGVkb2hqc1ZHT0E?oc=5",
+      "published": "2026-12-15T10:42:47Z"
     },
     {
       "ticker": "KIT.OL",
@@ -146,14 +178,6 @@
       "published": "2026-12-14T22:31:56Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV Stock (ASML) Closed Down by 3.16% on Dec 14: A Full Analysis",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcmNTd2dUb1A1M1NxQ2NsZXZ3YWstVHNSTDJRamlld2ZWM2FRRjJZODJuaUtUUGxQc29MSGJNbWtrT1lRM2ZqX2k4QWtTVnpjbzJFNlRJaFNmay1KVWREWWI2aTZYM2laRG9GbW1KMEZTcy10bzQ3XzVEemRIekhSX1lvR182RXNpOUY4?oc=5",
-      "published": "2026-12-14T21:15:25Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
@@ -168,14 +192,6 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjVpYmNhSWVYUjladjE4UDJWeVV2REQtaS1CTDJUOHJobW5lNmpqNnRnNkN1OElhU29jbXlKZVVCbzk4U05tSG1JNnFqZ0hkTFJSYlB3WVRzSUVXYUphWl9QajhmQ3VIaDQ0aUttUDhqczBQWi1sZ0hDaEZ6eEx5N0NRcmdyV29pR2dXcA?oc=5",
       "published": "2026-12-14T18:11:31Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Längsta röda sviten på två år i Boliden",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weVkwNThKazdNYjRWcFpqWUZVZDZFdFlzcE56Sk9EWG96ZGRsODE0Ml82clJ1MEI1Skh5bUliaUhIZDVXZmtsM0QxRHVEbWlrcjlyUVhtWWNXWUFBVmJXQ3ktWGNOOHNmTllwSHBFaVE?oc=5",
-      "published": "2026-12-14T09:13:48Z"
     },
     {
       "ticker": "SALME.OL",
@@ -423,6 +439,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
     },
     {
