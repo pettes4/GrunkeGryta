@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-14T19:33:02Z",
+  "updated": "2026-12-15T06:18:32Z",
   "events": [
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "type": "ex_dividend",
       "date": "2026-04-10",
+      "estimated": false
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "type": "ex_dividend",
+      "date": "2026-04-27",
+      "estimated": false
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "type": "ex_dividend",
+      "date": "2026-04-29",
+      "estimated": false
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "type": "ex_dividend",
+      "date": "2026-05-13",
       "estimated": false
     },
     {
@@ -37,14 +58,104 @@
       "estimated": false
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "type": "earnings",
+      "date": "2027-02-03",
+      "estimated": false
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "type": "earnings",
+      "date": "2027-02-11",
+      "estimated": false
+    },
+    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "type": "earnings",
       "date": "2027-02-11",
       "estimated": false
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "type": "earnings",
+      "date": "2027-02-11",
+      "estimated": false
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "type": "earnings",
+      "date": "2027-02-23",
+      "estimated": true
     }
   ],
   "figures": {
+    "AMBEA.ST": {
+      "market_cap": 17344108544,
+      "pe": 19.790476,
+      "forward_pe": 24.620855,
+      "ev_ebitda": 16.783,
+      "ebitda": 1750000000,
+      "revenue": 17322000384,
+      "profit_margin": 0.048779998,
+      "price_to_book": 3.355293,
+      "dividend_yield": 0.0128,
+      "debt_to_equity": 298.619,
+      "target_price": 222.66667,
+      "analysts": 3,
+      "currency": "SEK",
+      "financial_currency": "SEK"
+    },
+    "BOL.ST": {
+      "market_cap": 125511409664,
+      "pe": 8.569213,
+      "ev_ebitda": 4.985,
+      "ebitda": 28746999808,
+      "revenue": 112128000000,
+      "profit_margin": 0.12726,
+      "price_to_book": 1.4666648,
+      "dividend_yield": 0.0249,
+      "debt_to_equity": 27.542,
+      "target_price": 564.3333,
+      "analysts": 15,
+      "currency": "SEK",
+      "financial_currency": "SEK"
+    },
+    "SALME.OL": {
+      "market_cap": 1235427456,
+      "forward_pe": -21.24619,
+      "ev_ebitda": -106.469,
+      "ebitda": -33043000,
+      "revenue": 422513984,
+      "profit_margin": -0.25127,
+      "price_to_book": 0.5260675,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 105.453,
+      "target_price": 4.67143,
+      "analysts": 7,
+      "currency": "NOK",
+      "financial_currency": "NOK"
+    },
+    "KIT.OL": {
+      "market_cap": 20768974848,
+      "pe": 24.073603,
+      "forward_pe": 19.286163,
+      "ev_ebitda": 173.975,
+      "ebitda": 118800000,
+      "revenue": 1068899968,
+      "profit_margin": 0.071100004,
+      "price_to_book": 5.1983657,
+      "dividend_yield": 0.0074,
+      "debt_to_equity": 35.525,
+      "target_price": 108.03392,
+      "analysts": 6,
+      "currency": "NOK",
+      "financial_currency": "EUR"
+    },
     "PARB.OL": {
       "market_cap": 3624130560,
       "pe": 17.289377,
@@ -52,7 +163,7 @@
       "revenue": 544323968,
       "profit_margin": 0.47932997,
       "price_to_book": 0.69215316,
-      "dividend_yield": 0.1702,
+      "dividend_yield": 0.16950001,
       "target_price": 52.5,
       "analysts": 2,
       "currency": "NOK",
@@ -61,25 +172,25 @@
     "DDRIL.OL": {
       "market_cap": 1167395328,
       "forward_pe": 15.32049,
-      "ev_ebitda": -202.18,
+      "ev_ebitda": -210.993,
       "ebitda": -2349000,
       "revenue": 179415008,
       "profit_margin": -0.21513,
       "price_to_book": 2.2203608,
       "dividend_yield": 0.0,
       "debt_to_equity": 125.937,
-      "target_price": 3.143494,
+      "target_price": 3.1440158,
       "analysts": 2,
       "currency": "NOK",
       "financial_currency": "USD"
     },
     "NDRA": {
-      "market_cap": 5999352,
-      "forward_pe": -1.3157895,
-      "ev_ebitda": -0.722,
+      "market_cap": 5969355,
+      "forward_pe": -1.3092105,
+      "ev_ebitda": -0.697,
       "ebitda": -6958493,
       "profit_margin": 0.0,
-      "price_to_book": 1.1534026,
+      "price_to_book": 1.1476356,
       "dividend_yield": 0.0,
       "debt_to_equity": 7.623,
       "target_price": 25.0,
@@ -88,25 +199,25 @@
       "financial_currency": "USD"
     },
     "ASML": {
-      "market_cap": 497499144192,
-      "pe": 31.855997,
-      "forward_pe": 20.164333,
-      "ev_ebitda": 1726.506,
+      "market_cap": 490085613568,
+      "pe": 31.381292,
+      "forward_pe": 19.863852,
+      "ev_ebitda": 1671.867,
       "ebitda": 16181000192,
       "revenue": 39473500160,
       "profit_margin": 0.34135,
-      "price_to_book": 1108.3484,
-      "dividend_yield": 0.0070999996,
+      "price_to_book": 1091.8323,
+      "dividend_yield": 0.0073,
       "debt_to_equity": 8.897,
-      "target_price": 2013.982,
+      "target_price": 1978.6318,
       "analysts": 16,
       "currency": "USD",
       "financial_currency": "EUR"
     },
     "KMAR.OL": {
-      "pe": 21.464788,
-      "forward_pe": 17.559423,
-      "ev_ebitda": 15.06,
+      "pe": 21.617022,
+      "forward_pe": 17.560688,
+      "ev_ebitda": 15.162,
       "ebitda": 3422000128,
       "revenue": 27505999872,
       "profit_margin": 0.091000006,
@@ -122,14 +233,14 @@
       "market_cap": 52898566144,
       "pe": 33.125,
       "forward_pe": 24.996784,
-      "ev_ebitda": 203.482,
+      "ev_ebitda": 208.864,
       "ebitda": 256200000,
       "revenue": 729600000,
       "profit_margin": 0.23259,
       "price_to_book": 3.7226572,
       "dividend_yield": 0.0,
       "debt_to_equity": 11.309,
-      "target_price": 20.432257,
+      "target_price": 20.434492,
       "analysts": 11,
       "currency": "NOK",
       "financial_currency": "USD"
