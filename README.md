@@ -1,5 +1,7 @@
 # Portfolio tracker
 
+Decisions, trade-offs and pitfalls from building the site are summarised in [NOTES.md](NOTES.md).
+
 A static page (GitHub Pages) showing the value of my stock portfolio, its full history
 since 2021, and recent news. Prices update every 15 minutes on weekdays, news every hour.
 
