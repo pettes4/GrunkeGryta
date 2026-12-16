@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:34:10Z",
+  "updated": "2026-12-16T22:30:21Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -8,6 +8,14 @@
       "source": "Petro.no",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDV5Z29vWnZHQTBzdjg5czVPUzUzdmNvTzFTTklQbVhhR21VdTRBLXZja2dGOHhRVlhibDA0WFhNbTIxQm1peUJWUmNIb0FlMk1pZHpvWjhoNC16UDdfdlNNOTFoSG5aeUp4cnBLRVMxVnQ1NENHSDdOampJRkJfSlNB?oc=5",
       "published": "2026-12-16T16:40:59Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA - New share capital registered",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
+      "published": "2026-12-16T15:50:02Z"
     },
     {
       "ticker": "PROT.OL",
@@ -122,14 +130,6 @@
       "published": "2026-12-16T07:07:11Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
-      "published": "2026-12-16T07:00:01Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Fjord Defence Group ASA - Scanfiber Composites secures contracts worth NOK 54 million for advanced ballistic protection from major European OEM",
@@ -144,6 +144,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
       "published": "2026-12-16T05:47:30Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZJUHdoR3dXU0lreU1NdUpIRlRxUUEwaURIdzJsWWlUeXhwTnB6bWlhVW9KYWtMQTR4cWJXNVY1QkxNZEw2OWQ4b2pXVlNYMmE2RWlOU0N3NGVVZndEUV8yS1FvQ2xlYTNUUWRSQ0l0TUUzWmJ5ZktzbWRjamc4NVBVUDJKa2U5LUF2ZUJ3UmN2NWppZXA5TVlrVQ?oc=5",
+      "published": "2026-12-16T00:02:55Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -164,10 +172,10 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: RAMMEAVTALE VERDT 140M MED EUROPEISK NATO-LAND, VARIGHET 7 ÅR",
+      "title": "Fjord Defence: Rammeavtale verdt 140M med europeisk NATO-land, varighet 7 år",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmgyX2xiMXZ5VEFVT1d0cFBacEFEcjBTUEpyZEFjYVA3S1ZiNFViUlYtWUc5eThoLTZ1NVItUkkxV1BfclZFQ2kzWFlha2RXbWNIZ2c0anJkamlXLVJMdXE2M0ZEV1M4X2ZFSG5WeGpOM3B3cHYwVjJCOUpLaGRKWnluOVVBcDFJaXJGWThJei1Hb2VsLUtmZTIzaHVUZVhnN1Q4ZlcwblF2dTJRS0J4M01ocjhRQUFlYkRtU1pGRTNGdWZL?oc=5",
-      "published": "2026-12-15T10:10:53Z"
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHZEUGJRYV9SUlhaWFdENnU4c0h4ZjF6WXZLRnBpai00YVlLRWtLbVE4dU1VUkNwSG9ndDI3M2gzQ2c2VElZbHdlT0Qxc1ZMOGRFTmVoVzhNVGdWOUpuSVEyd0J2Qy1kcWR0N2xmaFRFNjBLMDlxTVN1cGhCNVFrUHBVQW1FUWdaRFlOa2ZlNnlRbG5fLXppVDJjbUxMbGVPWkxKNkpQZWZvQkg1d3A2WXBqTUpIVW56ZVd0QmNzRC1UNGwz?oc=5",
+      "published": "2026-12-15T10:30:20Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -232,14 +240,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Veckans vinnare - Vecka 50",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVENnMjVoM013bGNZQnBIMDE2SnBJenQySXlWY0JHM3d0VFA5dE5ZNXhPQ2s5R0ZuN0xKaXNEUjQ3WjRmV2pDS1ZQWVlvTVJfWEZSTDlNVDdsQXpnLUJHX1dycGdxZEdFTXJKYnpJazlUMDlmU0d0S1RVTUtGMHVCMDdQZVgzaEZOQzRV?oc=5",
-      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -426,6 +426,14 @@
       "published": "2026-12-10T16:59:53Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Petter Slyngstadli tror AI-festen snart er slutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29zWUFfejE5bF9TamprVlROd2ZIWnRiWHhmVUFqT2ZOckdQYXhzeDkyUWswN3YxZUp1NzBzakVNZjd6eGtBZEtkd2g0TUZFbFQ0UmJRYjRJN0FyWUdLNjF3Qk5mLTlDZ3ZWQUdyeHJkM01UTndOMEllbm5LbnJBWndNLUcxWXc4V1dxSGpzZlhTT1dIc05sSDRUemhlYzNRYWNaQURteHM?oc=5",
+      "published": "2026-12-10T09:39:59Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
@@ -498,22 +506,6 @@
       "published": "2026-12-07T11:43:05Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
-      "published": "2026-12-07T08:07:39Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
-      "published": "2026-12-07T07:17:57Z"
-    },
-    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Når slankekultur pakkes inn i gavepapir",
@@ -568,6 +560,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hbDhvRlEzVUsydm9EYVpRRFY4Qnk3VHROZmhfVDdVdGNTUXdzNzU2SGFBZEREa1g5SlZadngzS2xvLWpfUXQyaW5CLUxFZ2JpM28wRS14TFVBeEpfcTZXbklB?oc=5",
       "published": "2026-12-03T18:26:58Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
+      "source": "testix.se",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
+      "published": "2026-12-03T15:29:31Z"
     },
     {
       "ticker": "PROT.OL",
