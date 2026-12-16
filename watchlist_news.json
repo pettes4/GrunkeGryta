@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:38:26Z",
+  "updated": "2026-12-16T19:33:20Z",
   "items": [
     {
       "ticker": "ASML",
@@ -8,6 +8,14 @@
       "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVjB6eFpsTDNmQWlyYjk5Z2ptbHIyWlBIdndyZ3lrMnQ3SUFjZktqbUMxVTItamlsWFFramo5d0dWdGVPWWJITEdEcFV1ZmZ4M3NXajluajE4TkNkeUpxanpXQmtCeUx4dktoUENtS05CNHZTSVE?oc=5",
       "published": "2026-12-16T17:05:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "South Korea's semiconductor equipment imports surged 51% year-on-year! Bernstein: ASML Holding (ASML.US) Q4 local sales are expected to double; maintains 'Outperform' rating on SK Hynix (SKHY.US)",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0yLUJFT2VHVmRKZUZvRzNDbEJzQkJ4czBBR1pDeHp2SHhjM1RPamozbFVvdnViY1JDajJxLXdsRXFYZmt6VWw2eWwzSERSeVlLUnhjeVBuTkdtM25SSzBmN19CNmRULVk0VkhyaDA5UkFGNUR1d2hJdVctQkRuTmFmeWJtMWtzMEk5aFc4dzFDbk1jOHg1N183dGhQdUFJcWh5eXVHczNQQms?oc=5",
+      "published": "2026-12-16T16:41:43Z"
     },
     {
       "ticker": "ASML",
@@ -74,14 +82,6 @@
       "published": "2026-12-16T11:13:41Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Samsung, imec and ASML print curved 18nm-pitch chip wiring in one exposure",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGNPTkVhNHhGNHdaOHZ1dHAwU1ZNSGNFVTRoSjJEOE9UNldkUTE5SGhoNGYwQmNiSm4tb05hQ3lWdGhiYm5ZWDNZZk12QldVZjFaNWs2a2F6TFpZNF9BTEFmOENrYm1QUXdxZGc0R1VXMEJHbUJrT2xTOHczSmtuSzU2bG5KS3dUTmo0QzJqdEU2NmppbVhEQTNB?oc=5",
-      "published": "2026-12-16T07:04:11Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -96,6 +96,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
       "published": "2026-12-16T05:47:30Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Næss tordner: – Jeg mener dette er uansvarlig (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXMzbVpwa1lwYzdFaFg2Uk9UZUYtMVVwUGhBbGxybmgwVUd3c0xSZldJcUxnTmR2YzZ6amthdU5xbXNGeXJJY1Ixa2pQRkFuUGFHMjF3SGxzVEdfbTE3R1VfQW9wdWo5OEhPUHZvZl9XOFFaOUpBUmIzczJUMFd3a05fWUJXdmQwWjFhd2VFa2JWQQ?oc=5",
+      "published": "2026-12-16T02:46:39Z"
     },
     {
       "ticker": "SALME.OL",
@@ -210,20 +218,20 @@
       "published": "2026-12-15T10:09:34Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
-      "published": "2026-12-15T08:46:54Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Stora produktivitetsvinster när ABB hjälper Boliden att optimera sitt gruvspel i Garpenberg",
       "source": "ABB",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRW5ONFdFMmNUanVRdFFnNWFoMDZHT0l1WEZWdHpHUVd6Mmc4amhkUjBncU5XTDdZa1dxc2lEczluQjNxVmpJUk5OWlJMa0h4eTYtbk1hVjZHMHdrT1RlMm82YUVrOXRoeGttWEY0ZnFTMlhIN2V6TTZCZXd5ell2V2Rlb21mQXlhdXZBUEFRZVA2Zmh2bE1SV0dlNGY0bHJmRmZaekQ2WGtxb3RHUnJ3aHJKekFVT3pmV0stUHFMOU1oaS1UNnBldExxS3lKQQ?oc=5",
       "published": "2026-12-15T06:42:10Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
+      "published": "2026-12-15T04:56:47Z"
     },
     {
       "ticker": "SALME.OL",
@@ -434,6 +442,14 @@
       "published": "2026-12-08T11:36:02Z"
     },
     {
+      "ticker": "AUTO.OL",
+      "name": "AutoStore Holdings Ltd.",
+      "title": "AutoStore Holdings Ltd. - Transactions made under the share buy-back program",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1dfUXNaUHdPTnVqTVNQUk1STUY3M2NtcmhzUEJCSFg4OXVJbWNfa1ZfMVdRNzdFQjUwVXNGYks0ZWZrdEx2UFJzSTFFbmM2NDBjc1F0b0hkZ2FFcE5IVldDTzRFcVpfQlp2Tll6TkI4QmFUZU1YVlcxWGJyMWxMdFJPbk03VWV3NFlWU2tKY25pUDk3dFc2Qkx1bXA2MTE3NXBkUFFnRjlFMzZvWS1nbzBWc0kxQjV1X1hJTGZqSjNrUWpoRGJfWTM1RnNKOEZFb2FXaXpwV2U2NnpUbjNnYXZDWlFFejNZN1ZoTGVJdFlhUHFhQWJV?oc=5",
+      "published": "2026-12-08T11:07:38Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Kitron falt etter lavere inntektsanslag",
@@ -456,14 +472,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Oskar Bakkevig, Kristian Falnes, Robert Næss, Svend Egil Larsen og Audun Wickstrand Iversen om milliongevinstene, aksjetabbene og de nye veddemålene.",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQT29RcVFZVGUxTU1wS3NyeUlFZTVjS2UzQVZrdmZkTDRHaGd6UUJnREhQNGg2WW1MeFg1M0xGU0lfWmZRTmFPekpZT2FXMWdwbzV2UVM1LTVERk81Yi1YS2lHSk5UcVdpM2xGSzAtNWV2am5JajZmWGloS0sxYlp2RGh3VzNRUUtTLWxDYklNTVF3cDdJRnZWOU1vSzROc19kSkxwUjJOdjJ6OGkzYTBCenBSV3dQZXJlOFEwajNFNkIwMFlFRHc3d2pkbFRYdVNyYV9keDBpS1NNUHlBVWJRaE1GVHJZYmxOeFZrOHBRV3FvcHdsRmVPTHc4QWY1U0hBRmoxb2gtN0E3c3c3X3RfUklUUm9xUTZJRmpQV2MtdmF2NmlNRnhj?oc=5",
-      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",

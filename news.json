@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:38:12Z",
+  "updated": "2026-12-16T19:33:06Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -250,14 +250,6 @@
       "published": "2026-12-14T10:13:02Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkhHMXA3OWFIZk55NDJGY21mSHJkWnFQVEg3UzFOODgyQmpySzhRSFVSTXRxRFZDVjRTV21LWm1PVHYyN01zZ0ZRTnJHbU1TaXdHOUR3TjczVE9RcXh3WVpibmJhd0RDbmxMZEdDalFwdDRjSl8zdWpuY0RoM1NuUHM1cnhYNGkzOGgxekowZWJOYnZaWVNZVHBHUzZiR21UOW8yN3VhWlU1QWRyMUJRSg?oc=5",
-      "published": "2026-12-14T10:12:14Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "NORWEGIAN: VENTER NÅ Å FULLFØRE NLTG-OPPKJØPET I 1.KV 2027",
@@ -354,6 +346,14 @@
       "published": "2026-12-12T14:48:56Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Kongshaug med pallplass: - Fantastisk moro å få til dette på hjemmebane",
+      "source": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnFKcE16bURZLTN6LTY1Y09UbXhySGVFZmdiR21CUXlOSi1LaU4xYWZFdExlT2FSQ2FVX0RHM2FhWm9ab0ZZMUFzT1d5OHdQTGV6dFQ1b1lzR3NGeHA4YUhWYVNRWEZWVmpadW14dlpKV2JjdEhUNmVvbGRBREhMOFRZTDVPVGVSSlNXd25Xa0tqRGFBYXNlXzNwRkhrLU5nN21QcnBCeGl1SldDekt5dkZ3eVZwTU9FdlE?oc=5",
+      "published": "2026-12-11T19:17:36Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "22 tips på julklappar till husägaren",
@@ -424,6 +424,14 @@
       "source": "TV 2",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtcEtFeU1ram9falNNVGNGcDk0UXM2cmtFcGw0REdqVjFvbE05TEcxUE1idjRkUVNsVHhqb0lQZFpiaHBHTnhQWGlpUTVpR0RTeUhRMmhHVVlCa0FzQjlxbjFtTU1LVDd3SVVicGRTcWxVZXZmWHZhelFXeS1iOU9mNXlOOHl5S3B4R2pZVEJvMkU?oc=5",
       "published": "2026-12-10T16:59:53Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Petter Slyngstadli tror AI-festen snart er slutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29zWUFfejE5bF9TamprVlROd2ZIWnRiWHhmVUFqT2ZOckdQYXhzeDkyUWswN3YxZUp1NzBzakVNZjd6eGtBZEtkd2g0TUZFbFQ0UmJRYjRJN0FyWUdLNjF3Qk5mLTlDZ3ZWQUdyeHJkM01UTndOMEllbm5LbnJBWndNLUcxWXc4V1dxSGpzZlhTT1dIc05sSDRUemhlYzNRYWNaQURteHM?oc=5",
+      "published": "2026-12-10T09:39:59Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -512,14 +520,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
       "published": "2026-12-07T08:07:39Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
-      "published": "2026-12-07T08:00:00Z"
     },
     {
       "ticker": "NOVO-B.CO",
