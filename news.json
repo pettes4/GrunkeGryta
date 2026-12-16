@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:40:14Z",
+  "updated": "2026-12-16T03:38:36Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -24,6 +24,14 @@
       "source": "Mynewsdesk",
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYkdlanE2d3BEZVN4eTU3dzc3VUVJY20yVXM4b2U1Uk4zT1VRWnFoNmxiMWZQR0h3cFVmV3lxS180d0RPd1FmNkp2OWRJYzkyamQ1dWt4bnlfLWxuZnRwbVFLWC04azUySG5QNGhBdFVjSXB2WGJFa3lqamZsalZxRHE4TzF1dWVPV0o4NWZpc2ptZEVqNDlsN2FaX2pIN2t6MDdILXY1OUFRR3J6VUZJYkRoZVFNLWpjZ0F6VXp0bXFuT0F6R0NaRklfZFo2WWdDZ18yNElhU01vbTZSUFpwRXpGSDhGU25MdHdnX05WT2JBV216MUFGUG8xbW5ubTUwU0d2TThZMHBsX2lsU1hBUUdRTVZld3dicllXbnpBdHo?oc=5",
       "published": "2026-12-15T14:55:29Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Jakob Hatteland | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmRzZ2FSUVFxSkotTTJmMkJMc2NqTHNIQXF5eFpBLWxUVHBfYnc3TVpWaGpiSlQ4ZXA1Y194cVNUWnBwOHBLVkpSSkw3cnRvcWRSdmkxR2hFbVRBVUdUZDFNck9Vb0hJS3E5RW9iU2NrSFVrNmpiVWdTWjBfTVUyVGV2SGhoeU81b0lLc1BxaUdyZlNwZHNxaVBaQ1NSbU9aNUtZ?oc=5",
+      "published": "2026-12-15T14:00:50Z"
     },
     {
       "ticker": "STRO.OL",
@@ -156,14 +164,6 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUF6SW9YUW5MY0Q0UUxncklRVXJNNnAtVzJ0dkNFTHNDbHBSOEdJQVZkNFJib1BwY2FTSlB4dlRLUnhBRER0TUdGRGdNbW41V2d1QlJETFRCcW40MjBib1h4NmxPMzlhZ0lzQlZGTDN5WkthZm1PNGNZb2VadlNEdGhGRTBVN3JDRDNvbmMtV3JKVVNnZjJPMGdaY1BNTGZOaTUwb2traUg0OHFUY0E?oc=5",
-      "published": "2026-12-14T10:44:29Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
       "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
@@ -290,14 +290,6 @@
       "published": "2026-12-11T11:14:47Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
-      "published": "2026-12-11T09:29:26Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Program og resultater verdenscup skøyter Stavanger 2026",
@@ -316,14 +308,6 @@
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
-      "title": "Wegovy kommer som pille i januar",
-      "source": "Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFBCTGVGbzdvSURNQVJBZk9wbTRNU1FjUFQwUUJPcC1naVVFUlJZVG9zNFROOGRjdWwzSG40V3Btd3ZEVjNmMGhPRG1aLTZMZnA5LXJhT0NNWG5mQ3c3alFiTmJpeDdUbTh5V2FTSWZNSHQzYWtfQTBKM0ZTMzFCdHY3b0pESlJwNi1haDU4NzV4RVVFNTJMbXVrZ2dxVE5kSEhOaU5hN3FUY1V2a3dPSDloaw?oc=5",
-      "published": "2026-12-11T07:29:02Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
       "title": "(+) Nå er datoen klar: Wegovy-pillen kommer til Norge",
       "source": "VG",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09fSmlEak95SXZ3aVdjUm1FejJudGc2WVUtMFhnM3NDeTBia0t5ZldFUzYwX1BNVlJ6VmMtOW5EVTk5anFpdktxTjRxR1NTRnR6Qm1oZ1FfSnMwSmlSX3gwUXVmeGRqMlZmLTYyWG4xVTh2WHNYdzVLYTJUUXVoVm16V1UtcS1WcGpoOVduZw?oc=5",
@@ -336,6 +320,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHF4QjJfZ2c3QmFjWGJOY2V2Z2x2Q2N0NURjU0wwRWNDR2JVandpRHZMckVUbG92SnlYZ3VLaFI4andNa2g1bVpRYjlKenVEbi1GLXVwc19OaDNGRzlYaEJ3UzZ4eElOMmowaENOeEp6Wjk0ZF9CLTBxVHhjRm50amtIaE1QYmx5blB3NGM5Zm0yS1Rmcmg2ZW9vaHhLTGV6Q3RHc3FHTWdjLUNfdnRWbVJlaEdVampGam10eXU0YjFTZw?oc=5",
       "published": "2026-12-11T05:27:51Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Slankemedisinen Wegovy kommer som pille i januar",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjU2UGdTRmFrSDdDOXI4SDRQa0FYa2dGaEVWRVJfeUVMYVZFN3pfYTMxWU1oQ3l1SGhlSTY3S1Etc3haNmt6T1VMMjlrSkxsN0J3YzNNa0djWVA5M0Z1Z0JCUjFYRFVlcHdLQ3NNdTBabU5SeHZXYlJOdkxscFlvbHF4aXZGX3Q2MzN4Z2JhRGpkRUVXcEhZVnF4X0JGVWZNOElhdV9n?oc=5",
+      "published": "2026-12-10T18:20:04Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -442,6 +434,14 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Ny slankemedisin knuser bestselgeren",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
+      "published": "2026-12-07T12:41:10Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Stillinger – Spennende nøkkelrolle innen finansiell rapportering, konsolidering og skatt i et børsnotert selskap i vekst!",
@@ -490,6 +490,14 @@
       "published": "2026-12-05T08:00:00Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec vant kontrakt for batterilagring i Brasil",
+      "source": "Teknisk Ukeblad",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
+      "published": "2026-12-05T08:00:00Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Insiderkollen: Storsälj i kursvinnarna",
@@ -503,6 +511,14 @@
       "title": "FJORD DEFENCE: STARTER AKSJETILBAKEKJØPSPROGRAM PÅ INNTIL 10M",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGE3bVdtUnhyR3JQeUFfaHdQLVdZdUJfWFE3ZXJoQmV1YnU3Y3pKSFZwMXZJcFBYQ2c4MlNFeV9uVy16X21pSy11dFh4bVN5TGVyUVlIRWFpYXEzVnpSbjZLTFBlbVgtVUZKajdLWWEyOTFKRUIzZVdXdGp2Y1J2cTJwSmduc3daTXppdEkydmI1VXd3aFVzcDBNRXRXYy1lem1rWlU1ekRkVlVrWVVGNjNn?oc=5",
+      "published": "2026-12-04T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {
@@ -551,14 +567,6 @@
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2h1NHdheElVSFB6SVZmQk1lVlg4anM3Wjg5MEVFUV9Jb0hxNzFFUXlPcWNoMm8tX1plMzRoZFBwWDJ0bFQ5NnBIeXZrT2daaUM2X291Ul8tUE80Smpyb0RCRmxxX0o5ZmN3REswWkxNTDlBZlRaMkV1a2M4d2toV2lnZjhPR1ZPUDV3WTJzNzl2VC05UDItYk5B?oc=5",
-      "published": "2026-12-02T08:00:00Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "(+) Novo felles for Wegovy– reklame",
-      "source": "Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzdxUndraG9sUXdOQnotUVhzT3dHNmpTTUJlc21URWJITFBNY1oybnRVSS16ZndOTDB6dWNSajJoMEZUU1czOGFGTWtqLXZCcExjRXBBd1FTNndUcFA3dm9hQVY5eW9tZmVRbXRMZ3dSNUZYdkM4Y1dlTFVLbkNrLThtVG5fMXUtQkZfX0hCdXRWODVqT0hHRFptQ0E5MjV3YXkxWGVyS1FkTTBzTlo4Wg?oc=5",
       "published": "2026-12-02T08:00:00Z"
     }
   ],
