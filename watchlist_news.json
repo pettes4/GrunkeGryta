@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T16:33:23Z",
+  "updated": "2026-12-16T17:29:49Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Shares Gain as BofA Calls Memory Slump a Buying Opportunity Despite Price Target Cut",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVjB6eFpsTDNmQWlyYjk5Z2ptbHIyWlBIdndyZ3lrMnQ3SUFjZktqbUMxVTItamlsWFFramo5d0dWdGVPWWJITEdEcFV1ZmZ4M3NXajluajE4TkNkeUpxanpXQmtCeUx4dktoUENtS05CNHZTSVE?oc=5",
+      "published": "2026-12-16T17:05:00Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -90,14 +98,6 @@
       "published": "2026-12-16T05:47:30Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTRGZENIaWNBQzRvWUtUUVcxcWN5WWJyUmdVTkI3RUNkMTJycGNERzRJOHQ3R0dUSUcyeHZsNGk2T3Y2d19xaU15TlVCTGpzdmo3aEFyV3llRDZJYi11ZUVOZFk4SjZkUzJhWUtXcVc5bGhyaTdpdEFYdkxIZTNKRmFZWDNraGswbUxQb3A4SXpHUHY0UW1uWFpR?oc=5",
-      "published": "2026-12-16T05:15:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Jakob Hatteland | Aksjebeholdning og transaksjoner",
@@ -112,14 +112,6 @@
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ES016VG0ybmdhWkRRNGRmZDdqOTVocGRVWUtkb0dtQnlCbU5MNjZtVm1QcjBCQ0ZsbUdId1BpNk5td3R6ZnJ6TU1WUE5FblJqVGRWNlRKMGwyWl9CTXVvcFRleE9EZDJMaVJBRkVsWWFFclhsZWtz?oc=5",
       "published": "2026-12-16T01:26:33Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Utrymmer hyreshus efter köksbrand",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EaTE3Vm5lcnNPcGQ2SUI1RkNoeWdBY1lLT1psMFk2SVJnOWtjTmphVlNOOHpnNEEybWNncS1jNmZYZDFhdHdBdXMxMFBxMWhwUThwRjBEQUxUZE8ydFE2TW9iWldKY1c4dS1adXNaQkJnYTFhWHlB?oc=5",
-      "published": "2026-12-15T23:37:02Z"
     },
     {
       "ticker": "BOL.ST",
@@ -221,9 +213,17 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
-      "published": "2026-12-15T04:56:47Z"
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
+      "published": "2026-12-15T08:46:54Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Stora produktivitetsvinster när ABB hjälper Boliden att optimera sitt gruvspel i Garpenberg",
+      "source": "ABB",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRW5ONFdFMmNUanVRdFFnNWFoMDZHT0l1WEZWdHpHUVd6Mmc4amhkUjBncU5XTDdZa1dxc2lEczluQjNxVmpJUk5OWlJMa0h4eTYtbk1hVjZHMHdrT1RlMm82YUVrOXRoeGttWEY0ZnFTMlhIN2V6TTZCZXd5ell2V2Rlb21mQXlhdXZBUEFRZVA2Zmh2bE1SV0dlNGY0bHJmRmZaekQ2WGtxb3RHUnJ3aHJKekFVT3pmV0stUHFMOU1oaS1UNnBldExxS3lKQQ?oc=5",
+      "published": "2026-12-15T06:42:10Z"
     },
     {
       "ticker": "NDRA",
@@ -322,22 +322,6 @@
       "published": "2026-12-10T17:13:54Z"
     },
     {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Aviva Investors Glbl Eq Endur Ry GBP Acc (0P00019AYN.L) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80eWdYSUpVZ1JscFphXzJHcWRqXy1wNGd4dVRUaEdrTnhEMlBvQ0VmRmFhenJ2WHptOVFpNnRjNy1hRUllQ1VxcTd3aFhnTkwydHBTd1NpLUJ5cmxIekxMcHZxaHZKTkdDMHBXRw?oc=5",
-      "published": "2026-12-10T16:30:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -418,14 +402,6 @@
       "published": "2026-12-09T05:07:38Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Ledig stilling: Ferievikarer sommaren 2027 til Årdal",
-      "source": "fjordingen.no",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ObUczZ1ZobnFzRDFFaXpueTRuNzFlWVREZks2bF9obnhfckRyRHp6TGRjX3FKMWNMLVZBb252emZhOXZQUHFoWHhXRzZMTFNSTDBwaEphSXE4MDF6YlB6SldsT3BuU09PYjJV?oc=5",
-      "published": "2026-12-08T23:07:51Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "With helium output stable at Renergen, ASP Isotopes (ASPI) says the gas producer has a new CEO.",
@@ -458,6 +434,14 @@
       "published": "2026-12-08T08:00:41Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T10:00:00Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Dette var grunnen til at 400.000 fisk døde (+)",
@@ -466,12 +450,12 @@
       "published": "2026-12-07T08:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Oskar Bakkevig, Kristian Falnes, Robert Næss, Svend Egil Larsen og Audun Wickstrand Iversen om milliongevinstene, aksjetabbene og de nye veddemålene.",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T08:00:00Z"
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQT29RcVFZVGUxTU1wS3NyeUlFZTVjS2UzQVZrdmZkTDRHaGd6UUJnREhQNGg2WW1MeFg1M0xGU0lfWmZRTmFPekpZT2FXMWdwbzV2UVM1LTVERk81Yi1YS2lHSk5UcVdpM2xGSzAtNWV2am5JajZmWGloS0sxYlp2RGh3VzNRUUtTLWxDYklNTVF3cDdJRnZWOU1vSzROc19kSkxwUjJOdjJ6OGkzYTBCenBSV3dQZXJlOFEwajNFNkIwMFlFRHc3d2pkbFRYdVNyYV9keDBpS1NNUHlBVWJRaE1GVHJZYmxOeFZrOHBRV3FvcHdsRmVPTHc4QWY1U0hBRmoxb2gtN0E3c3c3X3RfUklUUm9xUTZJRmpQV2MtdmF2NmlNRnhj?oc=5",
+      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",

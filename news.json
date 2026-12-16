@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T16:33:09Z",
+  "updated": "2026-12-16T17:29:35Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi forlenger riggavtale med COSLProspector",
+      "source": "Petro.no",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDV5Z29vWnZHQTBzdjg5czVPUzUzdmNvTzFTTklQbVhhR21VdTRBLXZja2dGOHhRVlhibDA0WFhNbTIxQm1peUJWUmNIb0FlMk1pZHpvWjhoNC16UDdfdlNNOTFoSG5aeUp4cnBLRVMxVnQ1NENHSDdOampJRkJfSlNB?oc=5",
+      "published": "2026-12-16T16:40:59Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROTECTOR: DIREKTØR FOR NORDEN SOLGT 9.653 AKSJER, KURS 518",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRk5SQllNZGFWUk9mbndJUmlMX0FHSkhOdzNzeC10d0dZeERCY0dpMmw2M0hxYmNhYTFpTUFUNkJSc1Y0NmppN2xONlRNS3dNQ0lLb1g1SlR2NWdOb0Y4Uzh6cFh6TzBLU2JZQ0g3MFdpdWcxZ3hlN0lnWGdMcmUzN2VxcjBFNEZzRnpIOXpEMWhydzVYR0FUSUtmelU1bFJrcjhiSE84QmxmaEl5Q3c?oc=5",
+      "published": "2026-12-16T13:13:54Z"
+    },
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
@@ -226,12 +242,12 @@
       "published": "2026-12-14T13:00:39Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUF6SW9YUW5MY0Q0UUxncklRVXJNNnAtVzJ0dkNFTHNDbHBSOEdJQVZkNFJib1BwY2FTSlB4dlRLUnhBRER0TUdGRGdNbW41V2d1QlJETFRCcW40MjBib1h4NmxPMzlhZ0lzQlZGTDN5WkthZm1PNGNZb2VadlNEdGhGRTBVN3JDRDNvbmMtV3JKVVNnZjJPMGdaY1BNTGZOaTUwb2traUg0OHFUY0E?oc=5",
-      "published": "2026-12-14T10:44:29Z"
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Veckans vinnare - Vecka 50",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGRhbmdNSzQzUlA1Y0ZMbGl6aWh5ODhIV09LQkpXVUpVa0VFeWZiUkpsOVhGcFA4SlNSdndRRklPWTJ6b2p1czVHZldmYlVfZld4TC1QYVoySzkyOTVlT2Z4RUxJTldnUW9qNE9qRWJtQlV4TXExYTdRMGM3QnczYQ?oc=5",
+      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -242,12 +258,12 @@
       "published": "2026-12-14T10:13:02Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "NORWEGIAN: VENTER NÅ Å FULLFØRE NLTG-OPPKJØPET I 1.KV 2027",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkhHMXA3OWFIZk55NDJGY21mSHJkWnFQVEg3UzFOODgyQmpySzhRSFVSTXRxRFZDVjRTV21LWm1PVHYyN01zZ0ZRTnJHbU1TaXdHOUR3TjczVE9RcXh3WVpibmJhd0RDbmxMZEdDalFwdDRjSl8zdWpuY0RoM1NuUHM1cnhYNGkzOGgxekowZWJOYnZaWVNZVHBHUzZiR21UOW8yN3VhWlU1QWRyMUJRSg?oc=5",
-      "published": "2026-12-14T10:12:14Z"
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnRjTjE2Y3BXMjh1MVJUU2k4UDZfbWxqMFNfTENCcU9MRFhSQ0hsUHQ1OUNkYXpDYnlEMl9EM2J5T0huNHhYVWNrR1Z3QVlyRzVjck5hYjgxRE5ZRU9FM0tMRVctMks1N2RreUI1T1luSlVGcjdkaE54RXJKMFFwNi1yUmVRdS1yYktmUUFJZXhRblNGS3BVQXppMGo2eExVTVlBOE1hNk92Skx5blE?oc=5",
+      "published": "2026-12-14T10:06:51Z"
     },
     {
       "ticker": "NAS.OL",
@@ -256,6 +272,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
       "published": "2026-12-14T10:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Hammerfest, Økonomi og næringsliv | Inger (45) er selskapets eneste pendler: – Vi vil knuse myten om «pendlerbyen»",
+      "source": "iFinnmark",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlFjaE84R1RLM3lTQlJiLUZVMWQydnFZM2tCWVU5WEpOLTFQR2N4cEdLOGFxMERUNnU0NTlqVVVQYWd3M2RJWkVwUWtIbTU2QXZISVd0aG8zVkRrbDBESTJTVnFxLVlKeGJNWGh0dGJEakV5WHh3UXdoUW5YTWZzNjE1bFJmRnM0UlFfLXl5V25DUDVaOUpNTWR6X25ia1Fqd3BVMDJCeGJrRzFHYnFr?oc=5",
+      "published": "2026-12-14T08:55:40Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -402,12 +426,12 @@
       "published": "2026-12-10T16:59:53Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Har spuddet Purzel",
-      "source": "Petro.no",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1VEZXejdlWFg5YmNTNnZvLUxkNzAzZm0tOE5MR0lnRTFMQ1l0eEF3dzR0Wkg5TGlSYlBLOVNoS3lRS3RUZWNrd0JrRW1ERWh6QWxmMlV3bw?oc=5",
-      "published": "2026-12-10T07:53:06Z"
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Petter Slyngstadli tror AI-festen snart er slutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29zWUFfejE5bF9TamprVlROd2ZIWnRiWHhmVUFqT2ZOckdQYXhzeDkyUWswN3YxZUp1NzBzakVNZjd6eGtBZEtkd2g0TUZFbFQ0UmJRYjRJN0FyWUdLNjF3Qk5mLTlDZ3ZWQUdyeHJkM01UTndOMEllbm5LbnJBWndNLUcxWXc4V1dxSGpzZlhTT1dIc05sSDRUemhlYzNRYWNaQURteHM?oc=5",
+      "published": "2026-12-10T09:39:59Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -498,12 +522,12 @@
       "published": "2026-12-07T08:07:39Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
-      "published": "2026-12-07T08:00:00Z"
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Når slankekultur pakkes inn i gavepapir",
+      "source": "Aftenposten",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
+      "published": "2026-12-06T08:00:00Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -512,22 +536,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
       "published": "2026-12-06T08:00:00Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Når slankekultur pakkes inn i gavepapir",
-      "source": "Aftenposten",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1FpV2QtMGlkek03MF9VRzFHZ2s0ZDQtcDNCZXZFRFN2WnU5WXFDNU9GbGtvLWpmdWlmUENzenFOSEtwajVIY0xpVm5HZm9za3k2QkpNX0lTdm5oZnYtbnowWWJfRE90Vnk0YlFEM092dGdWX3JXbkxnWklzQmlmamd6VWwwSUNiWjJqdXBWUXpTVm93UDNjcg?oc=5",
-      "published": "2026-12-06T07:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Norwegian-sjef Karlsen om Ving-oppkjøpet: «Går det i dass, går det i dass»",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1RpcjRnckxWX2JVMXQxVEd2Sks4NXljek55a2NybFJLbm9CZjhiZEtmMVRkb0lpX25INVNGRkRScmg2bldOVlhBUEJ3QUNPMDFQQWFWYjNwNVF2MTZYLTVBTVFxa3pNb1gxNkRGVFdMUVBxRGxuVWxsREhlRXZBX3dkaFJmYk5SdHpPRllfQXNHTXhDeE1vNE1TWi1DY1RqUnNvUnNrY3BXZ0NBNEcybGdmQWlpMDdzWGNaOGZiZy1iUjFQYkluVVRVOHFzdw?oc=5",
-      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -554,6 +562,14 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Rekordfulle fly:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXlnRURKcXZlYzc0X1BKRVV2ZDJlTjE3UDFzU3ZPN0hpLURLS3ZiQlVNblBrbDFjOHhmV1VFS1FxTWxOUmVlSy14bTlNNFpxb2cwMXJfUkNxYTdrMTE2RGcxS2JRZmJLZXFkeDY5RDNHeWdnUFJiNXVmOWZmWkN3MjdLeUI?oc=5",
+      "published": "2026-12-04T08:00:00Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Flygresandet på samma nivå som i fjol",
@@ -562,27 +578,11 @@
       "published": "2026-12-03T18:26:58Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
-      "source": "testix.se",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
-      "published": "2026-12-03T15:29:31Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "«Protector-klubben»: Kjendisinvestorer cashet inn kultaksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVmM1I3RVVoWU5YWC1lSnNodGhxNlJOLUFoTmRJZW51TlZRSE5ac1hqdGJyMWlTSG1KWjZjTlNOQXRibS1DOEYzOS1lSkRzR25RZndYM3psQzJtSjRmOE9UMWZBYWF2UnhveHRvQVZyYXI0N0JIRWdRclFkUHQ4S3JMMkRqSkl0MzJEb2R0NGVpeDdsRjZzY2x2NG95V0R3R2p6NEZIYkVXT3cyd1VF?oc=5",
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Kjendisinvestorenes gullgruve – cashet inn kultaksje: – Jeg tror ikke reisen er over",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVG5vLUxuQmR0QmNGa2hvemQ1ZmV0MU1IQm5GZkVEeWFVVno3OWNISFJybFNLMVoxaXVzSVRLeHpWVmF2VEIzdlhpVmNZOURKX0NaWEFETVY1ZE9KdjN1SThxeDVMbjV5ZkJoNjd3d2lNcEJEdThtb1ZkT3Q4Ung5VFJQMm9zQ213WHZudHFMQVA0R3BwUVU2SEd0blZyYTlRQjFMWHd4VzhxQjFMb1hCMkFHelpqZGNuSWVqVGVwdDc1MjFkMFE?oc=5",
       "published": "2026-12-03T08:00:00Z"
     }
   ],
