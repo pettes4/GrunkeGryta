@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:38:10Z",
+  "updated": "2026-12-16T06:48:46Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -56,14 +56,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmRzZ2FSUVFxSkotTTJmMkJMc2NqTHNIQXF5eFpBLWxUVHBfYnc3TVpWaGpiSlQ4ZXA1Y194cVNUWnBwOHBLVkpSSkw3cnRvcWRSdmkxR2hFbVRBVUdUZDFNck9Vb0hJS3E5RW9iU2NrSFVrNmpiVWdTWjBfTVUyVGV2SGhoeU81b0lLc1BxaUdyZlNwZHNxaVBaQ1NSbU9aNUtZ?oc=5",
       "published": "2026-12-15T14:00:50Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Tankaksjer tynger: Nyttårsraketter til værs på rød børs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1JwdlR1eGtjazdyN21uSHhKTXBuTVB5ZG1IaWVZNi10RjdFQWY2Mk16N1JHTjFubWVMT1pOMXpjZ2lKZHQ5Ql9veDFLc18xQmpBSW9OQVRfbzBBUnFTeWxSUEw4MHdURXkyeWRCLVB0SFNhaGNCY25ENmd6RWRTQ2xkWE5zMWh1bW4tSXFpT3N2TVRRYWJtT09sN3BpVDUwMnd4VTNYNDZYWWFMRlE?oc=5",
-      "published": "2026-12-15T11:53:44Z"
     },
     {
       "ticker": "STRO.OL",
@@ -306,12 +298,12 @@
       "published": "2026-12-11T11:14:47Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aasulv Tveitereid nesten dobler posisjonen – hamstrer aksjer for 76 millioner",
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
-      "published": "2026-12-11T09:49:55Z"
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
+      "published": "2026-12-11T09:29:26Z"
     },
     {
       "ticker": "VAR.OL",
@@ -394,6 +386,14 @@
       "published": "2026-12-10T06:00:00Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "PROTECTOR: NÆRSTÅENDE TIL STYRETS NESTLEDER KJØPER 50.000 AKSJER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXFJM3gzQ1lKT25XY1plTUxvOVB3djFFc0YtQUZEMDRjVG8zbVVTbmVaRERmX2U2bmM1NkhUeUlnd0M2TnpUOEp1NzBUUE1pdnpUc2dGUHlsUWtRdVhpcmtSOUp1WFBTVXdyZ0VESW9qOVh6cFM3ZlJWRjc3OFlXRS16R05PWGphYmJrd24tb3F3aHF6eHJvdWxCU0twRXJEVlhEeGthMHdLNEN6X08wNERyXzNqakU?oc=5",
+      "published": "2026-12-10T05:10:23Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Embracer bland börsens vinnare: ”Vill delta i avknoppningen”",
@@ -474,28 +474,12 @@
       "published": "2026-12-07T11:43:05Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Novo Nordisk A/S - share repurchase programme",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDBtbXIyRHFmUnhzTzlVNl84ZTRFaXY3ZmdNaUh1WGpTSWRJUGRVaGY3OHpFOVluY0tIZFBGSG5CWDJsUmZrX0pEUlBOVU9zZ2Jwa3F1YlV3bmM5ckh6c0VPQVpJQnBwV2w2MXBnZXY5WnNScThkLU9XVXJTVDRJdVZDVE05MnJGQU84UHN1YUdROXJIdVhvSEVfekw1dzRVaUpMQVhlNXl1Mk4zNFpCal9kd2hZLTJPMHdyWXp3Ymtza1ZIbzNjWEZ0Q2pEdw?oc=5",
-      "published": "2026-12-07T11:38:25Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
       "published": "2026-12-07T07:17:57Z"
-    },
-    {
-      "ticker": "SMOP.OL",
-      "name": "Smartoptics Group",
-      "title": "Børsgruppen USN til topps",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
-      "published": "2026-12-06T08:00:00Z"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -527,14 +511,6 @@
       "title": "Scatec: Sikrer sin første batteriavtale i Brasil",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
-      "published": "2026-12-05T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec vant kontrakt for batterilagring i Brasil",
-      "source": "Teknisk Ukeblad",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkNMUlRmMzFOTkwxX1RraHRqOTBGSXVobGV2dVR1SzhQUlJnQkQ2TnZtNTgybEVOU3lUZGFBX3lTZDByUEhNcmFpbGowc21RMUJtZnB0bzdMSFN1cFB6S213UWZrcHlKdFkzdjFaWXJFOENxS2pSdWo0U0JVajNMZkJpZFBIOVc4?oc=5",
       "published": "2026-12-05T08:00:00Z"
     },
     {
@@ -586,11 +562,27 @@
       "published": "2026-12-03T08:00:00Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Norwegian økte til 1,6 millioner passasjerer",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90cjk2TUJsREZ3d3BXUGlyb0dBeEJIUlJIc2RZMEJDcFFBWVJ6NldQY0FDbjVUT0pxdjk4d3BDR0ktU2NSSEVnUWtzVW8?oc=5",
+      "published": "2026-12-03T08:00:00Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Teknisk analys: Köp investmentbolaget – sälj e-handlaren",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2h1NHdheElVSFB6SVZmQk1lVlg4anM3Wjg5MEVFUV9Jb0hxNzFFUXlPcWNoMm8tX1plMzRoZFBwWDJ0bFQ5NnBIeXZrT2daaUM2X291Ul8tUE80Smpyb0RCRmxxX0o5ZmN3REswWkxNTDlBZlRaMkV1a2M4d2toV2lnZjhPR1ZPUDV3WTJzNzl2VC05UDItYk5B?oc=5",
+      "published": "2026-12-02T08:00:00Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "(+) Novo felles for Wegovy– reklame",
+      "source": "Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzdxUndraG9sUXdOQnotUVhzT3dHNmpTTUJlc21URWJITFBNY1oybnRVSS16ZndOTDB6dWNSajJoMEZUU1czOGFGTWtqLXZCcExjRXBBd1FTNndUcFA3dm9hQVY5eW9tZmVRbXRMZ3dSNUZYdkM4Y1dlTFVLbkNrLThtVG5fMXUtQkZfX0hCdXRWODVqT0hHRFptQ0E5MjV3YXkxWGVyS1FkTTBzTlo4Wg?oc=5",
       "published": "2026-12-02T08:00:00Z"
     }
   ],

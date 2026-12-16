@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-16T05:38:25Z",
+  "updated": "2026-12-16T06:49:01Z",
   "items": [
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1fMk5yYVFPWGJMalRXaFB3bFhPWHZWOGx0TjN2aHh2bjNjVzdZck9WbFU2aFllMjRWc21ZakhYWDhuTkJLTWpEM0xRbTI4V1ViakJPZXFLM1ozSWhhaG5EQlZoeEdiU1N1bUMwejUtZE96SFhWa241LVVndWVNaER6ZUdvekpJd0ljanFyZEJBcGJLZ2FIRDZFekxCcGtOOXIwblRMWnRWdTRuQ3RTT3RuRF9LZjFMOXRfMXJYUlE5YzhqWno4YzBn?oc=5",
+      "published": "2026-12-16T06:03:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
+      "published": "2026-12-16T05:47:30Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTRGZENIaWNBQzRvWUtUUVcxcWN5WWJyUmdVTkI3RUNkMTJycGNERzRJOHQ3R0dUSUcyeHZsNGk2T3Y2d19xaU15TlVCTGpzdmo3aEFyV3llRDZJYi11ZUVOZFk4SjZkUzJhWUtXcVc5bGhyaTdpdEFYdkxIZTNKRmFZWDNraGswbUxQb3A4SXpHUHY0UW1uWFpR?oc=5",
+      "published": "2026-12-16T05:15:00Z"
+    },
     {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
@@ -130,14 +154,6 @@
       "published": "2026-12-15T11:55:50Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "BofA Updates ASML Forecasts Amid FY28 Memory Downturn Concerns",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTk5ZWFfOHkzUTh2QlFLSDljY3JkUVNEbHFJNmxHNWxnODVORGtERVN0Z0dNUnc3X1FneXdwcnhGTUFMYWc0UHQwWVdvTk9zMU5PVzBYM3hXeUQ5OWV1dDBfeVppdlJMUF9NSjJ4MTJ2XzR2eWJGM2t1UEZkZl9uVFV2VU1qZGcwaS1WMDZLZGFJVTRicENidEVFMGRKck5Ka180RlVPM2RPTnVOUzdCTlVLeWlfUQ?oc=5",
-      "published": "2026-12-15T11:49:27Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "KONGSBERG MARITIME: INNGÅR STRATEGISK SAMARBEID MED NORMA CYBER",
@@ -204,10 +220,10 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Längsta röda sviten på två år i Boliden",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weVkwNThKazdNYjRWcFpqWUZVZDZFdFlzcE56Sk9EWG96ZGRsODE0Ml82clJ1MEI1Skh5bUliaUhIZDVXZmtsM0QxRHVEbWlrcjlyUVhtWWNXWUFBVmJXQ3ktWGNOOHNmTllwSHBFaVE?oc=5",
-      "published": "2026-12-14T09:13:48Z"
+      "title": "Inga ögonvittnen till dödsolyckan: \"Det hade gått tid innan larmet kom\"",
+      "source": "Västerbotten | Folkbladet",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajh0c3FNa0t2bjV6MEpSRmRJY1ctNHRqdW42d0VzeTdaQXN6NTBBSGxTQ0tvMllsSWdSWHd2RkZ5SWMxcmR0UlJpNTdoRm10WWNFLV9QVFF6ZDY2VEU2eFRFZ0N1WTBFYVpHS0dZSE1oUnloNzdmeHg2V25UWXRlcUVlQlpzQXhhVW4zdTdzb2lCYU8zNUg1S3FrTEw3all4QlNXWlBBRmJ2bDFtZ3Y3ag?oc=5",
+      "published": "2026-12-14T13:22:03Z"
     },
     {
       "ticker": "SALME.OL",
@@ -240,6 +256,14 @@
       "source": "TV4 Nyheterna",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
       "published": "2026-12-12T03:03:41Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Ledig stilling: Kategoriansvarlig byggevare",
+      "source": "nyss.no",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51VEUxYktETWxwYjNJZDFBb0xBdmJ6NzBhdFByaHBieGR5QmtSeDJfblZyUzB0WTRDbTdCOWp1TEFCWThDeXpvR1Y5U2Y1dWdqY05JNkdCdk5hNXlqQm5XaVRJOA?oc=5",
+      "published": "2026-12-11T13:04:21Z"
     },
     {
       "ticker": "KIT.OL",
@@ -322,6 +346,14 @@
       "published": "2026-12-10T11:00:03Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-10T08:29:21Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Investtech-analyse: Selg disse aksjene nå",
@@ -352,6 +384,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXhvM1V2eExTNGhsQ0JWZHdUVnIwNlZmQnhLZGNDejhQczBSWkRDT1lkVkI4NFE2S0tIeVNpV1VSTkRwemtESzRuamRXUGpGbF9Jckh1R011Q3BJaC1QeF96OUE5bnpZYWFKUTNWUlljV2pIY3hGVHktT2FRMGNFc0REN2lJS3VWYkRyTng0VmdsaUlUN1E2Wl9RQWVpbEtURTk4eWpEVUFRMlBBUl84NUc2WEhoMnJRcFpJR3g2bHE?oc=5",
       "published": "2026-12-09T07:40:49Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "PRESSE: PRESSEKLIPP ONSDAG 9. DESEMBER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTE4c1JuU2RkTkViV3p1TjRIcWhxLTVadzJTRUlmbHVmWUJyV2s5THoxdlZlMHpuR0JnOGdidVdrOVRmSkRBV0hZSy1Ub3h5T2p4bkxTNFpBVy1HZUxwOFdpUmMxRjZGcHRDd2tfOUliQ2N4TEU4U0NDV2kwdlZwR3QxNGtFaXRncERDZ1FQbWZaYXM?oc=5",
+      "published": "2026-12-09T06:51:34Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -456,14 +496,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQT29RcVFZVGUxTU1wS3NyeUlFZTVjS2UzQVZrdmZkTDRHaGd6UUJnREhQNGg2WW1MeFg1M0xGU0lfWmZRTmFPekpZT2FXMWdwbzV2UVM1LTVERk81Yi1YS2lHSk5UcVdpM2xGSzAtNWV2am5JajZmWGloS0sxYlp2RGh3VzNRUUtTLWxDYklNTVF3cDdJRnZWOU1vSzROc19kSkxwUjJOdjJ6OGkzYTBCenBSV3dQZXJlOFEwajNFNkIwMFlFRHc3d2pkbFRYdVNyYV9keDBpS1NNUHlBVWJRaE1GVHJZYmxOeFZrOHBRV3FvcHdsRmVPTHc4QWY1U0hBRmoxb2gtN0E3c3c3X3RfUklUUm9xUTZJRmpQV2MtdmF2NmlNRnhj?oc=5",
       "published": "2026-12-04T20:00:05Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Skattelistene, Skatt | Her er Namdalens rikeste",
-      "source": "Namdalsavisa",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZkZobk9KMVQ0R3kzNDRHei1qQ3ZsVXVaU3piSS1YdjhjakNsYml5TVVITV9VUnBWcDh5a3A0SWRWV25xc1NyVi10NjFPclF6Z1JxUVRzNExJWnFwQ1RkUXdibXRGcHBvWU95MUZfaVdEaUppYmc?oc=5",
-      "published": "2026-12-02T08:00:00Z"
     }
   ],
   "errors": []
