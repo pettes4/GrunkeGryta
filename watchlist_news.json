@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:52:53Z",
+  "updated": "2026-12-16T09:48:12Z",
   "items": [
     {
       "ticker": "ASML",
@@ -32,14 +32,6 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTRGZENIaWNBQzRvWUtUUVcxcWN5WWJyUmdVTkI3RUNkMTJycGNERzRJOHQ3R0dUSUcyeHZsNGk2T3Y2d19xaU15TlVCTGpzdmo3aEFyV3llRDZJYi11ZUVOZFk4SjZkUzJhWUtXcVc5bGhyaTdpdEFYdkxIZTNKRmFZWDNraGswbUxQb3A4SXpHUHY0UW1uWFpR?oc=5",
       "published": "2026-12-16T05:15:00Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Lakseskatten: Mener selskapene organiserer seg rundt grunnrenteskatt (+)",
-      "source": "Intrafish",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWmV3bmp1WHowTmRtRDlubDhSQ2otTDVTX0JmYkFJa0tYZjBjZHBTNGRmdG5HWGZKMUxCVjBPS0ZLUFR5YW5iWTdwSm5GT0ZtejU1U0pZZnZpUzRQNzRjd2hOc01LYnQ5Vkg1bTRVUldSU0REbHJRT0V5ZGl6bEwzLWZ0cktSX0tvVmRqUzNKWU5ETzRGVVlNWmYtS25UZnh1ZEJ4alJjOUp1NElvMkFGVkJEbw?oc=5",
-      "published": "2026-12-16T04:07:48Z"
     },
     {
       "ticker": "SALME.OL",
@@ -234,6 +226,14 @@
       "published": "2026-12-14T16:38:28Z"
     },
     {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Fleire har takka nei til unntaksvekst (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3JOY0gwaWZhWUlFeHhWSU1pcldVQmh5ZU5TdU9Vb3RsendDaTNobFRmSnpzSWwwRC1LdFppNWctUzFnRG83NXNWbzYtN2NZaVdRWEFEbnpmMXVVWG5IMElGUU9EREw3cGJpN0tLLU1ZaG83YTNXcFZTdGh2U3NVOFlqQkpfTjBkOFE?oc=5",
+      "published": "2026-12-14T04:15:00Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Houston vs Washington: 4th Quarter Both Teams to Score",
@@ -320,14 +320,6 @@
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80eWdYSUpVZ1JscFphXzJHcWRqXy1wNGd4dVRUaEdrTnhEMlBvQ0VmRmFhenJ2WHptOVFpNnRjNy1hRUllQ1VxcTd3aFhnTkwydHBTd1NpLUJ5cmxIekxMcHZxaHZKTkdDMHBXRw?oc=5",
       "published": "2026-12-10T16:30:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -424,14 +416,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOamcxZ0NST3ZYUHFOZmlDWXdsOGN3X3lESnNwSmVreGNhZ2luRmQ4eGZxbDVfZjZvX0daa0RMdmNEMTZZcUdZQVFFS0h4WlZvRmcwcUJuZTNidi1zSEtCTThFLVdZVTF6LWo3a3VwMmR4Wk5RQ1BSYmpfd2UzcXZ5YVVDdzQ3WUtyb0VHQjlrWXQzMmw3dlZza2oybjduX05kcE94eDNONVBRNUtxWHF0b0Y4dVlJcmduR3JlUGRsbklqYk00cUdzeTNrQlpVeFpJRVY0SVpRaG5tbUFnY0ZVMG5mYXk2dw?oc=5",
       "published": "2026-12-08T11:36:02Z"
-    },
-    {
-      "ticker": "AUTO.OL",
-      "name": "AutoStore Holdings Ltd.",
-      "title": "AutoStore Holdings Ltd. - Transactions made under the share buy-back program",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1dfUXNaUHdPTnVqTVNQUk1STUY3M2NtcmhzUEJCSFg4OXVJbWNfa1ZfMVdRNzdFQjUwVXNGYks0ZWZrdEx2UFJzSTFFbmM2NDBjc1F0b0hkZ2FFcE5IVldDTzRFcVpfQlp2Tll6TkI4QmFUZU1YVlcxWGJyMWxMdFJPbk03VWV3NFlWU2tKY25pUDk3dFc2Qkx1bXA2MTE3NXBkUFFnRjlFMzZvWS1nbzBWc0kxQjV1X1hJTGZqSjNrUWpoRGJfWTM1RnNKOEZFb2FXaXpwV2U2NnpUbjNnYXZDWlFFejNZN1ZoTGVJdFlhUHFhQWJV?oc=5",
-      "published": "2026-12-08T11:07:38Z"
     },
     {
       "ticker": "PARB.OL",
