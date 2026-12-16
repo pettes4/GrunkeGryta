@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:35:53Z",
+  "updated": "2026-12-16T21:34:24Z",
   "items": [
     {
       "ticker": "ASML",
@@ -44,6 +44,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "Why is ASML NV ADR stock rallying today?",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVBnY05qaElPOUR1TVhOc3c2M2JkRmxlYkk2Wmh1RDE5UG9TaDJSc252MkhDWUlfZnlGb0RNZ3hsM2tQTFJYXy1FbUJPemk3R19sUEpSdXJ3eTlFRU9GcmlnQS0yZ1hldmVLVzZmTGRCbGdJWFBseXlDWFdPa1JxTzAzVHFzbGVuZm9vUzN1QTZZV2M4TDhEdU9PcV9RekVWZ01N?oc=5",
+      "published": "2026-12-16T15:00:33Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "Morgan Stanley: Terafab is an opportunity rather than a threat to ASML Holding; FEL commercialization will take several years and cannot replace the entire lithography system.",
       "source": "富途牛牛",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0VEV3dKUmROdG84MUR1eVpfS0Rya3BGSnJiazFZUmRZbmtDV213MWJVM1NCLU1JOVpFa1dKZ3RxVGc4WmxlMVRyTUhtQTZqSFRDeGo0a2otODRtMEI0UE5RbldzZngwVmFTU2czUzBOWWFRdXRfUV82X0plZEZfSWpnNV9UNGh5UVFpV0N0OUI0R3dkNEM0Y3M5cWVjelZGWllYLTRZRQ?oc=5",
@@ -64,14 +72,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
       "published": "2026-12-16T13:00:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (0QB8): New Buy Recommendation for This Technology Giant",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGFpMzh6YjlwTWxuS2dQV3JBcjNPYkZFa00tRmJ4WF9FYUc4RXhiU0gxWGlLOElFczhVY3JJNkhVdUl1NmJrOUpmeEFYSGFNVnpsUGhvVGRmMGZkc3pPaDFqdlhLWHBLNDEzcEpZd0paSm1yc3pSeFZ1X1p3S3J0cVZ3aGxsNnBVZzZKVGVUMjBDR2pQZGRQWC1yb3ZxalVQM2hvbDdqeU9TbmVXM0xaSlNIQ3BQRlNBbWQ2QUVwOVF6cVdLS1VGa2xFcnNmWGwzVnVKbHYtdmdlU3JtczN5RkNnZWY?oc=5",
-      "published": "2026-12-16T12:08:43Z"
     },
     {
       "ticker": "BOL.ST",
@@ -218,20 +218,20 @@
       "published": "2026-12-15T10:09:34Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
+      "published": "2026-12-15T08:46:54Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Stora produktivitetsvinster när ABB hjälper Boliden att optimera sitt gruvspel i Garpenberg",
       "source": "ABB",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRW5ONFdFMmNUanVRdFFnNWFoMDZHT0l1WEZWdHpHUVd6Mmc4amhkUjBncU5XTDdZa1dxc2lEczluQjNxVmpJUk5OWlJMa0h4eTYtbk1hVjZHMHdrT1RlMm82YUVrOXRoeGttWEY0ZnFTMlhIN2V6TTZCZXd5ell2V2Rlb21mQXlhdXZBUEFRZVA2Zmh2bE1SV0dlNGY0bHJmRmZaekQ2WGtxb3RHUnJ3aHJKekFVT3pmV0stUHFMOU1oaS1UNnBldExxS3lKQQ?oc=5",
       "published": "2026-12-15T06:42:10Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
-      "published": "2026-12-15T04:56:47Z"
     },
     {
       "ticker": "SALME.OL",
@@ -402,14 +402,6 @@
       "published": "2026-12-09T07:40:49Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "PRESSE: PRESSEKLIPP ONSDAG 9. DESEMBER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTE4c1JuU2RkTkViV3p1TjRIcWhxLTVadzJTRUlmbHVmWUJyV2s5THoxdlZlMHpuR0JnOGdidVdrOVRmSkRBV0hZSy1Ub3h5T2p4bkxTNFpBVy1HZUxwOFdpUmMxRjZGcHRDd2tfOUliQ2N4TEU4U0NDV2kwdlZwR3QxNGtFaXRncERDZ1FQbWZaYXM?oc=5",
-      "published": "2026-12-09T06:51:34Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Tidligere sjef casher inn på Kongsberg-aksjer",
@@ -440,14 +432,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOamcxZ0NST3ZYUHFOZmlDWXdsOGN3X3lESnNwSmVreGNhZ2luRmQ4eGZxbDVfZjZvX0daa0RMdmNEMTZZcUdZQVFFS0h4WlZvRmcwcUJuZTNidi1zSEtCTThFLVdZVTF6LWo3a3VwMmR4Wk5RQ1BSYmpfd2UzcXZ5YVVDdzQ3WUtyb0VHQjlrWXQzMmw3dlZza2oybjduX05kcE94eDNONVBRNUtxWHF0b0Y4dVlJcmduR3JlUGRsbklqYk00cUdzeTNrQlpVeFpJRVY0SVpRaG5tbUFnY0ZVMG5mYXk2dw?oc=5",
       "published": "2026-12-08T11:36:02Z"
-    },
-    {
-      "ticker": "AUTO.OL",
-      "name": "AutoStore Holdings Ltd.",
-      "title": "AutoStore Holdings Ltd. - Transactions made under the share buy-back program",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1dfUXNaUHdPTnVqTVNQUk1STUY3M2NtcmhzUEJCSFg4OXVJbWNfa1ZfMVdRNzdFQjUwVXNGYks0ZWZrdEx2UFJzSTFFbmM2NDBjc1F0b0hkZ2FFcE5IVldDTzRFcVpfQlp2Tll6TkI4QmFUZU1YVlcxWGJyMWxMdFJPbk03VWV3NFlWU2tKY25pUDk3dFc2Qkx1bXA2MTE3NXBkUFFnRjlFMzZvWS1nbzBWc0kxQjV1X1hJTGZqSjNrUWpoRGJfWTM1RnNKOEZFb2FXaXpwV2U2NnpUbjNnYXZDWlFFejNZN1ZoTGVJdFlhUHFhQWJV?oc=5",
-      "published": "2026-12-08T11:07:38Z"
     },
     {
       "ticker": "KIT.OL",
