@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:46:07Z",
+  "updated": "2026-12-16T13:52:00Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -8,6 +8,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUduU0xaeTY1U2xfWm55ME9sTkI4bGI3NElVUDl0QjRvcVNSd1p2LUtWM0JiNHZUb3p0SWdIdEVkeGNKTi1hQ3lsTkZYdWx0OXdmSXQ2RU4wdDZudVFsQmVnTG5lMjVPYkwyd29KXzI5MGtoWVBmYVBFdW0zRk1rSU5oeUoxQ0g1Q29aOW1pU2VoUTU0N0RtRmMzNFpqX1ZTQUp6dVZxakRXQQ?oc=5",
       "published": "2026-12-16T12:39:43Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "STRO: Disclosure of large shareholding in StrongPoint ASA (STRO)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3hmS2FBWTB6ZFo3XzlOelpOTlpfZ0dlRnAxZ1g2N285THYtcVI3LURTckhyTFV1Unh0bnJWYzRFbVhyTldpNWp6TFpfV21jTWRoTzJIbUFIVkE2elBzTUFLOG93SWZOZEhjSmt3MTRLbEhTSldoUFI3RzlMQ1doaE1ZbTVGZlVzN3RDU1d1WGNLdWZ3VkdvTkt0X0syZ0VvcEJleHJoaFZ5X0RuM2R6eDVUSURVTm41MUY4OGcxQnlRMWZtZ0k5MlB2TVd3elh2VTREVWZiM3c0SEI0Y1JqOV9DY0h2Zw?oc=5",
+      "published": "2026-12-16T11:54:13Z"
     },
     {
       "ticker": "STRO.OL",
@@ -52,10 +60,42 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
+      "title": "StrongPoint: Gjort rettet emisjon på 80,8M, kurs 9",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3Bna0Y0aUE2eXRxNm4yTGRKR3NiVHQ3Nzg3c1lVN1ZZVG5yTmJYQ2VMUXlMNTdlMm5IM09QU1VPNHVHWlZRMmVVNGh2UEh0eVdlMnVJeDVHd0E1UmpaUWZiZkVQSnBfOUxDUHBwX1JvZ1QxakgxWmx2eXBrQXRrakRSQUtZWnAzX2VBQi1lOWo0Z05jVjU3WEdTZzYtendOTXc?oc=5",
+      "published": "2026-12-16T07:31:38Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
       "title": "Strongpoint vinner ny britisk kontrakt",
       "source": "TechWatch",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
       "published": "2026-12-16T07:17:59Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: SCANFIBER FÅTT OPPFØLGINGSKONTRAKT, VERDI CA. 54M",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcl9mM0o3TkZoNGJLVGhWeTVIZTZXVDRzMDRMeThxLXQ0WGNiZHZhcFlfWWVJcXJhb0hMOV9yYThreDVTb2ozYkpEV2ZlOVg5SmVLQ1V3WThnYUtnZjJzZkR1WDBnRkpWak13bGZXMURyVmpSbXNwNHRFNTlsTVd6TFBCUkRTZVBMS29jVEJnSkEwVW1vY29LZ2s1bzRraXYzdVpaV19LUEY5b0MtMTdSZWc0SmY?oc=5",
+      "published": "2026-12-16T07:07:11Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
+      "published": "2026-12-16T07:00:01Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence Group ASA - Scanfiber Composites secures contracts worth NOK 54 million for advanced ballistic protection from major European OEM",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPeVlrN2ZwNFktY2REY2JPT3hUcElLWkt1ejFDaHc3MjdfVVJVdEd5c0FwQ09TQ2VUVWpkZUdqaVo1Ynk5bWdqZ0NaQW9qS1VHd2ZIOGlnWlZucXNjejFKNXF0elRkTnhYSEU3YWRhWDRaR3hVRG1VcWthMG9CUnlEdUx3RVo2MGFUUnE3X3p3amZ4WnhqbU1DZFRsQXdVTTFoVnJ3ejhsNnRKSzAtT0FfcmRKREszZTBNSE5EaEVSdUZfUWxyQ3VGRGxkWUI1Vi1XamlUaWVWaUwxb21wRU02Um1sMWNWOG10VnlDRV9iRWRJRjM5TnhYTHZUSE5YYXNfLVhJVVFsbDFMMllRbDdGN1Q3dDJ2Y0hldDNZa2VxR0pQWk5yOWpxWDN4M3ZRZ1NnM2M0T1JVVC1FbjJiVk9tVWxBSm45SEtEVUVLZjRtMm0?oc=5",
+      "published": "2026-12-16T07:00:00Z"
     },
     {
       "ticker": "NAS.OL",
@@ -74,36 +114,12 @@
       "published": "2026-12-15T22:42:59Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "STRONGPOINT: VURDERER RETTET EMISJON PÅ 70-100M",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd2lqQUhodE1MWEotLVdOYjFUTlo2TE9xVDNqbEJXd3ZpamdtaGRja0dGc0lvU2NueVZvVEY3cWxaQ1E4N2RUenV5d2x1VjRjcmdfNlBNZmNGdUZmVUt3Uzd3b3pXc3EtQXNCWmc4bGxFLUU4VmlzNWZzeEx6REpEX1VhV01ZeVRfOFNjUUQxdjJxQ0FmTF81THU0UEh0X0U?oc=5",
-      "published": "2026-12-15T15:53:33Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Strongpoint vil hente 100 millioner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOXy1hXzc1dndKUEh5M3pyWkJReTVGNnpCX3MyOWxkMW5HSWhqbjVKU0g4ZmR6MUk0WXlqaDFYcGNzd2w0bXA5eEV3STg1R2lEMFMwOTNBbVR0Nm5kaS1pY1RWSWlIVHRZMXgwYjhaMWNSQlc0WW10NUpVUk9GOURLSnQ3c0VnOV9wS3o3WnRsM1hBc3FvU3h3?oc=5",
-      "published": "2026-12-15T15:36:16Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "NELLY stärker ledningen med ny roll som Chief Creative Officer",
       "source": "Mynewsdesk",
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYkdlanE2d3BEZVN4eTU3dzc3VUVJY20yVXM4b2U1Uk4zT1VRWnFoNmxiMWZQR0h3cFVmV3lxS180d0RPd1FmNkp2OWRJYzkyamQ1dWt4bnlfLWxuZnRwbVFLWC04azUySG5QNGhBdFVjSXB2WGJFa3lqamZsalZxRHE4TzF1dWVPV0o4NWZpc2ptZEVqNDlsN2FaX2pIN2t6MDdILXY1OUFRR3J6VUZJYkRoZVFNLWpjZ0F6VXp0bXFuT0F6R0NaRklfZFo2WWdDZ18yNElhU01vbTZSUFpwRXpGSDhGU25MdHdnX05WT2JBV216MUFGUG8xbW5ubTUwU0d2TThZMHBsX2lsU1hBUUdRTVZld3dicllXbnpBdHo?oc=5",
       "published": "2026-12-15T14:55:29Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint to deliver an AutoStore facility worth approximately NOK 23 million for UK retailer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOU2JMTkRSUTF1cHB6eGo3WklDTFlTOUNHcnhTZjNfMDdEUWZ4VWxTUW1GUUNQQVB3bXVvNFotazdEZ1Utc0x4VVVWcWlmbUg0T180SmFUWEQ1amRLRUlIXzRfUzNRMGJNT0hGa3R4R0E0X1BSMmZQMm1vV0tpS2RqMzQ1MDV4dkhMalpoMzhfaFRnQUpib284T2k3Nk9Xd3lqQzloMDF4RjJHZFZ6d1diSjR2S2c3SXB5OWNyNUNCNlBHcTdtd3F5M0daTE5iQlppNkhLa3FlaWNxeHZMM21UX3JhbURyX3lmU1c4T0owSVk1SlgzaElPc3FndzBualZlZWpUeVhKX3psbk5BSUdMSXJUOA?oc=5",
-      "published": "2026-12-15T11:49:56Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -178,14 +194,6 @@
       "published": "2026-12-14T19:26:24Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "SAS har funnet ny toppsjef",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX21hZDhmakdhdWlMY3BEbVdmZTBsX0NUM3BXajBWck1NS0RfUWxTY3dPeEVuTGIzdjhpempzeC04b25YQnNDZkxtTU5FckJyVkVpOXRoeklCQldLYnlmQWFMWDZGMmN1UGlYVUdSTUVaU0ZLNjBmSURnODVFTmcxWl9NanJIVmt2SGZJUHNfUG9tZTg?oc=5",
-      "published": "2026-12-14T15:28:52Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Kjendisaksje til værs: Hele Blystad-familien deltar",
@@ -208,6 +216,14 @@
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGRhbmdNSzQzUlA1Y0ZMbGl6aWh5ODhIV09LQkpXVUpVa0VFeWZiUkpsOVhGcFA4SlNSdndRRklPWTJ6b2p1czVHZldmYlVfZld4TC1QYVoySzkyOTVlT2Z4RUxJTldnUW9qNE9qRWJtQlV4TXExYTdRMGM3QnczYQ?oc=5",
       "published": "2026-12-14T11:21:20Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUF6SW9YUW5MY0Q0UUxncklRVXJNNnAtVzJ0dkNFTHNDbHBSOEdJQVZkNFJib1BwY2FTSlB4dlRLUnhBRER0TUdGRGdNbW41V2d1QlJETFRCcW40MjBib1h4NmxPMzlhZ0lzQlZGTDN5WkthZm1PNGNZb2VadlNEdGhGRTBVN3JDRDNvbmMtV3JKVVNnZjJPMGdaY1BNTGZOaTUwb2traUg0OHFUY0E?oc=5",
+      "published": "2026-12-14T10:44:29Z"
     },
     {
       "ticker": "NAS.OL",
@@ -240,22 +256,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRrNHpUN3psRGN3RHBJRUMwbUp0S2szaWxBSFBVQWdxSmVCNGh3UEdrdEx0SGNBcTdkNDVtOW40YTRkby1ZVHRLZWFIc3FueHp4V0NpR1BfZHF2ZUNHVllKYXBnOFd3Q3JiSUtFdzBYSFBialNYSXpvMlJ5S1NTSF9LYXY3RUdldVE4MmdnOE80S0dUX002dGFkcUlJNjMwcl9hVEY2azVZbTJQYWRUZW5sNDRzeFJ1?oc=5",
       "published": "2026-12-14T08:40:53Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "BP selger Nordsjø-virksomheten for opptil 36 milliarder",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLbWJjeEwxaU5vQ2JNQ2xpb1o3S0txR2xnLWdTVmt2LVVhczVIX1Y2TTNudFNpckhEUkxzY2dNbkJHRnNiUUJDVDBiRGVFdExodDhGdUktWkZURFM4Z05vblNnbnNQeDJSODAtUA?oc=5",
-      "published": "2026-12-14T08:40:27Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "DFENS: Fjord Defence Group appoints Vebjørn Ulserød as Deputy CEO",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLTZHRkhRLWRFcXg0aGdhd0FzcGdnSnVuQWt2U1l6d2docVNuNUtBajVwbEZPUmFDVmdjd2MzQlVodHpDUUlWckYzVmhyWUQzYXAxYUpZN2plZzYzSlpPaUp6bll5TVF6eVQzSjRuWnhuXzU5Qmhzb3hpTlcyaWZBaVJQaVNIeFF1Ym1mZnBlYXBtWVl2TlhwNDk4NlhoMmgtU1JhS0hOc0xsREFmQXc5dFZIUXpfRWJWMFp4cjVnVngzc3hsazZ5VWxfdUZrdldBQmN6cGdYc3hnckxLMzRhRV96Uk5tVXZTdVE?oc=5",
-      "published": "2026-12-14T07:33:01Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -330,14 +330,6 @@
       "published": "2026-12-11T12:04:49Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
-      "published": "2026-12-11T11:14:47Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Aasulv Tveitereid nesten dobler posisjonen – hamstrer aksjer for 76 millioner",
@@ -408,6 +400,14 @@
       "source": "TV 2",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtcEtFeU1ram9falNNVGNGcDk0UXM2cmtFcGw0REdqVjFvbE05TEcxUE1idjRkUVNsVHhqb0lQZFpiaHBHTnhQWGlpUTVpR0RTeUhRMmhHVVlCa0FzQjlxbjFtTU1LVDd3SVVicGRTcWxVZXZmWHZhelFXeS1iOU9mNXlOOHl5S3B4R2pZVEJvMkU?oc=5",
       "published": "2026-12-10T16:59:53Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Har spuddet Purzel",
+      "source": "Petro.no",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1VEZXejdlWFg5YmNTNnZvLUxkNzAzZm0tOE5MR0lnRTFMQ1l0eEF3dzR0Wkg5TGlSYlBLOVNoS3lRS3RUZWNrd0JrRW1ERWh6QWxmMlV3bw?oc=5",
+      "published": "2026-12-10T07:53:06Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -490,6 +490,14 @@
       "published": "2026-12-07T12:41:10Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Stillinger – Spennende nøkkelrolle innen finansiell rapportering, konsolidering og skatt i et børsnotert selskap i vekst!",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQam9zaW1nZWNQNk01dGQ2QlNpY3JsUkVmUDN6UzE2SnExeXItSGVSY283VU1HRTBnSVpha1c3bHpfc2VTMU9uOTFnb2s3Tmx2WjQ2YkdBMzhSU05xcXBkeXk3SmJ1R2JHd0pVX2lwMWQzZk9aRGxXdExlLWhpX3NaeFRJeHhWTnFDYjVUOUVYRWNWQ0VUQVBmdGo4bm1PYmdxQl93ekNnTVYwb0QxSzF6Qzh0Q0pOSG1sWDBRQzUxcmV0eXdOUjlYVlByU2w4ci1GejBpeFJxajBCVjYxVXJMV3lTUUpKN3VZVU5LblptbHk?oc=5",
+      "published": "2026-12-07T11:43:05Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
@@ -500,10 +508,10 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
+      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
-      "published": "2026-12-07T08:00:00Z"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
+      "published": "2026-12-07T07:17:57Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -559,14 +567,6 @@
       "title": "Rekordfulle fly:",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXlnRURKcXZlYzc0X1BKRVV2ZDJlTjE3UDFzU3ZPN0hpLURLS3ZiQlVNblBrbDFjOHhmV1VFS1FxTWxOUmVlSy14bTlNNFpxb2cwMXJfUkNxYTdrMTE2RGcxS2JRZmJLZXFkeDY5RDNHeWdnUFJiNXVmOWZmWkN3MjdLeUI?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Stigende kreditturo truer børsene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {

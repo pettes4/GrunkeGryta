@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:47:22Z",
+  "updated": "2026-12-16T13:52:14Z",
   "items": [
     {
       "ticker": "ASML",
@@ -66,14 +66,6 @@
       "published": "2026-12-16T01:26:33Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Utrymmer hyreshus efter köksbrand",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EaTE3Vm5lcnNPcGQ2SUI1RkNoeWdBY1lLT1psMFk2SVJnOWtjTmphVlNOOHpnNEEybWNncS1jNmZYZDFhdHdBdXMxMFBxMWhwUThwRjBEQUxUZE8ydFE2TW9iWldKY1c4dS1adXNaQkJnYTFhWHlB?oc=5",
-      "published": "2026-12-15T23:37:02Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML, Marvell and Broadcom Draw Fresh Attention as AI Chip Valuations Look Attractive",
@@ -92,9 +84,9 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Seger för Vännäs mot Boliden",
+      "title": "Ny seger för Vännäs mot Boliden",
       "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzb01ka0VVTUVMRVJNTnoxenNoSTBBU21HUEZTMWpONUxMeWltZFJhXzF1YlRoUUI1S3E0QmYwYTY3aU5rSlNCRURhakdkeEFEakhYZGhKVWJaclNRSUp5NmNmLTVSZ3c5SWp1UHE1UU8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
       "published": "2026-12-15T21:20:35Z"
     },
     {
@@ -226,6 +218,14 @@
       "published": "2026-12-14T18:53:50Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Börsen vänder ned – Boliden och Saab pressas",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjVpYmNhSWVYUjladjE4UDJWeVV2REQtaS1CTDJUOHJobW5lNmpqNnRnNkN1OElhU29jbXlKZVVCbzk4U05tSG1JNnFqZ0hkTFJSYlB3WVRzSUVXYUphWl9QajhmQ3VIaDQ0aUttUDhqczBQWi1sZ0hDaEZ6eEx5N0NRcmdyV29pR2dXcA?oc=5",
+      "published": "2026-12-14T18:11:31Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Nedgang for dette milliardproblemet (+)",
@@ -264,14 +264,6 @@
       "source": "TV4 Nyheterna",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
       "published": "2026-12-12T03:03:41Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Ledig stilling: Ferievikarer sommaren 2027 til Årdal",
-      "source": "nyss.no",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSNmVUYkU1WWJSTlFJMDRnN3paajN4TEhMc1JwVlNEX0N6emU5WGVZM1JCaWRHQ2tZTnRFN3FOM1NKZ3dCVmFXOTF1RlB4ZmNsbjFZbUhvbEE3YlNTUEVRVVJuSQ?oc=5",
-      "published": "2026-12-11T13:04:22Z"
     },
     {
       "ticker": "SALME.OL",
@@ -416,6 +408,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40VmQ4NGI4NnpUYjhxNDU4ZGtldVB1bVJqRUFqempBZzVfWFJMLV9UTnozOGtYZWdkd2cxNnB6akJSVkVOeXRFSkpiNHJ5Z09NUjBCZ0pXamN1TmFSSHl3a0hHTjFnUTJQRExYanRCVXg?oc=5",
       "published": "2026-12-09T05:07:38Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Ledig stilling: Ferievikarer sommaren 2027 til Årdal",
+      "source": "fjordingen.no",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ObUczZ1ZobnFzRDFFaXpueTRuNzFlWVREZks2bF9obnhfckRyRHp6TGRjX3FKMWNMLVZBb252emZhOXZQUHFoWHhXRzZMTFNSTDBwaEphSXE4MDF6YlB6SldsT3BuU09PYjJV?oc=5",
+      "published": "2026-12-08T23:07:51Z"
     },
     {
       "ticker": "NDRA",
