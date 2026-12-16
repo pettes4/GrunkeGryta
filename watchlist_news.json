@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T06:49:01Z",
+  "updated": "2026-12-16T07:54:02Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Samsung, imec and ASML print curved 18nm-pitch chip wiring in one exposure",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGNPTkVhNHhGNHdaOHZ1dHAwU1ZNSGNFVTRoSjJEOE9UNldkUTE5SGhoNGYwQmNiSm4tb05hQ3lWdGhiYm5ZWDNZZk12QldVZjFaNWs2a2F6TFpZNF9BTEFmOENrYm1QUXdxZGc0R1VXMEJHbUJrT2xTOHczSmtuSzU2bG5KS3dUTmo0QzJqdEU2NmppbVhEQTNB?oc=5",
+      "published": "2026-12-16T07:04:11Z"
+    },
     {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
@@ -32,6 +40,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
       "published": "2026-12-16T02:38:30Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Lantbruksfastighet i Boliden såld",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ES016VG0ybmdhWkRRNGRmZDdqOTVocGRVWUtkb0dtQnlCbU5MNjZtVm1QcjBCQ0ZsbUdId1BpNk5td3R6ZnJ6TU1WUE5FblJqVGRWNlRKMGwyWl9CTXVvcFRleE9EZDJMaVJBRkVsWWFFclhsZWtz?oc=5",
+      "published": "2026-12-16T01:26:33Z"
     },
     {
       "ticker": "ASML",
@@ -130,14 +146,6 @@
       "published": "2026-12-15T13:50:08Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
-      "source": "24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5",
-      "published": "2026-12-15T13:07:00Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Kitron expands group management",
@@ -216,14 +224,6 @@
       "source": "Intrafish",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzJIX181a1FkNk5ackNTWjl6SWxoVXhac0VYOXhqQzNhSlRvX1FSMW5JOEltUjB6Nk1fUHJIaF9XeVFCQkRza1VIWWh6ckd3eHJuZ0trZVNPYWt3bEpzS1FnSHFOZUllZ1hjWTcwVTNyVlk4d1dVd0h3R1NTRkdsWE9qRmRXSGp3R1Qw?oc=5",
       "published": "2026-12-14T16:38:28Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Inga ögonvittnen till dödsolyckan: \"Det hade gått tid innan larmet kom\"",
-      "source": "Västerbotten | Folkbladet",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajh0c3FNa0t2bjV6MEpSRmRJY1ctNHRqdW42d0VzeTdaQXN6NTBBSGxTQ0tvMllsSWdSWHd2RkZ5SWMxcmR0UlJpNTdoRm10WWNFLV9QVFF6ZDY2VEU2eFRFZ0N1WTBFYVpHS0dZSE1oUnloNzdmeHg2V25UWXRlcUVlQlpzQXhhVW4zdTdzb2lCYU8zNUg1S3FrTEw3all4QlNXWlBBRmJ2bDFtZ3Y3ag?oc=5",
-      "published": "2026-12-14T13:22:03Z"
     },
     {
       "ticker": "SALME.OL",
@@ -314,14 +314,6 @@
       "published": "2026-12-10T16:30:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -344,14 +336,6 @@
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
       "published": "2026-12-10T11:00:03Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
-      "published": "2026-12-10T08:29:21Z"
     },
     {
       "ticker": "SALME.OL",
@@ -463,6 +447,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
     },
     {
