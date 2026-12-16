@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:29:49Z",
+  "updated": "2026-12-16T18:38:26Z",
   "items": [
     {
       "ticker": "ASML",
@@ -226,20 +226,20 @@
       "published": "2026-12-15T06:42:10Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
-      "published": "2026-12-14T18:53:50Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Nedgang for dette milliardproblemet (+)",
       "source": "Intrafish",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzJIX181a1FkNk5ackNTWjl6SWxoVXhac0VYOXhqQzNhSlRvX1FSMW5JOEltUjB6Nk1fUHJIaF9XeVFCQkRza1VIWWh6ckd3eHJuZ0trZVNPYWt3bEpzS1FnSHFOZUllZ1hjWTcwVTNyVlk4d1dVd0h3R1NTRkdsWE9qRmRXSGp3R1Qw?oc=5",
       "published": "2026-12-14T16:38:28Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
+      "published": "2026-12-14T16:07:21Z"
     },
     {
       "ticker": "SALME.OL",
@@ -320,6 +320,22 @@
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
       "published": "2026-12-10T17:13:54Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Aviva Investors Glbl Eq Endur Ry GBP Acc (0P00019AYN.L) Seasonal Returns Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80eWdYSUpVZ1JscFphXzJHcWRqXy1wNGd4dVRUaEdrTnhEMlBvQ0VmRmFhenJ2WHptOVFpNnRjNy1hRUllQ1VxcTd3aFhnTkwydHBTd1NpLUJ5cmxIekxMcHZxaHZKTkdDMHBXRw?oc=5",
+      "published": "2026-12-10T16:30:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
+      "source": "News55",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
+      "published": "2026-12-10T16:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -418,14 +434,6 @@
       "published": "2026-12-08T11:36:02Z"
     },
     {
-      "ticker": "AUTO.OL",
-      "name": "AutoStore Holdings Ltd.",
-      "title": "AutoStore Holdings Ltd. - Transactions made under the share buy-back program",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1dfUXNaUHdPTnVqTVNQUk1STUY3M2NtcmhzUEJCSFg4OXVJbWNfa1ZfMVdRNzdFQjUwVXNGYks0ZWZrdEx2UFJzSTFFbmM2NDBjc1F0b0hkZ2FFcE5IVldDTzRFcVpfQlp2Tll6TkI4QmFUZU1YVlcxWGJyMWxMdFJPbk03VWV3NFlWU2tKY25pUDk3dFc2Qkx1bXA2MTE3NXBkUFFnRjlFMzZvWS1nbzBWc0kxQjV1X1hJTGZqSjNrUWpoRGJfWTM1RnNKOEZFb2FXaXpwV2U2NnpUbjNnYXZDWlFFejNZN1ZoTGVJdFlhUHFhQWJV?oc=5",
-      "published": "2026-12-08T11:07:38Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Kitron falt etter lavere inntektsanslag",
@@ -434,19 +442,19 @@
       "published": "2026-12-08T08:00:41Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T10:00:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Dette var grunnen til at 400.000 fisk døde (+)",
       "source": "Intrafish",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1NVOGp5LU94bzJyczNMT1YyQWhJTjdnWVhvVEdvdlV2aHR1VFdlT0V0TlVRMUtKdzg4aHhEb3FMemFTcHdicEpRV3JJQUxqd0JUTVZHYmtjQ3l2VUdGV3FvR01COWl2QkZfZFhzSTZVM3pfT05FbGpyTHpGTXNVTkZmSFNsMjl1Y2l4dFgyNUlYVGNY?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
