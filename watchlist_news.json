@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:54:02Z",
+  "updated": "2026-12-16T08:52:53Z",
   "items": [
     {
       "ticker": "ASML",
@@ -32,6 +32,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTRGZENIaWNBQzRvWUtUUVcxcWN5WWJyUmdVTkI3RUNkMTJycGNERzRJOHQ3R0dUSUcyeHZsNGk2T3Y2d19xaU15TlVCTGpzdmo3aEFyV3llRDZJYi11ZUVOZFk4SjZkUzJhWUtXcVc5bGhyaTdpdEFYdkxIZTNKRmFZWDNraGswbUxQb3A4SXpHUHY0UW1uWFpR?oc=5",
       "published": "2026-12-16T05:15:00Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Lakseskatten: Mener selskapene organiserer seg rundt grunnrenteskatt (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWmV3bmp1WHowTmRtRDlubDhSQ2otTDVTX0JmYkFJa0tYZjBjZHBTNGRmdG5HWGZKMUxCVjBPS0ZLUFR5YW5iWTdwSm5GT0ZtejU1U0pZZnZpUzRQNzRjd2hOc01LYnQ5Vkg1bTRVUldSU0REbHJRT0V5ZGl6bEwzLWZ0cktSX0tvVmRqUzNKWU5ETzRGVVlNWmYtS25UZnh1ZEJ4alJjOUp1NElvMkFGVkJEbw?oc=5",
+      "published": "2026-12-16T04:07:48Z"
     },
     {
       "ticker": "SALME.OL",
@@ -226,14 +234,6 @@
       "published": "2026-12-14T16:38:28Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Fleire har takka nei til unntaksvekst (+)",
-      "source": "Intrafish",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3JOY0gwaWZhWUlFeHhWSU1pcldVQmh5ZU5TdU9Vb3RsendDaTNobFRmSnpzSWwwRC1LdFppNWctUzFnRG83NXNWbzYtN2NZaVdRWEFEbnpmMXVVWG5IMElGUU9EREw3cGJpN0tLLU1ZaG83YTNXcFZTdGh2U3NVOFlqQkpfTjBkOFE?oc=5",
-      "published": "2026-12-14T04:15:00Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Houston vs Washington: 4th Quarter Both Teams to Score",
@@ -256,6 +256,14 @@
       "source": "TV4 Nyheterna",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
       "published": "2026-12-12T03:03:41Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Ledig stilling: Ferievikarer sommaren 2027 til Årdal",
+      "source": "nyss.no",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSNmVUYkU1WWJSTlFJMDRnN3paajN4TEhMc1JwVlNEX0N6emU5WGVZM1JCaWRHQ2tZTnRFN3FOM1NKZ3dCVmFXOTF1RlB4ZmNsbjFZbUhvbEE3YlNTUEVRVVJuSQ?oc=5",
+      "published": "2026-12-11T13:04:22Z"
     },
     {
       "ticker": "SALME.OL",
@@ -312,6 +320,14 @@
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80eWdYSUpVZ1JscFphXzJHcWRqXy1wNGd4dVRUaEdrTnhEMlBvQ0VmRmFhenJ2WHptOVFpNnRjNy1hRUllQ1VxcTd3aFhnTkwydHBTd1NpLUJ5cmxIekxMcHZxaHZKTkdDMHBXRw?oc=5",
       "published": "2026-12-10T16:30:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
+      "source": "News55",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
+      "published": "2026-12-10T16:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -404,14 +420,6 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Marius Borthen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE44RFQ5Yy1jNVBCS1d2YWIxS0JFRGhJNE1nNFREbXNMZFcxSFZQVVRrN3kzMEVWZFdSRnBvcUZnNGJYTTZ4V3RxbDlGdGxfWU1SR1BpUHcya1JMVlEtSDlPS3Z1Q3E4RHBZekJJYTFiVWIydE92UHJlVDBKRmFaWFdaSVl4RTZOY3UwdU52SFpucGhfRzNYMXhSOGE5WU9UemZB?oc=5",
-      "published": "2026-12-08T20:54:22Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
       "title": "Ny rekord på Oslo Børs: Aksje svinger voldsomt etter funn på havbunnen — Kitron faller etter nye mål",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOamcxZ0NST3ZYUHFOZmlDWXdsOGN3X3lESnNwSmVreGNhZ2luRmQ4eGZxbDVfZjZvX0daa0RMdmNEMTZZcUdZQVFFS0h4WlZvRmcwcUJuZTNidi1zSEtCTThFLVdZVTF6LWo3a3VwMmR4Wk5RQ1BSYmpfd2UzcXZ5YVVDdzQ3WUtyb0VHQjlrWXQzMmw3dlZza2oybjduX05kcE94eDNONVBRNUtxWHF0b0Y4dVlJcmduR3JlUGRsbklqYk00cUdzeTNrQlpVeFpJRVY0SVpRaG5tbUFnY0ZVMG5mYXk2dw?oc=5",
@@ -442,19 +450,19 @@
       "published": "2026-12-08T08:00:41Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
+      "published": "2026-12-08T06:13:48Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T10:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T10:00:00Z"
     },
     {
@@ -480,14 +488,6 @@
       "source": "X",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xa0JSYVRnbUZiZXo3TTB5cGpkYTV4cTV5V0xBdXlOU3ZGZW56ZHZ6S3FCM2tSQUV0ZW9lckFyc09ESmtwbjE3aDFPamUtem1vb2gwMnE3RjFNSmxIeXN1T2UtRWNuNk5wdm5Xcg?oc=5",
       "published": "2026-12-05T02:15:09Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Oskar Bakkevig, Kristian Falnes, Robert Næss, Svend Egil Larsen og Audun Wickstrand Iversen om milliongevinstene, aksjetabbene og de nye veddemålene.",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQT29RcVFZVGUxTU1wS3NyeUlFZTVjS2UzQVZrdmZkTDRHaGd6UUJnREhQNGg2WW1MeFg1M0xGU0lfWmZRTmFPekpZT2FXMWdwbzV2UVM1LTVERk81Yi1YS2lHSk5UcVdpM2xGSzAtNWV2am5JajZmWGloS0sxYlp2RGh3VzNRUUtTLWxDYklNTVF3cDdJRnZWOU1vSzROc19kSkxwUjJOdjJ6OGkzYTBCenBSV3dQZXJlOFEwajNFNkIwMFlFRHc3d2pkbFRYdVNyYV9keDBpS1NNUHlBVWJRaE1GVHJZYmxOeFZrOHBRV3FvcHdsRmVPTHc4QWY1U0hBRmoxb2gtN0E3c3c3X3RfUklUUm9xUTZJRmpQV2MtdmF2NmlNRnhj?oc=5",
-      "published": "2026-12-04T20:00:05Z"
     }
   ],
   "errors": []
