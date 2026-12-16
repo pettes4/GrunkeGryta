@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:15:08Z",
+  "updated": "2026-12-16T11:15:36Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 164.0,
@@ -35,7 +35,7 @@
       "price": 281.7,
       "previous_close": 274.35,
       "currency": "DKK",
-      "market_time": 1797419689
+      "market_time": 1797419708
     },
     "PROT.OL": {
       "price": 519.5,
@@ -72,16 +72,16 @@
     "NOK": 1.0,
     "DKK": 1.4498,
     "SEK": 0.9545,
-    "USD": 10.1365
+    "USD": 10.1371
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2057.84,
+      "price": 2057.78,
       "previous_close": 2066.8,
-      "market_time": 1797418803
+      "market_time": 1797418830
     },
     {
       "symbol": "^GSPC",
