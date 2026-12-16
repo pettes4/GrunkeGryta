@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-15T22:15:12Z",
+  "updated": "2026-12-16T00:10:33Z",
   "items": [
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML, Marvell and Broadcom Draw Fresh Attention as AI Chip Valuations Look Attractive",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44NElEd1JTSjlVNWNoR3l4c3pOVDc3UThZOEZYYWxuOEQtLVdqZXZrMzFydENkX1VfUlRjYW5Lb05jN1dXTDJUR1hQR2RteVgxVXBBSTlEMFp5SVVwWDYzSXl6eGNGdGdlelJxQk5LdXZBeGw3ZVE?oc=5",
+      "published": "2026-12-15T22:06:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3V1WE11WjcyaWNtbVI0V3ZKSTVVNFBqU2pTa0Vnc196bkZPd3RIRlV1S2Y2YjVCNTRHVnozMDJhZnFnelh3NHZXZldGYVd0b1VNM2hkTnA5SXJQWmRxLTM3U1Z0SDB3d29ZbGFKUXIycmtwbzFQWmNXbWxIcnRlSjFfWkd3eEs4MGl4MTNpbGVfOEwyRUJfVEw5aXdvNkk?oc=5",
-      "published": "2026-12-15T21:50:00Z"
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0R6S0laLXZqNWs5SFZXTlRIU0FfWVg1azNVMDU4a2ozTVFQaVRlU0ZGdmctYU5DRl9pXzFwNElpUEFpM3dxMmI3VXZDTWlaVUIyV3I1bmMtRE1nV1NhWWRvZnAzam9LS2pBNWZsN3JSeXIxRmZmTmliOFlLekJyT1hCbWIyQWtKcVhTeHZDakVkbmdFSGxKUVZmdWJhcWp2QTlQRWlXcEhRUQ?oc=5",
+      "published": "2026-12-15T21:30:02Z"
     },
     {
       "ticker": "BOL.ST",
@@ -36,10 +44,26 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Lägenhet brinner i Boliden – boende evakueras",
+      "title": "Lägenhet brann i Boliden – boende evakuerades",
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQODB2bGVESjNsUmRteWh0d1BuNnJsM1hIYm04WUtTTjFPUFZxMW9Vd0FrTUtrd2dqV0c2R0RkNGZTeVhGWXh5OFQtRldzTmdLUmxnZmRuMnlJQ2VsTEMtNG41RFpiXzBkUlozeUQ5NGlVbnRKb1ltaC01T01SWHZMUEIyck5NamRHYV9MeEFTRmZCMjV6V3ZZSmpEczlGODh1SWd3?oc=5",
       "published": "2026-12-15T19:04:00Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "PO3-nedtrekk, miljøfleks og rullerende MTB tas opp i dag – politikerne får munnkurv (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdy1KR3NiSHVpQkh1cXBHZ3k3QnZsUmZjVWJmakkzc0FhNlhvRU11NG1QMDR0WkgySnR5VENkRU5Mdjl2Z0poZTZ4YUtlOXNEZi0tNXliYkVtdF9FZlNzWnNGZmY4UGpuQUZNZ0VQZkV2MGJIclM0VnRqM040R29MOVBmT2dVeVVsNDYwcGU4MXdvWC13UUE5aV81bDZhZVNMbi13OWROWS1EdEw0WjZfXzBFQWNUQXY3Zkl1N2tYQ2ppUFp2?oc=5",
+      "published": "2026-12-15T17:38:04Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "UBS: ASML High-NA Sales Hit €9B a Year by 2030",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkhVUG1PYXI3Nm5ZMUJ0TnhZVEgxOVhVd1pWdWtuQmFoTVFhZl9mS0ZaTXFUMVdWdFo2bm1aV2lCVXgtOVFSU1gtWHNaNl8wQnVhQlhsZ0xGM1UwcHloM0ZLOUMtVi1PRkNGWFdHWUNqeTE0T1lwM1dTVmhfM1NKU2tsSi1KWkw3aURvM1dB?oc=5",
+      "published": "2026-12-15T16:40:39Z"
     },
     {
       "ticker": "ASML",
@@ -138,22 +162,6 @@
       "published": "2026-12-15T10:09:34Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Five U.S. Dividend Stocks to Watch in 2027: AI Infrastructure and Niche Dominance Are Key, Including ASML and S&P Global",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d21qdHRCbFBKb0tJb2pnajRhcHNLUW9uRTZ0Y0R4ODZpa0Q5d2NRRDVfYXhjY3BpNFp6Z3V5M1ZpWEYtbnpyejdSRUY4U1llRUhNbUQ0V3JfaFF3Rl80b29XSlAtQWwwLUNDQW1tTjVKTmNtN2c?oc=5",
-      "published": "2026-12-15T08:55:00Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Ledig stilling: Journalist",
-      "source": "vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41bEt6dmVnUGpqZGRZcmF6SFo3Z3RwMGp1b0VxaFFyRHdvUnZ4RFhpNjc1ZWFiZlpGdFNQekwzMi04SWZ0S2VuS3JuaDR3OGRmVFhsNjBzZXRsWksyTndYY294eVFlSXlnT2M4?oc=5",
-      "published": "2026-12-15T08:47:51Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
@@ -168,14 +176,6 @@
       "source": "ABB",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRW5ONFdFMmNUanVRdFFnNWFoMDZHT0l1WEZWdHpHUVd6Mmc4amhkUjBncU5XTDdZa1dxc2lEczluQjNxVmpJUk5OWlJMa0h4eTYtbk1hVjZHMHdrT1RlMm82YUVrOXRoeGttWEY0ZnFTMlhIN2V6TTZCZXd5ell2V2Rlb21mQXlhdXZBUEFRZVA2Zmh2bE1SV0dlNGY0bHJmRmZaekQ2WGtxb3RHUnJ3aHJKekFVT3pmV0stUHFMOU1oaS1UNnBldExxS3lKQQ?oc=5",
       "published": "2026-12-15T06:42:10Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASML) Stock Down 3.2% -- Now Undervalued? GF Score: 98/100",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORHVqQkZqN215V3VnV2ZGT3Qxbm5WSlMta0tDc2MxUmk1NEx0Y1RsbHZJbjY0ZTJGdGlKOWtzREYtX0p1WjZnMklJSXdBa0lsT0k0SVp4R2otQzRSN0Q4cW0wQ29CbXM3cUpNNG91TzAzTUstNHlXbXdYSTQ1VnBrbWR5ZWh0d0dyMWNHRmhNNXZvX2xjaEZPZW5CVHFzVFZLTHFQTlVsbw?oc=5",
-      "published": "2026-12-14T22:31:56Z"
     },
     {
       "ticker": "NDRA",
@@ -282,14 +282,6 @@
       "published": "2026-12-10T16:30:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -312,14 +304,6 @@
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
       "published": "2026-12-10T11:00:03Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
-      "published": "2026-12-10T08:29:21Z"
     },
     {
       "ticker": "SALME.OL",
