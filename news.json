@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:37:17Z",
+  "updated": "2026-12-16T16:33:09Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -224,14 +224,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Veckans vinnare - Vecka 50",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGRhbmdNSzQzUlA1Y0ZMbGl6aWh5ODhIV09LQkpXVUpVa0VFeWZiUkpsOVhGcFA4SlNSdndRRklPWTJ6b2p1czVHZldmYlVfZld4TC1QYVoySzkyOTVlT2Z4RUxJTldnUW9qNE9qRWJtQlV4TXExYTdRMGM3QnczYQ?oc=5",
-      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -474,6 +466,14 @@
       "published": "2026-12-08T13:38:11Z"
     },
     {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Wegovy-refusjon lar vente på seg - dette sier helseministeren",
+      "source": "HealthTalk",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0x3dEpKZmNNODM2NXlkS2dkZV9TZWloWjJVOW9kQ182eVgzUHVuS3JOZnYxSVBoVGREemhPaGpJLUlBa1hHQk9lUzZOY0owWTcwdk1PSHlIdFFLYS1PbnU1TVZLN2p6VGdkbEZjdWpJSFFGN1YzOHZmZkJzZHZybFM2a2ZYMlExNzJUZU1qY2JDVWc1VlRacndiNVZRR3E1ZXoyRkViMl8zcVZLV0E?oc=5",
+      "published": "2026-12-08T06:52:27Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
@@ -562,12 +562,12 @@
       "published": "2026-12-03T18:26:58Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Ny USA-seier for Novo Nordisk",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
-      "published": "2026-12-03T08:00:00Z"
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
+      "source": "testix.se",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
+      "published": "2026-12-03T15:29:31Z"
     },
     {
       "ticker": "PROT.OL",
