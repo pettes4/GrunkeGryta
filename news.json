@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T10:44:58Z",
+  "updated": "2026-12-16T11:40:47Z",
   "items": [
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "(+) Får nei på grunn av manglende studier: – For få pasienter, svarer Novo Nordisk",
+      "source": "Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2dvWTByUlVYSXdhUTZwT2xobnNjdl94elJDX0c5UUFfQjRXUWN0OElMekdkaFpMbmJkTF94TmN4WVZNUUlsQXRUNnVHLWNyWmRUNkZxbC00WE9RSTdfSDEzM3llZ3NYaWV1Z0V2czBoS0Nzb0hJOHQ2eWRKRlRvT213UjNaVFIxMklPdFR0eFBNLVZTM0tQbEs2UmF2OEU1ZXJ2VVFPVXdPMV91M3Y5SmxPa1E0UF94ZDFrZHlCYlJfVVhNdTJWY29oc2F4R284?oc=5",
+      "published": "2026-12-16T10:43:10Z"
+    },
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
@@ -298,6 +306,14 @@
       "published": "2026-12-11T16:36:12Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence Group ASA - Share buy-back programme completed",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNk5iNENDc0pKa0tCUXEyU1lzc085cnRxcnUwN19OS1FoSV84RG50T3ZmdU4tWFpyRDlKcGxSbW5EZTAyMUZ4REVVS2FNZEIwLVNFODg1RXc3cTlQM2hIVHlQNGhCTWQ1UURuZF9GTVBJdVBpQ0p5cXNKcHdhSENXM0I3V2JQbDAtdTV0dkpTNUYxckV0NzI4S3NkZmtWM2NybDZOY1U5bTJmaVdhdWpXU2p6dGpwdU9RWmdxRXVHS0J5NFBTT3cxX2JkMkpieWFTRWFOd1lkSXRmWWNUSS1XSGp3?oc=5",
+      "published": "2026-12-11T15:30:00Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Afv-portföljen i maj: Bättre än index",
@@ -312,14 +328,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVEVPTXI5VC0ySXZQV08zeks1RUliblZuanlLRWxwUXBvMUpScnFHUE5zRmpGSklQN1VKNTUtVlBMMU5WNnoxcEFzZmpzcU9XUUVlYkNEaFFRWmdDWjFTZGpKcTN0SVpjeWY1ZlM5ZVRDNmFJVGQ4OTIwMkFja2swSkM0TkRDcWk1QkxwV0tmb2xXUjhjaFpFMElGT0JESDh3RVUyMFJ2Qm40T0Z3Uk92UzBkMDVBZlFXb2ZzeFJtMXRfN3RacjlYTmlfSmxXREFnOFRFS3h0aUFyMDBkZUFEaWlBT3lpdVhsVVU5RFNpRnZ1QVRiS2hzaWYyZ2ZGV29ZNzRyNzNoM1FRM3AwLUE?oc=5",
       "published": "2026-12-11T11:52:09Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
-      "published": "2026-12-11T11:14:47Z"
     },
     {
       "ticker": "PROT.OL",
@@ -394,6 +402,14 @@
       "published": "2026-12-10T16:59:53Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Petter Slyngstadli tror AI-festen snart er slutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29zWUFfejE5bF9TamprVlROd2ZIWnRiWHhmVUFqT2ZOckdQYXhzeDkyUWswN3YxZUp1NzBzakVNZjd6eGtBZEtkd2g0TUZFbFQ0UmJRYjRJN0FyWUdLNjF3Qk5mLTlDZ3ZWQUdyeHJkM01UTndOMEllbm5LbnJBWndNLUcxWXc4V1dxSGpzZlhTT1dIc05sSDRUemhlYzNRYWNaQURteHM?oc=5",
+      "published": "2026-12-10T09:39:59Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
@@ -458,14 +474,6 @@
       "published": "2026-12-08T13:38:11Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Wegovy-refusjon lar vente på seg - dette sier helseministeren",
-      "source": "HealthTalk",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0x3dEpKZmNNODM2NXlkS2dkZV9TZWloWjJVOW9kQ182eVgzUHVuS3JOZnYxSVBoVGREemhPaGpJLUlBa1hHQk9lUzZOY0owWTcwdk1PSHlIdFFLYS1PbnU1TVZLN2p6VGdkbEZjdWpJSFFGN1YzOHZmZkJzZHZybFM2a2ZYMlExNzJUZU1qY2JDVWc1VlRacndiNVZRR3E1ZXoyRkViMl8zcVZLV0E?oc=5",
-      "published": "2026-12-08T06:52:27Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
@@ -474,28 +482,20 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Ny slankemedisin knuser bestselgeren",
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Stillinger – Spennende nøkkelrolle innen finansiell rapportering, konsolidering og skatt i et børsnotert selskap i vekst!",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5",
-      "published": "2026-12-07T12:41:10Z"
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQam9zaW1nZWNQNk01dGQ2QlNpY3JsUkVmUDN6UzE2SnExeXItSGVSY283VU1HRTBnSVpha1c3bHpfc2VTMU9uOTFnb2s3Tmx2WjQ2YkdBMzhSU05xcXBkeXk3SmJ1R2JHd0pVX2lwMWQzZk9aRGxXdExlLWhpX3NaeFRJeHhWTnFDYjVUOUVYRWNWQ0VUQVBmdGo4bm1PYmdxQl93ekNnTVYwb0QxSzF6Qzh0Q0pOSG1sWDBRQzUxcmV0eXdOUjlYVlByU2w4ci1GejBpeFJxajBCVjYxVXJMV3lTUUpKN3VZVU5LblptbHk?oc=5",
+      "published": "2026-12-07T11:43:05Z"
     },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
-      "published": "2026-12-07T08:07:39Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
+      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
-      "published": "2026-12-07T07:17:57Z"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
+      "published": "2026-12-07T08:00:00Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -554,20 +554,20 @@
       "published": "2026-12-04T08:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Stigende kreditturo truer børsene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Flygresandet på samma nivå som i fjol",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hbDhvRlEzVUsydm9EYVpRRFY4Qnk3VHROZmhfVDdVdGNTUXdzNzU2SGFBZEREa1g5SlZadngzS2xvLWpfUXQyaW5CLUxFZ2JpM28wRS14TFVBeEpfcTZXbklB?oc=5",
       "published": "2026-12-03T18:26:58Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Ny USA-seier for Novo Nordisk",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
+      "published": "2026-12-03T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
