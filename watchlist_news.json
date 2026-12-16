@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:57:59Z",
+  "updated": "2026-12-16T02:40:28Z",
   "items": [
     {
       "ticker": "ASML",
@@ -138,14 +138,6 @@
       "published": "2026-12-15T10:42:47Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "KONGSBERG MARITIME: INNGÅR STRATEGISK SAMARBEID MED NORMA CYBER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDBKWm52WUtHcnR3clo5U2Z2cjBiTUpBMXkyWE8yanAxYW1FNEZtZWt2UFJhcmF2aDNQMlFScUlXM2d2SFVubW1lWXpsd0hZVGVQUFpaZ1lfbWJWci1LWEFkSHNiVzU2S0lYZ2VsUnptR1g5Z2laYjJSeDYwNW1kbm1hOGR0Nm0xdkZPT3BCNENsRk9fZ0tMdjNPV1hPTWhrUWlZNm9icXhsamk0Snd1aGcyYWk?oc=5",
-      "published": "2026-12-15T10:16:53Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Egil Dahl inn i Kongsberg-aksje",
@@ -282,14 +274,6 @@
       "published": "2026-12-10T16:30:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -312,14 +296,6 @@
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
       "published": "2026-12-10T11:00:03Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
-      "published": "2026-12-10T08:29:21Z"
     },
     {
       "ticker": "SALME.OL",
@@ -384,6 +360,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE44RFQ5Yy1jNVBCS1d2YWIxS0JFRGhJNE1nNFREbXNMZFcxSFZQVVRrN3kzMEVWZFdSRnBvcUZnNGJYTTZ4V3RxbDlGdGxfWU1SR1BpUHcya1JMVlEtSDlPS3Z1Q3E4RHBZekJJYTFiVWIydE92UHJlVDBKRmFaWFdaSVl4RTZOY3UwdU52SFpucGhfRzNYMXhSOGE5WU9UemZB?oc=5",
       "published": "2026-12-08T20:54:22Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Børssuksess for Kongsberg Maritime: – Dette er en lagseier!",
+      "source": "Laagendalsposten",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmdKMjlBU3BwdXp2YU52NEVfNTU0b1dNS1lYRHlRRGdmc2Zqa21UQllwZXVTYzhXejZYRjNKZEtFRk9UVTZNTl93UmJCVWsyNWhRNl9TYW5ybkJEV3FrWnJ6UnJIdlBIWjBzM1V4ZEYzRDhmeF9hUERYZmI5akpGdS04V1hsektqdVBWMkp5NV8tOWVyS0JsdHg2UTc4ZmJ2cXdn?oc=5",
+      "published": "2026-12-08T18:39:58Z"
     },
     {
       "ticker": "KIT.OL",
