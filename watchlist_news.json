@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:38:50Z",
+  "updated": "2026-12-16T04:41:54Z",
   "items": [
     {
       "ticker": "ASML",
@@ -76,6 +76,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "China Removes German Supplier to ASML From Export Control List",
+      "source": "Caixin Global",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlB5bkRhdWFBLXdENTdMZXRYdVNmLUpwRS11X3UwaWRabmxtVXRpU052Z181TXZ5MmNUWWNfMjdPZU1tUDBoLWFsaW1aLVg1WkY1QW9fVDBxTF8wOUNqRm5ZVktXTVA5cDVXRVVmTm45a2lNWktwellDQnoybGE5Y3dvWE8yTi1LSXRzT19zRUlhTTI5ZXN5Smt3NWRoMWREOHBRNDBReklqTEhBakxZSl93QkVjbGdS?oc=5",
+      "published": "2026-12-15T15:14:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "UBS sees ASML's pricing power and High-NA technology offsetting AI and China risks",
       "source": "Proactive financial news",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMFlKQ2dLdFVrTVh4T3AwdG9sR2YzSEk4REdZQ0NhcUJEbHZuOTE2RlBGS25OUzJCZjJyMW5QS2o1bGc0b2ZvYmRVRno4ZmItSFVkRU5Xb254YUlPank1SXc0Y2RpdFhhcmY3bGZaQjE0QjczN2phT25IdnZPM0lqa0lJQUVXZi1uUGhUWWVkU3hMNzM3b2FwajI0cDVseHh6bGE0UDJodjd1X3pQcW9pSnB2aS1ITzlqZ2ZDQXRKTWlLVUcyRTc1TkRuLWg4MWVKVURFcG5CM09XU2cwZVhJNnFHeEE4dzRn?oc=5",
@@ -120,22 +128,6 @@
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTk5ZWFfOHkzUTh2QlFLSDljY3JkUVNEbHFJNmxHNWxnODVORGtERVN0Z0dNUnc3X1FneXdwcnhGTUFMYWc0UHQwWVdvTk9zMU5PVzBYM3hXeUQ5OWV1dDBfeVppdlJMUF9NSjJ4MTJ2XzR2eWJGM2t1UEZkZl9uVFV2VU1qZGcwaS1WMDZLZGFJVTRicENidEVFMGRKck5Ka180RlVPM2RPTnVOUzdCTlVLeWlfUQ?oc=5",
       "published": "2026-12-15T11:49:27Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. : UBS remains its Buy rating",
-      "source": "www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEUyLUtLMnZWc0hTRzRTcUdOcktQa3p0NG8xc2lSVHA3ZVBVV1NmeWQ3LWE0ZUVCWjM4c2E1Y181Znh3OWw4N2tDZ1diTTAtVC1QOW9uNjJ5aEQ4WGJzSmw5M1dTSWxvb1p2ZlpTcGRaSEU1UFVYZjFGbHJzQUlidjlSSXlJdHYzcF92ZzlwYWFRcXBxOVNmZTFQQ3E?oc=5",
-      "published": "2026-12-15T11:16:41Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Fishglobe saksøker Bluegreen – vil hente ut uferdig globe (+)",
-      "source": "Intrafish",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEg4Qk9zaGRTc2UxX2dKaHlPMTNfMGM4dXhDcmJQWndQQmt1dVdaS3IzRUo0T18wTS0zbTB2NEloMTFSbk8tMVJfRXR1bk5MZ0NMTHRmYnhMdEZEaFdrWUhoaDJSMVZnYWZ3NXd2VnlrRWhuMXZvbFpqY3J0ZGJadk1TcGVUSGZoUEJRVHlyQzZLdDNfTjNfMGVkb2hqc1ZHT0E?oc=5",
-      "published": "2026-12-15T10:42:47Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -208,6 +200,14 @@
       "source": "DI",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0weVkwNThKazdNYjRWcFpqWUZVZDZFdFlzcE56Sk9EWG96ZGRsODE0Ml82clJ1MEI1Skh5bUliaUhIZDVXZmtsM0QxRHVEbWlrcjlyUVhtWWNXWUFBVmJXQ3ktWGNOOHNmTllwSHBFaVE?oc=5",
       "published": "2026-12-14T09:13:48Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Fleire har takka nei til unntaksvekst (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3JOY0gwaWZhWUlFeHhWSU1pcldVQmh5ZU5TdU9Vb3RsendDaTNobFRmSnpzSWwwRC1LdFppNWctUzFnRG83NXNWbzYtN2NZaVdRWEFEbnpmMXVVWG5IMElGUU9EREw3cGJpN0tLLU1ZaG83YTNXcFZTdGh2U3NVOFlqQkpfTjBkOFE?oc=5",
+      "published": "2026-12-14T04:15:00Z"
     },
     {
       "ticker": "NDRA",
@@ -312,6 +312,14 @@
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
       "published": "2026-12-10T11:00:03Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-10T08:29:21Z"
     },
     {
       "ticker": "SALME.OL",
