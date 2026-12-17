@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-17T19:38:16Z",
+  "updated": "2026-12-17T20:32:51Z",
   "items": [
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "68-åring ny ägare till hus i Boliden – för 350 000 kronor",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ01qSFJpSGFVRi11Vm1salJ3QWNSaFJFUmhaYkplZ2NZYkJvQ1lBUDdBaUxIT0t5SlF2Z0RLQUp4d2M1YXJLSC1abFFqN05BLXNxQzhURnNWZ05DQ1BzcnI4dV9FVWJVaHE5TF85SVBienZaOTlxYXFvTElhSGlmRU9mRnFkWFJpOG5ZclB6cF83THZrY0ZCdUt4c3VjWE5fX1pCcFVIbUs5aVRNZFlzQ3EweTZnSUswaXc?oc=5",
-      "published": "2026-12-17T19:04:48Z"
-    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -32,6 +24,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXE1YmlydUctNVlaRURhTUk3Y2MzX2RzZjB6LURteWJJSXBXWUNuaTZpSXhScnFjQ3QwTzFuNHpfZUtOQ203M2ViZFhURVRqQ1I3STR4QlBvUjhTN01GT2dDQ29RUG41emFVRy1SeGJNdHpacmlUS2M4ZGpiTFhZSGN0Wm53Zy1mQWJRMUtLd3lkQ1BhVkU4TW5XTmJfdUo1VXJ2MnpB?oc=5",
       "published": "2026-12-17T17:15:22Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML HOLD DRN (ASML34Q.SA) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMS1ILUtkTGc0aTlqdXZpTDNBdE1GWmFlUnMycnk3bUlBVTdycG9yYnNrNXBjUVZsOEdyektlcWI4TEIwZUcxUjA1RDN0X0JJdi11cjE1c0hhQQ?oc=5",
+      "published": "2026-12-17T16:08:00Z"
     },
     {
       "ticker": "ASML",
@@ -112,14 +112,6 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HYzJKcklvVnRsYzRPQnI5bmRkdm1qaTU1WW1DTDlYeEdma1RkMTg1Z0lFOVhJcTVoM3Z0azRFZmRlRGNHS0hFU2hFcG10M1pUN2h6Z2JRVE9qMkZOQUFpblZDY2Jadw?oc=5",
       "published": "2026-12-17T05:32:36Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (ENXTAM:ASML) Supplier Removed From China Export Control List",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZlpLaXZrYWRqTnluNG1zcnJMdUxSX090UW1OM0w5QUVBWGFiMVpsZGREMkZhb0kzYjVPWEFPU3lMbVZZQUcyS2lzSTQ4enJ1LWNfY2g1VXhoYUFkWFNaeUNVVEl5bmVuMzN1NTZUbDdQTGZJcWlqZm5QbGU3dkpnaTFaNjhqREo2OEcya2cwSlVMQllrc2dyOU5qZWtBQjZ5RkJySFNXYkZEYWwzOTg4aW1BanNFREU4eGRraHZ3SkdWRFc2dGdJMnJ4Wjd4RDZBR3UxQTBYQWjSAd4BQVVfeXFMTjVyNG9JQ0pRclZqTXBFZGNMNF9NR296Q0xKS2tYc29nM0NZSVVvTlpyNnliYTNJbk5xdnpJdmNTYmw4cWs2Si1YTTlLVG80RWhfVmprWkg2a04wRnBpWm90bmpwcVJXSW9LQVNjY3YwbzZMSEZOc0xLcVpoM1pTa3JjaHlOMnBieHlUM2dMdGEtMFJOdnNocW4ydWxGT3ZuZ1pCeGhsbngycmY1MnhZVmItMUxuVG1oV2pfRTMwMWRoME1FMjNLT3RkQks3R2JyYUM5VlA5b0pYdGF1Q3RR?oc=5",
-      "published": "2026-12-17T05:13:35Z"
     },
     {
       "ticker": "BOL.ST",
@@ -234,6 +226,14 @@
       "published": "2026-12-15T20:47:10Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Brand i flerfamiljshus i Boliden – boende evakuerades",
+      "source": "Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjE3dHhGeGxwV3NwRDhuR1hZVjlCaHpWVlhfVzJ3dEFTdExoTzVFeU50YXIxaENzTzlJcVVzMm4yeFhLZVVMcUg1cWM3V2dSb0NNUGhVTTl0dTJ0N2J4bkJEa1BfUkgxdjVtNTg0ektPOTdvOVItUWFQQVZyZTFKaDBNVG0zMmJuX2Q5MW5WMldVZw?oc=5",
+      "published": "2026-12-15T20:26:59Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
@@ -293,9 +293,9 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
-      "published": "2026-12-15T00:20:55Z"
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
+      "published": "2026-12-15T04:56:47Z"
     },
     {
       "ticker": "SALME.OL",
@@ -328,14 +328,6 @@
       "source": "Intrafish",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3JOY0gwaWZhWUlFeHhWSU1pcldVQmh5ZU5TdU9Vb3RsendDaTNobFRmSnpzSWwwRC1LdFppNWctUzFnRG83NXNWbzYtN2NZaVdRWEFEbnpmMXVVWG5IMElGUU9EREw3cGJpN0tLLU1ZaG83YTNXcFZTdGh2U3NVOFlqQkpfTjBkOFE?oc=5",
       "published": "2026-12-14T04:15:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes (ASPI) Stock Price, News & Analysis",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4eHdOX1VvODMzZWZTUm5TWGY1bVJRWHZMZUsxR3lqSjhjS0kyV0RSbUc5Rjlya1hYR3VTR1d0QmpkVUhJdUp0bzBpRDlBTU9yVUtn?oc=5",
-      "published": "2026-12-14T02:00:00Z"
     },
     {
       "ticker": "NDRA",
@@ -394,14 +386,6 @@
       "published": "2026-12-10T17:13:54Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -426,19 +410,19 @@
       "published": "2026-12-09T09:59:23Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXhvM1V2eExTNGhsQ0JWZHdUVnIwNlZmQnhLZGNDejhQczBSWkRDT1lkVkI4NFE2S0tIeVNpV1VSTkRwemtESzRuamRXUGpGbF9Jckh1R011Q3BJaC1QeF96OUE5bnpZYWFKUTNWUlljV2pIY3hGVHktT2FRMGNFc0REN2lJS3VWYkRyTng0VmdsaUlUN1E2Wl9RQWVpbEtURTk4eWpEVUFRMlBBUl84NUc2WEhoMnJRcFpJR3g2bHE?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
+      "published": "2026-12-09T08:43:42Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXhvM1V2eExTNGhsQ0JWZHdUVnIwNlZmQnhLZGNDejhQczBSWkRDT1lkVkI4NFE2S0tIeVNpV1VSTkRwemtESzRuamRXUGpGbF9Jckh1R011Q3BJaC1QeF96OUE5bnpZYWFKUTNWUlljV2pIY3hGVHktT2FRMGNFc0REN2lJS3VWYkRyTng0VmdsaUlUN1E2Wl9RQWVpbEtURTk4eWpEVUFRMlBBUl84NUc2WEhoMnJRcFpJR3g2bHE?oc=5",
       "published": "2026-12-09T08:00:00Z"
     },
     {
@@ -460,9 +444,17 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
+      "title": "Oslo Børs åpner flatt mens tankaksjer stiger og Kitron faller",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDI3TlVlekFJTFotRjJ1TU1TT2Z6QmlWc1gxdFJ3Z09OREJ0aktoX0VEaWFqZ1AyVjR0OXNXa3l6UXdiTUMxb0dJajNVckpGYWc4anlBdERWSWU0d0s2UVFLRlVOcDMzVFJaSW5SOEpGNE5vSF8zUnRhRFZXejNsaV9USnJoS01DX2RYSkp0OU9FbUdVcVRZSGxzV0M?oc=5",
+      "published": "2026-12-08T08:11:48Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "With helium output stable at Renergen, ASP Isotopes (ASPI) says the gas producer has a new CEO.",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU1ZcnZnT1J2bElsekh4OE4zMVFRMlloT2plRnBPZW5mamlXTjdZWkVwNGV3VUY0ZV9fUVBCNnozaDFaTkplVkxRMk51MWk4V0RYUlhXcXVnWHgxRkkyZHl2RWRyYy1DeGhsZFZjaXBBeEU3dEJZYWozTURaM01wbHF4R3d5NGd4R2lfM3R1am9iMHNaS1hfb1RPQUxQUURlOTlMV1J4eEhoOXpYOTZpb1pBMHZBWXlf?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
