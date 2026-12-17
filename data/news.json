@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:54:11Z",
+  "updated": "2026-12-17T08:46:57Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -244,10 +244,10 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: KONTRAKT MED OSLO POLITIDISTRIKT OG PST, VERDI 30-60M",
+      "title": "Fjord Defence: Kontrakt med Oslo politidistrikt og PST, verdi 30-60m",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlJ5RWFCbWlxb01rLUxDODVPTzZUWkJHa2VXdE93RkJDSE1qbE5iVlZjOTV6Uy1jY2Q1d2VVX1RXV1hwZVRUNVBCa0k2VE1BSnNJTkp2RDZsZEcwTHprOFJsbFN0Z0FLcGFMMEszNFV5a3FYSHh6cVFfUm55aEF3cnZsS2FEVXBveFNZVjVtazNIa0ZJWG9wbTJfeVVwNFVkRFBacTQwRi1qUHltdjBGOEpkRHc1NWFWbXc?oc=5",
-      "published": "2026-12-15T07:18:46Z"
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWx2NE5zYllUSEt3OERNMkY4eEIyaFJWY1JiRGdrRkxtb3U3MlJXcGdhcUlFQ01WSEc5VFRBN1hUXzQ5ME04QTdfZDZFMFBYZldSYkFwUUQ1bVVnSzl0T1pMeUYtd01ma1ZSblhOSnp6RnV6bXY3OVBVUkl6LU9zbTRqOGVQWGViMUNhYUtKR19XeUhsWmtqUG5aZi1Lb1NkZXpRZ3l3bmxyYkRZeVNHbGEtSXFrT0dLWFE?oc=5",
+      "published": "2026-12-15T07:20:24Z"
     },
     {
       "ticker": "VAR.OL",
@@ -286,7 +286,7 @@
       "name": "Asmodee",
       "title": "Veckans vinnare - Vecka 50",
       "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGRhbmdNSzQzUlA1Y0ZMbGl6aWh5ODhIV09LQkpXVUpVa0VFeWZiUkpsOVhGcFA4SlNSdndRRklPWTJ6b2p1czVHZldmYlVfZld4TC1QYVoySzkyOTVlT2Z4RUxJTldnUW9qNE9qRWJtQlV4TXExYTdRMGM3QnczYQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5GRGZqeF9IeFVhNHp4OGFiMUxfcGRfZFFySTlRQUdwa01DTGdqQTc5Ym1rSjF4WmNpOVY0cEVVQU1PdXJHNHp5YUVfQ2JvRkxsTElYOGhCdmpqN3g5MUdoSmJnWVA3QWw0bGgxankzeVE5RGRJcHNBbnY4Z3BxOTV1dHZHV3hRYkNIUWlB?oc=5",
       "published": "2026-12-14T11:21:20Z"
     },
     {
@@ -506,6 +506,14 @@
       "published": "2026-12-09T08:11:53Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUHVxMHlRTUJGOHVDbjhFSzZqYXNWbFFGc3pXNUJpX0ZYZ1hXUmxwb0x6ZFFNcVZYVkwzanY5OHlvZjhUeVdhQ1hCb29JT2dZUHIta3FxWkQ4SHlXNW9nc18wN0dJV1RxY2dzX0I0My1jaTlXc21qaVlfc1liQUpIUGtNckNYajdvM09pY3dUbTZMWjdJRkJsYm1iTWdJOHE2Uy0wTDJqZmJWLWt5MlhFWUs2WWtDdGI5V0JxdlJ4VEhjR0JwTTlRYkRIVGxtTFBoWnBLSzYwTDJxNkJ2UDdzUk9KRWs3VmhMTjg5MA?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Tidligere sjef casher inn på Kongsberg-aksjer",
@@ -520,6 +528,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3NNdHVKYm81RVVEWm41Z0pCdWtVUkNBQ1RHY3E4QWp5MFRSTy05cW8yaUR3TVJoUnlnbnBYN2JpdC1mVGVHM3NGSWdpc242VmNoakpObU9fOXBRTnZSNmdrRGJfUWs4RXNhc0VLTlZCbHo4Q01MWGxhS080N0pwd2hWVGQ0TWYtbndfNDlhYUNQTGhlY1dzUGNOZWhGQTV4TktKRE5rZ2pZWkU3cXh6RDVZRE1WS28?oc=5",
       "published": "2026-12-09T05:00:19Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
+      "published": "2026-12-08T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -562,14 +578,6 @@
       "published": "2026-12-07T08:00:00Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Børsgruppen USN til topps",
@@ -608,14 +616,6 @@
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Dagens stora test av familjespel 2026",
-      "source": "Dagen",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2M2IyMVR4b3RTQ254eXdBN2xmMnZOYVlCcm9FZXdtb0NBYVhiVnFhQ3ViR2RIRnA4WTZBYWRXLVljNU1LbkhjY1BvX0JpdHhoWlppYkNyM1JjTlRHOUZfTXd2cFJyRHdHejd2VlNFa2dSeGJjWU0zWkhGckpwNDA?oc=5",
-      "published": "2026-12-03T08:00:00Z"
     }
   ],
   "errors": []

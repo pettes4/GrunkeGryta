@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T07:54:24Z",
+  "updated": "2026-12-17T08:47:11Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
+      "published": "2026-12-17T08:28:15Z"
+    },
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
@@ -8,6 +16,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
       "published": "2026-12-17T07:18:15Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Klart: De Cos tar över som ny chef för ECB",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTVN2OHRDT2Rxbk5MQVZic2lzUG1RRFpuZWxDU3pObWJkQjZOTERva0pQeEp2dW1kOHdPSVhoNFRUcDlSM2RxRkIwWmdrbDFxM2FQQ19wMXM0aExoQTZabXh5Zw?oc=5",
+      "published": "2026-12-17T05:58:15Z"
     },
     {
       "ticker": "BOL.ST",
@@ -36,10 +52,10 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
-      "published": "2026-12-17T05:08:15Z"
+      "title": "Hus på 135 kvadratmeter i Boliden har fått ny ägare",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTk2b1BGUnN1Q0VQb09IZFk1TGVFQmxTMFVra0pLamxZX2pBRHZPTjcwRnN1Uzd1VVozN2RLdVdsZllMQVFPMlFpVWpPTDRsRzhlQVNNNDBUcjVYUGxNLS1yZmtpVDRzLUdkOVdpLUZ6LWVGaHU4a2tuMUFlU1ZtTk90d0J3OFdOTENsMzg4WQ?oc=5",
+      "published": "2026-12-17T05:07:12Z"
     },
     {
       "ticker": "BOL.ST",
@@ -48,14 +64,6 @@
       "source": "Folkbladet",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXRhaWVkX1EzWWJWWGtXT1dlWmhtR2lOT0hrWmF4LW1iS0tmcV9NSlVGOTdmTWx6RlBNQkdYVGNUWWQ0RHZDbjlGek5IclJhZVlwWGc1V1dOVFVGcUg3blVMQWhUX3ctdFFXenF3aXRzRWx0UWFScDNnOWpscTMzcURyVlVIWlZfZlN3eHM1STI5TDdBNE00VGFjWlViaTRtczQw?oc=5",
       "published": "2026-12-17T04:05:46Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASMLF) Stock Chart",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SZGVzTjRxZ1N0ck1GN0YyQ0JjeDQ0LXB5MVR3eWRtR2E0SmwtNmlRR2Q0WGd2VlhVMnowVDEzN2ZCaHFfbWk0ald3OVZsUGJKUWc?oc=5",
-      "published": "2026-12-17T01:31:35Z"
     },
     {
       "ticker": "ASML",
@@ -116,6 +124,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "Why ASML Holding Stock Popped Today",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW5XWlEwZFBVOFAydVpKLUFtblFGQ0Q2eUZ1blVXS05ZN3VWbVhxeGtVV1dWRVZGV1h0Nm1jOTVlal9fZVVpSWlEbGRGQXFqLTBJaG9mOXdBUmpBRTJVeW10c29GTGc2WXFKN3ZWT294MTlwOGJsLTJqbEhxMlNHT1pndmJ6UUkyNEpTNmhBZ2tCczV6d2NZcDZaM2JLRHRUdGNzbDFROHByblJIWlQyUllyUXQ2cVMyeHp1TQ?oc=5",
+      "published": "2026-12-16T15:54:45Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "Noteworthy ETF Inflows: SMH, KLAC, ASML, CDNS",
       "source": "Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93eXB3YUZ0OEtITW0wRzFGVkVMWHMwbmZGa3dYa2pBbDFNWl9jRDcxbGprRHVTQjl4bF9sWHEwb1NGa05kU2VwR3VhZi1nbzNpZzBwRlNYTVltel9HVjB2bWh6MWs2NS0zWTA1SWJFZXpjUERsblU5UmxlRDUyZw?oc=5",
@@ -132,10 +148,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "Why ASML Holding Stock Popped Today",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTNFVDltdXJncmo2OERvU0hYajZ4cUJpdmlVUmZhVDgwSFRfSEVaYnFxcnEycHZZSXM5R3ZZZjhrdUVlem9XaVFucXlqYTJxQUxrd0RpczZJWkpyZ240dkhVV3BXRDI4dU1HNkxzZUZtbjA5cF9oRWktOFU5RzA1TFdPY1Z0QnBISnZaVTBFQVJaV3l0RFVYdmFR?oc=5",
-      "published": "2026-12-16T15:29:28Z"
+      "title": "Why is ASML NV ADR stock rallying today?",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVBnY05qaElPOUR1TVhOc3c2M2JkRmxlYkk2Wmh1RDE5UG9TaDJSc252MkhDWUlfZnlGb0RNZ3hsM2tQTFJYXy1FbUJPemk3R19sUEpSdXJ3eTlFRU9GcmlnQS0yZ1hldmVLVzZmTGRCbGdJWFBseXlDWFdPa1JxTzAzVHFzbGVuZm9vUzN1QTZZV2M4TDhEdU9PcV9RekVWZ01N?oc=5",
+      "published": "2026-12-16T15:00:33Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -152,14 +168,6 @@
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXpMTl85b3hGZFpoTGNlUVl0dmZPTmZUZWhoZXlyaDlRa2UwV1FQakR4a0JWblF4UWRNZkhxbW9GeDcxYURZbm5WQ0E5dTFUNDdUb2Vpdl9SSF9zN21GcW52MTliRXJTUXUweWUzVjVtNjVJLXVHRTlPSEl4MF9BVEhQZ3F4WUM1MzZpMFdaanBOOHM1YlJvQy1rTkxLMVYxN2lLdENJcXFJRzNzUkx3ZXVqaFdBNkMtU1ZmWWpKZ2NLMm13?oc=5",
       "published": "2026-12-16T11:13:41Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Hemnet och Truecaller åker ur Large Cap",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
-      "published": "2026-12-16T09:33:34Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -210,14 +218,6 @@
       "published": "2026-12-15T20:45:40Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Brand i flerfamiljshus i Boliden – boende evakuerades",
-      "source": "Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjE3dHhGeGxwV3NwRDhuR1hZVjlCaHpWVlhfVzJ3dEFTdExoTzVFeU50YXIxaENzTzlJcVVzMm4yeFhLZVVMcUg1cWM3V2dSb0NNUGhVTTl0dTJ0N2J4bkJEa1BfUkgxdjVtNTg0ektPOTdvOVItUWFQQVZyZTFKaDBNVG0zMmJuX2Q5MW5WMldVZw?oc=5",
-      "published": "2026-12-15T20:26:59Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Næss tordner: – Jeg mener dette er uansvarlig (+)",
@@ -229,7 +229,7 @@
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "PO3-nedtrekk, miljøfleks og rullerende MTB tas opp i dag – politikerne får munnkurv (+)",
-      "source": "Intrafish",
+      "source": "Hollister",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdy1KR3NiSHVpQkh1cXBHZ3k3QnZsUmZjVWJmakkzc0FhNlhvRU11NG1QMDR0WkgySnR5VENkRU5Mdjl2Z0poZTZ4YUtlOXNEZi0tNXliYkVtdF9FZlNzWnNGZmY4UGpuQUZNZ0VQZkV2MGJIclM0VnRqM040R29MOVBmT2dVeVVsNDYwcGU4MXdvWC13UUE5aV81bDZhZVNMbi13OWROWS1EdEw0WjZfXzBFQWNUQXY3Zkl1N2tYQ2ppUFp2?oc=5",
       "published": "2026-12-15T17:38:04Z"
     },
@@ -344,6 +344,14 @@
       "source": "Bulletin",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uRmZoTkFPS2ViUDE3eDJVX0VGOGVvWlNhOVhnUkwzRmU5NFB6MWU4WHhrMVV6dm56UlFybndoS3lkaVhLdVZxZ2Y2OUNyS2xYWk5GajlBbG9HTDBHRy1sTWlva1RMYlUtbkFsVHBWTFNyWEZEWE1F?oc=5",
       "published": "2026-12-12T07:00:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Vårdbolag lägger bud på konkurrenten Humana",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
+      "published": "2026-12-12T03:03:41Z"
     },
     {
       "ticker": "SALME.OL",
@@ -464,14 +472,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T05:12:07Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Proffsens tips: Rekordaktierna som har mer att ge",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40VmQ4NGI4NnpUYjhxNDU4ZGtldVB1bVJqRUFqempBZzVfWFJMLV9UTnozOGtYZWdkd2cxNnB6akJSVkVOeXRFSkpiNHJ5Z09NUjBCZ0pXamN1TmFSSHl3a0hHTjFnUTJQRExYanRCVXg?oc=5",
-      "published": "2026-12-09T05:07:38Z"
     },
     {
       "ticker": "KIT.OL",
