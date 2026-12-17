@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:29:47Z",
+  "updated": "2026-12-17T18:37:29Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -24,6 +24,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQTFZNGxnVTU2UUVuWU90VEttZ0xTNEp0SUs0SUpJNEtaN3l1aTQ4Qkt6aElGVHA0VFpISHA4aTJyTHljdjN4TTkzZzZSOWFqQ3kwdnRXWnVva25ERmNtNmVWbS02QVlXZGlENGRKUFZTWUpwc0h5Y3lrRmR0UnN1RjdwR2g3dTllbjJnQ3JIdGJOMUpkTGFEbEVkcWw3MjdLVE5sNTlKQ0Q0MzlzYlZlYTFLeWNySGxvWHJWUDhwQ0dDOHd1NmZRcUVTZk9JR3VEbW1obzZCNENqeC1iT0o2SEM1akIzRlY1b2Y1eERDMklGVWg3bGdfbkJBSzhLZ0pMZWN4WDY5azJsVy1xNmd1V0gwbThHY0Ztb3ZjdUVuelNtS1p0UXluN19iSGx5Rml2c2dfYmdiT1VPLXZfRUFJWUhObTdkZw?oc=5",
       "published": "2026-12-17T12:41:25Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "PARB: Rentefastsettelse",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
+      "published": "2026-12-17T12:21:43Z"
     },
     {
       "ticker": "VAR.OL",
@@ -482,14 +490,6 @@
       "published": "2026-12-10T06:31:14Z"
     },
     {
-      "ticker": "ATEA.OL",
-      "name": "Atea",
-      "title": "Atea ASA: Atea Receives CDP Climate Change Score of `A' for the Fourth Consecutive Year",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkhEX2lzb0RETF93N25FSHJuN042ZWdhZ0NSa1NBcExNcFd4dXQ0djNtTzI0M1JHendSbGVBdG5Td0xVYjk5emlqNHRjUFFWUEg4MF9vb1FOY0tvMWd1Rktrby1zWWlWTEE5MzRxSWNSa3UzbHVsb2NpNFJTcVRqazJCQ0d5dGV2VnAzMmlJQ1VEb3pVWHRRS3BIS0VDSzNwN3F0UGF2aUJ3X19xY0hkTzRYMlFyanRwZ3pSN3U2SjFVb0ctcnU4MnU1aXFaUXowX29PdHd6ZHNhRlh2MUdFMUx3Y2xxa2g2TkJYX2xoS1o1VUlMVk5PcDhNWVc1Tjh5RjVSRA?oc=5",
-      "published": "2026-12-10T06:00:00Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Embracer bland börsens vinnare: ”Vill delta i avknoppningen”",
@@ -504,14 +504,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
       "published": "2026-12-09T08:43:42Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
-      "published": "2026-12-09T08:11:53Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -535,6 +527,14 @@
       "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {

@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-17T17:30:01Z",
+  "updated": "2026-12-17T18:37:43Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
+      "published": "2026-12-17T17:37:30Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXE1YmlydUctNVlaRURhTUk3Y2MzX2RzZjB6LURteWJJSXBXWUNuaTZpSXhScnFjQ3QwTzFuNHpfZUtOQ203M2ViZFhURVRqQ1I3STR4QlBvUjhTN01GT2dDQ29RUG41emFVRy1SeGJNdHpacmlUS2M4ZGpiTFhZSGN0Wm53Zy1mQWJRMUtLd3lkQ1BhVkU4TW5XTmJfdUo1VXJ2MnpB?oc=5",
+      "published": "2026-12-17T17:15:22Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML HOLD DRN (ASML34Q.SA) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMS1ILUtkTGc0aTlqdXZpTDNBdE1GWmFlUnMycnk3bUlBVTdycG9yYnNrNXBjUVZsOEdyektlcWI4TEIwZUcxUjA1RDN0X0JJdi11cjE1c0hhQQ?oc=5",
+      "published": "2026-12-17T16:08:00Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -18,12 +42,12 @@
       "published": "2026-12-17T15:06:40Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
-      "published": "2026-12-17T13:58:05Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Stock (ASML) Opened Up by 4.61% on Dec 17: Facts Behind the Movement",
+      "source": "TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGMyWjYwS1ZSTjl4d0x2ekdubGpRYkNYT2xWUTlBRC1ac1ZEOTBBNTd1aWNDYUUxdDV3bXpqaFFRYWJGTnVnTTQxNVlUQ3BvZFBRODdwV1pfNEVxOE9QWU9OallHSC1LUHY3X3o1SmFoMmtuRFdaN1p0dnF0N245MDgyckZJT1d6S1RR?oc=5",
+      "published": "2026-12-17T14:47:33Z"
     },
     {
       "ticker": "ASML",
@@ -40,6 +64,14 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzQ3SUhsWmUwXzEzT2V4SEdXZEgxeWJ4WV9NeXBnMUZjRkJHWUVVbVB4SF9QWjdXMWUycFJZWHdiak5EempBelQxamJaUTJpMHkwa1c0em9FR1FGVlVtN0VjWE5sbDdQdHRLVnM4NnlLOFItY0lCN1VaUndBMl96bXRhakpKaXZsNTNmTGVfWHdhdW5PUE8yZUNiQWRPX3hhUFJGdERuaUJJTVI5bzVlMGlUOVF3SVphTGZkUW11MzN2emUtQ2NvV091NA?oc=5",
       "published": "2026-12-17T12:50:02Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "PARB: Rentefastsettelse",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
+      "published": "2026-12-17T12:21:43Z"
     },
     {
       "ticker": "ASML",
@@ -106,14 +138,6 @@
       "published": "2026-12-17T02:03:15Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Nvidia’s secret weapon, ASML, is suddenly in trouble",
-      "source": "TheStreet",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbl9Sdk5DenlJTFUxUU1fNXdQb2RRaDVWN3d2Z3B1YnlFRW9ZeWUtMGRPRVpGbUJkemNhaXFNVjJheW5TSUY1NVFXYk9yMzdlUTNrNEZvMlNBWnIxQVNVeGx5cEl3OGVHMlN4Y3ZkWWxqUVhZZmZOb2xsQ3lXUk4wbmhSSVZNVDB1S0JqRXR6R2ptU1JpTlJZ?oc=5",
-      "published": "2026-12-16T23:17:00Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Apple och Micron i miljardaffär",
@@ -136,22 +160,6 @@
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE4yQV91OWJkZS1ULUhzWVVmeUlwdjlBUVdHX3V4SXZIXzdha09ER2U5NHR0LWlwdHJCNkFTN2dMb0lIMjFrakpGMmRfbFJMYW11Y0lydGxKQU5hMlhwT09VOW9lRDlsMFlvNTFqV0Y3WnVCdUFhcDhUZFE0RkUwUlpMc3lzTzYyZF81T0R3RkE5cjZO?oc=5",
       "published": "2026-12-16T22:17:42Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV2prQzI5ZGh1a1V5Y1FhZjE3MHkyNFd6LUxUdDl4a1NCRWxfaVZlQlJ6alN0ajVkcVdSSENHNVRMTk5raVlPbHFNREV1UVk4akpGRDFmcXR6MXBDYVR0UDJpN25nZ2lQd0d6b2hfanloTDk1eHZIWDh0cXR1VEZKVDNDMGhUVDltc1lKalJxSU9YWlBnRU55OFNMX0tiQjVkVXFlRF8wWERsTlM2OFJuRzVRekdLdUhGSjV1VE03TTRwTXpYMzZQa1VB?oc=5",
-      "published": "2026-12-16T17:23:28Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Shares Gain as BofA Calls Memory Slump a Buying Opportunity Despite Price Target Cut",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVjB6eFpsTDNmQWlyYjk5Z2ptbHIyWlBIdndyZ3lrMnQ3SUFjZktqbUMxVTItamlsWFFramo5d0dWdGVPWWJITEdEcFV1ZmZ4M3NXajluajE4TkNkeUpxanpXQmtCeUx4dktoUENtS05CNHZTSVE?oc=5",
-      "published": "2026-12-16T17:05:00Z"
     },
     {
       "ticker": "NDRA",
@@ -212,18 +220,18 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Jordskalv utanför Boliden: ”Det kan både kännas och höras”",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3FjT0lxWXZ0TlJWQjNZVjc5aTQ1aUY5QkNOQU5zMXk1T3dZVkU5MUR1U0RTMDRPVWdIZmxvZWV1NmFXbnpYWTJBWHptREJPUFB1RXFQZFp2dUg0QmhwWGE3MjFQYWNfT3BURy1rQUxoTTJzMk5xOE5jSDFZbHJHR296b1JaV0dkQkdNZTlkR0F6eGQ3cmFvQ2ZuYXFnVVZRaWgwQ3Nkdw?oc=5",
-      "published": "2026-12-15T20:53:37Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Ny seger för Vännäs mot Boliden",
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
       "published": "2026-12-15T20:47:10Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Brand i flerfamiljshus i Boliden – boende evakuerades",
+      "source": "Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjE3dHhGeGxwV3NwRDhuR1hZVjlCaHpWVlhfVzJ3dEFTdExoTzVFeU50YXIxaENzTzlJcVVzMm4yeFhLZVVMcUg1cWM3V2dSb0NNUGhVTTl0dTJ0N2J4bkJEa1BfUkgxdjVtNTg0ektPOTdvOVItUWFQQVZyZTFKaDBNVG0zMmJuX2Q5MW5WMldVZw?oc=5",
+      "published": "2026-12-15T20:26:59Z"
     },
     {
       "ticker": "SALME.OL",
@@ -293,9 +301,9 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
-      "published": "2026-12-15T00:20:55Z"
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
+      "published": "2026-12-15T04:56:47Z"
     },
     {
       "ticker": "SALME.OL",
@@ -386,14 +394,6 @@
       "published": "2026-12-10T17:13:54Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -434,14 +434,6 @@
       "published": "2026-12-09T08:43:42Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
-      "published": "2026-12-09T08:11:53Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
@@ -468,9 +460,17 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
+      "title": "Oslo Børs åpner flatt mens tankaksjer stiger og Kitron faller",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDI3TlVlekFJTFotRjJ1TU1TT2Z6QmlWc1gxdFJ3Z09OREJ0aktoX0VEaWFqZ1AyVjR0OXNXa3l6UXdiTUMxb0dJajNVckpGYWc4anlBdERWSWU0d0s2UVFLRlVOcDMzVFJaSW5SOEpGNE5vSF8zUnRhRFZXejNsaV9USnJoS01DX2RYSkp0OU9FbUdVcVRZSGxzV0M?oc=5",
+      "published": "2026-12-08T08:11:48Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
