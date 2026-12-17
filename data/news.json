@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T14:43:40Z",
+  "updated": "2026-12-17T15:36:48Z",
   "items": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "FJORD DEFENCE: DATTERSELSKAP INNGÅTT AVTALE OM LISENSIERING AV SEISMISKE DATA",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaVZza0tYWkQzWERGajM3cXkzOVV3Z3NiZk9SRGdEMWNBYlVSM2F4UHBxSktxSVBOZ2Z0Mjd0SjNsa2hBU29fT1htd0liRjlTejlrOXJLbEZuR0M1eVFjNW5uVm1xMjJnVEVxWnQ1QTZLZGlNbEtpLWZjTkxyVlJacnotOGstSGV4UmZEbElOb1JmQVBQSlhUa3FPV1p1Snh1NjFVWWhSNzlNQnMyOWZwN0tta0c0c3hvdTRmbW1MdjJoQmFuMVZF?oc=5",
+      "published": "2026-12-17T12:46:23Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -272,14 +280,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
       "published": "2026-12-15T06:13:06Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Kjendisaksje til værs: Hele Blystad-familien deltar",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW9HNXNuM29EUGpZWHpKX1hFZUJSc0lFSnIyTTlqRHZGR05TX0g4MXZXTHUzQlZlWUtUdjRDMzVZZk02b2J3cFRQYmxnN25VWVdXaDlsbHN5U1dzci15WXBkUU9WaEQ2dVEtOTVxRm5JZ0UzcThlMFVaWmQ0dU53UlVrZldsTjZGTk1INlJLNnVVaTJjRlpQUHZNamNtRlAyYUE3dFFFT2ZzQ2c?oc=5",
-      "published": "2026-12-14T15:15:34Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -608,14 +608,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
-      "source": "testix.se",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
-      "published": "2026-12-03T15:29:31Z"
     }
   ],
   "errors": []
