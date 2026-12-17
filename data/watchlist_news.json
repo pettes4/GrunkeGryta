@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:47:11Z",
+  "updated": "2026-12-17T09:43:26Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -15,15 +15,7 @@
       "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
-      "published": "2026-12-17T07:18:15Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Klart: De Cos tar över som ny chef för ECB",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTVN2OHRDT2Rxbk5MQVZic2lzUG1RRFpuZWxDU3pObWJkQjZOTERva0pQeEp2dW1kOHdPSVhoNFRUcDlSM2RxRkIwWmdrbDFxM2FQQ19wMXM0aExoQTZabXh5Zw?oc=5",
-      "published": "2026-12-17T05:58:15Z"
+      "published": "2026-12-17T07:38:15Z"
     },
     {
       "ticker": "BOL.ST",
@@ -40,6 +32,14 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HYzJKcklvVnRsYzRPQnI5bmRkdm1qaTU1WW1DTDlYeEdma1RkMTg1Z0lFOVhJcTVoM3Z0azRFZmRlRGNHS0hFU2hFcG10M1pUN2h6Z2JRVE9qMkZOQUFpblZDY2Jadw?oc=5",
       "published": "2026-12-17T05:32:36Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Arbetslösheten i Australien sjönk i november",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pRDNZMWh1dkxMSHNENUEtZ0QwaWZlRHFPNGFWV01TSmhZWWNTVEFBMkZZVDlMbDJHM3BUemtBTnJ1RG9IandzT1o0U092TmxwbUxmb2VRemJSRHUzbUVGTFNJWGFvbXpEN0ZJ?oc=5",
+      "published": "2026-12-17T05:28:15Z"
     },
     {
       "ticker": "ASML",
@@ -74,14 +74,6 @@
       "published": "2026-12-16T23:17:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Apple och Micron i miljardaffär",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1ZWx6VnhNZ1kzd2FVOU92UUoyTlg0d1otYjYya0tNSzhtdXp3RFV5NzdZZzUxdlhMRGpyNFNEcHJNekpWYjlxRmMtRmZGcHBoSExtUkVLYUxSUQ?oc=5",
-      "published": "2026-12-16T23:03:14Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
@@ -96,6 +88,14 @@
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE4yQV91OWJkZS1ULUhzWVVmeUlwdjlBUVdHX3V4SXZIXzdha09ER2U5NHR0LWlwdHJCNkFTN2dMb0lIMjFrakpGMmRfbFJMYW11Y0lydGxKQU5hMlhwT09VOW9lRDlsMFlvNTFqV0Y3WnVCdUFhcDhUZFE0RkUwUlpMc3lzTzYyZF81T0R3RkE5cjZO?oc=5",
       "published": "2026-12-16T22:17:42Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Så ska Andy Burnham få igenom sin tioårsplan",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10VDNvZVU0cm9KSFdrN1h1WUVfcXZvcXRkZGNMS24zX0hjbUQ0SWx5ZUFGdWpnSlB5V3JTdEF3NWYwSThEVFg2VWtheVl2X0ZQRXJBTV9ZVVVtOEo5Y0FKS19rczB1OGpqb0ZF?oc=5",
+      "published": "2026-12-16T20:15:50Z"
     },
     {
       "ticker": "ASML",
@@ -124,14 +124,6 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "Why ASML Holding Stock Popped Today",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW5XWlEwZFBVOFAydVpKLUFtblFGQ0Q2eUZ1blVXS05ZN3VWbVhxeGtVV1dWRVZGV1h0Nm1jOTVlal9fZVVpSWlEbGRGQXFqLTBJaG9mOXdBUmpBRTJVeW10c29GTGc2WXFKN3ZWT294MTlwOGJsLTJqbEhxMlNHT1pndmJ6UUkyNEpTNmhBZ2tCczV6d2NZcDZaM2JLRHRUdGNzbDFROHByblJIWlQyUllyUXQ2cVMyeHp1TQ?oc=5",
-      "published": "2026-12-16T15:54:45Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
       "title": "Noteworthy ETF Inflows: SMH, KLAC, ASML, CDNS",
       "source": "Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93eXB3YUZ0OEtITW0wRzFGVkVMWHMwbmZGa3dYa2pBbDFNWl9jRDcxbGprRHVTQjl4bF9sWHEwb1NGa05kU2VwR3VhZi1nbzNpZzBwRlNYTVltel9HVjB2bWh6MWs2NS0zWTA1SWJFZXpjUERsblU5UmxlRDUyZw?oc=5",
@@ -144,6 +136,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T15:30:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Why ASML Holding Stock Popped Today",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTNFVDltdXJncmo2OERvU0hYajZ4cUJpdmlVUmZhVDgwSFRfSEVaYnFxcnEycHZZSXM5R3ZZZjhrdUVlem9XaVFucXlqYTJxQUxrd0RpczZJWkpyZ240dkhVV3BXRDI4dU1HNkxzZUZtbjA5cF9oRWktOFU5RzA1TFdPY1Z0QnBISnZaVTBFQVJaV3l0RFVYdmFR?oc=5",
+      "published": "2026-12-16T15:29:28Z"
     },
     {
       "ticker": "ASML",
@@ -229,7 +229,7 @@
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "PO3-nedtrekk, miljøfleks og rullerende MTB tas opp i dag – politikerne får munnkurv (+)",
-      "source": "Hollister",
+      "source": "Intrafish",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdy1KR3NiSHVpQkh1cXBHZ3k3QnZsUmZjVWJmakkzc0FhNlhvRU11NG1QMDR0WkgySnR5VENkRU5Mdjl2Z0poZTZ4YUtlOXNEZi0tNXliYkVtdF9FZlNzWnNGZmY4UGpuQUZNZ0VQZkV2MGJIclM0VnRqM040R29MOVBmT2dVeVVsNDYwcGU4MXdvWC13UUE5aV81bDZhZVNMbi13OWROWS1EdEw0WjZfXzBFQWNUQXY3Zkl1N2tYQ2ppUFp2?oc=5",
       "published": "2026-12-15T17:38:04Z"
     },
@@ -306,6 +306,14 @@
       "published": "2026-12-14T16:07:21Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Fel vid återstarten av Ringhals 4",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOVjhnVFZfQS1tRVZTOHlPSE1uOG9WV1Z4dzhadzRGbTdOdHZGTjR6ZlhCYnBVQk82eUs5UGpTcGRTTVNPNWtET1N3X0NzQ2ZPNEpkSVV0aE9DVjFh?oc=5",
+      "published": "2026-12-14T12:54:43Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Endra Life Sciences Stock Price Forecast. Should You Buy NDRA?",
@@ -344,14 +352,6 @@
       "source": "Bulletin",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uRmZoTkFPS2ViUDE3eDJVX0VGOGVvWlNhOVhnUkwzRmU5NFB6MWU4WHhrMVV6dm56UlFybndoS3lkaVhLdVZxZ2Y2OUNyS2xYWk5GajlBbG9HTDBHRy1sTWlva1RMYlUtbkFsVHBWTFNyWEZEWE1F?oc=5",
       "published": "2026-12-12T07:00:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Vårdbolag lägger bud på konkurrenten Humana",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
-      "published": "2026-12-12T03:03:41Z"
     },
     {
       "ticker": "SALME.OL",
