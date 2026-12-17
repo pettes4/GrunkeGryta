@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T12:43:46Z",
+  "updated": "2026-12-17T13:52:28Z",
   "items": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Flagging Fjord Defence Group - DNB AM",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
+      "published": "2026-12-17T07:19:41Z"
+    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
@@ -124,14 +132,6 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "StrongPoint: Gjort rettet emisjon på 80,8M, kurs 9",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3Bna0Y0aUE2eXRxNm4yTGRKR3NiVHQ3Nzg3c1lVN1ZZVG5yTmJYQ2VMUXlMNTdlMm5IM09QU1VPNHVHWlZRMmVVNGh2UEh0eVdlMnVJeDVHd0E1UmpaUWZiZkVQSnBfOUxDUHBwX1JvZ1QxakgxWmx2eXBrQXRrakRSQUtZWnAzX2VBQi1lOWo0Z05jVjU3WEdTZzYtendOTXc?oc=5",
-      "published": "2026-12-16T07:31:38Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
       "title": "Strongpoint vinner ny britisk kontrakt",
       "source": "TechWatch",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
@@ -144,6 +144,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcl9mM0o3TkZoNGJLVGhWeTVIZTZXVDRzMDRMeThxLXQ0WGNiZHZhcFlfWWVJcXJhb0hMOV9yYThreDVTb2ozYkpEV2ZlOVg5SmVLQ1V3WThnYUtnZjJzZkR1WDBnRkpWak13bGZXMURyVmpSbXNwNHRFNTlsTVd6TFBCUkRTZVBMS29jVEJnSkEwVW1vY29LZ2s1bzRraXYzdVpaV19LUEY5b0MtMTdSZWc0SmY?oc=5",
       "published": "2026-12-16T07:07:11Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
+      "published": "2026-12-16T07:00:01Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -264,14 +272,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
       "published": "2026-12-15T06:13:06Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Kjendisaksje til værs: Hele Blystad-familien deltar",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW9HNXNuM29EUGpZWHpKX1hFZUJSc0lFSnIyTTlqRHZGR05TX0g4MXZXTHUzQlZlWUtUdjRDMzVZZk02b2J3cFRQYmxnN25VWVdXaDlsbHN5U1dzci15WXBkUU9WaEQ2dVEtOTVxRm5JZ0UzcThlMFVaWmQ0dU53UlVrZldsTjZGTk1INlJLNnVVaTJjRlpQUHZNamNtRlAyYUE3dFFFT2ZzQ2c?oc=5",
-      "published": "2026-12-14T15:15:34Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -474,28 +474,12 @@
       "published": "2026-12-10T14:57:21Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "PARB: Rentefastsettelse",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlZvU3dJemJwNE9SQ2NyQXFnUUNCeXcyV1E5UTRWWDJ3N2ZJLUdLSUt2anRmZUlaa1dOQ3NjNEN0S3M3bGRjbUxCdU9RWG9ZZXVyTnpRc053a0hqMjZYYU1MVnJQMEU0VFVpc0NzQmNPcWVfTXgzc3AwN2NqdnZqdllPRDRZZEhvOGFPZDV0ZGpBeDBRQmdBei1FN1pwNVRla1Yya0xiTFEyWC1xNWxSdUt3?oc=5",
-      "published": "2026-12-10T12:13:15Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
       "published": "2026-12-10T06:31:14Z"
-    },
-    {
-      "ticker": "ATEA.OL",
-      "name": "Atea",
-      "title": "Atea ASA: Atea Receives CDP Climate Change Score of `A' for the Fourth Consecutive Year",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkhEX2lzb0RETF93N25FSHJuN042ZWdhZ0NSa1NBcExNcFd4dXQ0djNtTzI0M1JHendSbGVBdG5Td0xVYjk5emlqNHRjUFFWUEg4MF9vb1FOY0tvMWd1Rktrby1zWWlWTEE5MzRxSWNSa3UzbHVsb2NpNFJTcVRqazJCQ0d5dGV2VnAzMmlJQ1VEb3pVWHRRS3BIS0VDSzNwN3F0UGF2aUJ3X19xY0hkTzRYMlFyanRwZ3pSN3U2SjFVb0ctcnU4MnU1aXFaUXowX29PdHd6ZHNhRlh2MUdFMUx3Y2xxa2g2TkJYX2xoS1o1VUlMVk5PcDhNWVc1Tjh5RjVSRA?oc=5",
-      "published": "2026-12-10T06:00:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -514,14 +498,6 @@
       "published": "2026-12-09T08:43:42Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
-      "published": "2026-12-09T08:11:53Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
@@ -536,6 +512,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T05:12:07Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
