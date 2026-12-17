@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-17T03:35:45Z",
+  "updated": "2026-12-17T04:40:55Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Nvidia’s secret weapon, ASML, is suddenly in trouble",
+      "source": "TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbl9Sdk5DenlJTFUxUU1fNXdQb2RRaDVWN3d2Z3B1YnlFRW9ZeWUtMGRPRVpGbUJkemNhaXFNVjJheW5TSUY1NVFXYk9yMzdlUTNrNEZvMlNBWnIxQVNVeGx5cEl3OGVHMlN4Y3ZkWWxqUVhZZmZOb2xsQ3lXUk4wbmhSSVZNVDB1S0JqRXR6R2ptU1JpTlJZ?oc=5",
+      "published": "2026-12-16T23:17:00Z"
+    },
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T22:24:43Z"
+      "published": "2026-12-16T22:24:16Z"
     },
     {
       "ticker": "NDRA",
@@ -15,7 +23,7 @@
       "title": "Form S-4/A ENDRA Life Sciences Inc.",
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE4yQV91OWJkZS1ULUhzWVVmeUlwdjlBUVdHX3V4SXZIXzdha09ER2U5NHR0LWlwdHJCNkFTN2dMb0lIMjFrakpGMmRfbFJMYW11Y0lydGxKQU5hMlhwT09VOW9lRDlsMFlvNTFqV0Y3WnVCdUFhcDhUZFE0RkUwUlpMc3lzTzYyZF81T0R3RkE5cjZO?oc=5",
-      "published": "2026-12-16T22:18:01Z"
+      "published": "2026-12-16T22:17:42Z"
     },
     {
       "ticker": "ASML",
@@ -80,14 +88,6 @@
       "source": "富途牛牛",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0VEV3dKUmROdG84MUR1eVpfS0Rya3BGSnJiazFZUmRZbmtDV213MWJVM1NCLU1JOVpFa1dKZ3RxVGc4WmxlMVRyTUhtQTZqSFRDeGo0a2otODRtMEI0UE5RbldzZngwVmFTU2czUzBOWWFRdXRfUV82X0plZEZfSWpnNV9UNGh5UVFpV0N0OUI0R3dkNEM0Y3M5cWVjelZGWllYLTRZRQ?oc=5",
       "published": "2026-12-16T14:54:38Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV Stock (ASML) Opened Up by 4.70% on Dec 16: Facts Behind the Movement",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdmV3TFdNdkR2NktjMFAwUmswSjlMVi1rWUVjRDFfUGR2ZGZEVFNxVXpycGRhTnU5bE9fOFZaZWV5RzRsWmFraFRUdjg4VEJxa2hZWVkyaU9SWUdZdmJuazB2blNzUDZ6emJHS2UwOG1JWkRObkJESVY4cTJXY3FDd2hHX1RzVlFIWXJr?oc=5",
-      "published": "2026-12-16T14:47:24Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -245,9 +245,9 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
-      "published": "2026-12-15T04:56:47Z"
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
+      "published": "2026-12-15T00:20:55Z"
     },
     {
       "ticker": "SALME.OL",
@@ -280,6 +280,14 @@
       "source": "Intrafish",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3JOY0gwaWZhWUlFeHhWSU1pcldVQmh5ZU5TdU9Vb3RsendDaTNobFRmSnpzSWwwRC1LdFppNWctUzFnRG83NXNWbzYtN2NZaVdRWEFEbnpmMXVVWG5IMElGUU9EREw3cGJpN0tLLU1ZaG83YTNXcFZTdGh2U3NVOFlqQkpfTjBkOFE?oc=5",
       "published": "2026-12-14T04:15:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ASP Isotopes (ASPI) Stock Price, News & Analysis",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4eHdOX1VvODMzZWZTUm5TWGY1bVJRWHZMZUsxR3lqSjhjS0kyV0RSbUc5Rjlya1hYR3VTR1d0QmpkVUhJdUp0bzBpRDlBTU9yVUtn?oc=5",
+      "published": "2026-12-14T02:00:00Z"
     },
     {
       "ticker": "NDRA",
@@ -434,14 +442,6 @@
       "published": "2026-12-09T05:07:38Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "With helium output stable at Renergen, ASP Isotopes (ASPI) says the gas producer has a new CEO.",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU1ZcnZnT1J2bElsekh4OE4zMVFRMlloT2plRnBPZW5mamlXTjdZWkVwNGV3VUY0ZV9fUVBCNnozaDFaTkplVkxRMk51MWk4V0RYUlhXcXVnWHgxRkkyZHl2RWRyYy1DeGhsZFZjaXBBeEU3dEJZYWozTURaM01wbHF4R3d5NGd4R2lfM3R1am9iMHNaS1hfb1RPQUxQUURlOTlMV1J4eEhoOXpYOTZpb1pBMHZBWXlf?oc=5",
-      "published": "2026-12-08T22:19:37Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Ny rekord på Oslo Børs: Aksje svinger voldsomt etter funn på havbunnen — Kitron faller etter nye mål",
@@ -452,18 +452,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Kitron falt etter lavere inntektsanslag",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOd0pTbmplSFZmazNSdy03Ukl3dF9kdXdiU1lRQWpuTk5HbGNXR0NudGpuYV8wYnpUUjVSenFNQk5oM1hkd21lSHZRamJJemVGZnM5NXpwczE2emZqQlhEcUJheDJ2T0UzOG5PNm1B?oc=5",
+      "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
       "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Dette var grunnen til at 400.000 fisk døde (+)",
-      "source": "Intrafish",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1NVOGp5LU94bzJyczNMT1YyQWhJTjdnWVhvVEdvdlV2aHR1VFdlT0V0TlVRMUtKdzg4aHhEb3FMemFTcHdicEpRV3JJQUxqd0JUTVZHYmtjQ3l2VUdGV3FvR01COWl2QkZfZFhzSTZVM3pfT05FbGpyTHpGTXNVTkZmSFNsMjl1Y2l4dFgyNUlYVGNY?oc=5",
-      "published": "2026-12-07T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -471,6 +463,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Dette var grunnen til at 400.000 fisk døde (+)",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1NVOGp5LU94bzJyczNMT1YyQWhJTjdnWVhvVEdvdlV2aHR1VFdlT0V0TlVRMUtKdzg4aHhEb3FMemFTcHdicEpRV3JJQUxqd0JUTVZHYmtjQ3l2VUdGV3FvR01COWl2QkZfZFhzSTZVM3pfT05FbGpyTHpGTXNVTkZmSFNsMjl1Y2l4dFgyNUlYVGNY?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:35:31Z",
+  "updated": "2026-12-17T04:40:42Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -434,14 +434,6 @@
       "published": "2026-12-10T16:59:53Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Petter Slyngstadli tror AI-festen snart er slutt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29zWUFfejE5bF9TamprVlROd2ZIWnRiWHhmVUFqT2ZOckdQYXhzeDkyUWswN3YxZUp1NzBzakVNZjd6eGtBZEtkd2g0TUZFbFQ0UmJRYjRJN0FyWUdLNjF3Qk5mLTlDZ3ZWQUdyeHJkM01UTndOMEllbm5LbnJBWndNLUcxWXc4V1dxSGpzZlhTT1dIc05sSDRUemhlYzNRYWNaQURteHM?oc=5",
-      "published": "2026-12-10T09:39:59Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
@@ -487,15 +479,7 @@
       "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
-      "published": "2026-12-08T13:38:11Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Wegovy-refusjon lar vente på seg - dette sier helseministeren",
-      "source": "HealthTalk",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0x3dEpKZmNNODM2NXlkS2dkZV9TZWloWjJVOW9kQ182eVgzUHVuS3JOZnYxSVBoVGREemhPaGpJLUlBa1hHQk9lUzZOY0owWTcwdk1PSHlIdFFLYS1PbnU1TVZLN2p6VGdkbEZjdWpJSFFGN1YzOHZmZkJzZHZybFM2a2ZYMlExNzJUZU1qY2JDVWc1VlRacndiNVZRR3E1ZXoyRkViMl8zcVZLV0E?oc=5",
-      "published": "2026-12-08T06:52:27Z"
+      "published": "2026-12-08T08:00:00Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -512,6 +496,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQam9zaW1nZWNQNk01dGQ2QlNpY3JsUkVmUDN6UzE2SnExeXItSGVSY283VU1HRTBnSVpha1c3bHpfc2VTMU9uOTFnb2s3Tmx2WjQ2YkdBMzhSU05xcXBkeXk3SmJ1R2JHd0pVX2lwMWQzZk9aRGxXdExlLWhpX3NaeFRJeHhWTnFDYjVUOUVYRWNWQ0VUQVBmdGo4bm1PYmdxQl93ekNnTVYwb0QxSzF6Qzh0Q0pOSG1sWDBRQzUxcmV0eXdOUjlYVlByU2w4ci1GejBpeFJxajBCVjYxVXJMV3lTUUpKN3VZVU5LblptbHk?oc=5",
       "published": "2026-12-07T11:43:05Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Oslo Børs stiger ved åpning, Scatec løftes av Brasil-avtale",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFR1cjZxRTR0NC1veG9sTEJKSHAwLS1mclkxcktITUtpb1ZtUzd2bFRFZWsyM0Z5VDB1VldhbUdTWTFqYWRPUVhXV3Nkdmp6akZSTGlRMnVUT2pLQjhFckxCWTB2ZE9fN29VWmstWmJiYk5RQzhXb094cUhVS0lXNXlJcG4wTVJtT05hbUdEZWNQWF9va0E?oc=5",
+      "published": "2026-12-07T08:07:39Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -568,6 +560,14 @@
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Ny USA-seier for Novo Nordisk",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
+      "published": "2026-12-03T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
