@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T13:52:41Z",
+  "updated": "2026-12-17T14:43:54Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
+      "published": "2026-12-17T13:58:05Z"
+    },
     {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
@@ -16,14 +24,6 @@
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRkRVQ2FXdE9XQzRnRjVrQVZWZWxqaVJnUElYcEtaUnk3eWhHLTJEcjdORE9GWE5Pb1BSaEoxS25nOGo2WkM5OS1Mbmsxdk5SYldBTDdoZUZHTG9DZ3JJRnhoRDFfcVVzN2Myb1B1NHJLamRBT1hTcENoSUNtVERSLWRTZnVZM3dOczdmVlBHemYxd2RZaHQ2Y2t2b3JSVDI0a0xhMUVrZnFTVnJoeFlianhBSEhUZDFFeVJhbHAzN2c3UGxCY0xZVTEtc1l0c1NQUVJ4UkFCZktUQQ?oc=5",
       "published": "2026-12-17T12:17:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
-      "published": "2026-12-17T10:48:15Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -74,6 +74,22 @@
       "published": "2026-12-17T04:05:46Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "JM produktionsstartar projekt i Axelsberg",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzZzJFeWJpQ1AwRTdhQXZFT2pndHNTRUtQUXQtTlpmWDZvQ3p1RWs0Y2ZSMFd5ZFlEbS1kVGJ6OS1ULTdhMFBEWVBULWI2M29WbnJLRmRRZ3N1LV9IaGVtOXB1U2JRQXc?oc=5",
+      "published": "2026-12-17T02:03:15Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASMLF) Stock Chart",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SZGVzTjRxZ1N0ck1GN0YyQ0JjeDQ0LXB5MVR3eWRtR2E0SmwtNmlRR2Q0WGd2VlhVMnowVDEzN2ZCaHFfbWk0ald3OVZsUGJKUWc?oc=5",
+      "published": "2026-12-17T01:31:35Z"
+    },
+    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Nvidia’s secret weapon, ASML, is suddenly in trouble",
@@ -106,20 +122,12 @@
       "published": "2026-12-16T22:17:42Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Så ska Andy Burnham få igenom sin tioårsplan",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10VDNvZVU0cm9KSFdrN1h1WUVfcXZvcXRkZGNMS24zX0hjbUQ0SWx5ZUFGdWpnSlB5V3JTdEF3NWYwSThEVFg2VWtheVl2X0ZQRXJBTV9ZVVVtOEo5Y0FKS19rczB1OGpqb0ZF?oc=5",
-      "published": "2026-12-16T20:15:50Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
       "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZFo1djBMN2xHdFZEX2Y3d0E0WW5JbU5TZ1lCRDA1Qlk1ODVLRHZoay1zT29tS1c0dkNPOEhJOUZ2ZXVQRUhscEs0UDR6ZTQ0cHYtbU5zeDBxOGdYNm04LXg0bDNqR290U1hJb0dURU81MWlBMHIySzN2WU1GRms5VWZhN3IyS0F6aDc1S3Z2UXoyejFmb2RGUUpGMkIzMUxDckZNREEyeXY1SVBqNzBwUW5KQVpmMDRRV3Bnd05OdmhGcjh4Qnd1dS0wcmhTVGNDWllzT2J2YXBPV0k?oc=5",
-      "published": "2026-12-16T18:21:37Z"
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV2prQzI5ZGh1a1V5Y1FhZjE3MHkyNFd6LUxUdDl4a1NCRWxfaVZlQlJ6alN0ajVkcVdSSENHNVRMTk5raVlPbHFNREV1UVk4akpGRDFmcXR6MXBDYVR0UDJpN25nZ2lQd0d6b2hfanloTDk1eHZIWDh0cXR1VEZKVDNDMGhUVDltc1lKalJxSU9YWlBnRU55OFNMX0tiQjVkVXFlRF8wWERsTlM2OFJuRzVRekdLdUhGSjV1VE03TTRwTXpYMzZQa1VB?oc=5",
+      "published": "2026-12-16T17:23:28Z"
     },
     {
       "ticker": "ASML",
@@ -152,14 +160,6 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T15:30:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Why ASML Holding Stock Popped Today",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTNFVDltdXJncmo2OERvU0hYajZ4cUJpdmlVUmZhVDgwSFRfSEVaYnFxcnEycHZZSXM5R3ZZZjhrdUVlem9XaVFucXlqYTJxQUxrd0RpczZJWkpyZ240dkhVV3BXRDI4dU1HNkxzZUZtbjA5cF9oRWktOFU5RzA1TFdPY1Z0QnBISnZaVTBFQVJaV3l0RFVYdmFR?oc=5",
-      "published": "2026-12-16T15:29:28Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -212,18 +212,18 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Jordskalv utanför Boliden: ”Det kan både kännas och höras”",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3FjT0lxWXZ0TlJWQjNZVjc5aTQ1aUY5QkNOQU5zMXk1T3dZVkU5MUR1U0RTMDRPVWdIZmxvZWV1NmFXbnpYWTJBWHptREJPUFB1RXFQZFp2dUg0QmhwWGE3MjFQYWNfT3BURy1rQUxoTTJzMk5xOE5jSDFZbHJHR296b1JaV0dkQkdNZTlkR0F6eGQ3cmFvQ2ZuYXFnVVZRaWgwQ3Nkdw?oc=5",
-      "published": "2026-12-15T20:53:37Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Ny seger för Vännäs mot Boliden",
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
       "published": "2026-12-15T20:47:10Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Brand i flerfamiljshus i Boliden – boende evakuerades",
+      "source": "Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjE3dHhGeGxwV3NwRDhuR1hZVjlCaHpWVlhfVzJ3dEFTdExoTzVFeU50YXIxaENzTzlJcVVzMm4yeFhLZVVMcUg1cWM3V2dSb0NNUGhVTTl0dTJ0N2J4bkJEa1BfUkgxdjVtNTg0ektPOTdvOVItUWFQQVZyZTFKaDBNVG0zMmJuX2Q5MW5WMldVZw?oc=5",
+      "published": "2026-12-15T20:26:59Z"
     },
     {
       "ticker": "SALME.OL",
@@ -252,10 +252,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Kitron expands group management",
+      "title": "KIT: Kitron expands group management",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVFHT0pyelYzMExCWXFIbTN2b2FENmdUMmtZa2FfTDF4dlc0cy1oZ21hVHREZmVTVU1fYzJnS2h5NDNjdm5NRmdBWDRiQUpzMHlYTG9tT295dHRIQTlTa1RHYWtSSHZpcmhINUcyVmxudkNHaHJWTlBQSEZNdWJ6aHo1QTE4SmVJX3p4bE14RGRieG1HeDFjX01fZXVCRWloWmxaaUVMVEZ0a29Ya3p1QUNmSUVta0FhRU51Wk93?oc=5",
-      "published": "2026-12-15T13:00:00Z"
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFY4X0NaMjN0UXJQRzFVeDdENlItSVdqWjVBcUI3TDhqa0w1ZklOd2Z1c0xsTUY0Z3RxUUMwcEktMHVrM0JmZHliUmFlQ3Y4NXdIOE5jZzBLU09vMHBGanByZ25zWDdISmFPUkdOTnppYndhNmhDS2UyMmwyYzdVQ01RMEZnNVJqcHNFLXg2WmcwcERFVDMzUGJ6NzY1Ni1jSVdfQjFZWmd6SDFzM0hnSzNfNkk4V0dnLU14WUs3alVsdWc?oc=5",
+      "published": "2026-12-15T13:00:01Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -354,14 +354,6 @@
       "published": "2026-12-12T07:00:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Vårdbolag lägger bud på konkurrenten Humana",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
-      "published": "2026-12-12T03:03:41Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Ledig stilling: Kategoriansvarlig byggevare",
@@ -450,6 +442,14 @@
       "published": "2026-12-09T08:43:42Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
+      "published": "2026-12-09T08:11:53Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
@@ -464,14 +464,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T05:12:07Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "KIT.OL",
