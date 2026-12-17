@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T07:31:18Z",
-  "cash": 209153.56,
+  "generated": "2026-12-17T07:16:47Z",
+  "cash": 124588.08,
   "first_date": "2021-04-28",
-  "last_date": "2026-12-08",
+  "last_date": "2026-12-16",
   "deposits": 765788.95,
   "withdrawals": -98105.97,
   "cashflows": [
@@ -104,8 +104,8 @@
       "capital_returns": 7312.15
     }
   ],
-  "realised_total": 504304.85,
-  "brokerage_total": 12620.81,
+  "realised_total": 453938.22,
+  "brokerage_total": 13065.08,
   "platform_fees_total": -287.62,
   "closed_positions": [
     {
@@ -287,18 +287,6 @@
       "dividends_nok": 5340.18,
       "result_nok": 11227.18,
       "result_pct": 26.17
-    },
-    {
-      "key": "Pareto Bank",
-      "name": "Pareto Bank",
-      "first_buy": "2024-04-10",
-      "last_sale": "2025-04-24",
-      "bought_nok": 50304.34,
-      "sold_nok": 59915.4,
-      "realised_nok": 9611.06,
-      "dividends_nok": 0.0,
-      "result_nok": 9611.06,
-      "result_pct": 19.11
     },
     {
       "key": "Swedish Match AB",
@@ -695,6 +683,18 @@
       "dividends_nok": 0.0,
       "result_nok": -21981.9,
       "result_pct": -41.05
+    },
+    {
+      "key": "Novo Nordisk B",
+      "name": "Novo Nordisk B",
+      "first_buy": "2024-08-07",
+      "last_sale": "2026-12-15",
+      "bought_nok": 156236.78,
+      "sold_nok": 105870.15,
+      "realised_nok": -50366.63,
+      "dividends_nok": 4426.84,
+      "result_nok": -45939.79,
+      "result_pct": -29.4
     }
   ],
   "stocks": {
@@ -2846,11 +2846,11 @@
     },
     "Pareto Bank": {
       "name": "Pareto Bank",
-      "isin": "",
+      "isin": "NO0010397581",
       "currency": "NOK",
-      "shares_now": 0,
-      "cost_now": 0,
-      "paid": 50304.34,
+      "shares_now": 1060.0,
+      "cost_now": 50056.27,
+      "paid": 100360.61,
       "sold": 59915.4,
       "dividends": 0.0,
       "other_cash": 0.0,
@@ -2905,6 +2905,16 @@
           "currency": "NOK",
           "amount": 24449.27,
           "shares_after": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "type": "buy",
+          "name": "Pareto Bank",
+          "shares": 1060.0,
+          "price": 47.1521,
+          "currency": "NOK",
+          "amount": -50056.27,
+          "shares_after": 1060.0
         }
       ],
       "payouts": []
@@ -4039,12 +4049,12 @@
     },
     "Novo Nordisk B": {
       "name": "Novo Nordisk B",
-      "isin": "DK0062498333",
+      "isin": "",
       "currency": "DKK",
-      "shares_now": 267.0,
-      "cost_now": 156236.78,
+      "shares_now": 0,
+      "cost_now": 0,
       "paid": 156236.78,
-      "sold": 0.0,
+      "sold": 105870.15,
       "dividends": 4426.84,
       "other_cash": 0.0,
       "capital_returns": 0.0,
@@ -4168,6 +4178,16 @@
           "currency": "DKK",
           "amount": -39321.51,
           "shares_after": 267.0
+        },
+        {
+          "date": "2026-12-15",
+          "type": "sell",
+          "name": "Novo Nordisk B",
+          "shares": 267.0,
+          "price": 276.15,
+          "currency": "NOK",
+          "amount": 105870.15,
+          "shares_after": 0.0
         }
       ],
       "payouts": [
@@ -5670,9 +5690,9 @@
       "name": "StrongPoint",
       "isin": "NO0010098247",
       "currency": "NOK",
-      "shares_now": 3365.0,
-      "cost_now": 35048.49,
-      "paid": 35048.49,
+      "shares_now": 7731.0,
+      "cost_now": 75186.17,
+      "paid": 75186.17,
       "sold": 0.0,
       "dividends": 0.0,
       "other_cash": 0.0,
@@ -5687,6 +5707,41 @@
           "currency": "NOK",
           "amount": -35048.49,
           "shares_after": 3365.0
+        },
+        {
+          "date": "2026-12-16",
+          "type": "buy",
+          "name": "StrongPoint",
+          "shares": 4366.0,
+          "price": 9.1794,
+          "currency": "NOK",
+          "amount": -40137.68,
+          "shares_after": 7731.0
+        }
+      ],
+      "payouts": []
+    },
+    "Kongsberg Maritime": {
+      "name": "Kongsberg Maritime",
+      "isin": "NO0013697029",
+      "currency": "NOK",
+      "shares_now": 1650.0,
+      "cost_now": 100241.68,
+      "paid": 100241.68,
+      "sold": 0.0,
+      "dividends": 0.0,
+      "other_cash": 0.0,
+      "capital_returns": 0.0,
+      "trades": [
+        {
+          "date": "2026-12-15",
+          "type": "buy",
+          "name": "Kongsberg Maritime",
+          "shares": 1650.0,
+          "price": 60.6615,
+          "currency": "NOK",
+          "amount": -100241.68,
+          "shares_after": 1650.0
         }
       ],
       "payouts": []
