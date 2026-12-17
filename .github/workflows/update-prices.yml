@@ -57,8 +57,8 @@ jobs:
           update() {
             # start from the newest commit, so changes from the other workflows are kept
             git fetch -q origin main && git reset -q --hard origin/main
-            python fetch_prices.py
-            git add prices.json value_log.csv
+            python scripts/fetch_prices.py
+            git add data/prices.json data/value_log.csv
             if git diff --cached --quiet; then return; fi
             git commit -q -m "Update prices"
             git push -q origin HEAD:main || echo "Push failed (someone else pushed first); trying again next round"

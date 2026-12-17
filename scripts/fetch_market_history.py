@@ -37,8 +37,8 @@ from build_portfolio import (LINKED, POSITION_TYPES, TICKERS_FILE, TRANSACTIONS_
                              read_tickers, read_transactions)
 from fetch_prices import BENCHMARKS, FX_SYMBOLS
 
-OUTPUT_FILE = "market_history.json"
-CHARTS_DIR = "charts"
+OUTPUT_FILE = "data/market_history.json"
+CHARTS_DIR = "data/charts"
 CHART_YEARS = 5          # how far back the price chart of each stock goes
 DAILY_BENCHMARK_DAYS = 400   # index comparison: daily points this far back, weekly before
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}

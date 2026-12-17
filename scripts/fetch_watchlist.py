@@ -29,8 +29,8 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
-CONFIG_FILE = "config.json"
-OUTPUT_FILE = "watchlist.json"
+CONFIG_FILE = "input/config.json"
+OUTPUT_FILE = "data/watchlist.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
 SEARCH_URL = "https://query2.finance.yahoo.com/v1/finance/search?q={query}&quotesCount=8&newsCount=0"
 CHART_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range={range}&interval={interval}&events=div"

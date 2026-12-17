@@ -16,8 +16,8 @@ import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-HOLDINGS_FILE = "holdings.csv"
-OUTPUT_FILE = "prices.json"
+HOLDINGS_FILE = "data/holdings.csv"
+OUTPUT_FILE = "data/prices.json"
 
 YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=1d&interval=1d"
 HEADERS = {"User-Agent": "Mozilla/5.0 (portfolio-tracker)"}
@@ -31,7 +31,7 @@ BENCHMARKS = [
 ]
 
 # One line per day with the portfolio's total value (stocks + cash), for the value chart
-VALUE_LOG_FILE = "value_log.csv"
+VALUE_LOG_FILE = "data/value_log.csv"
 
 # Yahoo symbols for converting a currency to NOK
 FX_SYMBOLS = {"SEK": "SEKNOK=X", "DKK": "DKKNOK=X", "EUR": "EURNOK=X", "USD": "USDNOK=X"}

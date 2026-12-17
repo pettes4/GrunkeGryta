@@ -22,10 +22,10 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-HOLDINGS_FILE = "holdings.csv"
-OUTPUT_FILE = "calendar.json"
-WATCHLIST_FILE = "watchlist.json"
-WATCHLIST_OUTPUT_FILE = "watchlist_calendar.json"
+HOLDINGS_FILE = "data/holdings.csv"
+OUTPUT_FILE = "data/calendar.json"
+WATCHLIST_FILE = "data/watchlist.json"
+WATCHLIST_OUTPUT_FILE = "data/watchlist_calendar.json"
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"}
 COOKIE_URL = "https://fc.yahoo.com"

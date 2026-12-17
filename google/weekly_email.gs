@@ -55,14 +55,14 @@ function readCsv(text) {
 
 function loadData() {
   const data = {
-    holdings: readCsv(fetchText("holdings.csv")),
-    valueLog: readCsv(fetchText("value_log.csv")),
-    birthdays: readCsv(fetchText("birthdays.csv")),
-    prices: JSON.parse(fetchText("prices.json")),
-    history: JSON.parse(fetchText("history.json")),
-    market: JSON.parse(fetchText("market_history.json")),
-    calendar: JSON.parse(fetchText("calendar.json")),
-    watchlist: JSON.parse(fetchText("watchlist.json")),
+    holdings: readCsv(fetchText("data/holdings.csv")),
+    valueLog: readCsv(fetchText("data/value_log.csv")),
+    birthdays: readCsv(fetchText("input/birthdays.csv")),
+    prices: JSON.parse(fetchText("data/prices.json")),
+    history: JSON.parse(fetchText("data/history.json")),
+    market: JSON.parse(fetchText("data/market_history.json")),
+    calendar: JSON.parse(fetchText("data/calendar.json")),
+    watchlist: JSON.parse(fetchText("data/watchlist.json")),
   };
   // daily closes per held stock, for the change this week
   data.charts = {};

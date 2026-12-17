@@ -26,16 +26,16 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch calendar
-        run: python fetch_calendar.py
+        run: python scripts/fetch_calendar.py
 
       - name: Fetch market history (OSEBX, value over time, price charts)
-        run: python fetch_market_history.py
+        run: python scripts/fetch_market_history.py
 
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add calendar.json watchlist_calendar.json market_history.json charts
+          git add data/calendar.json data/watchlist_calendar.json data/market_history.json data/charts
           git diff --cached --quiet && exit 0
           git commit -m "Update calendar and market history"
           git pull --rebase

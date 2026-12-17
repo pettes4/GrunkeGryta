@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/style.css">
 <style>
   /* only what the watchlist page needs on top of style.css */
   .wl-title { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: clamp(2.2rem, 7vw, 3.6rem); letter-spacing: -0.02em; margin: 22px 0 4px; }
@@ -181,7 +181,7 @@
   <p class="note"><a id="sd-yahoo" href="#" target="_blank" rel="noopener">Se aksjen på Yahoo Finance</a></p>
 </dialog>
 
-<script src="key_figures.js"></script>
+<script src="assets/key_figures.js"></script>
 <script>
 // ---------- Settings ----------
 const REFRESH_SECONDS = 300;
@@ -230,7 +230,7 @@ async function setUpForm() {
   if (!ready) return;
 
   // names to choose from: the gang, from birthdays.csv
-  const response = await fetch("birthdays.csv", { cache: "no-store" }).catch(() => null);
+  const response = await fetch("input/birthdays.csv", { cache: "no-store" }).catch(() => null);
   const names = response && response.ok
     ? (await response.text()).trim().split("\n").slice(1).map((l) => l.split(",")[0].trim()).filter(Boolean).sort((a, b) => a.localeCompare(b, "nb"))
     : [];
@@ -610,9 +610,9 @@ window.addEventListener("resize", () => {
 
 async function refresh() {
   const [list, calendar, latestNews] = await Promise.all([
-    loadJson("watchlist.json").catch(() => null),
-    loadJson("watchlist_calendar.json").catch(() => null),
-    loadJson("watchlist_news.json").catch(() => null),
+    loadJson("data/watchlist.json").catch(() => null),
+    loadJson("data/watchlist_calendar.json").catch(() => null),
+    loadJson("data/watchlist_news.json").catch(() => null),
   ]);
   watchlist = list;
   calendarEvents = (calendar && calendar.events) || [];
@@ -627,7 +627,7 @@ async function refresh() {
 }
 
 (async function start() {
-  const settings = await loadJson("config.json").catch(() => null);
+  const settings = await loadJson("input/config.json").catch(() => null);
   config = settings && settings.watchlist;
   await setUpForm();
   await refresh();

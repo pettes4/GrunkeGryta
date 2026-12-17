@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
@@ -227,7 +227,7 @@
   </div>
 </dialog>
 
-<script src="key_figures.js"></script>
+<script src="assets/key_figures.js"></script>
 <script>
 // ---------- Settings ----------
 const REFRESH_SECONDS = 60;      // how often the page re-reads prices.json
@@ -263,7 +263,7 @@ const CALENDAR_DAYS_AHEAD = 90;
 
 // ---------- Loading data ----------
 async function loadHoldings() {
-  const text = await (await fetch("holdings.csv", { cache: "no-store" })).text();
+  const text = await (await fetch("data/holdings.csv", { cache: "no-store" })).text();
   const [header, ...lines] = text.trim().split("\n");
   const columns = header.split(",");
   return lines.map((line) => {
@@ -277,7 +277,7 @@ async function loadHoldings() {
 
 async function loadPrices() {
   // the ?t= part stops the browser/CDN from serving an old copy
-  const response = await fetch("prices.json?t=" + Date.now(), { cache: "no-store" });
+  const response = await fetch("data/prices.json?t=" + Date.now(), { cache: "no-store" });
   if (!response.ok) {
     throw new Error(`fant ikke prices.json (HTTP ${response.status}). Ligger filen i samme mappe som index.html?`);
   }
@@ -285,13 +285,13 @@ async function loadPrices() {
 }
 
 async function loadNews() {
-  const response = await fetch("news.json?t=" + Date.now(), { cache: "no-store" });
+  const response = await fetch("data/news.json?t=" + Date.now(), { cache: "no-store" });
   if (!response.ok) return [];    // no news.json yet: the news section just stays hidden
   return (await response.json()).items || [];
 }
 
 async function loadCalendar() {
-  const response = await fetch("calendar.json?t=" + Date.now(), { cache: "no-store" });
+  const response = await fetch("data/calendar.json?t=" + Date.now(), { cache: "no-store" });
   if (!response.ok) return null;   // no calendar.json: section hidden
   const data = await response.json();
   keyFigures = data.figures || {};
@@ -299,7 +299,7 @@ async function loadCalendar() {
 }
 
 async function loadBirthdays() {
-  const response = await fetch("birthdays.csv", { cache: "no-store" });
+  const response = await fetch("input/birthdays.csv", { cache: "no-store" });
   if (!response.ok) return [];
   const [, ...lines] = (await response.text()).trim().split("\n");
   return lines.map((line) => {
@@ -309,19 +309,19 @@ async function loadBirthdays() {
 }
 
 async function loadMarketHistory() {
-  const response = await fetch("market_history.json?t=" + Date.now(), { cache: "no-store" });
+  const response = await fetch("data/market_history.json?t=" + Date.now(), { cache: "no-store" });
   return response.ok ? response.json() : null;
 }
 
 async function loadValueLog() {
-  const response = await fetch("value_log.csv?t=" + Date.now(), { cache: "no-store" });
+  const response = await fetch("data/value_log.csv?t=" + Date.now(), { cache: "no-store" });
   if (!response.ok) return [];
   const [, ...lines] = (await response.text()).trim().split("\n");
   return lines.map((line) => { const [d, v] = line.split(","); return [d.trim(), Number(v)]; });
 }
 
 async function loadHistory() {
-  const response = await fetch("history.json?t=" + Date.now(), { cache: "no-store" });
+  const response = await fetch("data/history.json?t=" + Date.now(), { cache: "no-store" });
   return response.ok ? response.json() : null;   // no history.json: the section stays hidden
 }
 

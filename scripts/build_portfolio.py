@@ -24,10 +24,10 @@ import json
 from collections import defaultdict
 from datetime import datetime, timezone
 
-TRANSACTIONS_FILE = "transactions.csv"
-TICKERS_FILE = "tickers.csv"
-HOLDINGS_FILE = "holdings.csv"
-HISTORY_FILE = "history.json"
+TRANSACTIONS_FILE = "input/transactions.csv"
+TICKERS_FILE = "input/tickers.csv"
+HOLDINGS_FILE = "data/holdings.csv"
+HISTORY_FILE = "data/history.json"
 
 # Transaction types (as the broker names them) that change how many shares you hold.
 # Dividend rows also have a "Totalt antall" column, but it is 0 there and must be ignored.

@@ -19,10 +19,10 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-HOLDINGS_FILE = "holdings.csv"
-OUTPUT_FILE = "news.json"
-WATCHLIST_FILE = "watchlist.json"
-WATCHLIST_OUTPUT_FILE = "watchlist_news.json"
+HOLDINGS_FILE = "data/holdings.csv"
+OUTPUT_FILE = "data/news.json"
+WATCHLIST_FILE = "data/watchlist.json"
+WATCHLIST_OUTPUT_FILE = "data/watchlist_news.json"
 
 MAX_ITEMS_PER_STOCK = 8
 MAX_AGE_DAYS = 14
