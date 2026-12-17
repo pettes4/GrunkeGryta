@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T16:37:54Z",
+  "updated": "2026-12-17T17:29:47Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Fredly er ute av Vår Energi",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
+      "published": "2026-12-17T16:48:05Z"
+    },
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
@@ -362,14 +370,6 @@
       "published": "2026-12-14T05:40:32Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "BP: SELGER NORDSJØVIRKSOMHETEN TIL SERICA ENERGY FOR OPPTIL USD 3,6 MRD",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUTM4WmRmbnVBZWJ4TUUwcFNBYmpGMmNEUXVSenVETlAwX01EWklNYnU3dmhLX0tCdVpFTFhtRDlRODB2RGxlOVFhcXlySlZJWmc3cmZlNVFjOTJJMXk2TjFGQUxiZUttYWpwSXloajExUmsybi1FaERtNWw0bzZQTmtGako4VVpkVFlSa1I5V0FsV25TWVJKNUUzY2o2LTBkLXhqeFJ1WEU3ZjdSYkdmWHlrdThfR2JqWnB1TjBxZw?oc=5",
-      "published": "2026-12-14T05:39:15Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "SCATEC: SIKRET FINANSIERING OG STARTER BYGGING AV BATTERIPROSJEKT I SØR-AFRIKA",
@@ -384,6 +384,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1k0cXlBcGowNzZiWjdUZGdBUTFCZHl2emVFVU0zZzEzaUZKeThlcURKOUFENk5ocU1oRVQ3ZEhYRmcyT2JFNGRfa3hkRGJPNW11VVdCaWM4cHJuNHNpMFZkeWhjODFHdmU1ZFlTZ1BkRGJ4NWVsVXhja3J3cnFYLXdBN2pXTE5XVFluWTRINlRjcTllcHFzbEZ1a3YtZ1ByNUo0U0N6M2s3Ujhxc05n?oc=5",
       "published": "2026-12-13T14:01:55Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "”Hitster” väljer rätt väg i sin Mello-version",
+      "source": "Dagen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjE3c0Z1UU1jYWpLT3hPaGs5UTRiQ3hsM0NGbzRsUE1mU09VX3RSVTJibnI5LWgwN1V5dFFSbGpTcHhaMXM3ODhuWXpwWTg2NEJhamNxV0huUlZjT0dpU21RY2xoNFR3UGZiZ3JEekRqVmU0QVo2eFFDa3JsSUNkSGdtcHB5eUJodFpz?oc=5",
+      "published": "2026-12-13T04:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -474,6 +482,14 @@
       "published": "2026-12-10T06:31:14Z"
     },
     {
+      "ticker": "ATEA.OL",
+      "name": "Atea",
+      "title": "Atea ASA: Atea Receives CDP Climate Change Score of `A' for the Fourth Consecutive Year",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkhEX2lzb0RETF93N25FSHJuN042ZWdhZ0NSa1NBcExNcFd4dXQ0djNtTzI0M1JHendSbGVBdG5Td0xVYjk5emlqNHRjUFFWUEg4MF9vb1FOY0tvMWd1Rktrby1zWWlWTEE5MzRxSWNSa3UzbHVsb2NpNFJTcVRqazJCQ0d5dGV2VnAzMmlJQ1VEb3pVWHRRS3BIS0VDSzNwN3F0UGF2aUJ3X19xY0hkTzRYMlFyanRwZ3pSN3U2SjFVb0ctcnU4MnU1aXFaUXowX29PdHd6ZHNhRlh2MUdFMUx3Y2xxa2g2TkJYX2xoS1o1VUlMVk5PcDhNWVc1Tjh5RjVSRA?oc=5",
+      "published": "2026-12-10T06:00:00Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Embracer bland börsens vinnare: ”Vill delta i avknoppningen”",
@@ -490,6 +506,14 @@
       "published": "2026-12-09T08:43:42Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
+      "published": "2026-12-09T08:11:53Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Børsbjellen: Oljeprisen opp igjen, sentralbankuke, Nscale-uro, Scatec-batteri og IWS-kursmål",
@@ -504,14 +528,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T05:12:07Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
