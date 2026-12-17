@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-17T11:32:30Z",
+  "updated": "2026-12-17T12:43:46Z",
   "items": [
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Program og resultater verdenscup skøyter Stavanger 2026",
-      "source": "Sportsidioten.no",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
-      "published": "2026-12-17T09:32:05Z"
-    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "Sveaas vil ut av Instabank – engasjerer DNB for storsalg",
+      "title": "Sveaas helt ute av Instabank – ga 20 prosent rabatt på aksjene",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HYzJKcklvVnRsYzRPQnI5bmRkdm1qaTU1WW1DTDlYeEdma1RkMTg1Z0lFOVhJcTVoM3Z0azRFZmRlRGNHS0hFU2hFcG10M1pUN2h6Z2JRVE9qMkZOQUFpblZDY2Jadw?oc=5",
       "published": "2026-12-17T05:32:36Z"
@@ -338,14 +330,6 @@
       "published": "2026-12-14T08:40:53Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "BP selger Nordsjø-virksomheten for opptil 36 milliarder",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLbWJjeEwxaU5vQ2JNQ2xpb1o3S0txR2xnLWdTVmt2LVVhczVIX1Y2TTNudFNpckhEUkxzY2dNbkJHRnNiUUJDVDBiRGVFdExodDhGdUktWkZURFM4Z05vblNnbnNQeDJSODAtUA?oc=5",
-      "published": "2026-12-14T08:40:27Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Norsk økonomi i dag: Scatec sikrer storprosjekt – oppdrettsselskap får grønt lys for restrukturering",
@@ -360,6 +344,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEc3cE53R3BTS3VRcjhxaG9kNUxTamNGdHRuU0VKenJwcWE2R0lScEhKelFySHVPdE5DMjJNOW51V3cwT01FaTdtYzlMSV9hdGJjcXZOaE5tM3liR3ota0JqZTNvWDd0QnZ0TnVBeDN3aEpSVi1KTzY3T3ZJT19XSHNWOVpZZGphblZmTDllNk5nWVY5RG9LVWtHbw?oc=5",
       "published": "2026-12-14T05:40:32Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "BP: SELGER NORDSJØVIRKSOMHETEN TIL SERICA ENERGY FOR OPPTIL USD 3,6 MRD",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUTM4WmRmbnVBZWJ4TUUwcFNBYmpGMmNEUXVSenVETlAwX01EWklNYnU3dmhLX0tCdVpFTFhtRDlRODB2RGxlOVFhcXlySlZJWmc3cmZlNVFjOTJJMXk2TjFGQUxiZUttYWpwSXloajExUmsybi1FaERtNWw0bzZQTmtGako4VVpkVFlSa1I5V0FsV25TWVJKNUUzY2o2LTBkLXhqeFJ1WEU3ZjdSYkdmWHlrdThfR2JqWnB1TjBxZw?oc=5",
+      "published": "2026-12-14T05:39:15Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -392,6 +384,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2wwRGNEWkV2bnUySnpFa0NIVzNpSTl4dEF0Y3EwUGMteW9EU2xsbXpZS1pKeFNDbDJRRGRXcGg5ZGtVbThLTHlBaUpNRkIyeDNlTi1jdE9xS3JsNkRBZGdUQ0tkSkl2V0czWktKekxuVzNsNlZLMDFOeGxGdENsbzlfUFkzMkFRdmhoRXJ2eFQzNWJLWlFpTm9fNUQycDMzZTY5LUItY2F4SHJZMC1LenBENGpUSEExVFNGRA?oc=5",
       "published": "2026-12-12T14:48:56Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Kongshaug med pallplass: - Fantastisk moro å få til dette på hjemmebane",
+      "source": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnFKcE16bURZLTN6LTY1Y09UbXhySGVFZmdiR21CUXlOSi1LaU4xYWZFdExlT2FSQ2FVX0RHM2FhWm9ab0ZZMUFzT1d5OHdQTGV6dFQ1b1lzR3NGeHA4YUhWYVNRWEZWVmpadW14dlpKV2JjdEhUNmVvbGRBREhMOFRZTDVPVGVSSlNXd25Xa0tqRGFBYXNlXzNwRkhrLU5nN21QcnBCeGl1SldDekt5dkZ3eVZwTU9FdlE?oc=5",
+      "published": "2026-12-11T19:17:36Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -474,6 +474,14 @@
       "published": "2026-12-10T14:57:21Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "PARB: Rentefastsettelse",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlZvU3dJemJwNE9SQ2NyQXFnUUNCeXcyV1E5UTRWWDJ3N2ZJLUdLSUt2anRmZUlaa1dOQ3NjNEN0S3M3bGRjbUxCdU9RWG9ZZXVyTnpRc053a0hqMjZYYU1MVnJQMEU0VFVpc0NzQmNPcWVfTXgzc3AwN2NqdnZqdllPRDRZZEhvOGFPZDV0ZGpBeDBRQmdBei1FN1pwNVRla1Yya0xiTFEyWC1xNWxSdUt3?oc=5",
+      "published": "2026-12-10T12:13:15Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
@@ -554,14 +562,6 @@
       "published": "2026-12-08T02:01:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Stillinger – Spennende nøkkelrolle innen finansiell rapportering, konsolidering og skatt i et børsnotert selskap i vekst!",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQam9zaW1nZWNQNk01dGQ2QlNpY3JsUkVmUDN6UzE2SnExeXItSGVSY283VU1HRTBnSVpha1c3bHpfc2VTMU9uOTFnb2s3Tmx2WjQ2YkdBMzhSU05xcXBkeXk3SmJ1R2JHd0pVX2lwMWQzZk9aRGxXdExlLWhpX3NaeFRJeHhWTnFDYjVUOUVYRWNWQ0VUQVBmdGo4bm1PYmdxQl93ekNnTVYwb0QxSzF6Qzh0Q0pOSG1sWDBRQzUxcmV0eXdOUjlYVlByU2w4ci1GejBpeFJxajBCVjYxVXJMV3lTUUpKN3VZVU5LblptbHk?oc=5",
-      "published": "2026-12-07T11:43:05Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
@@ -607,6 +607,14 @@
       "title": "Rekordfulle fly:",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXlnRURKcXZlYzc0X1BKRVV2ZDJlTjE3UDFzU3ZPN0hpLURLS3ZiQlVNblBrbDFjOHhmV1VFS1FxTWxOUmVlSy14bTlNNFpxb2cwMXJfUkNxYTdrMTE2RGcxS2JRZmJLZXFkeDY5RDNHeWdnUFJiNXVmOWZmWkN3MjdLeUI?oc=5",
+      "published": "2026-12-04T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Stigende kreditturo truer børsene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkwzWmZkWndyU3diUXdTR0ZtZFlEcUdyQ2lTTDhJT0FrSmY4UXhXWnNLOW4wLXQwTlZ3SzdfN3VwQXRwV2N1cWxmWUZIaU9HSjN1UTYwZGY1LXRIWU1lb1pVSFIyYUMwZE5GUE9XUDlSa2FvYy1RdmNzcVdoUXFxVWhhZEwtNEstNUFFSzhoSFo?oc=5",
       "published": "2026-12-04T08:00:00Z"
     },
     {
