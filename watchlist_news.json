@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T05:39:43Z",
+  "updated": "2026-12-17T06:49:32Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "EFN köprekommenderar Boliden – ser utrymme för god vinsttillväxt",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUTUySG9XU2hLZjJmRWtlVlM0M0tHemplcGU1bndSbmktQ1AtbGJBajFaX1ZBZ3NNamFOVmlpWDdsdlVqWW1ReU5MU1lEX0R6X1I2UHN3LWRBYXdlXzRvV2VSWEdrcndVSXBsVFF1Y2pzR2dOSUpscnE4YmVDUkdHSEFEaW5HaEI2NUVQZlZXaFZyUy1uR1lpdUJLZw?oc=5",
+      "published": "2026-12-17T05:57:00Z"
+    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
@@ -8,6 +16,14 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HYzJKcklvVnRsYzRPQnI5bmRkdm1qaTU1WW1DTDlYeEdma1RkMTg1Z0lFOVhJcTVoM3Z0azRFZmRlRGNHS0hFU2hFcG10M1pUN2h6Z2JRVE9qMkZOQUFpblZDY2Jadw?oc=5",
       "published": "2026-12-17T05:32:36Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding (ENXTAM:ASML) Supplier Removed From China Export Control List",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZlpLaXZrYWRqTnluNG1zcnJMdUxSX090UW1OM0w5QUVBWGFiMVpsZGREMkZhb0kzYjVPWEFPU3lMbVZZQUcyS2lzSTQ4enJ1LWNfY2g1VXhoYUFkWFNaeUNVVEl5bmVuMzN1NTZUbDdQTGZJcWlqZm5QbGU3dkpnaTFaNjhqREo2OEcya2cwSlVMQllrc2dyOU5qZWtBQjZ5RkJySFNXYkZEYWwzOTg4aW1BanNFREU4eGRraHZ3SkdWRFc2dGdJMnJ4Wjd4RDZBR3UxQTBYQWjSAd4BQVVfeXFMTjVyNG9JQ0pRclZqTXBFZGNMNF9NR296Q0xKS2tYc29nM0NZSVVvTlpyNnliYTNJbk5xdnpJdmNTYmw4cWs2Si1YTTlLVG80RWhfVmprWkg2a04wRnBpWm90bmpwcVJXSW9LQVNjY3YwbzZMSEZOc0xLcVpoM1pTa3JjaHlOMnBieHlUM2dMdGEtMFJOdnNocW4ydWxGT3ZuZ1pCeGhsbngycmY1MnhZVmItMUxuVG1oV2pfRTMwMWRoME1FMjNLT3RkQks3R2JyYUM5VlA5b0pYdGF1Q3RR?oc=5",
+      "published": "2026-12-17T05:13:35Z"
     },
     {
       "ticker": "BOL.ST",
@@ -21,17 +37,9 @@
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Miljösatsningen ökar tunga trafiken genom byarna",
-      "source": "Västerbotten | Folkbladet",
+      "source": "Folkbladet",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXRhaWVkX1EzWWJWWGtXT1dlWmhtR2lOT0hrWmF4LW1iS0tmcV9NSlVGOTdmTWx6RlBNQkdYVGNUWWQ0RHZDbjlGek5IclJhZVlwWGc1V1dOVFVGcUg3blVMQWhUX3ctdFFXenF3aXRzRWx0UWFScDNnOWpscTMzcURyVlVIWlZfZlN3eHM1STI5TDdBNE00VGFjWlViaTRtczQw?oc=5",
       "published": "2026-12-17T04:05:46Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASMLF) Stock Chart",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SZGVzTjRxZ1N0ck1GN0YyQ0JjeDQ0LXB5MVR3eWRtR2E0SmwtNmlRR2Q0WGd2VlhVMnowVDEzN2ZCaHFfbWk0ald3OVZsUGJKUWc?oc=5",
-      "published": "2026-12-17T01:31:35Z"
     },
     {
       "ticker": "ASML",
@@ -101,9 +109,9 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Why ASML Holding Stock Popped Today",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWdRQWNoYml0TS1ld25tQjBWek1hSHFBWEVpbjBrRXpTSXlLdk04eENMSzJRX3ptS3FhN1hDbEJRcTZoLTJadkxRSUJGd2JVaHVTUkg5dGpUbXdoYl9jTHFjMXpISy16bW56ek04MHo3eGc2MVdJT2FZMTVsRDNiU3k1M01yZnpreUVQV2NnYkUxSmMza2V0RDFrSDY3UkFTSWhyNjZQa3o1WkJRZ1JtVzZyNlFPMGdrdGhtOU5Qaw?oc=5",
-      "published": "2026-12-16T15:29:46Z"
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTNFVDltdXJncmo2OERvU0hYajZ4cUJpdmlVUmZhVDgwSFRfSEVaYnFxcnEycHZZSXM5R3ZZZjhrdUVlem9XaVFucXlqYTJxQUxrd0RpczZJWkpyZ240dkhVV3BXRDI4dU1HNkxzZUZtbjA5cF9oRWktOFU5RzA1TFdPY1Z0QnBISnZaVTBFQVJaV3l0RFVYdmFR?oc=5",
+      "published": "2026-12-16T15:29:28Z"
     },
     {
       "ticker": "ASML",
@@ -194,18 +202,10 @@
       "published": "2026-12-15T20:26:59Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Seger för Vännäs mot Boliden",
-      "source": "Västerbotten | Folkbladet",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9odUdoOFI4MkM4TV9JYkdwZzRwenZuOWM4OFVCWHhUdW91TTdFclhzY2NYRmd5cWJoQnFWZnVRQ2xlLVdIM0xnYUU1dTZmOVFtSDFNR1ZxblkyLTZBVVRkZ0V0SFVIbTNlalFiaVZBcU9nbkRzSWZvWjBuVQ?oc=5",
-      "published": "2026-12-15T19:35:40Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Næss tordner: – Jeg mener dette er uansvarlig (+)",
-      "source": "Intrafish",
+      "source": "Hollister",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXMzbVpwa1lwYzdFaFg2Uk9UZUYtMVVwUGhBbGxybmgwVUd3c0xSZldJcUxnTmR2YzZ6amthdU5xbXNGeXJJY1Ixa2pQRkFuUGFHMjF3SGxzVEdfbTE3R1VfQW9wdWo5OEhPUHZvZl9XOFFaOUpBUmIzczJUMFd3a05fWUJXdmQwWjFhd2VFa2JWQQ?oc=5",
       "published": "2026-12-15T17:38:49Z"
     },
@@ -434,14 +434,6 @@
       "published": "2026-12-09T08:43:42Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
-      "published": "2026-12-09T08:11:53Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
@@ -464,6 +456,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40VmQ4NGI4NnpUYjhxNDU4ZGtldVB1bVJqRUFqempBZzVfWFJMLV9UTnozOGtYZWdkd2cxNnB6akJSVkVOeXRFSkpiNHJ5Z09NUjBCZ0pXamN1TmFSSHl3a0hHTjFnUTJQRExYanRCVXg?oc=5",
       "published": "2026-12-09T05:07:38Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "KIT.OL",
