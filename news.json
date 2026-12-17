@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:28:30Z",
+  "updated": "2026-12-17T00:49:48Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -242,12 +242,28 @@
       "published": "2026-12-14T13:00:39Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Veckans vinnare - Vecka 50",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVENnMjVoM013bGNZQnBIMDE2SnBJenQySXlWY0JHM3d0VFA5dE5ZNXhPQ2s5R0ZuN0xKaXNEUjQ3WjRmV2pDS1ZQWVlvTVJfWEZSTDlNVDdsQXpnLUJHX1dycGdxZEdFTXJKYnpJazlUMDlmU0d0S1RVTUtGMHVCMDdQZVgzaEZOQzRV?oc=5",
+      "published": "2026-12-14T11:21:20Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
       "published": "2026-12-14T10:13:02Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkhHMXA3OWFIZk55NDJGY21mSHJkWnFQVEg3UzFOODgyQmpySzhRSFVSTXRxRFZDVjRTV21LWm1PVHYyN01zZ0ZRTnJHbU1TaXdHOUR3TjczVE9RcXh3WVpibmJhd0RDbmxMZEdDalFwdDRjSl8zdWpuY0RoM1NuUHM1cnhYNGkzOGgxekowZWJOYnZaWVNZVHBHUzZiR21UOW8yN3VhWlU1QWRyMUJRSg?oc=5",
+      "published": "2026-12-14T10:12:14Z"
     },
     {
       "ticker": "NAS.OL",
@@ -320,14 +336,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1k0cXlBcGowNzZiWjdUZGdBUTFCZHl2emVFVU0zZzEzaUZKeThlcURKOUFENk5ocU1oRVQ3ZEhYRmcyT2JFNGRfa3hkRGJPNW11VVdCaWM4cHJuNHNpMFZkeWhjODFHdmU1ZFlTZ1BkRGJ4NWVsVXhja3J3cnFYLXdBN2pXTE5XVFluWTRINlRjcTllcHFzbEZ1a3YtZ1ByNUo0U0N6M2s3Ujhxc05n?oc=5",
       "published": "2026-12-13T14:01:55Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Program og resultater verdenscup skøyter Stavanger 2026",
-      "source": "Sportsidioten.no",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
-      "published": "2026-12-13T08:00:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -418,6 +426,14 @@
       "published": "2026-12-10T16:59:53Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Petter Slyngstadli tror AI-festen snart er slutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29zWUFfejE5bF9TamprVlROd2ZIWnRiWHhmVUFqT2ZOckdQYXhzeDkyUWswN3YxZUp1NzBzakVNZjd6eGtBZEtkd2g0TUZFbFQ0UmJRYjRJN0FyWUdLNjF3Qk5mLTlDZ3ZWQUdyeHJkM01UTndOMEllbm5LbnJBWndNLUcxWXc4V1dxSGpzZlhTT1dIc05sSDRUemhlYzNRYWNaQURteHM?oc=5",
+      "published": "2026-12-10T09:39:59Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
@@ -498,14 +514,6 @@
       "published": "2026-12-07T08:00:00Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec: Tildelt 180 mw batterilagringskapasitet i Brasil",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnlqdE82TU9PeG94bzlkZDNXVGFaVC1ZYWZ0OWFYbkZrU2Rlc1haQ2lPQ2xfRWNaUTFfQ3pNZ3NmbG5MdU9oRWtlV1RMemhtLUlibXRuTzRBd1FETDdwRG5hTG9lWnE0OHFsRk1Ld20xb21CbGFYZHoyRFVhd2FzUEJoc3ZaUVhVZ2k1bUxkWFlSeWVGSzYwRXFrZmZ1ZDNRZ0wxdmtWTTdHNk0?oc=5",
-      "published": "2026-12-07T07:17:57Z"
-    },
-    {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk B",
       "title": "Når slankekultur pakkes inn i gavepapir",
@@ -560,14 +568,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hbDhvRlEzVUsydm9EYVpRRFY4Qnk3VHROZmhfVDdVdGNTUXdzNzU2SGFBZEREa1g5SlZadngzS2xvLWpfUXQyaW5CLUxFZ2JpM28wRS14TFVBeEpfcTZXbklB?oc=5",
       "published": "2026-12-03T18:26:58Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Kortspel bäst i test 2026 – roliga spel för alla åldrar",
-      "source": "testix.se",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
-      "published": "2026-12-03T15:29:31Z"
     },
     {
       "ticker": "PROT.OL",
