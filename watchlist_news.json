@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:48:52Z",
+  "updated": "2026-12-17T02:41:44Z",
   "items": [
     {
       "ticker": "ASML",
@@ -14,8 +14,8 @@
       "name": "ENDRA Life Sciences Inc.",
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T22:24:43Z"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQmRjUWF2V194RWt2ajVzcm1MaTl1bjJEdkxfNlU2RHI1MXpwczJ1ejY0UXlTYlZ3NnJObm1fdnM2c2NOSUExZTk2dElhREJ6bWlsa3VXcG9zV3hmRVprb0JVeTBjTUVlaDhKM2pNMUtEM2U0Zzg1ZTlZR0I5dWo4WDlucGJmQzFFX3dTQ3hUMTlzXzlDQ0NOTXFIUQ?oc=5",
+      "published": "2026-12-16T22:24:59Z"
     },
     {
       "ticker": "NDRA",
@@ -106,6 +106,14 @@
       "published": "2026-12-16T11:13:41Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Nattens polisverksamhet i Västerbottens län – drograttfylleri i Skellefteå",
+      "source": "Brottsplatskartan",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0FmTjlmQnA4cGc1bkZZMnhJU0gtY090eWxjVkt1dC15TzBpemtqSGU2R1NTNkJyUy1CX0Y2NjMyVTlqQU8tNFFoWUZidnIzLXA5MmZIU1FaZFhuTnJRLWlscmVxby1kNWdQYTQ2a0M4NEhVMjJMNUp6NkNqRjk1MjA4TkdMam01aDVmN2lQYk9rSk9TZHc?oc=5",
+      "published": "2026-12-16T06:14:19Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -140,6 +148,14 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Utrymmer hyreshus efter köksbrand",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EaTE3Vm5lcnNPcGQ2SUI1RkNoeWdBY1lLT1psMFk2SVJnOWtjTmphVlNOOHpnNEEybWNncS1jNmZYZDFhdHdBdXMxMFBxMWhwUThwRjBEQUxUZE8ydFE2TW9iWldKY1c4dS1adXNaQkJnYTFhWHlB?oc=5",
+      "published": "2026-12-15T23:37:02Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "Ny seger för Vännäs mot Boliden",
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
@@ -164,10 +180,10 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Lägenhet brann i Boliden – boende evakuerades",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQODB2bGVESjNsUmRteWh0d1BuNnJsM1hIYm04WUtTTjFPUFZxMW9Vd0FrTUtrd2dqV0c2R0RkNGZTeVhGWXh5OFQtRldzTmdLUmxnZmRuMnlJQ2VsTEMtNG41RFpiXzBkUlozeUQ5NGlVbnRKb1ltaC01T01SWHZMUEIyck5NamRHYV9MeEFTRmZCMjV6V3ZZSmpEczlGODh1SWd3?oc=5",
-      "published": "2026-12-15T19:04:00Z"
+      "title": "Seger för Vännäs mot Boliden",
+      "source": "Västerbotten | Folkbladet",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9odUdoOFI4MkM4TV9JYkdwZzRwenZuOWM4OFVCWHhUdW91TTdFclhzY2NYRmd5cWJoQnFWZnVRQ2xlLVdIM0xnYUU1dTZmOVFtSDFNR1ZxblkyLTZBVVRkZ0V0SFVIbTNlalFiaVZBcU9nbkRzSWZvWjBuVQ?oc=5",
+      "published": "2026-12-15T19:35:40Z"
     },
     {
       "ticker": "SALME.OL",
@@ -202,14 +218,6 @@
       "published": "2026-12-15T13:00:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Högsta blankningen på över ett år i Boliden",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ScnBnZHFCeVlRWWxFemZXSWl5c18wNGpiZ00xVk53ZFJhSGJhLWVxV2NLdWdSZnR2UVZSTS1OQ3ZUOEJmRnZRUm1wYzJjbmxtbW13NVBfMjV4VG84VVduWHlCaDF2Q3lsMW5QMnk2ZHVBOElMLWc?oc=5",
-      "published": "2026-12-15T11:55:50Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "KONGSBERG MARITIME: INNGÅR STRATEGISK SAMARBEID MED NORMA CYBER",
@@ -232,14 +240,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T10:09:34Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Stora produktivitetsvinster när ABB hjälper Boliden att optimera sitt gruvspel i Garpenberg",
-      "source": "ABB",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRW5ONFdFMmNUanVRdFFnNWFoMDZHT0l1WEZWdHpHUVd6Mmc4amhkUjBncU5XTDdZa1dxc2lEczluQjNxVmpJUk5OWlJMa0h4eTYtbk1hVjZHMHdrT1RlMm82YUVrOXRoeGttWEY0ZnFTMlhIN2V6TTZCZXd5ell2V2Rlb21mQXlhdXZBUEFRZVA2Zmh2bE1SV0dlNGY0bHJmRmZaekQ2WGtxb3RHUnJ3aHJKekFVT3pmV0stUHFMOU1oaS1UNnBldExxS3lKQQ?oc=5",
-      "published": "2026-12-15T06:42:10Z"
     },
     {
       "ticker": "NDRA",
