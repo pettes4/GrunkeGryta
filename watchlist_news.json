@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-17T00:50:02Z",
+  "updated": "2026-12-17T01:48:52Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Nvidia’s secret weapon, ASML, is suddenly in trouble",
+      "source": "TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbl9Sdk5DenlJTFUxUU1fNXdQb2RRaDVWN3d2Z3B1YnlFRW9ZeWUtMGRPRVpGbUJkemNhaXFNVjJheW5TSUY1NVFXYk9yMzdlUTNrNEZvMlNBWnIxQVNVeGx5cEl3OGVHMlN4Y3ZkWWxqUVhZZmZOb2xsQ3lXUk4wbmhSSVZNVDB1S0JqRXR6R2ptU1JpTlJZ?oc=5",
+      "published": "2026-12-16T23:17:00Z"
+    },
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQmRjUWF2V194RWt2ajVzcm1MaTl1bjJEdkxfNlU2RHI1MXpwczJ1ejY0UXlTYlZ3NnJObm1fdnM2c2NOSUExZTk2dElhREJ6bWlsa3VXcG9zV3hmRVprb0JVeTBjTUVlaDhKM2pNMUtEM2U0Zzg1ZTlZR0I5dWo4WDlucGJmQzFFX3dTQ3hUMTlzXzlDQ0NOTXFIUQ?oc=5",
-      "published": "2026-12-16T22:24:59Z"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
+      "published": "2026-12-16T22:24:43Z"
     },
     {
       "ticker": "NDRA",
@@ -82,14 +90,6 @@
       "published": "2026-12-16T14:54:38Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV Stock (ASML) Opened Up by 4.70% on Dec 16: Facts Behind the Movement",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdmV3TFdNdkR2NktjMFAwUmswSjlMVi1rWUVjRDFfUGR2ZGZEVFNxVXpycGRhTnU5bE9fOFZaZWV5RzRsWmFraFRUdjg4VEJxa2hZWVkyaU9SWUdZdmJuazB2blNzUDZ6emJHS2UwOG1JWkRObkJESVY4cTJXY3FDd2hHX1RzVlFIWXJr?oc=5",
-      "published": "2026-12-16T14:47:24Z"
-    },
-    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
@@ -143,7 +143,7 @@
       "title": "Ny seger för Vännäs mot Boliden",
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
-      "published": "2026-12-15T21:20:35Z"
+      "published": "2026-12-15T20:47:10Z"
     },
     {
       "ticker": "BOL.ST",
@@ -352,14 +352,6 @@
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
       "published": "2026-12-10T17:13:54Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Aviva Investors Glbl Eq Endur Ry GBP Acc (0P00019AYN.L) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80eWdYSUpVZ1JscFphXzJHcWRqXy1wNGd4dVRUaEdrTnhEMlBvQ0VmRmFhenJ2WHptOVFpNnRjNy1hRUllQ1VxcTd3aFhnTkwydHBTd1NpLUJ5cmxIekxMcHZxaHZKTkdDMHBXRw?oc=5",
-      "published": "2026-12-10T16:30:00Z"
     },
     {
       "ticker": "AMBEA.ST",
