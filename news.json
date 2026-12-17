@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:41:30Z",
+  "updated": "2026-12-17T03:35:31Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -14,8 +14,8 @@
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
-      "published": "2026-12-16T15:50:17Z"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
+      "published": "2026-12-16T15:50:02Z"
     },
     {
       "ticker": "PROT.OL",
@@ -490,6 +490,14 @@
       "published": "2026-12-08T13:38:11Z"
     },
     {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "title": "Wegovy-refusjon lar vente på seg - dette sier helseministeren",
+      "source": "HealthTalk",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0x3dEpKZmNNODM2NXlkS2dkZV9TZWloWjJVOW9kQ182eVgzUHVuS3JOZnYxSVBoVGREemhPaGpJLUlBa1hHQk9lUzZOY0owWTcwdk1PSHlIdFFLYS1PbnU1TVZLN2p6VGdkbEZjdWpJSFFGN1YzOHZmZkJzZHZybFM2a2ZYMlExNzJUZU1qY2JDVWc1VlRacndiNVZRR3E1ZXoyRkViMl8zcVZLV0E?oc=5",
+      "published": "2026-12-08T06:52:27Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
@@ -560,14 +568,6 @@
       "source": "testix.se",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LVWVOSFdhV1BYM2JkX1dVOWM4WFVSTC0zWml5aVRUb3kyVGhCZmdpN1BjQUd2UXVOYkJ0aDBlRmZBT1NXelE?oc=5",
       "published": "2026-12-03T15:29:31Z"
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "title": "Ny USA-seier for Novo Nordisk",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
-      "published": "2026-12-03T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
