@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:19:41Z",
+  "updated": "2026-12-17T07:21:18Z",
   "events": [
     {
       "ticker": "DFENS.OL",
@@ -30,6 +30,13 @@
       "estimated": false
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "type": "ex_dividend",
+      "date": "2026-04-10",
+      "estimated": false
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "type": "ex_dividend",
@@ -41,13 +48,6 @@
       "name": "Smartoptics Group",
       "type": "ex_dividend",
       "date": "2026-05-08",
-      "estimated": false
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "type": "ex_dividend",
-      "date": "2026-08-14",
       "estimated": false
     },
     {
@@ -86,17 +86,17 @@
       "estimated": false
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "type": "earnings",
+      "date": "2027-01-28",
+      "estimated": false
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "type": "earnings",
       "date": "2027-01-29",
-      "estimated": false
-    },
-    {
-      "ticker": "NOVO-B.CO",
-      "name": "Novo Nordisk B",
-      "type": "earnings",
-      "date": "2027-02-03",
       "estimated": false
     },
     {
@@ -146,7 +146,7 @@
       "price_to_book": 19.654715,
       "dividend_yield": 0.0111,
       "debt_to_equity": 35.904,
-      "target_price": 211.08266,
+      "target_price": 211.0227,
       "analysts": 8,
       "currency": "SEK",
       "financial_currency": "EUR"
@@ -169,12 +169,12 @@
     },
     "DFENS.OL": {
       "market_cap": 1991750400,
-      "forward_pe": 14.139762,
+      "forward_pe": 13.330559,
       "ev_ebitda": -2180.275,
       "ebitda": -1027000,
       "revenue": 257204000,
       "profit_margin": -0.62488,
-      "price_to_book": 1.2360674,
+      "price_to_book": 0.834499,
       "dividend_yield": 0.0,
       "debt_to_equity": 28.937,
       "target_price": 18.0,
@@ -182,9 +182,24 @@
       "currency": "NOK",
       "financial_currency": "NOK"
     },
+    "KMAR.OL": {
+      "pe": 20.948097,
+      "forward_pe": 17.439701,
+      "ev_ebitda": 15.054,
+      "ebitda": 3422000128,
+      "revenue": 27505999872,
+      "profit_margin": 0.091000006,
+      "price_to_book": 6.069173,
+      "dividend_yield": 0.0,
+      "debt_to_equity": 50.12,
+      "target_price": 70.25,
+      "analysts": 8,
+      "currency": "NOK",
+      "financial_currency": "NOK"
+    },
     "NELLY.ST": {
       "market_cap": 878801984,
-      "pe": 7.2289157,
+      "pe": 7.246377,
       "forward_pe": 11.363636,
       "ev_ebitda": 6.722,
       "ebitda": 140100000,
@@ -199,7 +214,7 @@
     "NAS.OL": {
       "market_cap": 14904600576,
       "pe": 16.494186,
-      "forward_pe": 9.955504,
+      "forward_pe": 9.817697,
       "ev_ebitda": 6.27,
       "ebitda": 3348000000,
       "revenue": 38593998848,
@@ -212,25 +227,22 @@
       "currency": "NOK",
       "financial_currency": "NOK"
     },
-    "NOVO-B.CO": {
-      "market_cap": 1224019279872,
-      "pe": 10.906238,
-      "forward_pe": 12.221043,
-      "ev_ebitda": 7.237,
-      "ebitda": 181555003392,
-      "revenue": 333650001920,
-      "profit_margin": 0.33921,
-      "price_to_book": 5.627872,
-      "dividend_yield": 0.0421,
-      "debt_to_equity": 61.744,
-      "target_price": 297.74084,
-      "analysts": 24,
-      "currency": "DKK",
-      "financial_currency": "DKK"
+    "PARB.OL": {
+      "market_cap": 3624130560,
+      "pe": 17.289377,
+      "forward_pe": 9.217328,
+      "revenue": 544323968,
+      "profit_margin": 0.47932997,
+      "price_to_book": 0.69215316,
+      "dividend_yield": 0.16950001,
+      "target_price": 52.5,
+      "analysts": 2,
+      "currency": "NOK",
+      "financial_currency": "NOK"
     },
     "PROT.OL": {
       "market_cap": 42433290240,
-      "pe": 17.474577,
+      "pe": 17.223522,
       "forward_pe": 17.797342,
       "ev_ebitda": 5.088,
       "ebitda": 3585250048,
@@ -261,7 +273,7 @@
     },
     "SMOP.OL": {
       "market_cap": 6176867840,
-      "pe": 59.433964,
+      "pe": 60.000004,
       "forward_pe": 30.505096,
       "ev_ebitda": 358.144,
       "ebitda": 17243000,
@@ -270,7 +282,7 @@
       "price_to_book": 19.666868,
       "dividend_yield": 0.0095,
       "debt_to_equity": 18.287,
-      "target_price": 74.92141,
+      "target_price": 74.88227,
       "analysts": 3,
       "currency": "NOK",
       "financial_currency": "USD"
@@ -292,8 +304,8 @@
     },
     "VAR.OL": {
       "market_cap": 114751438848,
-      "pe": 7.1821303,
-      "forward_pe": 7.3757434,
+      "pe": 7.437722,
+      "forward_pe": 7.1093693,
       "ev_ebitda": 10.559,
       "ebitda": 10196899840,
       "revenue": 12118299648,
@@ -301,7 +313,7 @@
       "price_to_book": 70.8364,
       "dividend_yield": 0.1309,
       "debt_to_equity": 422.607,
-      "target_price": 55.706306,
+      "target_price": 55.677208,
       "analysts": 16,
       "currency": "NOK",
       "financial_currency": "USD"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:20:27Z",
+ "updated": "2026-12-17T07:22:09Z",
  "benchmarks": [
   {
    "symbol": "OSEBX.OL",
@@ -10499,9 +10499,35 @@
   "Smartoptics Group": "charts/smartoptics-group.json",
   "Nelly Group": "charts/nelly-group.json",
   "Scatec": "charts/scatec.json",
-  "StrongPoint": "charts/strongpoint.json"
+  "StrongPoint": "charts/strongpoint.json",
+  "Kongsberg Maritime": "charts/kongsberg-maritime.json"
  },
  "dividends": {
+  "Pareto Bank": {
+   "currency": "NOK",
+   "per_share": [
+    [
+     "2022-04-01",
+     3.5
+    ],
+    [
+     "2023-03-31",
+     3.86
+    ],
+    [
+     "2024-04-05",
+     3.9
+    ],
+    [
+     "2025-04-04",
+     4.15
+    ],
+    [
+     "2026-04-10",
+     8.0
+    ]
+   ]
+  },
   "Norwegian Air Shuttle": {
    "currency": "NOK",
    "per_share": [
@@ -10669,57 +10695,12 @@
     ]
    ]
   },
-  "Novo Nordisk B": {
-   "currency": "DKK",
-   "per_share": [
-    [
-     "2022-03-25",
-     3.45
-    ],
-    [
-     "2022-08-12",
-     2.125
-    ],
-    [
-     "2023-03-24",
-     4.075
-    ],
-    [
-     "2023-08-18",
-     3.0
-    ],
-    [
-     "2024-03-22",
-     6.4
-    ],
-    [
-     "2024-08-15",
-     3.5
-    ],
-    [
-     "2025-03-28",
-     7.9
-    ],
-    [
-     "2025-08-15",
-     3.75
-    ],
-    [
-     "2026-03-27",
-     7.95
-    ],
-    [
-     "2026-08-14",
-     3.75
-    ]
-   ]
-  },
   "Asmodee": {
    "currency": "SEK",
    "per_share": [
     [
      "2026-09-25",
-     0.568612
+     0.568422
     ]
    ]
   },
@@ -10827,6 +10808,10 @@
      0.9
     ]
    ]
+  },
+  "Kongsberg Maritime": {
+   "currency": "NOK",
+   "per_share": []
   }
  },
  "found_tickers": {

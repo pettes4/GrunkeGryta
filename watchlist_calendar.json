@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:19:48Z",
+  "updated": "2026-12-17T07:21:25Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -96,7 +96,7 @@
   "figures": {
     "AMBEA.ST": {
       "market_cap": 17644582912,
-      "pe": 20.133333,
+      "pe": 20.307396,
       "forward_pe": 25.047394,
       "ev_ebitda": 16.936,
       "ebitda": 1750000000,
@@ -112,8 +112,7 @@
     },
     "BOL.ST": {
       "market_cap": 121564332032,
-      "pe": 8.519403,
-      "forward_pe": 14.049886,
+      "pe": 8.422192,
       "ev_ebitda": 4.848,
       "ebitda": 28746999808,
       "revenue": 112128000000,
@@ -143,8 +142,8 @@
     },
     "KIT.OL": {
       "market_cap": 20506216448,
-      "pe": 24.644737,
-      "forward_pe": 19.110447,
+      "pe": 23.769035,
+      "forward_pe": 19.042164,
       "ev_ebitda": 171.778,
       "ebitda": 118800000,
       "revenue": 1068899968,
@@ -152,7 +151,7 @@
       "price_to_book": 5.1325984,
       "dividend_yield": 0.0075,
       "debt_to_equity": 35.525,
-      "target_price": 108.226074,
+      "target_price": 108.18314,
       "analysts": 6,
       "currency": "NOK",
       "financial_currency": "EUR"
@@ -180,7 +179,7 @@
       "price_to_book": 2.150733,
       "dividend_yield": 0.0,
       "debt_to_equity": 125.937,
-      "target_price": 3.1646094,
+      "target_price": 3.1629717,
       "analysts": 2,
       "currency": "NOK",
       "financial_currency": "USD"
@@ -210,13 +209,13 @@
       "price_to_book": 1141.5394,
       "dividend_yield": 0.0069999998,
       "debt_to_equity": 8.897,
-      "target_price": 1969.3325,
+      "target_price": 1969.5431,
       "analysts": 16,
       "currency": "USD",
       "financial_currency": "EUR"
     },
     "KMAR.OL": {
-      "pe": 21.316902,
+      "pe": 20.948097,
       "forward_pe": 17.439701,
       "ev_ebitda": 15.054,
       "ebitda": 3422000128,
@@ -232,7 +231,7 @@
     },
     "AUTO.OL": {
       "market_cap": 58185383936,
-      "pe": 36.458336,
+      "pe": 38.043476,
       "forward_pe": 27.512184,
       "ev_ebitda": 229.865,
       "ebitda": 256200000,
@@ -241,7 +240,7 @@
       "price_to_book": 4.0972643,
       "dividend_yield": 0.0,
       "debt_to_equity": 11.309,
-      "target_price": 20.508553,
+      "target_price": 20.497879,
       "analysts": 11,
       "currency": "NOK",
       "financial_currency": "USD"
