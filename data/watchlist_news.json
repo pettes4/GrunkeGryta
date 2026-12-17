@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:39:35Z",
+  "updated": "2026-12-17T11:32:43Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -7,7 +7,7 @@
       "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
-      "published": "2026-12-17T08:28:15Z"
+      "published": "2026-12-17T10:48:15Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -16,14 +16,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
       "published": "2026-12-17T07:38:15Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Afry tar uppdrag på Prags flygplats",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HdGE1ME1EcmFzdXFHYzRmOTBiU1NuaE0tNUJTRnZ5bjBtMDFYVmJZV3JodVdJWnFUenIwejA3bnlfTmlaLUR0YUdKeV9ETkRIYmZrZ04yRlVVRlRuQ1lv?oc=5",
-      "published": "2026-12-17T07:18:15Z"
     },
     {
       "ticker": "BOL.ST",
@@ -40,6 +32,14 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HYzJKcklvVnRsYzRPQnI5bmRkdm1qaTU1WW1DTDlYeEdma1RkMTg1Z0lFOVhJcTVoM3Z0azRFZmRlRGNHS0hFU2hFcG10M1pUN2h6Z2JRVE9qMkZOQUFpblZDY2Jadw?oc=5",
       "published": "2026-12-17T05:32:36Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Arbetslösheten i Australien sjönk i november",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pRDNZMWh1dkxMSHNENUEtZ0QwaWZlRHFPNGFWV01TSmhZWWNTVEFBMkZZVDlMbDJHM3BUemtBTnJ1RG9IandzT1o0U092TmxwbUxmb2VRemJSRHUzbUVGTFNJWGFvbXpEN0ZJ?oc=5",
+      "published": "2026-12-17T05:28:15Z"
     },
     {
       "ticker": "ASML",
@@ -72,6 +72,14 @@
       "source": "TheStreet",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbl9Sdk5DenlJTFUxUU1fNXdQb2RRaDVWN3d2Z3B1YnlFRW9ZeWUtMGRPRVpGbUJkemNhaXFNVjJheW5TSUY1NVFXYk9yMzdlUTNrNEZvMlNBWnIxQVNVeGx5cEl3OGVHMlN4Y3ZkWWxqUVhZZmZOb2xsQ3lXUk4wbmhSSVZNVDB1S0JqRXR6R2ptU1JpTlJZ?oc=5",
       "published": "2026-12-16T23:17:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Apple och Micron i miljardaffär",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1ZWx6VnhNZ1kzd2FVOU92UUoyTlg0d1otYjYya0tNSzhtdXp3RFV5NzdZZzUxdlhMRGpyNFNEcHJNekpWYjlxRmMtRmZGcHBoSExtUkVLYUxSUQ?oc=5",
+      "published": "2026-12-16T23:03:14Z"
     },
     {
       "ticker": "NDRA",
@@ -124,14 +132,6 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "Why ASML Holding Stock Popped Today",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW5XWlEwZFBVOFAydVpKLUFtblFGQ0Q2eUZ1blVXS05ZN3VWbVhxeGtVV1dWRVZGV1h0Nm1jOTVlal9fZVVpSWlEbGRGQXFqLTBJaG9mOXdBUmpBRTJVeW10c29GTGc2WXFKN3ZWT294MTlwOGJsLTJqbEhxMlNHT1pndmJ6UUkyNEpTNmhBZ2tCczV6d2NZcDZaM2JLRHRUdGNzbDFROHByblJIWlQyUllyUXQ2cVMyeHp1TQ?oc=5",
-      "published": "2026-12-16T15:54:45Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
       "title": "Noteworthy ETF Inflows: SMH, KLAC, ASML, CDNS",
       "source": "Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93eXB3YUZ0OEtITW0wRzFGVkVMWHMwbmZGa3dYa2pBbDFNWl9jRDcxbGprRHVTQjl4bF9sWHEwb1NGa05kU2VwR3VhZi1nbzNpZzBwRlNYTVltel9HVjB2bWh6MWs2NS0zWTA1SWJFZXpjUERsblU5UmxlRDUyZw?oc=5",
@@ -144,6 +144,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T15:30:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Why ASML Holding Stock Popped Today",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTNFVDltdXJncmo2OERvU0hYajZ4cUJpdmlVUmZhVDgwSFRfSEVaYnFxcnEycHZZSXM5R3ZZZjhrdUVlem9XaVFucXlqYTJxQUxrd0RpczZJWkpyZ240dkhVV3BXRDI4dU1HNkxzZUZtbjA5cF9oRWktOFU5RzA1TFdPY1Z0QnBISnZaVTBFQVJaV3l0RFVYdmFR?oc=5",
+      "published": "2026-12-16T15:29:28Z"
     },
     {
       "ticker": "ASML",
@@ -285,9 +293,9 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
-      "published": "2026-12-15T04:56:47Z"
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wLTBtMDV1aTdldVZpamx1V3BSU3NSLTFOQkZnODJtYVRpaXZNUmRqTEw4UTVtQjBscEhiNzRVMlMzR0pnNjdpbXQ4X2dmQThhcmc?oc=5",
+      "published": "2026-12-15T00:20:55Z"
     },
     {
       "ticker": "SALME.OL",
@@ -352,14 +360,6 @@
       "source": "Bulletin",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uRmZoTkFPS2ViUDE3eDJVX0VGOGVvWlNhOVhnUkwzRmU5NFB6MWU4WHhrMVV6dm56UlFybndoS3lkaVhLdVZxZ2Y2OUNyS2xYWk5GajlBbG9HTDBHRy1sTWlva1RMYlUtbkFsVHBWTFNyWEZEWE1F?oc=5",
       "published": "2026-12-12T07:00:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Vårdbolag lägger bud på konkurrenten Humana",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjlaTnBEWlBJTHVRQzNCRlNwUUYxNC1CZEthT2VkeEdqSXBXd2EtQnEwSkNnWUU4NHQ3STNBRVZtaDRQaXQta2RVNmJwMXhZenBWdk9pRUdNRDhFOFFNM0NaZ0tzZmJXLWdEMlJyd2dCZXNHQnVvOUVzWWhzdEYwWVpwR19pQlB6X2E2Ym5FWXJvSXF3LVRabHRnaEZwNWgtUmc?oc=5",
-      "published": "2026-12-12T03:03:41Z"
     },
     {
       "ticker": "SALME.OL",
@@ -450,6 +450,14 @@
       "published": "2026-12-09T08:43:42Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
+      "published": "2026-12-09T08:11:53Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
@@ -464,14 +472,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T05:12:07Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T17:00:00Z"
     },
     {
       "ticker": "KIT.OL",

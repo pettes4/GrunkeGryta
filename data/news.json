@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:39:01Z",
+  "updated": "2026-12-17T11:32:30Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -252,10 +252,10 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "Fjord Defence: Kontrakt med Oslo politidistrikt og PST, verdi 30-60m",
+      "title": "FJORD DEFENCE: KONTRAKT MED OSLO POLITIDISTRIKT OG PST, VERDI 30-60M",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWx2NE5zYllUSEt3OERNMkY4eEIyaFJWY1JiRGdrRkxtb3U3MlJXcGdhcUlFQ01WSEc5VFRBN1hUXzQ5ME04QTdfZDZFMFBYZldSYkFwUUQ1bVVnSzl0T1pMeUYtd01ma1ZSblhOSnp6RnV6bXY3OVBVUkl6LU9zbTRqOGVQWGViMUNhYUtKR19XeUhsWmtqUG5aZi1Lb1NkZXpRZ3l3bmxyYkRZeVNHbGEtSXFrT0dLWFE?oc=5",
-      "published": "2026-12-15T07:20:24Z"
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlJ5RWFCbWlxb01rLUxDODVPTzZUWkJHa2VXdE93RkJDSE1qbE5iVlZjOTV6Uy1jY2Q1d2VVX1RXV1hwZVRUNVBCa0k2VE1BSnNJTkp2RDZsZEcwTHprOFJsbFN0Z0FLcGFMMEszNFV5a3FYSHh6cVFfUm55aEF3cnZsS2FEVXBveFNZVjVtazNIa0ZJWG9wbTJfeVVwNFVkRFBacTQwRi1qUHltdjBGOEpkRHc1NWFWbXc?oc=5",
+      "published": "2026-12-15T07:18:46Z"
     },
     {
       "ticker": "VAR.OL",
@@ -410,6 +410,14 @@
       "published": "2026-12-11T12:04:49Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aasulv Tveitereid nesten dobler posisjonen – hamstrer aksjer for 76 millioner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
+      "published": "2026-12-11T09:49:55Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
@@ -474,6 +482,14 @@
       "published": "2026-12-10T06:31:14Z"
     },
     {
+      "ticker": "ATEA.OL",
+      "name": "Atea",
+      "title": "Atea ASA: Atea Receives CDP Climate Change Score of `A' for the Fourth Consecutive Year",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkhEX2lzb0RETF93N25FSHJuN042ZWdhZ0NSa1NBcExNcFd4dXQ0djNtTzI0M1JHendSbGVBdG5Td0xVYjk5emlqNHRjUFFWUEg4MF9vb1FOY0tvMWd1Rktrby1zWWlWTEE5MzRxSWNSa3UzbHVsb2NpNFJTcVRqazJCQ0d5dGV2VnAzMmlJQ1VEb3pVWHRRS3BIS0VDSzNwN3F0UGF2aUJ3X19xY0hkTzRYMlFyanRwZ3pSN3U2SjFVb0ctcnU4MnU1aXFaUXowX29PdHd6ZHNhRlh2MUdFMUx3Y2xxa2g2TkJYX2xoS1o1VUlMVk5PcDhNWVc1Tjh5RjVSRA?oc=5",
+      "published": "2026-12-10T06:00:00Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Embracer bland börsens vinnare: ”Vill delta i avknoppningen”",
@@ -488,6 +504,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
       "published": "2026-12-09T08:43:42Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "KONGSBERG MARITIME: NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUhIZi16THZia3duRnF0dlR1cHFLT2xEOG9ZM2RrdkM4VGNnYm51eWtIbUJWVXRFZ2hNRGQ0QkpINTVEUXdZaFEwcnFWMDh2b0FORm5nVTlNZFp6ZHlENGFXbHlOWHV2a0lid2xRY0E1M3VhVGJrNEMyNFhIQUxZblp6UVNnVlY0eVN3aGVOZW4zTk5YOG5RUVBzOWlOZjdjUmg4ZFQ4ZDcxNXF1Y3NXRE1jVQ?oc=5",
+      "published": "2026-12-09T08:11:53Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -506,20 +530,12 @@
       "published": "2026-12-09T05:12:07Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROTECTOR: NÆRSTÅENDE TIL STYRETS NESTLEDER KJØPT 132.500 AKSJER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3NNdHVKYm81RVVEWm41Z0pCdWtVUkNBQ1RHY3E4QWp5MFRSTy05cW8yaUR3TVJoUnlnbnBYN2JpdC1mVGVHM3NGSWdpc242VmNoakpObU9fOXBRTnZSNmdrRGJfUWs4RXNhc0VLTlZCbHo4Q01MWGxhS080N0pwd2hWVGQ0TWYtbndfNDlhYUNQTGhlY1dzUGNOZWhGQTV4TktKRE5rZ2pZWkU3cXh6RDVZRE1WS28?oc=5",
-      "published": "2026-12-09T05:00:19Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T17:00:00Z"
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
+      "published": "2026-12-08T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
