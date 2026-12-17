@@ -134,5 +134,3 @@ and the update routine; this file explains the *why*.
   more of the early history at market prices instead of estimates.
 - 5 years of prices in the watchlist too.
 - S&P 500 with dividends (`^SP500TR`) for a fairer comparison.
-- Clean-up: duplicate workflow copies in the repo root, a stray `.github/workflows/update-portfolio.ym`
-  and `preview-news.png` are left over from early uploads and can be deleted.
