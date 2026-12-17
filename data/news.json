@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:30:36Z",
+  "updated": "2026-12-17T23:28:48Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -8,6 +8,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T16:48:05Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA: Mandatory notification of trade",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT1hPcUt4TU1BbWx2b3BaN3k2X29RcDRFajkyd2ZCSVMyeXJLdjNvOG1aMTZ6cVAtdHF3QnVEaW56R09mRVdmT1NPVlVqNUNKM0pCaXdjZE5jZ1VWUDVfaXlNTVA5SVRWSk5vWkhiSXM2eERVUUlSRVdlMzNVRTh1MW5vQXRIVF9jcHRUWFBRSTI4dUE0X2c5eHFYT0I5Z1Jfc2ZfSmMwdktGc09VZUY5OFRWR3FtLVBBZm9sMUctejNMTGoyRzBKbkNPSERPTF9fek93?oc=5",
+      "published": "2026-12-17T16:22:15Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -154,6 +162,14 @@
       "published": "2026-12-16T10:15:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "NORWEGIAN: NY DIREKTERUTE MELLOM BERGEN OG DUBLIN FOR SOMMEREN 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdHBBVEY1M2JfMi1TQnlabFJoeHZfc3VRdldMVXpwWUthUGpEb3N0MFowbmNaeTRzUF9tbGUzeEttblZVRzEyZkpFTWZKcDJwTnF0ZURmV1FkTG9MckozbG1HS0RVeW04STAtUGxTWUxPYjNfa2o0YVJOOHFzZmNBNEZMclRlbmV1SFF2dkU1M25MMzY2OGlvdDhWazJtcVItOThuSlc0bGNiZUwzMEJQdTEydzRoN3NuSnc?oc=5",
+      "published": "2026-12-16T09:10:18Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
@@ -184,14 +200,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcl9mM0o3TkZoNGJLVGhWeTVIZTZXVDRzMDRMeThxLXQ0WGNiZHZhcFlfWWVJcXJhb0hMOV9yYThreDVTb2ozYkpEV2ZlOVg5SmVLQ1V3WThnYUtnZjJzZkR1WDBnRkpWak13bGZXMURyVmpSbXNwNHRFNTlsTVd6TFBCUkRTZVBMS29jVEJnSkEwVW1vY29LZ2s1bzRraXYzdVpaV19LUEY5b0MtMTdSZWc0SmY?oc=5",
       "published": "2026-12-16T07:07:11Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
-      "published": "2026-12-16T07:00:01Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -332,18 +340,18 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
+      "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
-      "published": "2026-12-14T10:13:02Z"
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUF6SW9YUW5MY0Q0UUxncklRVXJNNnAtVzJ0dkNFTHNDbHBSOEdJQVZkNFJib1BwY2FTSlB4dlRLUnhBRER0TUdGRGdNbW41V2d1QlJETFRCcW40MjBib1h4NmxPMzlhZ0lzQlZGTDN5WkthZm1PNGNZb2VadlNEdGhGRTBVN3JDRDNvbmMtV3JKVVNnZjJPMGdaY1BNTGZOaTUwb2traUg0OHFUY0E?oc=5",
+      "published": "2026-12-14T10:44:29Z"
     },
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "NORWEGIAN: VENTER NÅ Å FULLFØRE NLTG-OPPKJØPET I 1.KV 2027",
+      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnRjTjE2Y3BXMjh1MVJUU2k4UDZfbWxqMFNfTENCcU9MRFhSQ0hsUHQ1OUNkYXpDYnlEMl9EM2J5T0huNHhYVWNrR1Z3QVlyRzVjck5hYjgxRE5ZRU9FM0tMRVctMks1N2RreUI1T1luSlVGcjdkaE54RXJKMFFwNi1yUmVRdS1yYktmUUFJZXhRblNGS3BVQXppMGo2eExVTVlBOE1hNk92Skx5blE?oc=5",
-      "published": "2026-12-14T10:06:51Z"
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
+      "published": "2026-12-14T10:13:02Z"
     },
     {
       "ticker": "NAS.OL",
@@ -583,14 +591,6 @@
       "title": "Insiderkollen: Storsälj i kursvinnarna",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEk2NHQtRVVOdXlQUl9qZ2ZqYVR3bUl5QXIwZWlTMDl0ZXAzNlNuMndORHQ2YXFIUFpraEE0RVBFa1hmazE3Rkx3alhiVXkzdEowYm9mcUFtT29WUHc2bFg4S0RnQmNHeEt5NTZONFc0cGtMdVltSFdQTXltczdabm9B?oc=5",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "KOMMENTAR: NEGATIV ÅPNING I VENTE PÅ OSLO BØRS FREDAG",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlZSSFVLV1h6VWVkUF9hZVhoOF9vdzE3RVJzTU5sSTJJTHBTSktPZ0dUaE41SWdhUmxUS1VaVXhoZF9lazhGbTFVVlIwYkhZOHIzNG1nWUt2b0NKZXE3aE93ajFYRjRidng3VTlmZklEcXl4OUNHOXhkZG1fV3RacmF3V3JMVVB5ZlFkSDBvUHJjUURBUUg4dWJDdFkxS1dYdmcyS3dWVQ?oc=5",
       "published": "2026-12-04T08:00:00Z"
     }
   ],
