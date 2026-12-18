@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T20:29:44Z",
+  "updated": "2026-12-18T21:30:02Z",
   "items": [
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVhRYU5lbHJId3YwWFY3Nl9sNFJEdkp4cFN6RnZMMTAtZ0hWdTVnWmJYWDdwYWJscGxWRkpHU1BJcjl6MFFzdkgwV1RnWFdDak9RWS05UXo0UjVDaHNNNXdaelZ6M2pjSmYyYWJJakVaNG9sNzNuZU9ZeGJQdzcyRC1JQzhlVGJPWE5CaVpsMlVWMm9pdEotUnhkZUI4QXgxbkh3NnBFLXBOUlk?oc=5",
-      "published": "2026-12-18T17:19:49Z"
-    },
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
@@ -64,6 +56,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5OUXc0bVV6VzhxNVkwYUpHN19vc0FQTDRiQzhzUVVGLW9ERVgtVGtJdWZfa29VTWNkTFNwamVzeUwwT21lbmp0X1NRdXFRdVk5VEZEMFpabk5yLUdMYU1YbXN6bzlXbHAzaE16S1k5UU9VWktPRldoQ25IZnBmdmdUZkJycHJiOXFjRXQ3WE9pZHZPbmFsazd3SkFFcXRaMkdLcFZQd0hBQl85VGtzLXE1S09DdDdXbVJZVTBnS0F3UU43X09nN1BQeV9zamZVTGlj?oc=5",
       "published": "2026-12-18T10:03:51Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
     },
     {
       "ticker": "VAR.OL",
@@ -154,28 +154,20 @@
       "published": "2026-12-17T05:24:38Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
-      "published": "2026-12-16T21:17:45Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi forlenger riggavtale med COSLProspector",
-      "source": "Petro.no",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDV5Z29vWnZHQTBzdjg5czVPUzUzdmNvTzFTTklQbVhhR21VdTRBLXZja2dGOHhRVlhibDA0WFhNbTIxQm1peUJWUmNIb0FlMk1pZHpvWjhoNC16UDdfdlNNOTFoSG5aeUp4cnBLRVMxVnQ1NENHSDdOampJRkJfSlNB?oc=5",
-      "published": "2026-12-16T16:40:54Z"
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
+      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
-      "published": "2026-12-16T15:50:02Z"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
+      "published": "2026-12-16T15:50:17Z"
     },
     {
       "ticker": "PROT.OL",
@@ -252,10 +244,10 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "FJORD DEFENCE: SCANFIBER FÅTT OPPFØLGINGSKONTRAKT, VERDI CA. 54M",
+      "title": "Fjord Defence: Scanfiber fått oppfølgingskontrakt, verdi ca. 54M",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcl9mM0o3TkZoNGJLVGhWeTVIZTZXVDRzMDRMeThxLXQ0WGNiZHZhcFlfWWVJcXJhb0hMOV9yYThreDVTb2ozYkpEV2ZlOVg5SmVLQ1V3WThnYUtnZjJzZkR1WDBnRkpWak13bGZXMURyVmpSbXNwNHRFNTlsTVd6TFBCUkRTZVBMS29jVEJnSkEwVW1vY29LZ2s1bzRraXYzdVpaV19LUEY5b0MtMTdSZWc0SmY?oc=5",
-      "published": "2026-12-16T07:07:11Z"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkpDekZMNXhnWVJ3RDJBM3JxbkpwNmxTMnA5WmVDSzhILUg2THVaQk9kdzQzWmFSUnNJV0dPY1RzeFpSdFlxY1h3bTIwLWVmaFBVLWt1Q0ZGUDFsX0tXUHp1YUJiX2FJSzljMkp0TnhwYnBHZXVDSVIyZUhNUTM0TTBuald3M1RsREtERU5TVXdtTjFoV2Z3Mk5uT0pLMWNnNTRuQnFYY0E4Q2J2dkdlZHRESVM?oc=5",
+      "published": "2026-12-16T07:17:48Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -458,6 +450,14 @@
       "published": "2026-12-11T09:49:55Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
+      "published": "2026-12-11T09:29:26Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Investors finanschef köper aktier för 1 miljon",
@@ -562,14 +562,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
@@ -594,6 +586,14 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnBDdnN0Z25WUXlRVl8tRFJndE9YdTFvdU1mSmxxaGVpa0ZYY1ZFcXc2Uk9pSmFXS1hQSGg3YmpjQ0RyaUdlNE9BVUwzMW1VR2R5M2dVbGxndXIwakxwemRXeVdTY1FRbmNJckZEXzRGSEdZMS1icUxEVmpscG1lNjlPZVFtR05lX0VZelM5Qk9SS25RYWdsaW9TVDZGZHVseFgtT0ZVcXVPZjRCQTdWeW1nMjVCWmVyNFZxMmx3RDh5czA?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
@@ -607,6 +607,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
