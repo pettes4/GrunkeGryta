@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:41:48Z",
+  "updated": "2026-12-18T03:41:29Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -40,6 +40,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQTFZNGxnVTU2UUVuWU90VEttZ0xTNEp0SUs0SUpJNEtaN3l1aTQ4Qkt6aElGVHA0VFpISHA4aTJyTHljdjN4TTkzZzZSOWFqQ3kwdnRXWnVva25ERmNtNmVWbS02QVlXZGlENGRKUFZTWUpwc0h5Y3lrRmR0UnN1RjdwR2g3dTllbjJnQ3JIdGJOMUpkTGFEbEVkcWw3MjdLVE5sNTlKQ0Q0MzlzYlZlYTFLeWNySGxvWHJWUDhwQ0dDOHd1NmZRcUVTZk9JR3VEbW1obzZCNENqeC1iT0o2SEM1akIzRlY1b2Y1eERDMklGVWg3bGdfbkJBSzhLZ0pMZWN4WDY5azJsVy1xNmd1V0gwbThHY0Ztb3ZjdUVuelNtS1p0UXluN19iSGx5Rml2c2dfYmdiT1VPLXZfRUFJWUhObTdkZw?oc=5",
       "published": "2026-12-17T12:41:25Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "PARB: Rentefastsettelse",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
+      "published": "2026-12-17T12:21:43Z"
     },
     {
       "ticker": "VAR.OL",
@@ -388,14 +396,6 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Nytt milliardprosjekt for Scatec: – Et av de største i Afrika",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUhtcXB2YUFJc196RXpldW5QTEtJVFEzN2ZZaTJFd2VRTVREMk5XX0FYeUllVW1XdWxsV2pPRk5fMjlnVlZZLUdaNG5PT2xncDhESlZWTUxMdmlOM0stcGRZazlkWDNHd3Bac05BbURDMG9VZnBjWm1LbUl6Snd1NWpCTjhONHNGeVp6Vk5vWEtHLTFyTU4xbjU2LVJJajgtT1VPZE04R2VwQQ?oc=5",
-      "published": "2026-12-12T14:48:57Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
       "title": "Scatec bygger nytt batteriprosjekt til 1,2 milliarder i Sør-Afrika",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2wwRGNEWkV2bnUySnpFa0NIVzNpSTl4dEF0Y3EwUGMteW9EU2xsbXpZS1pKeFNDbDJRRGRXcGg5ZGtVbThLTHlBaUpNRkIyeDNlTi1jdE9xS3JsNkRBZGdUQ0tkSkl2V0czWktKekxuVzNsNlZLMDFOeGxGdENsbzlfUFkzMkFRdmhoRXJ2eFQzNWJLWlFpTm9fNUQycDMzZTY5LUItY2F4SHJZMC1LenBENGpUSEExVFNGRA?oc=5",
@@ -424,6 +424,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
       "published": "2026-12-11T09:49:55Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
+      "published": "2026-12-11T09:29:26Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -487,7 +495,7 @@
       "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
-      "published": "2026-12-09T08:43:42Z"
+      "published": "2026-12-09T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -543,6 +551,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
