@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:47:52Z",
+  "updated": "2026-12-18T01:49:38Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -152,14 +152,6 @@
       "source": "Firdaposten",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2hfTENxa1plMmMzYUUxNWh1bUlVMmNpOGVEa3RrRXFFTXRBTXhicFp1NDFiaW9UQmk5TnNQYjdqUHE5RWJ4cUhyVGxwR2poV2RDRmQ4a1drWUU3c1hQdVJuTEpQMnlZaVJpdUdDdUVHV1BCa0JfaExuMUQ5WXhpbHdB?oc=5",
       "published": "2026-12-16T10:15:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "NORWEGIAN: NY DIREKTERUTE MELLOM BERGEN OG DUBLIN FOR SOMMEREN 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdHBBVEY1M2JfMi1TQnlabFJoeHZfc3VRdldMVXpwWUthUGpEb3N0MFowbmNaeTRzUF9tbGUzeEttblZVRzEyZkpFTWZKcDJwTnF0ZURmV1FkTG9MckozbG1HS0RVeW04STAtUGxTWUxPYjNfa2o0YVJOOHFzZmNBNEZMclRlbmV1SFF2dkU1M25MMzY2OGlvdDhWazJtcVItOThuSlc0bGNiZUwzMEJQdTEydzRoN3NuSnc?oc=5",
-      "published": "2026-12-16T09:10:18Z"
     },
     {
       "ticker": "STRO.OL",
@@ -503,7 +495,7 @@
       "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
-      "published": "2026-12-09T08:43:42Z"
+      "published": "2026-12-09T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -562,6 +554,14 @@
       "published": "2026-12-07T08:00:00Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
@@ -591,6 +591,14 @@
       "title": "Insiderkollen: Storsälj i kursvinnarna",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEk2NHQtRVVOdXlQUl9qZ2ZqYVR3bUl5QXIwZWlTMDl0ZXAzNlNuMndORHQ2YXFIUFpraEE0RVBFa1hmazE3Rkx3alhiVXkzdEowYm9mcUFtT29WUHc2bFg4S0RnQmNHeEt5NTZONFc0cGtMdVltSFdQTXltczdabm9B?oc=5",
+      "published": "2026-12-04T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Rekordfulle fly",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXlnRURKcXZlYzc0X1BKRVV2ZDJlTjE3UDFzU3ZPN0hpLURLS3ZiQlVNblBrbDFjOHhmV1VFS1FxTWxOUmVlSy14bTlNNFpxb2cwMXJfUkNxYTdrMTE2RGcxS2JRZmJLZXFkeDY5RDNHeWdnUFJiNXVmOWZmWkN3MjdLeUI?oc=5",
       "published": "2026-12-04T08:00:00Z"
     }
   ],
