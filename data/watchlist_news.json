@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T06:49:32Z",
+  "updated": "2026-12-18T07:56:54Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding (ENXTAM:ASML) Jumped, What Is Behind The Latest Attention?",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnlFZVJyNGNNUXdWdHhjanV2aXBKYkNVdmZ1b1l3S1NsbUt2d1N3c2FZVU9GWEc3enc2SkdtVDN2eVozWHdVc3RUSWM5QkNLNFdTSTdETHE0UEhFMFZhbjc4YnZBbEItOGx3SURHYWpXaTVmXzh5UnZPNzFOMTNXSWJkR3g4LVhjZWVkZGZyRkJXZno1Q2o1dUZiblZkamJEOXpuUFZMZTZWMkFjbUdpcWhIUUllODFsN1R4VkVCN1JoRFJJOEhRUVU0NW9USC1MQXFqNElSUWjSAd4BQVVfeXFMUFZXdWlBVk95VTU0d1ZMRTRwb21lWVoxYUxnc004X0NGYTB0cDQwZTdreFE4emlyRG5GcW9kTFdXaDEzWHhUQTNwLWxJRnUzMncyc2xtZTlRWTIwdXlfb3JaeG5XUkp1QTk5a2QzRXBRYkhWblpzVk16WTBCYWk1b0pnUW5aeXZJU0NaWHhXQmQ1dll2RHozMGpWWGRHSlBoekZ5YWs3a3ZWYkNnOHhDVzgtN2xWcnJnRDd6UFVSc3RIZ3p0X19WdWJ1RXpkWF82OEMxd0p6clpkZU1JbXdB?oc=5",
+      "published": "2026-12-18T07:15:06Z"
+    },
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
@@ -88,14 +96,6 @@
       "source": "Yahoo Finance UK",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMS1ILUtkTGc0aTlqdXZpTDNBdE1GWmFlUnMycnk3bUlBVTdycG9yYnNrNXBjUVZsOEdyektlcWI4TEIwZUcxUjA1RDN0X0JJdi11cjE1c0hhQQ?oc=5",
       "published": "2026-12-17T16:08:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzZsOTBIbFpKT2ctMHkyaUhuQWJ4VVFjOUhUWjBjc0Rha2hEcEFnVW0talVQMWlsTVM3TnoxR3ZuX3NtazlSdXlaQ3VJUy1PQW8tck9LOXBTTFZ6NXhWVkdvZmwtYVB2ZG1PT1Vnb3lxem9YdlNyZ1pPYThMZHR6aktXRjA2SmRwZ2NGNm9Zc3BRcllxWFU2Z25Paw?oc=5",
-      "published": "2026-12-17T16:07:44Z"
     },
     {
       "ticker": "SALME.OL",
@@ -236,10 +236,10 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Ny seger för Vännäs mot Boliden",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
-      "published": "2026-12-15T20:47:10Z"
+      "title": "Jordskalv utanför Boliden: ”Det kan både kännas och höras”",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3FjT0lxWXZ0TlJWQjNZVjc5aTQ1aUY5QkNOQU5zMXk1T3dZVkU5MUR1U0RTMDRPVWdIZmxvZWV1NmFXbnpYWTJBWHptREJPUFB1RXFQZFp2dUg0QmhwWGE3MjFQYWNfT3BURy1rQUxoTTJzMk5xOE5jSDFZbHJHR296b1JaV0dkQkdNZTlkR0F6eGQ3cmFvQ2ZuYXFnVVZRaWgwQ3Nkdw?oc=5",
+      "published": "2026-12-15T20:53:37Z"
     },
     {
       "ticker": "NDRA",
@@ -376,6 +376,14 @@
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
       "published": "2026-12-10T17:13:54Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
+      "source": "News55",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
+      "published": "2026-12-10T16:00:00Z"
     },
     {
       "ticker": "KMAR.OL",

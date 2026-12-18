@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T06:48:58Z",
+  "updated": "2026-12-18T07:56:40Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Dette er oljetoppenes forventninger til petroleumsmeldingen",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZTJfNmo0VmFUSW1xSXRkSGhvRmZGdEo0LVdPRGRSZVhYRk1YYkNwalhnQ1VBNUZHZnZVWTBpcXJjcVlzUHJMLWNtcF9QcDNyZmJzclhlbklSbWpvMUhSQkk0ZlpyOGpsNkRXWA?oc=5",
+      "published": "2026-12-18T06:53:42Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -376,14 +384,6 @@
       "source": "inyheter.no",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTRGcHN0d3RscU5wVEM5TmQyVDZ3X3hsOEtWUFU4TFN4ckVHVG5XSWNGYXpPTUx0a3IySmxWcmpIcWU2QjJvN1VHd2IxVDZqcUpGRXdPQmlLWXp5T3NaQ052M3VuWGdqRVVBbm5hX1Q3QkVEdWt2U0YwRk1keVdPdjRZbXlTZ1d2VDZ1eUt6VU1ucjdVbHlZNVViVEx3ZmFMVUxDcFkwcmdPbEkzOXBwemVXdjR0Z3dVNFpyQ0MwYTlDWUkwRzZJTg?oc=5",
       "published": "2026-12-14T05:44:22Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "BP selger seg ut av Nordsjøen etter 60 år",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEc3cE53R3BTS3VRcjhxaG9kNUxTamNGdHRuU0VKenJwcWE2R0lScEhKelFySHVPdE5DMjJNOW51V3cwT01FaTdtYzlMSV9hdGJjcXZOaE5tM3liR3ota0JqZTNvWDd0QnZ0TnVBeDN3aEpSVi1KTzY3T3ZJT19XSHNWOVpZZGphblZmTDllNk5nWVY5RG9LVWtHbw?oc=5",
-      "published": "2026-12-14T05:40:32Z"
     },
     {
       "ticker": "SCATC.OL",
