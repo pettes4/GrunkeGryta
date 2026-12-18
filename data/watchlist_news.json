@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T04:42:47Z",
+  "updated": "2026-12-18T05:38:21Z",
   "items": [
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T05:30:40Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -60,6 +68,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Holding N. V’s (ASML) Edge Lithography Monopoly Continues to Drive Growth",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWm4tSEdBME9sMEhCTEw2TlY3TDVXNW9BZU90SXN1dndSck9GdGlaZWFDa1dnQjZ3T1FvQk5mM2ZkM0JvYzJ1X1FVU3U1TG9LZTVfN1FhRnNIMHQxaGxXdm1vSnY3eUxTc1BJWDAxT3FpZEVjODhxbmNjcUJYcFR3UWdqV0hUNDRxbk1Kemppcw?oc=5",
+      "published": "2026-12-17T16:56:01Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzZsOTBIbFpKT2ctMHkyaUhuQWJ4VVFjOUhUWjBjc0Rha2hEcEFnVW0talVQMWlsTVM3TnoxR3ZuX3NtazlSdXlaQ3VJUy1PQW8tck9LOXBTTFZ6NXhWVkdvZmwtYVB2ZG1PT1Vnb3lxem9YdlNyZ1pPYThMZHR6aktXRjA2SmRwZ2NGNm9Zc3BRcllxWFU2Z25Paw?oc=5",
@@ -80,14 +96,6 @@
       "source": "TradingKey",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGMyWjYwS1ZSTjl4d0x2ekdubGpRYkNYT2xWUTlBRC1ac1ZEOTBBNTd1aWNDYUUxdDV3bXpqaFFRYWJGTnVnTTQxNVlUQ3BvZFBRODdwV1pfNEVxOE9QWU9OallHSC1LUHY3X3o1SmFoMmtuRFdaN1p0dnF0N245MDgyckZJT1d6S1RR?oc=5",
       "published": "2026-12-17T14:47:33Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML) is Attracting Investor Attention: Here is What You Should Know",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVVnc1ZpSWhNQjhUMTVDbW1JOHY0MGphZmRvU2l2Sk9kV2NkOU40MmxzRlEtRFUwZTRyZUhsdlFId19IMXV4bnp3a2hHRVM4RWhzeGFtUTFNbnI0dkc1ZzNqWHFIbzN5d1Q2cHpEUUNqNFBKZVBEZ2V3RExTN1dmdG1wWWJfWXBCVFk0S29tcw?oc=5",
-      "published": "2026-12-17T13:00:05Z"
     },
     {
       "ticker": "SALME.OL",
@@ -138,20 +146,20 @@
       "published": "2026-12-17T05:07:12Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Därför rasar Hemnet på börsen – igen",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWW94MWpfTFk1NzJEcWNlb1RCSDBqVTVyc3NoX0FRWEY1MThrSHhlOXRORWpNV19PbHE3cnpVZ3Z1VzVCVTB3SEZOQ1BielVMcUtkWDVWbm1KQVdoblE?oc=5",
+      "published": "2026-12-17T05:03:15Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Miljösatsningen ökar tunga trafiken genom byarna",
       "source": "Västerbotten | Folkbladet",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXRhaWVkX1EzWWJWWGtXT1dlWmhtR2lOT0hrWmF4LW1iS0tmcV9NSlVGOTdmTWx6RlBNQkdYVGNUWWQ0RHZDbjlGek5IclJhZVlwWGc1V1dOVFVGcUg3blVMQWhUX3ctdFFXenF3aXRzRWx0UWFScDNnOWpscTMzcURyVlVIWlZfZlN3eHM1STI5TDdBNE00VGFjWlViaTRtczQw?oc=5",
       "published": "2026-12-17T04:05:46Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "JM produktionsstartar projekt i Axelsberg",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzZzJFeWJpQ1AwRTdhQXZFT2pndHNTRUtQUXQtTlpmWDZvQ3p1RWs0Y2ZSMFd5ZFlEbS1kVGJ6OS1ULTdhMFBEWVBULWI2M29WbnJLRmRRZ3N1LV9IaGVtOXB1U2JRQXc?oc=5",
-      "published": "2026-12-17T02:03:15Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -410,14 +418,6 @@
       "published": "2026-12-09T09:59:23Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Proffsens tips: Rekordaktierna som har mer att ge",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40VmQ4NGI4NnpUYjhxNDU4ZGtldVB1bVJqRUFqempBZzVfWFJMLV9UTnozOGtYZWdkd2cxNnB6akJSVkVOeXRFSkpiNHJ5Z09NUjBCZ0pXamN1TmFSSHl3a0hHTjFnUTJQRExYanRCVXg?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
@@ -444,14 +444,6 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Oslo Børs åpner flatt mens tankaksjer stiger og Kitron faller",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDI3TlVlekFJTFotRjJ1TU1TT2Z6QmlWc1gxdFJ3Z09OREJ0aktoX0VEaWFqZ1AyVjR0OXNXa3l6UXdiTUMxb0dJajNVckpGYWc4anlBdERWSWU0d0s2UVFLRlVOcDMzVFJaSW5SOEpGNE5vSF8zUnRhRFZXejNsaV9USnJoS01DX2RYSkp0OU9FbUdVcVRZSGxzV0M?oc=5",
-      "published": "2026-12-08T08:11:48Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
       "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
@@ -463,6 +455,14 @@
       "title": "Kitron falt etter lavere inntektsanslag",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOd0pTbmplSFZmazNSdy03Ukl3dF9kdXdiU1lRQWpuTk5HbGNXR0NudGpuYV8wYnpUUjVSenFNQk5oM1hkd21lSHZRamJJemVGZnM5NXpwczE2emZqQlhEcUJheDJ2T0UzOG5PNm1B?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang på Oslo Børs – shippingaksjer klatret",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUm9qMVhZX1cxeTViamVQeVhROWFPTFYxQjZINTRMOTZkT0VxSm1POU1YSzFoT3JKRlVFcDRVSk1jWFQtajZZczVEN0ZFLUJKWmF6Y2h5Qlk4dG5xS2R1WDRsbXRqeTNtMHpVR1h0NUkteGgtS1F3Ujl6ZUd5aUZZbWxZenRnQjdqVHI0V1hoYW9Tdw?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
@@ -487,6 +487,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:42:34Z",
+  "updated": "2026-12-18T05:38:07Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -396,6 +396,14 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
+      "title": "Nytt milliardprosjekt for Scatec: – Et av de største i Afrika",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUhtcXB2YUFJc196RXpldW5QTEtJVFEzN2ZZaTJFd2VRTVREMk5XX0FYeUllVW1XdWxsV2pPRk5fMjlnVlZZLUdaNG5PT2xncDhESlZWTUxMdmlOM0stcGRZazlkWDNHd3Bac05BbURDMG9VZnBjWm1LbUl6Snd1NWpCTjhONHNGeVp6Vk5vWEtHLTFyTU4xbjU2LVJJajgtT1VPZE04R2VwQQ?oc=5",
+      "published": "2026-12-12T14:48:57Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
       "title": "Scatec bygger nytt batteriprosjekt til 1,2 milliarder i Sør-Afrika",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2wwRGNEWkV2bnUySnpFa0NIVzNpSTl4dEF0Y3EwUGMteW9EU2xsbXpZS1pKeFNDbDJRRGRXcGg5ZGtVbThLTHlBaUpNRkIyeDNlTi1jdE9xS3JsNkRBZGdUQ0tkSkl2V0czWktKekxuVzNsNlZLMDFOeGxGdENsbzlfUFkzMkFRdmhoRXJ2eFQzNWJLWlFpTm9fNUQycDMzZTY5LUItY2F4SHJZMC1LenBENGpUSEExVFNGRA?oc=5",
@@ -424,14 +432,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
       "published": "2026-12-11T09:49:55Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
-      "published": "2026-12-11T09:29:26Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -487,7 +487,7 @@
       "title": "Embracer bland börsens vinnare: ”Vill delta i avknoppningen”",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhVUJVajV0TENnTXVYekFZT0tYVm9ib3pVaGFKWDFuT0xpZVZfUVQ1VVFaZ3hQaUl4Y3JfQjR3RXRFLWV0M25XU1dKUGZQM1I0UzZMNHpwalh5c0lvWDBuT3Q3M2tadTR3X3g5RWc4YzdrWTRkdjFrQTlRbS0?oc=5",
-      "published": "2026-12-09T11:58:20Z"
+      "published": "2026-12-09T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -551,6 +551,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
