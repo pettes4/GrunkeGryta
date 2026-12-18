@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T12:43:57Z",
+  "updated": "2026-12-18T13:47:41Z",
   "items": [
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
+      "published": "2026-12-18T12:39:00Z"
+    },
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
@@ -36,6 +44,14 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
+      "published": "2026-12-18T10:06:42Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
@@ -308,26 +324,10 @@
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
-      "title": "Nelly Group utser Josefin Dalum till tillförordnad VD fram till Lars Gezeli",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzB1VmVQS2F1ZVREakYzLTFPVFRWbGdzTmRhWXZjcnJ0NnJZMzBGeFliTm5aZlJQZEdLOTdUdDJTLXBNNG9EaEZXYkZLZGhDZFhQazc3YkkxNmhtSlJpY2FVWDk4NlVJRjVPcXR2dHM5VnRGblRFYXozMlVrclZmdmJWTTJFdEp4NmV5NFJ6Ym91c1hJLUhZa1dZYlkwV2laRm9tdlM0ZlhBd0NHQlR6MFZwTDdBUHJwR3lFU0RLLTRsSG8?oc=5",
-      "published": "2026-12-15T09:57:18Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
       "title": "Nelly Group appoints Josefin Dalum as interim CEO until Lars Gezelius takes office",
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmNxUjNXSllqZzJ3MUZVSHdWNVVNbG1xZFBXcGZxSXJURjF6SExydXNOaHAwVllya1lZbUtYLWJmZDQ5UzdCaE1rQWhuLW5Td0d0OUd3SjRQa1VNM2UwZ3dpdWdWTE1VdUZTY3VMUGF4TmE0NjJyTGlWbzI0M3hoU0U4U1kzVVI4TTc5Q0FaNjZtQWhGMGFKU2ZxUGhvTUY3aTdzYlVXQ0hQYTRNdDBSZ0dlb1dmMkNFVEpvcg?oc=5",
       "published": "2026-12-15T09:41:15Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
@@ -484,14 +484,6 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "– Ingen dramatikk i dette",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
-      "published": "2026-12-10T17:13:54Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelAyZDBBa01ZQUFPaU9oUGg1VjhhN25LMllkU25oYkdTSmNpTEcyVUd5Z2JhTWRHMUtlZWlWbUdWcWI1WE1lZ2dKUGhrcFNoVUJkZ1lIdVV1bF9wQXpuR2owUlpzY2RJekVfWkVzMWNpMlAwOTVzVWRhbWJIZUpmZG1LY0lPQk5VV1JQYUhWN3hOUnNIcmdGSg?oc=5",
@@ -504,6 +496,14 @@
       "source": "Laagendalsposten",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
       "published": "2026-12-10T14:57:21Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "– Ingen dramatikk i dette",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
+      "published": "2026-12-10T08:00:00Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -594,20 +594,20 @@
       "published": "2026-12-07T08:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Børsgruppen USN til topps",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
       "published": "2026-12-06T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZOR0N4Z3pnQ1BQV3djcGsyNG1vbWZ0NmFqRWRyMVExUXZnS2J4MGJIRFdtT3JONExhei1yRHc1dkpGYU5obW9ZLVBGOG5jcGtUai1tbVI1dThVM05jZFZWOVlEX2dtQlY5b0F2TjRBeEtPVzU2c1pETVVrZnE4enBBaHFaNldhb1BUQnRWc3IxU0NBUFQtaWtES2tOUjNLYWpMd055V0VVLXMyZU1mRQ?oc=5",
+      "published": "2026-12-05T08:00:00Z"
     }
   ],
   "errors": []

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T12:44:10Z",
+  "updated": "2026-12-18T13:47:54Z",
   "items": [
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWlnUlQ4YzVKMWIwdE1KdndrNHF5ampKa0N4dWZSM0RjcFNmOW40YmY3Q2VtQkw4ZkZCR2QtaGJMRnhHTzBQZEhJTV81ZGREWUJuMlRZUy1fdUxLTm5zeXRoUVJGOVRLa1lqLWxSMlYxVWtiMTRxb2hwNXBPYm80Sm1OSjVSbEdCRkRiZ1RnZVRPQ2l2TVRxdi1TeHN0MUhqSFdEdEp3aGY5TE9HMTAtcDlTWFlHcnJSc0JITw?oc=5",
-      "published": "2026-12-18T11:50:00Z"
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNlBmbkQ0Ukk3MmdaWDdLd0l4LXpicF8yZl9UMERNUE1PS2lIS29EeHYxd3AtLU5SRk9LTGRxQl9aYmo5azJyWmRlZEtJNmZXdTZ3aUxxaFk3b2hGb1ZKNnRxLTlXRHk5WUdvWVd4eFJHNVJLWnBNMzFNS2JkazA0WUQ5bFcwaGpyMERIS2U1QTF2SUlfU085bWlNNVpOdE50eUF3My11ay11WWxHalYyZVVuT2dpSVBZbG9aYXNpUThfWVFJcExRZzdlZll1WTNEaWh0NnJkSQ?oc=5",
+      "published": "2026-12-18T11:30:01Z"
     },
     {
       "ticker": "BOL.ST",
@@ -24,6 +24,14 @@
       "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkl0OVBKYzJvTTZ5a3hwNHBjQWhjMDZwVERxRlhFOVhfS0J4VkR4ZnR1a0RjQnhqaXI3bUZsUlprcHVfR3AtVDFLYllZVWdpaXlwY1JrNFRFMTBDRTZfMWR3U214dlFESnpqVzdUVEV6OEZBeDhOOU5LVDlmLW9JamlyYW11Zl9QN09hTGM4Q3RZMXBqcVFwaFQxdjhGY1E2QkRqS0FNMVVWXzBxR2RuWW91cw?oc=5",
       "published": "2026-12-18T10:52:12Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Stock Quote Price and Forecast",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qNThlRFUxU1lXM3hiUTdwc0M5T2t0cElFUkR1YTktNzFJMWRsNGhnMTNpYzJWZ19YS1J4aXJXUmkzNW5BSGRYTlhaVDZKY1o4?oc=5",
+      "published": "2026-12-18T10:40:49Z"
     },
     {
       "ticker": "ASML",
@@ -104,14 +112,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
       "published": "2026-12-17T17:43:16Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXE1YmlydUctNVlaRURhTUk3Y2MzX2RzZjB6LURteWJJSXBXWUNuaTZpSXhScnFjQ3QwTzFuNHpfZUtOQ203M2ViZFhURVRqQ1I3STR4QlBvUjhTN01GT2dDQ29RUG41emFVRy1SeGJNdHpacmlUS2M4ZGpiTFhZSGN0Wm53Zy1mQWJRMUtLd3lkQ1BhVkU4TW5XTmJfdUo1VXJ2MnpB?oc=5",
-      "published": "2026-12-17T17:15:22Z"
     },
     {
       "ticker": "SALME.OL",
@@ -362,14 +362,6 @@
       "published": "2026-12-10T18:45:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "– Ingen dramatikk i dette",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
-      "published": "2026-12-10T17:13:54Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
@@ -400,6 +392,14 @@
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
       "published": "2026-12-10T11:00:03Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "– Ingen dramatikk i dette",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
+      "published": "2026-12-10T08:00:00Z"
     },
     {
       "ticker": "SALME.OL",
