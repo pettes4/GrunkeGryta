@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-18T09:42:23Z",
+  "updated": "2026-12-18T10:39:41Z",
   "items": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
+      "published": "2026-12-18T10:06:42Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Statsforvalteren: Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
       "source": "RA Stavanger",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
-      "published": "2026-12-18T09:24:47Z"
+      "published": "2026-12-18T09:43:12Z"
     },
     {
       "ticker": "VAR.OL",
@@ -272,14 +280,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDBNR0tLQ3NHbEVWbVBsaVRyOTIzWTN5SW5OZmRFa0hPNFZITGg1MS1NLUxFR1lrSTlRZzBTdWlSZG1Ta3BMSl9FVHVfU3Y3UEFrWVowbk1DcnplcGVBZzM1UGsxOXdsWnVHcWlLeDRtZVUxYTM0aFZZd0l3RkZDdktPUGdXbXYyS0Y0bzVsMzZmTjRIdmF3bWxfb3o2a2ZNbDlkcQ?oc=5",
       "published": "2026-12-15T10:42:32Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence: Rammeavtale verdt 140M med europeisk NATO-land, varighet 7 år",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHZEUGJRYV9SUlhaWFdENnU4c0h4ZjF6WXZLRnBpai00YVlLRWtLbVE4dU1VUkNwSG9ndDI3M2gzQ2c2VElZbHdlT0Qxc1ZMOGRFTmVoVzhNVGdWOUpuSVEyd0J2Qy1kcWR0N2xmaFRFNjBLMDlxTVN1cGhCNVFrUHBVQW1FUWdaRFlOa2ZlNnlRbG5fLXppVDJjbUxMbGVPWkxKNkpQZWZvQkg1d3A2WXBqTUpIVW56ZVd0QmNzRC1UNGwz?oc=5",
-      "published": "2026-12-15T10:30:20Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -567,6 +567,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {

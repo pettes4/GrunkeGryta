@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:42:37Z",
+  "updated": "2026-12-18T10:39:55Z",
   "items": [
     {
       "ticker": "ASML",
@@ -24,6 +24,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckkzclNwYjdJSTREREJCOEg0OEViUE04OEdXTHBwRk9FVW5pU2dSQjZaalQ5cmNEWElRWlZfZUh3TnNNdEZkQW1nanRCblRhd0F1LXozUEZNSkZhZmJDeXBXSFl6RmN5aFlhYk9FaHRuVThaakFKTGY4TWhnTmZMUzh0WF9OM1RTOTB6T1hfQkE3LUR1WS1lTQ?oc=5",
       "published": "2026-12-18T01:40:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
+      "published": "2026-12-18T01:01:00Z"
     },
     {
       "ticker": "ASML",
@@ -146,14 +154,6 @@
       "published": "2026-12-17T05:07:12Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Därför rasar Hemnet på börsen – igen",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWW94MWpfTFk1NzJEcWNlb1RCSDBqVTVyc3NoX0FRWEY1MThrSHhlOXRORWpNV19PbHE3cnpVZ3Z1VzVCVTB3SEZOQ1BielVMcUtkWDVWbm1KQVdoblE?oc=5",
-      "published": "2026-12-17T05:03:15Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Miljösatsningen ökar tunga trafiken genom byarna",
@@ -202,14 +202,6 @@
       "published": "2026-12-16T11:13:41Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Tingsrätten har avvisat stämning mot IB Invest",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GLWYzRkp1ajBMSXFDblVOSVU0ZzZzdDR1VUNISWxnREpmS0hMMy1MWjBpdmd4enE0SlMwMklrcEZJZjRyNkRaRWwycU5fZERHUzVUeERCQ2ZJM09UOHJHTS1WTFU0dlE5ZGV2NnR3?oc=5",
-      "published": "2026-12-16T10:23:37Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -248,14 +240,6 @@
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
       "published": "2026-12-15T20:47:10Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
-      "published": "2026-12-15T15:28:44Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -386,6 +370,14 @@
       "published": "2026-12-10T17:13:54Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
+      "source": "News55",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
+      "published": "2026-12-10T16:00:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -487,6 +479,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
