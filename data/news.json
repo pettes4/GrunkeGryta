@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T19:39:55Z",
+  "updated": "2026-12-18T20:29:44Z",
   "items": [
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVhRYU5lbHJId3YwWFY3Nl9sNFJEdkp4cFN6RnZMMTAtZ0hWdTVnWmJYWDdwYWJscGxWRkpHU1BJcjl6MFFzdkgwV1RnWFdDak9RWS05UXo0UjVDaHNNNXdaelZ6M2pjSmYyYWJJakVaNG9sNzNuZU9ZeGJQdzcyRC1JQzhlVGJPWE5CaVpsMlVWMm9pdEotUnhkZUI4QXgxbkh3NnBFLXBOUlk?oc=5",
+      "published": "2026-12-18T17:19:49Z"
+    },
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
@@ -282,14 +290,6 @@
       "published": "2026-12-15T17:04:03Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Geir Karlsen: – Norse var ikke et alternativ",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
-      "published": "2026-12-15T15:38:25Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "NELLY stärker ledningen med ny roll som Chief Creative Officer",
@@ -532,6 +532,14 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
+      "title": "Tidligere sjef casher inn på Kongsberg-aksjer",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
       "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
@@ -544,14 +552,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUHVxMHlRTUJGOHVDbjhFSzZqYXNWbFFGc3pXNUJpX0ZYZ1hXUmxwb0x6ZFFNcVZYVkwzanY5OHlvZjhUeVdhQ1hCb29JT2dZUHIta3FxWkQ4SHlXNW9nc18wN0dJV1RxY2dzX0I0My1jaTlXc21qaVlfc1liQUpIUGtNckNYajdvM09pY3dUbTZMWjdJRkJsYm1iTWdJOHE2Uy0wTDJqZmJWLWt5MlhFWUs2WWtDdGI5V0JxdlJ4VEhjR0JwTTlRYkRIVGxtTFBoWnBLSzYwTDJxNkJ2UDdzUk9KRWs3VmhMTjg5MA?oc=5",
       "published": "2026-12-09T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Tidligere sjef casher inn på Kongsberg-aksjer",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
-      "published": "2026-12-09T05:12:07Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -567,6 +567,14 @@
       "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
       "source": "Gjengangeren",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
