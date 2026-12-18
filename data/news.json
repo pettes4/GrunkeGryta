@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:32:23Z",
+  "updated": "2026-12-18T17:30:50Z",
   "items": [
     {
       "ticker": "NELLY.ST",
@@ -52,18 +52,18 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "Statsforvalteren: Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
       "source": "RA Stavanger",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
       "published": "2026-12-18T09:43:12Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Apollo endevender flyselskaper – lanserer suksessformel",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWEyN3l5MEQ0MTdON1RXYVhRaFY1QzRTanljRnpkNWhNWDRENWc3VlZOcHpVbDdyRkxnaVFTczFxNGxlUldWUTZtZ190ZkVXZU82Q1YxYUhvdWdqVG5OQmFlMFZ5dTlfeHpVVXRBNldMUnlJYnZXekVXUVpydkMxZFNCMWpTWjlnZmJnUmpIbm8yVWFicU5WbUFDRnJTT0pJVEYtVkRuaDZmb3ozWEZSbTgzRERfZm8?oc=5",
-      "published": "2026-12-18T08:51:21Z"
     },
     {
       "ticker": "VAR.OL",
@@ -122,6 +122,14 @@
       "published": "2026-12-17T10:19:03Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHIzOUR1TExobXlPOG42ZEdZc0ZzS21Wakk4TXJ2dFN0a3VZc1JxckFGVE5hUktRWGpzN1BSU0Y0SVB5blJ0V1pydkRoSm1NLVBGbXFGWDNsaVdTU2FYUkV2eEtucElzb0F4WkpmWTFfanE4cUp4Qno2LV9YZjZDNWdsUThZNXY2VXc2SDNR?oc=5",
+      "published": "2026-12-17T09:10:04Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Flagging Fjord Defence Group - DNB AM",
@@ -146,20 +154,12 @@
       "published": "2026-12-17T05:24:38Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
-      "published": "2026-12-16T21:17:45Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi forlenger riggavtale med COSLProspector",
-      "source": "Petro.no",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDV5Z29vWnZHQTBzdjg5czVPUzUzdmNvTzFTTklQbVhhR21VdTRBLXZja2dGOHhRVlhibDA0WFhNbTIxQm1peUJWUmNIb0FlMk1pZHpvWjhoNC16UDdfdlNNOTFoSG5aeUp4cnBLRVMxVnQ1NENHSDdOampJRkJfSlNB?oc=5",
-      "published": "2026-12-16T16:40:54Z"
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
+      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "STRO.OL",
@@ -322,6 +322,14 @@
       "published": "2026-12-15T09:41:15Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
+      "published": "2026-12-15T07:35:08Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
@@ -452,18 +460,42 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
+      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
+      "published": "2026-12-11T09:29:26Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Investors finanschef köper aktier för 1 miljon",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1JQUks0dmN6cU1WNW54Y0h4UXZOYlluNF9FR0o2Zi05Z3lvQkVHcFU3SlpCRVdnSGU3WEI3X1ZFTnVMTTRsVll6dWgzSERvWjNpRFgxdlNZNlFOSlNJREZpR1NYNmRHVVEyNy1ueE5ab2JnbUszcFpRZXZfOVgzYUNHWDZFb1RURHVB?oc=5",
+      "published": "2026-12-11T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
       "title": "Analytiker Helene Kvihaug Brøndbo liker sol og slam",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjBXazZBaEdGN0pmRFZ6ZzlsTi1lQTlxSVhmNmhnazIxSEhVNEZadjhORGxsVTJEam53Q0NOOElFZ3hMS3NrY3JUTF9CQnljalRMNnhRaklqYzZxdW4xLWJsNVBOLVFtTmpYUVd4TEpfVmRUNkxIVVlSRjJNaHJQODhvLTZyY0U4NFpqazJZa0FweG9KcEhQY1JSLUxERHA1MHluMw?oc=5",
       "published": "2026-12-11T07:52:11Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Kongsberg Maritime i Norge: Reduserer med 70 ansatte",
-      "source": "Laagendalsposten",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
-      "published": "2026-12-10T14:57:21Z"
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Svolder ökar substansvärdet 6,4%",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40UnZXSHBPUWNyV0dJcW5yZUtrdmdTTVI2aDM3aG8wSHRJVzFIaVJJNXF1d3EwSkV3MjJWc1N3T1k1NjlvSkdva19NdnA4eGs3eUQta0VROVR5S0FvVTJWSUhGOGdQM1dvWUc2V2VrQUl1cG9jNWdF?oc=5",
+      "published": "2026-12-11T07:22:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Analytiker Andreas Grimsmo mener fornybaraksje har 130 prosent oppside",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHF4QjJfZ2c3QmFjWGJOY2V2Z2x2Q2N0NURjU0wwRWNDR2JVandpRHZMckVUbG92SnlYZ3VLaFI4andNa2g1bVpRYjlKenVEbi1GLXVwc19OaDNGRzlYaEJ3UzZ4eElOMmowaENOeEp6Wjk0ZF9CLTBxVHhjRm50amtIaE1QYmx5blB3NGM5Zm0yS1Rmcmg2ZW9vaHhLTGV6Q3RHc3FHTWdjLUNfdnRWbVJlaEdVampGam10eXU0YjFTZw?oc=5",
+      "published": "2026-12-11T05:27:51Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -471,6 +503,14 @@
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelAyZDBBa01ZQUFPaU9oUGg1VjhhN25LMllkU25oYkdTSmNpTEcyVUd5Z2JhTWRHMUtlZWlWbUdWcWI1WE1lZ2dKUGhrcFNoVUJkZ1lIdVV1bF9wQXpuR2owUlpzY2RJekVfWkVzMWNpMlAwOTVzVWRhbWJIZUpmZG1LY0lPQk5VV1JQYUhWN3hOUnNIcmdGSg?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg Maritime i Norge: Reduserer med 70 ansatte",
+      "source": "Laagendalsposten",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
@@ -530,14 +570,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kjøper aksjer for 70 millioner i Protector",
@@ -552,6 +584,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnBDdnN0Z25WUXlRVl8tRFJndE9YdTFvdU1mSmxxaGVpa0ZYY1ZFcXc2Uk9pSmFXS1hQSGg3YmpjQ0RyaUdlNE9BVUwzMW1VR2R5M2dVbGxndXIwakxwemRXeVdTY1FRbmNJckZEXzRGSEdZMS1icUxEVmpscG1lNjlPZVFtR05lX0VZelM5Qk9SS25RYWdsaW9TVDZGZHVseFgtT0ZVcXVPZjRCQTdWeW1nMjVCWmVyNFZxMmx3RDh5czA?oc=5",
+      "published": "2026-12-07T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -584,22 +624,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
       "published": "2026-12-06T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZOR0N4Z3pnQ1BQV3djcGsyNG1vbWZ0NmFqRWRyMVExUXZnS2J4MGJIRFdtT3JONExhei1yRHc1dkpGYU5obW9ZLVBGOG5jcGtUai1tbVI1dThVM05jZFZWOVlEX2dtQlY5b0F2TjRBeEtPVzU2c1pETVVrZnE4enBBaHFaNldhb1BUQnRWc3IxU0NBUFQtaWtES2tOUjNLYWpMd055V0VVLXMyZU1mRQ?oc=5",
-      "published": "2026-12-05T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec: Sikrer sin første batteriavtale i Brasil",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
-      "published": "2026-12-05T08:00:00Z"
     }
   ],
   "errors": []

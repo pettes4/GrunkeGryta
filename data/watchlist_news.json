@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:32:37Z",
+  "updated": "2026-12-18T17:31:43Z",
   "items": [
     {
       "ticker": "ASML",
@@ -72,14 +72,6 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnlFZVJyNGNNUXdWdHhjanV2aXBKYkNVdmZ1b1l3S1NsbUt2d1N3c2FZVU9GWEc3enc2SkdtVDN2eVozWHdVc3RUSWM5QkNLNFdTSTdETHE0UEhFMFZhbjc4YnZBbEItOGx3SURHYWpXaTVmXzh5UnZPNzFOMTNXSWJkR3g4LVhjZWVkZGZyRkJXZno1Q2o1dUZiblZkamJEOXpuUFZMZTZWMkFjbUdpcWhIUUllODFsN1R4VkVCN1JoRFJJOEhRUVU0NW9USC1MQXFqNElSUWjSAd4BQVVfeXFMUFZXdWlBVk95VTU0d1ZMRTRwb21lWVoxYUxnc004X0NGYTB0cDQwZTdreFE4emlyRG5GcW9kTFdXaDEzWHhUQTNwLWxJRnUzMncyc2xtZTlRWTIwdXlfb3JaeG5XUkp1QTk5a2QzRXBRYkhWblpzVk16WTBCYWk1b0pnUW5aeXZJU0NaWHhXQmQ1dll2RHozMGpWWGRHSlBoekZ5YWs3a3ZWYkNnOHhDVzgtN2xWcnJnRDd6UFVSc3RIZ3p0X19WdWJ1RXpkWF82OEMxd0p6clpkZU1JbXdB?oc=5",
       "published": "2026-12-18T07:15:06Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T05:30:31Z"
     },
     {
       "ticker": "ASML",
@@ -184,6 +176,14 @@
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE4yQV91OWJkZS1ULUhzWVVmeUlwdjlBUVdHX3V4SXZIXzdha09ER2U5NHR0LWlwdHJCNkFTN2dMb0lIMjFrakpGMmRfbFJMYW11Y0lydGxKQU5hMlhwT09VOW9lRDlsMFlvNTFqV0Y3WnVCdUFhcDhUZFE0RkUwUlpMc3lzTzYyZF81T0R3RkE5cjZO?oc=5",
       "published": "2026-12-16T22:17:42Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
+      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "NDRA",
@@ -370,14 +370,6 @@
       "published": "2026-12-10T16:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime i Norge: Reduserer med 70 ansatte",
-      "source": "Laagendalsposten",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
-      "published": "2026-12-10T14:57:21Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Celebrating Life: Bishop Zziwa hails Cardinal Wamala's endur",
@@ -391,6 +383,14 @@
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelAyZDBBa01ZQUFPaU9oUGg1VjhhN25LMllkU25oYkdTSmNpTEcyVUd5Z2JhTWRHMUtlZWlWbUdWcWI1WE1lZ2dKUGhrcFNoVUJkZ1lIdVV1bF9wQXpuR2owUlpzY2RJekVfWkVzMWNpMlAwOTVzVWRhbWJIZUpmZG1LY0lPQk5VV1JQYUhWN3hOUnNIcmdGSg?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime i Norge: Reduserer med 70 ansatte",
+      "source": "Laagendalsposten",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
@@ -424,6 +424,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
       "published": "2026-12-09T08:00:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Humanoida robotar utforskas för framtidens omsorg",
+      "source": "Cision News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGoxbTNiT0dscFc5b2lpdWxyd0NJREJ6SGppU25PZG5tdU9oQXJRRWJnUHJ3MDNPMEozSnQ3YTRlNkt0OTlHYmhiVE40NVVmXzBvek9oNjJWRGNNSTRsdHpsaXc5Z0NiMXBMMV9HT0x6TEluZ1VOc2pRNzVYQWNyMXFtQUwyUEFNV2o3SDV6VFNhLUszc1R5MA?oc=5",
+      "published": "2026-12-09T07:30:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -463,14 +471,6 @@
       "title": "With helium output stable at Renergen, ASP Isotopes (ASPI) says the gas producer has a new CEO.",
       "source": "StockTitan",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU1ZcnZnT1J2bElsekh4OE4zMVFRMlloT2plRnBPZW5mamlXTjdZWkVwNGV3VUY0ZV9fUVBCNnozaDFaTkplVkxRMk51MWk4V0RYUlhXcXVnWHgxRkkyZHl2RWRyYy1DeGhsZFZjaXBBeEU3dEJZYWozTURaM01wbHF4R3d5NGd4R2lfM3R1am9iMHNaS1hfb1RPQUxQUURlOTlMV1J4eEhoOXpYOTZpb1pBMHZBWXlf?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
@@ -514,5 +514,8 @@
       "published": "2026-12-05T02:15:09Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "ASML: HTTP Error 429: Too Many Requests (beholder forrige nyheter)",
+    "AUTO.OL: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
+  ]
 }
