@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T22:29:23Z",
+  "updated": "2026-12-18T23:25:52Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Målfest för Clemensnäs mot Boliden",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54UHJPZHduZTZ5c3d6ZW1kSkUtZmRsaTZMSEdjalNhaFBFT0FMN2pqdFhUZGRKODFqUzQxOWJEd3R2TjhVbmZYSWJDalVqUUFRRnVhYXYyRHdmZm9UdFdwelRTaTBPWkpZM3RySzZoZFRnY1lQWnJFYw?oc=5",
+      "published": "2026-12-18T21:41:51Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -8,14 +16,6 @@
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXg2Q1E4ZWVnX1drM01VbUpYbHhYdlA0c051X010WjBPOXNTeDczeDhyanBiRk5UaFgweHRGTUJlem9iT1R1YWtxSTRVNGdXS3NRR2NTRDh4WG12S3d4ZG4zUUhRTThWMDFPaXdZTHE4ZFZRbnhIQ09iQVIxUjlyek5yUFNHNGtjUmc?oc=5",
       "published": "2026-12-18T20:58:15Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Målfest för Clemensnäs mot Boliden",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0tIcjVwYVVac0ZhT1JIRXBwaFpRWnhINUZUdXJXTmRhSXhjcXpPSGRwaEVrZ0pUajZ2NWk1N2Q4WERJZk5FcUk5MHc0VTItOTNmVVJoaGNpeF9faGx0TDM5YTF2V3lhWWlzMC00UDhIY0syZVZueXNwUUozT1ZMaHd0azczN2p5ZVByQlE1QzNXdw?oc=5",
-      "published": "2026-12-18T20:47:41Z"
     },
     {
       "ticker": "BOL.ST",
@@ -69,9 +69,9 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWlnUlQ4YzVKMWIwdE1KdndrNHF5ampKa0N4dWZSM0RjcFNmOW40YmY3Q2VtQkw4ZkZCR2QtaGJMRnhHTzBQZEhJTV81ZGREWUJuMlRZUy1fdUxLTm5zeXRoUVJGOVRLa1lqLWxSMlYxVWtiMTRxb2hwNXBPYm80Sm1OSjVSbEdCRkRiZ1RnZVRPQ2l2TVRxdi1TeHN0MUhqSFdEdEp3aGY5TE9HMTAtcDlTWFlHcnJSc0JITw?oc=5",
-      "published": "2026-12-18T11:50:00Z"
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNlBmbkQ0Ukk3MmdaWDdLd0l4LXpicF8yZl9UMERNUE1PS2lIS29EeHYxd3AtLU5SRk9LTGRxQl9aYmo5azJyWmRlZEtJNmZXdTZ3aUxxaFk3b2hGb1ZKNnRxLTlXRHk5WUdvWVd4eFJHNVJLWnBNMzFNS2JkazA0WUQ5bFcwaGpyMERIS2U1QTF2SUlfU085bWlNNVpOdE50eUF3My11ay11WWxHalYyZVVuT2dpSVBZbG9aYXNpUThfWVFJcExRZzdlZll1WTNEaWh0NnJkSQ?oc=5",
+      "published": "2026-12-18T11:30:01Z"
     },
     {
       "ticker": "BOL.ST",
@@ -100,18 +100,18 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "How to buy ASML Holding N.V. - New York Registry Shares (ASML) in United States",
+      "source": "OKX",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0NLbk1Pa29BOEZ4RDhSVkJSUVpQV09FU3V5ZTlTWWdkM0U4blUzZU5oY252OW9XWjRpVUwxcDZVV01wUmRXV19kd3c4OFc1YTVTU0ZSeG5JRlFCTUJsenM0ek1rOEtnQU5wRFR2OFJ2ZnJpdkFqU1JBNHgyNV9hM2NmVEdzd0VaMmdERGNMT1ozNVVwNU5CZzliNGpGWng1SUd6SnVjZmw3Tzg?oc=5",
+      "published": "2026-12-18T09:02:37Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML Holding (ENXTAM:ASML) Jumped, What Is Behind The Latest Attention?",
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnlFZVJyNGNNUXdWdHhjanV2aXBKYkNVdmZ1b1l3S1NsbUt2d1N3c2FZVU9GWEc3enc2SkdtVDN2eVozWHdVc3RUSWM5QkNLNFdTSTdETHE0UEhFMFZhbjc4YnZBbEItOGx3SURHYWpXaTVmXzh5UnZPNzFOMTNXSWJkR3g4LVhjZWVkZGZyRkJXZno1Q2o1dUZiblZkamJEOXpuUFZMZTZWMkFjbUdpcWhIUUllODFsN1R4VkVCN1JoRFJJOEhRUVU0NW9USC1MQXFqNElSUWjSAd4BQVVfeXFMUFZXdWlBVk95VTU0d1ZMRTRwb21lWVoxYUxnc004X0NGYTB0cDQwZTdreFE4emlyRG5GcW9kTFdXaDEzWHhUQTNwLWxJRnUzMncyc2xtZTlRWTIwdXlfb3JaeG5XUkp1QTk5a2QzRXBRYkhWblpzVk16WTBCYWk1b0pnUW5aeXZJU0NaWHhXQmQ1dll2RHozMGpWWGRHSlBoekZ5YWs3a3ZWYkNnOHhDVzgtN2xWcnJnRDd6UFVSc3RIZ3p0X19WdWJ1RXpkWF82OEMxd0p6clpkZU1JbXdB?oc=5",
       "published": "2026-12-18T07:15:06Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T05:30:31Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -144,14 +144,6 @@
       "source": "GuruFocus",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY25JWHl3OXBvdkZwckZJSVdtZFRXMEYxTTFCWjA0QjdlLU5UaEcwLUg0Z3RlS2tDRGJFNG05QW9WNFExTzVjQlFkaFd1ci1nbHd1N3pPNURlcVNpbk5SZUZVU0ZnNjZMZlBOT1I4UlBweEx3OS1nY1BQbnRYRW9sb1RnVExQRVBQd0NRNkRVdUw?oc=5",
       "published": "2026-12-17T22:33:22Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Eyes A €44–45 Billion Year: Is The Memory Surge Fueling Its Next Big Growth Leg?",
-      "source": "Smartkarma",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWcyVk45YmVHYk9fdmFGMDdkOFFHT2NOMEJlY0pSWkZGTVpyX0oyMUN2Z3VCb0F0ajhJYklMcm9Uc3JqTGJjN3FjaFFYTGxSUjZaUERqTzRhYURHLTY3S3J0VmNJeTdYNUU5R24tMTkwQWFBQU00NlZKeFFpUkp4eUZtdHVKaHVEUFFyS0tBVmlLWWVDbVNZVHB4Z3hLQUhqMUpabTZDVlZHTmxHMENVRG1MV0dRUk93RFE?oc=5",
-      "published": "2026-12-17T20:00:52Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -234,6 +226,22 @@
       "published": "2026-12-16T13:00:00Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Tingsrätten har avvisat stämning mot IB Invest",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GLWYzRkp1ajBMSXFDblVOSVU0ZzZzdDR1VUNISWxnREpmS0hMMy1MWjBpdmd4enE0SlMwMklrcEZJZjRyNkRaRWwycU5fZERHUzVUeERCQ2ZJM09UOHJHTS1WTFU0dlE5ZGV2NnR3?oc=5",
+      "published": "2026-12-16T10:23:37Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Fastpartner säljer fastighet i Haninge för 270 miljoner kronor",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWU9WczJtUDV4UmI3TFY5Q2tXeEE5VVF4ZVZXNWIxRDVTZzV3WjhObUQ4amJBZ0VJX0pqVFlvSmpLb0lYQVVLeTc4Z1lKRUl4Y3Q3MTRmSDJhRE9GNlNkRkloMUtfMTQxelZwWnc0MHkwVnUyd1A3T0YtZFhtdV9URk9TOA?oc=5",
+      "published": "2026-12-16T09:38:54Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Endra Life Sciences Stock Price Forecast. Should You Buy NDRA?",
@@ -306,14 +314,6 @@
       "published": "2026-12-15T10:09:34Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Daré Bioscience, Inc. (DARE) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbXRmTi1IZFMzbmNVNWdrSE5xSDdyWHlMQmtteWpoVFBmNlBEck1GUWlzV3hHN3lvNW9wd0tsY0FJYUQ5ekFyN3lWQ2FkX3oyaVE?oc=5",
-      "published": "2026-12-15T04:56:47Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Nedgang for dette milliardproblemet (+)",
@@ -384,14 +384,6 @@
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
       "published": "2026-12-10T11:00:03Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
