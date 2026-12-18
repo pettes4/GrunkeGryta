@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:30:50Z",
+  "updated": "2026-12-18T18:40:30Z",
   "items": [
     {
       "ticker": "NELLY.ST",
@@ -82,14 +82,6 @@
       "published": "2026-12-17T16:48:05Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Bures dotterbolag gör miljardköp",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HOVNpM2hzLXg0YnZYNTBWbkd2SmZIZjA5Sy1zWnY4eDB0ZUk2SVl4OXctM1pBanQ5RDNtMTRhanBBcnViMDUzWktoQ3dsSVpBOFI0V0tBc0RUSVdscHhROFRpMTZWSXBBSVhFcDExZmR6b0xUdjk1Vg?oc=5",
-      "published": "2026-12-17T13:20:27Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "FJORD DEFENCE: DATTERSELSKAP INNGÅTT AVTALE OM LISENSIERING AV SEISMISKE DATA",
@@ -152,14 +144,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTB6cUJEemtPWVhFdVpIblA4blNxN0FxdGtkWGFoaHVwSEJaOFlXczB2Zl9pNlRrX1pvWGlZYVdrNU5aT25xQjBCOFgyVE04YlJ6ZmpER1JwemlXdWFpR0R3cVlPZVl2THBEdG5ZX3NTOThPZzRqS095NkxTOXM5Q0RWWEVxQ3JjNWdtVXZTR0hjcjNqSGoySlBWVmNicGdyWEQycWgwUk1xUGhZQUdR?oc=5",
       "published": "2026-12-17T05:24:38Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
-      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "STRO.OL",
@@ -282,6 +266,14 @@
       "published": "2026-12-15T17:04:03Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Geir Karlsen: – Norse var ikke et alternativ",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
+      "published": "2026-12-15T15:38:25Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "NELLY stärker ledningen med ny roll som Chief Creative Officer",
@@ -320,14 +312,6 @@
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmNxUjNXSllqZzJ3MUZVSHdWNVVNbG1xZFBXcGZxSXJURjF6SExydXNOaHAwVllya1lZbUtYLWJmZDQ5UzdCaE1rQWhuLW5Td0d0OUd3SjRQa1VNM2UwZ3dpdWdWTE1VdUZTY3VMUGF4TmE0NjJyTGlWbzI0M3hoU0U4U1kzVVI4TTc5Q0FaNjZtQWhGMGFKU2ZxUGhvTUY3aTdzYlVXQ0hQYTRNdDBSZ0dlb1dmMkNFVEpvcg?oc=5",
       "published": "2026-12-15T09:41:15Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
@@ -570,6 +554,14 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kjøper aksjer for 70 millioner i Protector",
@@ -584,14 +576,6 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnBDdnN0Z25WUXlRVl8tRFJndE9YdTFvdU1mSmxxaGVpa0ZYY1ZFcXc2Uk9pSmFXS1hQSGg3YmpjQ0RyaUdlNE9BVUwzMW1VR2R5M2dVbGxndXIwakxwemRXeVdTY1FRbmNJckZEXzRGSEdZMS1icUxEVmpscG1lNjlPZVFtR05lX0VZelM5Qk9SS25RYWdsaW9TVDZGZHVseFgtT0ZVcXVPZjRCQTdWeW1nMjVCWmVyNFZxMmx3RDh5czA?oc=5",
-      "published": "2026-12-07T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -624,6 +608,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
       "published": "2026-12-06T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZOR0N4Z3pnQ1BQV3djcGsyNG1vbWZ0NmFqRWRyMVExUXZnS2J4MGJIRFdtT3JONExhei1yRHc1dkpGYU5obW9ZLVBGOG5jcGtUai1tbVI1dThVM05jZFZWOVlEX2dtQlY5b0F2TjRBeEtPVzU2c1pETVVrZnE4enBBaHFaNldhb1BUQnRWc3IxU0NBUFQtaWtES2tOUjNLYWpMd055V0VVLXMyZU1mRQ?oc=5",
+      "published": "2026-12-05T08:00:00Z"
     }
   ],
   "errors": []
