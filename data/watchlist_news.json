@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T10:39:55Z",
+  "updated": "2026-12-18T11:34:59Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "INSÄNDARE: Näsuddens miljöskuld – vilka bär ansvaret? Boliden svarar direkt",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHMtRTQzQWZRMXY4eDMyQkI1cUxmeWI3SmY0TWcyLTYtb3hPd3lzeWVUR1JQUHJOb0s5MzVFclZWT1BiZHJRYVVpRnN4d29NU2xFVmpJT0FfZDJsTnZyaUlPVWIyVXF0eUZCRVhrMG9meFBxS0lUejhLMFdaYnpYSVltaC1sSVlYR3dBX2FMYm5tSHowQ1E2b0dWQ0tocTlwN05TN1pHcy1qZVVFMFNv?oc=5",
+      "published": "2026-12-18T10:59:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkl0OVBKYzJvTTZ5a3hwNHBjQWhjMDZwVERxRlhFOVhfS0J4VkR4ZnR1a0RjQnhqaXI3bUZsUlprcHVfR3AtVDFLYllZVWdpaXlwY1JrNFRFMTBDRTZfMWR3U214dlFESnpqVzdUVEV6OEZBeDhOOU5LVDlmLW9JamlyYW11Zl9QN09hTGM4Q3RZMXBqcVFwaFQxdjhGY1E2QkRqS0FNMVVWXzBxR2RuWW91cw?oc=5",
+      "published": "2026-12-18T10:52:12Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -8,14 +24,6 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnlFZVJyNGNNUXdWdHhjanV2aXBKYkNVdmZ1b1l3S1NsbUt2d1N3c2FZVU9GWEc3enc2SkdtVDN2eVozWHdVc3RUSWM5QkNLNFdTSTdETHE0UEhFMFZhbjc4YnZBbEItOGx3SURHYWpXaTVmXzh5UnZPNzFOMTNXSWJkR3g4LVhjZWVkZGZyRkJXZno1Q2o1dUZiblZkamJEOXpuUFZMZTZWMkFjbUdpcWhIUUllODFsN1R4VkVCN1JoRFJJOEhRUVU0NW9USC1MQXFqNElSUWjSAd4BQVVfeXFMUFZXdWlBVk95VTU0d1ZMRTRwb21lWVoxYUxnc004X0NGYTB0cDQwZTdreFE4emlyRG5GcW9kTFdXaDEzWHhUQTNwLWxJRnUzMncyc2xtZTlRWTIwdXlfb3JaeG5XUkp1QTk5a2QzRXBRYkhWblpzVk16WTBCYWk1b0pnUW5aeXZJU0NaWHhXQmQ1dll2RHozMGpWWGRHSlBoekZ5YWs3a3ZWYkNnOHhDVzgtN2xWcnJnRDd6UFVSc3RIZ3p0X19WdWJ1RXpkWF82OEMxd0p6clpkZU1JbXdB?oc=5",
       "published": "2026-12-18T07:15:06Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T05:30:40Z"
     },
     {
       "ticker": "ASML",
@@ -98,14 +106,6 @@
       "published": "2026-12-17T16:56:01Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML HOLD DRN (ASML34Q.SA) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMS1ILUtkTGc0aTlqdXZpTDNBdE1GWmFlUnMycnk3bUlBVTdycG9yYnNrNXBjUVZsOEdyektlcWI4TEIwZUcxUjA1RDN0X0JJdi11cjE1c0hhQQ?oc=5",
-      "published": "2026-12-17T16:08:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Små metallfragmenter: En oversett utfordring for fiskehelsen i oppdrett?",
@@ -152,6 +152,14 @@
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTk2b1BGUnN1Q0VQb09IZFk1TGVFQmxTMFVra0pLamxZX2pBRHZPTjcwRnN1Uzd1VVozN2RLdVdsZllMQVFPMlFpVWpPTDRsRzhlQVNNNDBUcjVYUGxNLS1yZmtpVDRzLUdkOVdpLUZ6LWVGaHU4a2tuMUFlU1ZtTk90d0J3OFdOTENsMzg4WQ?oc=5",
       "published": "2026-12-17T05:07:12Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Därför rasar Hemnet på börsen – igen",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWW94MWpfTFk1NzJEcWNlb1RCSDBqVTVyc3NoX0FRWEY1MThrSHhlOXRORWpNV19PbHE3cnpVZ3Z1VzVCVTB3SEZOQ1BielVMcUtkWDVWbm1KQVdoblE?oc=5",
+      "published": "2026-12-17T05:03:15Z"
     },
     {
       "ticker": "BOL.ST",
@@ -232,14 +240,6 @@
       "source": "Västerbottens-Kuriren",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ES016VG0ybmdhWkRRNGRmZDdqOTVocGRVWUtkb0dtQnlCbU5MNjZtVm1QcjBCQ0ZsbUdId1BpNk5td3R6ZnJ6TU1WUE5FblJqVGRWNlRKMGwyWl9CTXVvcFRleE9EZDJMaVJBRkVsWWFFclhsZWtz?oc=5",
       "published": "2026-12-16T01:26:33Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Ny seger för Vännäs mot Boliden",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
-      "published": "2026-12-15T20:47:10Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -368,14 +368,6 @@
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
       "published": "2026-12-10T17:13:54Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
