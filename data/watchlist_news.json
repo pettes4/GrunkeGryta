@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:49:51Z",
+  "updated": "2026-12-18T02:42:02Z",
   "items": [
     {
       "ticker": "ASML",
@@ -90,14 +90,6 @@
       "published": "2026-12-17T12:50:02Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "PARB: Rentefastsettelse",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
-      "published": "2026-12-17T12:21:43Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
@@ -184,6 +176,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
       "published": "2026-12-16T13:00:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Danske Bank: Riksbanken höjer i mars och juni",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jZDZLRDE4dEEzRXdSREJCejRtZWp3Nnl3UzZ3a2YtTFJaNzhzRHlGTlJVTHY4eTlpSERzZy1XX0pEZ1pNT29HQjhrdXY1WEpqZmFUMnN5S3U4TnZJam03ZmdkZnRxRkp0OGRr?oc=5",
+      "published": "2026-12-16T11:23:59Z"
     },
     {
       "ticker": "BOL.ST",
@@ -370,14 +370,6 @@
       "published": "2026-12-10T17:13:54Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -410,19 +402,27 @@
       "published": "2026-12-09T09:59:23Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXhvM1V2eExTNGhsQ0JWZHdUVnIwNlZmQnhLZGNDejhQczBSWkRDT1lkVkI4NFE2S0tIeVNpV1VSTkRwemtESzRuamRXUGpGbF9Jckh1R011Q3BJaC1QeF96OUE5bnpZYWFKUTNWUlljV2pIY3hGVHktT2FRMGNFc0REN2lJS3VWYkRyTng0VmdsaUlUN1E2Wl9RQWVpbEtURTk4eWpEVUFRMlBBUl84NUc2WEhoMnJRcFpJR3g2bHE?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
+      "published": "2026-12-09T08:43:42Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Proffsens tips: Rekordaktierna som har mer att ge",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40VmQ4NGI4NnpUYjhxNDU4ZGtldVB1bVJqRUFqempBZzVfWFJMLV9UTnozOGtYZWdkd2cxNnB6akJSVkVOeXRFSkpiNHJ5Z09NUjBCZ0pXamN1TmFSSHl3a0hHTjFnUTJQRExYanRCVXg?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Komponentmangel bremser Kitron: Milliardambisjonene skuffer analytiker",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXhvM1V2eExTNGhsQ0JWZHdUVnIwNlZmQnhLZGNDejhQczBSWkRDT1lkVkI4NFE2S0tIeVNpV1VSTkRwemtESzRuamRXUGpGbF9Jckh1R011Q3BJaC1QeF96OUE5bnpZYWFKUTNWUlljV2pIY3hGVHktT2FRMGNFc0REN2lJS3VWYkRyTng0VmdsaUlUN1E2Wl9RQWVpbEtURTk4eWpEVUFRMlBBUl84NUc2WEhoMnJRcFpJR3g2bHE?oc=5",
       "published": "2026-12-09T08:00:00Z"
     },
     {
@@ -479,14 +479,6 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
