@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T08:45:39Z",
+  "updated": "2026-12-18T09:42:23Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Statsforvalteren: Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
+      "source": "RA Stavanger",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
+      "published": "2026-12-18T09:24:47Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -104,14 +112,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
       "published": "2026-12-16T15:50:02Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "PROTECTOR: DIREKTØR FOR NORDEN SOLGT 9.653 AKSJER, KURS 518",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRk5SQllNZGFWUk9mbndJUmlMX0FHSkhOdzNzeC10d0dZeERCY0dpMmw2M0hxYmNhYTFpTUFUNkJSc1Y0NmppN2xONlRNS3dNQ0lLb1g1SlR2NWdOb0Y4Uzh6cFh6TzBLU2JZQ0g3MFdpdWcxZ3hlN0lnWGdMcmUzN2VxcjBFNEZzRnpIOXpEMWhydzVYR0FUSUtmelU1bFJrcjhiSE84QmxmaEl5Q3c?oc=5",
-      "published": "2026-12-16T13:13:54Z"
     },
     {
       "ticker": "PROT.OL",
@@ -314,12 +314,12 @@
       "published": "2026-12-15T09:41:15Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "VÅR ENERGI: ARCTIC SECURITIES OPPGRADERER TIL KJØP, KURSMÅL 48 (55)",
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaXBhQkRBNWZaTExsY1VfTHI5SVg0cVJGTm96SFVDZmV5U1FtNG5ORjJDY01OQkp6aGtOdm9kZWtTYk9DdEtMZTNwSjJJMmZkaEJXbm4tLXp0Y0tUZjZRcHE2MEkzN2tJZmVOT09kZktkdmFBSm9fVkxLZFZpcTlJUU1pS0JxR2ZubEE5WmtxdVZQNGF5enRNd2o1ckE2b0lZeUk1LVIwRDFmRWNyX2l3WGl4U0dLZw?oc=5",
-      "published": "2026-12-15T07:18:21Z"
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
+      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
@@ -495,7 +495,7 @@
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
-      "published": "2026-12-10T06:31:14Z"
+      "published": "2026-12-10T08:00:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -567,14 +567,6 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
