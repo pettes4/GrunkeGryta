@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T14:42:02Z",
+  "updated": "2026-12-18T15:34:04Z",
   "items": [
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
-      "published": "2026-12-18T12:39:00Z"
-    },
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
@@ -50,6 +42,14 @@
       "published": "2026-12-18T10:06:42Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA: Mandatory notification of trade",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5OUXc0bVV6VzhxNVkwYUpHN19vc0FQTDRiQzhzUVVGLW9ERVgtVGtJdWZfa29VTWNkTFNwamVzeUwwT21lbmp0X1NRdXFRdVk5VEZEMFpabk5yLUdMYU1YbXN6bzlXbHAzaE16S1k5UU9VWktPRldoQ25IZnBmdmdUZkJycHJiOXFjRXQ3WE9pZHZPbmFsazd3SkFFcXRaMkdLcFZQd0hBQl85VGtzLXE1S09DdDdXbVJZVTBnS0F3UU43X09nN1BQeV9zamZVTGlj?oc=5",
+      "published": "2026-12-18T10:03:51Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
@@ -76,26 +76,18 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Åtte nøtter til Aasland",
-      "source": "Stavanger Aftenblad",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEUtRThXRm1OenhYY0RCMks5X0M0VVFPQlkzOGJhVkZhU2VZdURtclM1c2xVWFdHenpFUGNTaF9FQkZ2NmIzUDhJYktzbkdZMHJsQThGZkhxc1V0RzBpWWpXSEZOeDB4RUpHWGZKQmRYcElxLTRhaDVLSFlDamNjRnppNlFRZ3AtUHloSm5kc2VzdTg?oc=5",
-      "published": "2026-12-18T05:00:14Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Program og resultater verdenscup skøyter Stavanger 2026",
       "source": "Sportsidioten.no",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
       "published": "2026-12-18T02:27:35Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA: Mandatory notification of trade",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT1hPcUt4TU1BbWx2b3BaN3k2X29RcDRFajkyd2ZCSVMyeXJLdjNvOG1aMTZ6cVAtdHF3QnVEaW56R09mRVdmT1NPVlVqNUNKM0pCaXdjZE5jZ1VWUDVfaXlNTVA5SVRWSk5vWkhiSXM2eERVUUlSRVdlMzNVRTh1MW5vQXRIVF9jcHRUWFBRSTI4dUE0X2c5eHFYT0I5Z1Jfc2ZfSmMwdktGc09VZUY5OFRWR3FtLVBBZm9sMUctejNMTGoyRzBKbkNPSERPTF9fek93?oc=5",
-      "published": "2026-12-17T16:22:15Z"
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Fredly er ute av Vår Energi",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
+      "published": "2026-12-17T16:48:05Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -152,6 +144,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTB6cUJEemtPWVhFdVpIblA4blNxN0FxdGtkWGFoaHVwSEJaOFlXczB2Zl9pNlRrX1pvWGlZYVdrNU5aT25xQjBCOFgyVE04YlJ6ZmpER1JwemlXdWFpR0R3cVlPZVl2THBEdG5ZX3NTOThPZzRqS095NkxTOXM5Q0RWWEVxQ3JjNWdtVXZTR0hjcjNqSGoySlBWVmNicGdyWEQycWgwUk1xUGhZQUdR?oc=5",
       "published": "2026-12-17T05:24:38Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
+      "published": "2026-12-16T21:17:45Z"
     },
     {
       "ticker": "STRO.OL",
@@ -322,14 +322,6 @@
       "published": "2026-12-15T09:41:15Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T07:35:08Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
@@ -460,26 +452,10 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
-      "published": "2026-12-11T09:29:26Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
       "title": "Analytiker Helene Kvihaug Brøndbo liker sol og slam",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjBXazZBaEdGN0pmRFZ6ZzlsTi1lQTlxSVhmNmhnazIxSEhVNEZadjhORGxsVTJEam53Q0NOOElFZ3hMS3NrY3JUTF9CQnljalRMNnhRaklqYzZxdW4xLWJsNVBOLVFtTmpYUVd4TEpfVmRUNkxIVVlSRjJNaHJQODhvLTZyY0U4NFpqazJZa0FweG9KcEhQY1JSLUxERHA1MHluMw?oc=5",
       "published": "2026-12-11T07:52:11Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Analytiker Andreas Grimsmo mener fornybaraksje har 130 prosent oppside",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHF4QjJfZ2c3QmFjWGJOY2V2Z2x2Q2N0NURjU0wwRWNDR2JVandpRHZMckVUbG92SnlYZ3VLaFI4andNa2g1bVpRYjlKenVEbi1GLXVwc19OaDNGRzlYaEJ3UzZ4eElOMmowaENOeEp6Wjk0ZF9CLTBxVHhjRm50amtIaE1QYmx5blB3NGM5Zm0yS1Rmcmg2ZW9vaHhLTGV6Q3RHc3FHTWdjLUNfdnRWbVJlaEdVampGam10eXU0YjFTZw?oc=5",
-      "published": "2026-12-11T05:27:51Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -575,7 +551,7 @@
       "title": "Flytter til Sveits etter «tidenes beste investering» (+)",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
-      "published": "2026-12-08T02:01:00Z"
+      "published": "2026-12-08T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -608,6 +584,22 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
       "published": "2026-12-06T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Protector-aksjens comeback: – Var helt latterlig lavt priset",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZOR0N4Z3pnQ1BQV3djcGsyNG1vbWZ0NmFqRWRyMVExUXZnS2J4MGJIRFdtT3JONExhei1yRHc1dkpGYU5obW9ZLVBGOG5jcGtUai1tbVI1dThVM05jZFZWOVlEX2dtQlY5b0F2TjRBeEtPVzU2c1pETVVrZnE4enBBaHFaNldhb1BUQnRWc3IxU0NBUFQtaWtES2tOUjNLYWpMd055V0VVLXMyZU1mRQ?oc=5",
+      "published": "2026-12-05T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec: Sikrer sin første batteriavtale i Brasil",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWgtMFNEM3VkSjZ3alQ0Y2ZiX1J6TkE4a1djeVpTLTkzd3N1OEVPWXVkS3VkWkFBSUlqQWJGdUFyaGNmQjd6N3RMcWVIZ0RRQkdHOUg5R1FhWE9pbFgxNGo5M1k2WUZfVHBqMzdoUFNxaWlKQ2R3RXpzUklSQngtOC1RUU1ZUVhHbHpXbVdDekZDa1M4bTRDZVVBcUozdEhmdm5B?oc=5",
+      "published": "2026-12-05T08:00:00Z"
     }
   ],
   "errors": []
