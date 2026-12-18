@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:34:38Z",
+  "updated": "2026-12-18T16:32:37Z",
   "items": [
     {
       "ticker": "ASML",
@@ -112,14 +112,6 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
       "published": "2026-12-17T19:30:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "68-åring ny ägare till hus i Boliden – för 350 000 kronor",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ01qSFJpSGFVRi11Vm1salJ3QWNSaFJFUmhaYkplZ2NZYkJvQ1lBUDdBaUxIT0t5SlF2Z0RLQUp4d2M1YXJLSC1abFFqN05BLXNxQzhURnNWZ05DQ1BzcnI4dV9FVWJVaHE5TF85SVBienZaOTlxYXFvTElhSGlmRU9mRnFkWFJpOG5ZclB6cF83THZrY0ZCdUt4c3VjWE5fX1pCcFVIbUs5aVRNZFlzQ3EweTZnSUswaXc?oc=5",
-      "published": "2026-12-17T19:04:48Z"
     },
     {
       "ticker": "BOL.ST",
@@ -250,6 +242,14 @@
       "published": "2026-12-16T02:38:30Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Lantbruksfastighet i Boliden såld",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ES016VG0ybmdhWkRRNGRmZDdqOTVocGRVWUtkb0dtQnlCbU5MNjZtVm1QcjBCQ0ZsbUdId1BpNk5td3R6ZnJ6TU1WUE5FblJqVGRWNlRKMGwyWl9CTXVvcFRleE9EZDJMaVJBRkVsWWFFclhsZWtz?oc=5",
+      "published": "2026-12-16T01:26:33Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Alfred Berg Nordic Small Cap ökade 1,84 procent i november - Ambea och ISS bidrog positivt",
@@ -372,14 +372,6 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelAyZDBBa01ZQUFPaU9oUGg1VjhhN25LMllkU25oYkdTSmNpTEcyVUd5Z2JhTWRHMUtlZWlWbUdWcWI1WE1lZ2dKUGhrcFNoVUJkZ1lIdVV1bF9wQXpuR2owUlpzY2RJekVfWkVzMWNpMlAwOTVzVWRhbWJIZUpmZG1LY0lPQk5VV1JQYUhWN3hOUnNIcmdGSg?oc=5",
-      "published": "2026-12-10T15:33:33Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime i Norge: Reduserer med 70 ansatte",
       "source": "Laagendalsposten",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
@@ -392,6 +384,14 @@
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
       "published": "2026-12-10T11:00:03Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelAyZDBBa01ZQUFPaU9oUGg1VjhhN25LMllkU25oYkdTSmNpTEcyVUd5Z2JhTWRHMUtlZWlWbUdWcWI1WE1lZ2dKUGhrcFNoVUJkZ1lIdVV1bF9wQXpuR2owUlpzY2RJekVfWkVzMWNpMlAwOTVzVWRhbWJIZUpmZG1LY0lPQk5VV1JQYUhWN3hOUnNIcmdGSg?oc=5",
+      "published": "2026-12-10T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
