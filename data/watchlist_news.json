@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:56:54Z",
+  "updated": "2026-12-18T08:45:52Z",
   "items": [
     {
       "ticker": "ASML",
@@ -92,10 +92,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML HOLD DRN (ASML34Q.SA) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMS1ILUtkTGc0aTlqdXZpTDNBdE1GWmFlUnMycnk3bUlBVTdycG9yYnNrNXBjUVZsOEdyektlcWI4TEIwZUcxUjA1RDN0X0JJdi11cjE1c0hhQQ?oc=5",
-      "published": "2026-12-17T16:08:00Z"
+      "title": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzZsOTBIbFpKT2ctMHkyaUhuQWJ4VVFjOUhUWjBjc0Rha2hEcEFnVW0talVQMWlsTVM3TnoxR3ZuX3NtazlSdXlaQ3VJUy1PQW8tck9LOXBTTFZ6NXhWVkdvZmwtYVB2ZG1PT1Vnb3lxem9YdlNyZ1pPYThMZHR6aktXRjA2SmRwZ2NGNm9Zc3BRcllxWFU2Z25Paw?oc=5",
+      "published": "2026-12-17T16:07:44Z"
     },
     {
       "ticker": "SALME.OL",
@@ -202,6 +202,14 @@
       "published": "2026-12-16T11:13:41Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Tingsrätten har avvisat stämning mot IB Invest",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GLWYzRkp1ajBMSXFDblVOSVU0ZzZzdDR1VUNISWxnREpmS0hMMy1MWjBpdmd4enE0SlMwMklrcEZJZjRyNkRaRWwycU5fZERHUzVUeERCQ2ZJM09UOHJHTS1WTFU0dlE5ZGV2NnR3?oc=5",
+      "published": "2026-12-16T10:23:37Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -236,10 +244,10 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Jordskalv utanför Boliden: ”Det kan både kännas och höras”",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3FjT0lxWXZ0TlJWQjNZVjc5aTQ1aUY5QkNOQU5zMXk1T3dZVkU5MUR1U0RTMDRPVWdIZmxvZWV1NmFXbnpYWTJBWHptREJPUFB1RXFQZFp2dUg0QmhwWGE3MjFQYWNfT3BURy1rQUxoTTJzMk5xOE5jSDFZbHJHR296b1JaV0dkQkdNZTlkR0F6eGQ3cmFvQ2ZuYXFnVVZRaWgwQ3Nkdw?oc=5",
-      "published": "2026-12-15T20:53:37Z"
+      "title": "Ny seger för Vännäs mot Boliden",
+      "source": "Västerbottens-Kuriren",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YTd0U2NDNHk2MDdQd2Z0cW4xdGJZSXJTX2padEZMNW9VdEJ5U0lRaWc1TzQxcUhQZXFLbzdOekg4WjFoSWdMM3ZoU3BVeW54QnQxZnJyZ2FTbl9ielZvOFBOU19oakh3a2JHZmU0aWJlLURX?oc=5",
+      "published": "2026-12-15T20:47:10Z"
     },
     {
       "ticker": "NDRA",
@@ -378,14 +386,6 @@
       "published": "2026-12-10T17:13:54Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-      "source": "News55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-      "published": "2026-12-10T16:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -444,14 +444,6 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Oslo Børs åpner flatt mens tankaksjer stiger og Kitron faller",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDI3TlVlekFJTFotRjJ1TU1TT2Z6QmlWc1gxdFJ3Z09OREJ0aktoX0VEaWFqZ1AyVjR0OXNXa3l6UXdiTUMxb0dJajNVckpGYWc4anlBdERWSWU0d0s2UVFLRlVOcDMzVFJaSW5SOEpGNE5vSF8zUnRhRFZXejNsaV9USnJoS01DX2RYSkp0OU9FbUdVcVRZSGxzV0M?oc=5",
-      "published": "2026-12-08T08:11:48Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
       "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
@@ -463,6 +455,14 @@
       "title": "Kitron falt etter lavere inntektsanslag",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOd0pTbmplSFZmazNSdy03Ukl3dF9kdXdiU1lRQWpuTk5HbGNXR0NudGpuYV8wYnpUUjVSenFNQk5oM1hkd21lSHZRamJJemVGZnM5NXpwczE2emZqQlhEcUJheDJ2T0UzOG5PNm1B?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang på Oslo Børs – shippingaksjer klatret",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUm9qMVhZX1cxeTViamVQeVhROWFPTFYxQjZINTRMOTZkT0VxSm1POU1YSzFoT3JKRlVFcDRVSk1jWFQtajZZczVEN0ZFLUJKWmF6Y2h5Qlk4dG5xS2R1WDRsbXRqeTNtMHpVR1h0NUkteGgtS1F3Ujl6ZUd5aUZZbWxZenRnQjdqVHI0V1hoYW9Tdw?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
@@ -487,6 +487,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
