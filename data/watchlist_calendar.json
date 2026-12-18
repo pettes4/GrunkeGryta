@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:21:25Z",
+  "updated": "2026-12-18T05:18:29Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -246,5 +246,7 @@
       "financial_currency": "USD"
     }
   },
-  "errors": []
+  "errors": [
+    "Yahoo login: HTTP Error 429: Too Many Requests"
+  ]
 }
