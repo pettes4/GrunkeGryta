@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:38:21Z",
+  "updated": "2026-12-18T06:49:32Z",
   "items": [
     {
       "ticker": "AMBEA.ST",
@@ -8,6 +8,14 @@
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
       "published": "2026-12-18T05:30:40Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding (ASML) Knows What It Will Ship in 2028. That Is Why It Does Not Need to Borrow",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckkzclNwYjdJSTREREJCOEg0OEViUE04OEdXTHBwRk9FVW5pU2dSQjZaalQ5cmNEWElRWlZfZUh3TnNNdEZkQW1nanRCblRhd0F1LXozUEZNSkZhZmJDeXBXSFl6RmN5aFlhYk9FaHRuVThaakFKTGY4TWhnTmZMUzh0WF9OM1RTOTB6T1hfQkE3LUR1WS1lTQ?oc=5",
+      "published": "2026-12-18T01:40:00Z"
     },
     {
       "ticker": "ASML",
@@ -76,26 +84,18 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML HOLD DRN (ASML34Q.SA) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMS1ILUtkTGc0aTlqdXZpTDNBdE1GWmFlUnMycnk3bUlBVTdycG9yYnNrNXBjUVZsOEdyektlcWI4TEIwZUcxUjA1RDN0X0JJdi11cjE1c0hhQQ?oc=5",
+      "published": "2026-12-17T16:08:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzZsOTBIbFpKT2ctMHkyaUhuQWJ4VVFjOUhUWjBjc0Rha2hEcEFnVW0talVQMWlsTVM3TnoxR3ZuX3NtazlSdXlaQ3VJUy1PQW8tck9LOXBTTFZ6NXhWVkdvZmwtYVB2ZG1PT1Vnb3lxem9YdlNyZ1pPYThMZHR6aktXRjA2SmRwZ2NGNm9Zc3BRcllxWFU2Z25Paw?oc=5",
       "published": "2026-12-17T16:07:44Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Wells Fargo maintains ASML Holding at Overweight, lowers price target to $2200 from $2400",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd2lkWGxyT3EtZHpCaTM3TjhMZWtXenRXamY1ZDFOQm9qY19OMzRWajV1RUpBYVlsd1pZVW9aT2wxVnVWVS1tc3RSdzJBS1dEOTZBQ25ZOUNzODl0dGNJSVBPQmNYdFdEaUNqczFfaklqeC1Hc2Y3bHVKVDI1a3dZNjlUbVNhbklaY3Fid082cGJkb1g3MDg2WVBHU0JqQ2N2LU5ZUkpGREhTYmd6dnBfQkVaNDN4cU5Xc3hVbWw5aTNzalJYQ2VobVMzU3FVbDFpcmNWakNRVkllTEljdkxzelVB?oc=5",
-      "published": "2026-12-17T15:06:40Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV Stock (ASML) Opened Up by 4.61% on Dec 17: Facts Behind the Movement",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGMyWjYwS1ZSTjl4d0x2ekdubGpRYkNYT2xWUTlBRC1ac1ZEOTBBNTd1aWNDYUUxdDV3bXpqaFFRYWJGTnVnTTQxNVlUQ3BvZFBRODdwV1pfNEVxOE9QWU9OallHSC1LUHY3X3o1SmFoMmtuRFdaN1p0dnF0N245MDgyckZJT1d6S1RR?oc=5",
-      "published": "2026-12-17T14:47:33Z"
     },
     {
       "ticker": "SALME.OL",
@@ -160,14 +160,6 @@
       "source": "Västerbotten | Folkbladet",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXRhaWVkX1EzWWJWWGtXT1dlWmhtR2lOT0hrWmF4LW1iS0tmcV9NSlVGOTdmTWx6RlBNQkdYVGNUWWQ0RHZDbjlGek5IclJhZVlwWGc1V1dOVFVGcUg3blVMQWhUX3ctdFFXenF3aXRzRWx0UWFScDNnOWpscTMzcURyVlVIWlZfZlN3eHM1STI5TDdBNE00VGFjWlViaTRtczQw?oc=5",
       "published": "2026-12-17T04:05:46Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Apple och Micron i miljardaffär",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1ZWx6VnhNZ1kzd2FVOU92UUoyTlg0d1otYjYya0tNSzhtdXp3RFV5NzdZZzUxdlhMRGpyNFNEcHJNekpWYjlxRmMtRmZGcHBoSExtUkVLYUxSUQ?oc=5",
-      "published": "2026-12-16T23:03:14Z"
     },
     {
       "ticker": "NDRA",
@@ -444,6 +436,14 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
+      "title": "Oslo Børs åpner flatt mens tankaksjer stiger og Kitron faller",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDI3TlVlekFJTFotRjJ1TU1TT2Z6QmlWc1gxdFJ3Z09OREJ0aktoX0VEaWFqZ1AyVjR0OXNXa3l6UXdiTUMxb0dJajNVckpGYWc4anlBdERWSWU0d0s2UVFLRlVOcDMzVFJaSW5SOEpGNE5vSF8zUnRhRFZXejNsaV9USnJoS01DX2RYSkp0OU9FbUdVcVRZSGxzV0M?oc=5",
+      "published": "2026-12-08T08:11:48Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
       "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
@@ -455,14 +455,6 @@
       "title": "Kitron falt etter lavere inntektsanslag",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOd0pTbmplSFZmazNSdy03Ukl3dF9kdXdiU1lRQWpuTk5HbGNXR0NudGpuYV8wYnpUUjVSenFNQk5oM1hkd21lSHZRamJJemVGZnM5NXpwczE2emZqQlhEcUJheDJ2T0UzOG5PNm1B?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oppgang på Oslo Børs – shippingaksjer klatret",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUm9qMVhZX1cxeTViamVQeVhROWFPTFYxQjZINTRMOTZkT0VxSm1POU1YSzFoT3JKRlVFcDRVSk1jWFQtajZZczVEN0ZFLUJKWmF6Y2h5Qlk4dG5xS2R1WDRsbXRqeTNtMHpVR1h0NUkteGgtS1F3Ujl6ZUd5aUZZbWxZenRnQjdqVHI0V1hoYW9Tdw?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
@@ -487,14 +479,6 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
