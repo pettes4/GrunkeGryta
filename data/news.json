@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T06:42:43Z",
+  "updated": "2026-12-19T07:43:31Z",
   "items": [
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
+      "published": "2026-12-18T23:18:03Z"
+    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
@@ -8,6 +16,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
       "published": "2026-12-18T23:18:03Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVhRYU5lbHJId3YwWFY3Nl9sNFJEdkp4cFN6RnZMMTAtZ0hWdTVnWmJYWDdwYWJscGxWRkpHU1BJcjl6MFFzdkgwV1RnWFdDak9RWS05UXo0UjVDaHNNNXdaelZ6M2pjSmYyYWJJakVaNG9sNzNuZU9ZeGJQdzcyRC1JQzhlVGJPWE5CaVpsMlVWMm9pdEotUnhkZUI4QXgxbkh3NnBFLXBOUlk?oc=5",
+      "published": "2026-12-18T17:19:49Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -210,6 +226,14 @@
       "published": "2026-12-16T15:50:17Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Revisorn i Batljans moderbolag får formell varning",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTdOeUhZS0YzUzdMdU02WWVHNUVOd3poM2VtUF9DZlVsMkdNbVYyeEdCRUtmeFN0cEQ5UHBHdkFsVGhzXzFVMW9yTjhuM0N5NDZtTFRBZG4tc1d0d1VRSUc4MmlJT2ktTjNvaXduNmtuTW5HVk9iOF9QcENUY0hIdm1KSFMtVi1JSHJPQWUxcDE?oc=5",
+      "published": "2026-12-16T15:33:39Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Mandatory notification of trade - Protector Forsikring ASA",
@@ -298,14 +322,6 @@
       "published": "2026-12-16T07:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
-      "published": "2026-12-16T05:47:30Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Peter Hermanrud",
@@ -320,14 +336,6 @@
       "source": "Mynewsdesk",
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYkdlanE2d3BEZVN4eTU3dzc3VUVJY20yVXM4b2U1Uk4zT1VRWnFoNmxiMWZQR0h3cFVmV3lxS180d0RPd1FmNkp2OWRJYzkyamQ1dWt4bnlfLWxuZnRwbVFLWC04azUySG5QNGhBdFVjSXB2WGJFa3lqamZsalZxRHE4TzF1dWVPV0o4NWZpc2ptZEVqNDlsN2FaX2pIN2t6MDdILXY1OUFRR3J6VUZJYkRoZVFNLWpjZ0F6VXp0bXFuT0F6R0NaRklfZFo2WWdDZ18yNElhU01vbTZSUFpwRXpGSDhGU25MdHdnX05WT2JBV216MUFGUG8xbW5ubTUwU0d2TThZMHBsX2lsU1hBUUdRTVZld3dicllXbnpBdHo?oc=5",
       "published": "2026-12-15T14:55:29Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Tesla får grönt ljus i EU – aktien stiger",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlJiMmk0MFh4dVV1NkZqWmJ2bVcxQzRJOWFVUGJ3VGFIWjY2MjdhblR4Tm9yU1pZSGxjR1J2V1J0LXlKRXBweHdGNzZIYzkxbXh1MW5pRGhtTzc3SlVzbEU0T3owYm50bEdUTGwwZGxTSWt2T0F0VHdCazZsWkdydnJ3?oc=5",
-      "published": "2026-12-15T11:03:38Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -408,14 +416,6 @@
       "source": "inyheter.no",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTRGcHN0d3RscU5wVEM5TmQyVDZ3X3hsOEtWUFU4TFN4ckVHVG5XSWNGYXpPTUx0a3IySmxWcmpIcWU2QjJvN1VHd2IxVDZqcUpGRXdPQmlLWXp5T3NaQ052M3VuWGdqRVVBbm5hX1Q3QkVEdWt2U0YwRk1keVdPdjRZbXlTZ1d2VDZ1eUt6VU1ucjdVbHlZNVViVEx3ZmFMVUxDcFkwcmdPbEkzOXBwemVXdjR0Z3dVNFpyQ0MwYTlDWUkwRzZJTg?oc=5",
       "published": "2026-12-14T05:44:22Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "SCATEC: SIKRET FINANSIERING OG STARTER BYGGING AV BATTERIPROSJEKT I SØR-AFRIKA",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVZkWWVlQk5nNHlyd3VWQzBaRXc3TTNUS1hmOFNQZmdlRVB1cFhKTWRwUkdNOEl3b051aWEtT2hXemE2M0wtU1FSXzM4eU5kWUJJU2RrTFVfZGtHNk42NzlBdVJrRlB2NGdOZXluajhkQllfWEFURWc5Vkg5NlM0UEtVQXlqZ0VMUUNXanBjZ1FvREhrLTIyVUZZV3QxOGpzYWtKbW9COERLRlNZb1VrMHZPNFFkT3ZkUkdXWVlJempOXzNLaHh6Zw?oc=5",
-      "published": "2026-12-14T05:11:52Z"
     },
     {
       "ticker": "PROT.OL",
@@ -594,14 +594,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnBDdnN0Z25WUXlRVl8tRFJndE9YdTFvdU1mSmxxaGVpa0ZYY1ZFcXc2Uk9pSmFXS1hQSGg3YmpjQ0RyaUdlNE9BVUwzMW1VR2R5M2dVbGxndXIwakxwemRXeVdTY1FRbmNJckZEXzRGSEdZMS1icUxEVmpscG1lNjlPZVFtR05lX0VZelM5Qk9SS25RYWdsaW9TVDZGZHVseFgtT0ZVcXVPZjRCQTdWeW1nMjVCWmVyNFZxMmx3RDh5czA?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
@@ -615,6 +607,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Vibrand-forvalter Jacob Teigland anbefaler fire aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXZjX1dEcG4tVG9QWDQtSm4tYXQ4X1NLR1lfNXRTQ01PT2MwYTVZNW9Nck1Qc2l1V19JU2YtMUFoZ0taUWVfSnc4XzJmdjBJekF3LURSdm90OW4wMHI3UE1rNFR3QzZtTnZqRUZVWUJpVEF4WDgxN1FTM3h0b2JsU0pzU3JoQmh0QlVFcG0xWDd1NmVMSkJXenVkMnJfMnhTMTdQZkFCMVBiaTJP?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {

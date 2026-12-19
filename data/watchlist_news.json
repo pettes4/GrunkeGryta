@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T06:42:56Z",
+  "updated": "2026-12-19T07:43:45Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Nvidia Shock Puts ASML Stock And AI Data Center Hardware In Focus",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZnlLTzFkNlZRSUhkaE84bHdreHlYS0hyakFWNHpQczlmeGc4ZVNGNTZuWlVYUV93RXU5S2lUVHhmc0NOTm5GSmFscUtFZmwtaXlfWTJrRi16SUZIY3VpamRWQVgwZTlzcFM1UURfTG9aSUk2WnN2T1hUa3MxQlZ4MEJVR3N4R1oxbjU1Qmx5aXRjOEhLcUNldVBOOWZXWHZGTDVTSkRxSjRIaHgxaC1GUlUwUFJlNnlrb1FQX3doNVVXR3ZiVEZlaUtSbGVSX09OSERSZS0wNktPTXJi0gHiAUFVX3lxTE9lajltNXdJV3BiSWJ5aEpNTTg3T08yWi1sU2VkRHRwYXZwRC14RC1rWEJBM2dLV1RoNXFFSzFMakQ4cXpRZFFwcFN4OWkzRkQ5QVN3RmFzUk9mcnZsZW52LWFELTZERC14dkJUcGpWbWFnXzhQVVBrN0I0MVd5bDNfRE51TDBJTG5mUlBLRjQ2OExvelRQSDNWdlJpU19jdzY5SU45TzZ2S0hLNEJwQ1M4ZExxNWVXU2lleFVJQ0xhVmpsZWVESkhhZGtJZWdVbWF4QlktOEVtZ3h0YTdKOTFJT0E?oc=5",
+      "published": "2026-12-19T07:12:11Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -48,14 +56,6 @@
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDg3V1N6cGxXcmwxV2c0YWZWSFlKRWdSamJ0YnVxa3V0Skw3eG1RZ294LS1BU0NOUEIwTTJoUDByTzlpN2U2VVZ2U1JWRjQydDl3TXg4M2VPSVFFb3JyZWtzanhXb09vZ2ZTNVZjQ0tGY3g2NWlMX3RYV0pWUnhYSU5Ial9hYjhJX1d2V0E0UU5ESFBWNGY0ejFfVUFLRmtr?oc=5",
       "published": "2026-12-18T19:00:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Jordskalv utanför Boliden: ”Det kan både kännas och höras”",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3FjT0lxWXZ0TlJWQjNZVjc5aTQ1aUY5QkNOQU5zMXk1T3dZVkU5MUR1U0RTMDRPVWdIZmxvZWV1NmFXbnpYWTJBWHptREJPUFB1RXFQZFp2dUg0QmhwWGE3MjFQYWNfT3BURy1rQUxoTTJzMk5xOE5jSDFZbHJHR296b1JaV0dkQkdNZTlkR0F6eGQ3cmFvQ2ZuYXFnVVZRaWgwQ3Nkdw?oc=5",
-      "published": "2026-12-18T18:52:23Z"
     },
     {
       "ticker": "BOL.ST",
@@ -138,6 +138,14 @@
       "published": "2026-12-18T07:15:06Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T05:30:31Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
@@ -170,12 +178,12 @@
       "published": "2026-12-18T01:01:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Too Late to Buy ASML Holding (ASML) After 5.0% Rally?",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY25JWHl3OXBvdkZwckZJSVdtZFRXMEYxTTFCWjA0QjdlLU5UaEcwLUg0Z3RlS2tDRGJFNG05QW9WNFExTzVjQlFkaFd1ci1nbHd1N3pPNURlcVNpbk5SZUZVU0ZnNjZMZlBOT1I4UlBweEx3OS1nY1BQbnRYRW9sb1RnVExQRVBQd0NRNkRVdUw?oc=5",
-      "published": "2026-12-17T22:33:22Z"
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "DiaSorin S.p.A. (DSRLF) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U1VRRnFVT2lXVXhaS3M0UklteUFFdTJueEtnbVRJMkltcTNYZllvc252aUdoUnp1d3R0VTdId3prMzd1TzBGTjdYSmpyRk5rb0U0TTZGRlh3aEUyeEpNejY5dw?oc=5",
+      "published": "2026-12-17T21:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -200,6 +208,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
       "published": "2026-12-17T12:21:43Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "EFN köprekommenderar Boliden – ser utrymme för god vinsttillväxt",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUTUySG9XU2hLZjJmRWtlVlM0M0tHemplcGU1bndSbmktQ1AtbGJBajFaX1ZBZ3NNamFOVmlpWDdsdlVqWW1ReU5MU1lEX0R6X1I2UHN3LWRBYXdlXzRvV2VSWEdrcndVSXBsVFF1Y2pzR2dOSUpscnE4YmVDUkdHSEFEaW5HaEI2NUVQZlZXaFZyUy1uR1lpdUJLZw?oc=5",
+      "published": "2026-12-17T05:57:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -440,14 +456,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T08:00:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Humanoida robotar utforskas för framtidens omsorg",
-      "source": "Cision News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGoxbTNiT0dscFc5b2lpdWxyd0NJREJ6SGppU25PZG5tdU9oQXJRRWJnUHJ3MDNPMEozSnQ3YTRlNkt0OTlHYmhiVE40NVVmXzBvek9oNjJWRGNNSTRsdHpsaXc5Z0NiMXBMMV9HT0x6TEluZ1VOc2pRNzVYQWNyMXFtQUwyUEFNV2o3SDV6VFNhLUszc1R5MA?oc=5",
-      "published": "2026-12-09T07:30:00Z"
     },
     {
       "ticker": "KIT.OL",
