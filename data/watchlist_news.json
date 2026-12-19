@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:36:58Z",
+  "updated": "2026-12-19T14:28:30Z",
   "items": [
     {
       "ticker": "ASML",
@@ -16,6 +16,14 @@
       "source": "Sveriges Radio",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGNvc05aVmZwWGozSmdLLUs4a0F0TTF2WTFQRzFmYktUcE9icjFfTFExQnNmcFVueGUyWHJGVWtlaFhuZVFXRHROejNJT2laeGJIQmNXaDBSMTR4THcydDRPYzQyeGlmS1ZpV3JsbFN4S1MxWVJORmxxSHd4X3gzUU4tNjlWZ1FrYUl5UlVaM05JZG02VGlndmplbVdVUFE?oc=5",
       "published": "2026-12-19T00:22:05Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
+      "published": "2026-12-18T23:18:03Z"
     },
     {
       "ticker": "BOL.ST",
@@ -48,6 +56,14 @@
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDg3V1N6cGxXcmwxV2c0YWZWSFlKRWdSamJ0YnVxa3V0Skw3eG1RZ294LS1BU0NOUEIwTTJoUDByTzlpN2U2VVZ2U1JWRjQydDl3TXg4M2VPSVFFb3JyZWtzanhXb09vZ2ZTNVZjQ0tGY3g2NWlMX3RYV0pWUnhYSU5Ial9hYjhJX1d2V0E0UU5ESFBWNGY0ejFfVUFLRmtr?oc=5",
       "published": "2026-12-18T19:00:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Jordskalv utanför Boliden: ”Det kan både kännas och höras”",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3FjT0lxWXZ0TlJWQjNZVjc5aTQ1aUY5QkNOQU5zMXk1T3dZVkU5MUR1U0RTMDRPVWdIZmxvZWV1NmFXbnpYWTJBWHptREJPUFB1RXFQZFp2dUg0QmhwWGE3MjFQYWNfT3BURy1rQUxoTTJzMk5xOE5jSDFZbHJHR296b1JaV0dkQkdNZTlkR0F6eGQ3cmFvQ2ZuYXFnVVZRaWgwQ3Nkdw?oc=5",
+      "published": "2026-12-18T18:52:23Z"
     },
     {
       "ticker": "BOL.ST",
@@ -210,14 +226,6 @@
       "published": "2026-12-17T05:32:36Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Hus på 135 kvadratmeter i Boliden har fått ny ägare",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTk2b1BGUnN1Q0VQb09IZFk1TGVFQmxTMFVra0pLamxZX2pBRHZPTjcwRnN1Uzd1VVozN2RLdVdsZllMQVFPMlFpVWpPTDRsRzhlQVNNNDBUcjVYUGxNLS1yZmtpVDRzLUdkOVdpLUZ6LWVGaHU4a2tuMUFlU1ZtTk90d0J3OFdOTENsMzg4WQ?oc=5",
-      "published": "2026-12-17T05:07:12Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
@@ -264,14 +272,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1fMk5yYVFPWGJMalRXaFB3bFhPWHZWOGx0TjN2aHh2bjNjVzdZck9WbFU2aFllMjRWc21ZakhYWDhuTkJLTWpEM0xRbTI4V1ViakJPZXFLM1ozSWhhaG5EQlZoeEdiU1N1bUMwejUtZE96SFhWa241LVVndWVNaER6ZUdvekpJd0ljanFyZEJBcGJLZ2FIRDZFekxCcGtOOXIwblRMWnRWdTRuQ3RTT3RuRF9LZjFMOXRfMXJYUlE5YzhqWno4YzBn?oc=5",
       "published": "2026-12-16T06:03:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
-      "published": "2026-12-16T05:47:30Z"
     },
     {
       "ticker": "SALME.OL",
