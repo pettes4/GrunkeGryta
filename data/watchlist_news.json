@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:29:27Z",
+  "updated": "2026-12-19T22:26:24Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -242,6 +242,14 @@
       "published": "2026-12-16T22:17:42Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-16T20:40:03Z"
+    },
+    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
@@ -482,14 +490,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
-      "source": "NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
-      "published": "2026-12-07T21:24:06Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
@@ -506,17 +506,5 @@
       "published": "2026-12-07T08:00:00Z"
     }
   ],
-  "errors": [
-    "AMBEA.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "BOL.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SALME.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "4ZT0.SG: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "KIT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "PARB.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "DDRIL.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NDRA: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "ASML: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "KMAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "AUTO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
-  ]
+  "errors": []
 }

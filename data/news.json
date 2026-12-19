@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:28:05Z",
+  "updated": "2026-12-19T22:26:11Z",
   "items": [
     {
       "ticker": "NELLY.ST",
@@ -122,6 +122,14 @@
       "published": "2026-12-18T10:03:51Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Uppgifter: Riskkapitaljätten vill sälja delar av Visma",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNakNyX3ZJVEpsRUZtdnNwdTRIOXBXV1RzdXhRQmJKZ01SR0kzcV9KQ1A4RkpmUzVxSEpZc3JFRV8wNURvcGc1MGtkM19vUlNtMHk0R2sxZFBDR0piT3B0LUtzanZYNE44TEJzWDkxWGVRLTN1R3AtZWppQVJpV2JyQk5SbWFuNnc0ckJZUXhwc0xldEVh?oc=5",
+      "published": "2026-12-18T09:52:46Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
@@ -226,20 +234,20 @@
       "published": "2026-12-16T21:17:45Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-16T20:40:03Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
       "published": "2026-12-16T15:50:17Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Revisorn i Batljans moderbolag får formell varning",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTdOeUhZS0YzUzdMdU02WWVHNUVOd3poM2VtUF9DZlVsMkdNbVYyeEdCRUtmeFN0cEQ5UHBHdkFsVGhzXzFVMW9yTjhuM0N5NDZtTFRBZG4tc1d0d1VRSUc4MmlJT2ktTjNvaXduNmtuTW5HVk9iOF9QcENUY0hIdm1KSFMtVi1JSHJPQWUxcDE?oc=5",
-      "published": "2026-12-16T15:33:39Z"
     },
     {
       "ticker": "PROT.OL",
@@ -426,6 +434,14 @@
       "published": "2026-12-13T14:01:55Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "”Hitster” väljer rätt väg i sin Mello-version",
+      "source": "Dagen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjE3c0Z1UU1jYWpLT3hPaGs5UTRiQ3hsM0NGbzRsUE1mU09VX3RSVTJibnI5LWgwN1V5dFFSbGpTcHhaMXM3ODhuWXpwWTg2NEJhamNxV0huUlZjT0dpU21RY2xoNFR3UGZiZ3JEekRqVmU0QVo2eFFDa3JsSUNkSGdtcHB5eUJodFpz?oc=5",
+      "published": "2026-12-13T04:00:00Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Nytt milliardprosjekt for Scatec: – Et av de største i Afrika",
@@ -586,14 +602,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
-      "source": "NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
-      "published": "2026-12-07T21:24:06Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
@@ -618,14 +626,6 @@
       "published": "2026-12-07T08:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Børsgruppen USN til topps",
@@ -634,18 +634,5 @@
       "published": "2026-12-06T08:00:00Z"
     }
   ],
-  "errors": [
-    "ASMDEE-B.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "ATEA.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "DFENS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "KMAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NELLY.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NAS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "PARB.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "PROT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SCATC.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SMOP.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "STRO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "VAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
