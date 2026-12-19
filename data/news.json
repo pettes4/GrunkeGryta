@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T05:30:41Z",
+  "updated": "2026-12-19T06:42:43Z",
   "items": [
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
       "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
@@ -12,18 +12,18 @@
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
-      "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
-      "published": "2026-12-18T12:39:00Z"
+      "title": "Stålproduktionen fortsätter öka kraftigt",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUV9GQ0dLYmk0RGlrRFo1YTg2Y0dsMzlNZGdHOFBkaU1UNExmWDJkZ21yRnkwUW9jbll1dURfa2JoRnJ5U2J0TnN0cGtKTzF0RW9uclROb0JTaHQ1aG1JNHhmR3JOR0czeng0ZnNEY0VPMmo0b2JUN1NXd1plUVRXM0dXMA?oc=5",
+      "published": "2026-12-18T16:42:07Z"
     },
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
-      "title": "Misstänkt cyberattack mot Polisens leverantör",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWJEXzhVbElaSHE5U2NqdVEwckNwdnhWMUZYd2tNZmxzUWF1cFJERmRCN2M3RjJmLWdIanVUMmFueWpqY0FQeUpMbjF0dlNld3dVdTh4NHpXcTJ6VEtuUWNBOWlLdXpWc21DUHp1Q0V0dTAwZmlXVUE4SFNtM1p5OW1ESG13YS1UVXc?oc=5",
-      "published": "2026-12-18T12:27:50Z"
+      "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
+      "published": "2026-12-18T12:39:00Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -58,6 +58,14 @@
       "published": "2026-12-18T11:43:21Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Rutger Arnhult fortsätter köpa Corem-aktier",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEJrM2VYa3c5NXVZT0JxY0xWQ29XYzVDMWthN2tjRlViTHV2ZFJJT2V0bENhOGRVRXNTRHE5VXNOOW5yX0tONzB2Wl9YVGtwc2xKN1cxTWR6YlVSRV9mN1Bxa0w0SWo1NjNwX1BzOFZwYnk5UjI1RVFCTU0yQkRoX2RfVVFmMG8?oc=5",
+      "published": "2026-12-18T10:54:56Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
@@ -70,8 +78,8 @@
       "name": "Fjord Defence Group",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
-      "published": "2026-12-18T10:06:42Z"
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wcTVIaUduSWJhclFxb1hvRDJ5VG5XQjlPNHhRd0ZzTHhNd3kyOFdFQktrSGotUE9aREVFVnZvSlFvaHdhUWVSS2pzNDRRUQ?oc=5",
+      "published": "2026-12-18T10:09:56Z"
     },
     {
       "ticker": "STRO.OL",
@@ -290,8 +298,8 @@
       "published": "2026-12-16T07:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
@@ -336,14 +344,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T10:09:34Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Nelly Group appoints Josefin Dalum as interim CEO until Lars Gezelius takes office",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmNxUjNXSllqZzJ3MUZVSHdWNVVNbG1xZFBXcGZxSXJURjF6SExydXNOaHAwVllya1lZbUtYLWJmZDQ5UzdCaE1rQWhuLW5Td0d0OUd3SjRQa1VNM2UwZ3dpdWdWTE1VdUZTY3VMUGF4TmE0NjJyTGlWbzI0M3hoU0U4U1kzVVI4TTc5Q0FaNjZtQWhGMGFKU2ZxUGhvTUY3aTdzYlVXQ0hQYTRNdDBSZ0dlb1dmMkNFVEpvcg?oc=5",
-      "published": "2026-12-15T09:41:15Z"
     },
     {
       "ticker": "NAS.OL",
@@ -594,6 +594,14 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnBDdnN0Z25WUXlRVl8tRFJndE9YdTFvdU1mSmxxaGVpa0ZYY1ZFcXc2Uk9pSmFXS1hQSGg3YmpjQ0RyaUdlNE9BVUwzMW1VR2R5M2dVbGxndXIwakxwemRXeVdTY1FRbmNJckZEXzRGSEdZMS1icUxEVmpscG1lNjlPZVFtR05lX0VZelM5Qk9SS25RYWdsaW9TVDZGZHVseFgtT0ZVcXVPZjRCQTdWeW1nMjVCWmVyNFZxMmx3RDh5czA?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
@@ -616,14 +624,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnlvaGlwMDJ6R3RRVjBDTVVXVkxSNXFIOE5LZnVRUnZvVFRsckI5UzlPMXZIakp6RGNUUDJmc0ktdFo1YTFxZXY5dWJNaFpXUDhmalF6T1hRRmRQXzQ1Z1JkOGppcURTTGFyWW5zVkhFRU14UEwzTHJaaDZvTWktRHNTMHVvdw?oc=5",
       "published": "2026-12-06T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Norwegian-sjef Karlsen om Ving-oppkjøpet: «Går det i dass, går det i dass»",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1RpcjRnckxWX2JVMXQxVEd2Sks4NXljek55a2NybFJLbm9CZjhiZEtmMVRkb0lpX25INVNGRkRScmg2bldOVlhBUEJ3QUNPMDFQQWFWYjNwNVF2MTZYLTVBTVFxa3pNb1gxNkRGVFdMUVBxRGxuVWxsREhlRXZBX3dkaFJmYk5SdHpPRllfQXNHTXhDeE1vNE1TWi1DY1RqUnNvUnNrY3BXZ0NBNEcybGdmQWlpMDdzWGNaOGZiZy1iUjFQYkluVVRVOHFzdw?oc=5",
-      "published": "2026-12-05T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",

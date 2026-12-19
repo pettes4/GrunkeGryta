@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:31:15Z",
+  "updated": "2026-12-19T06:42:56Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -8,6 +8,14 @@
       "source": "Sveriges Radio",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGNvc05aVmZwWGozSmdLLUs4a0F0TTF2WTFQRzFmYktUcE9icjFfTFExQnNmcFVueGUyWHJGVWtlaFhuZVFXRHROejNJT2laeGJIQmNXaDBSMTR4THcydDRPYzQyeGlmS1ZpV3JsbFN4S1MxWVJORmxxSHd4X3gzUU4tNjlWZ1FrYUl5UlVaM05JZG02VGlndmplbVdVUFE?oc=5",
       "published": "2026-12-19T00:22:05Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
+      "published": "2026-12-18T23:18:03Z"
     },
     {
       "ticker": "BOL.ST",
@@ -32,6 +40,14 @@
       "source": "UrduPoint",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODFVNGhpOHIyRWtjbTNMZEFRajdQMDBaaWc1a2ZISG1TVDBYenpsWTBmYVZPb3NkS0s1aFFZV3BvQkdaOG9tb0cxYkk3RkpGNXlrU1pmbjFyQm4xbDhVZDFDVHVnS1F6dzh3R1R4OGdBVmxNQ3M4eWk0QVE1RWdvaDNHU21uU0Zzckk3WFk1d1ItUXFVUDBrWW5kYWtxSDdU?oc=5",
       "published": "2026-12-18T19:45:11Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Satsar allt på MMA – lämnade Boliden för Allstar gym",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDg3V1N6cGxXcmwxV2c0YWZWSFlKRWdSamJ0YnVxa3V0Skw3eG1RZ294LS1BU0NOUEIwTTJoUDByTzlpN2U2VVZ2U1JWRjQydDl3TXg4M2VPSVFFb3JyZWtzanhXb09vZ2ZTNVZjQ0tGY3g2NWlMX3RYV0pWUnhYSU5Ial9hYjhJX1d2V0E0UU5ESFBWNGY0ejFfVUFLRmtr?oc=5",
+      "published": "2026-12-18T19:00:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -122,14 +138,6 @@
       "published": "2026-12-18T07:15:06Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T05:30:31Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
@@ -194,14 +202,6 @@
       "published": "2026-12-17T12:21:43Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "EFN köprekommenderar Boliden – ser utrymme för god vinsttillväxt",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUTUySG9XU2hLZjJmRWtlVlM0M0tHemplcGU1bndSbmktQ1AtbGJBajFaX1ZBZ3NNamFOVmlpWDdsdlVqWW1ReU5MU1lEX0R6X1I2UHN3LWRBYXdlXzRvV2VSWEdrcndVSXBsVFF1Y2pzR2dOSUpscnE4YmVDUkdHSEFEaW5HaEI2NUVQZlZXaFZyUy1uR1lpdUJLZw?oc=5",
-      "published": "2026-12-17T05:57:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Sveaas helt ute av Instabank – ga 20 prosent rabatt på aksjene",
@@ -264,14 +264,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1fMk5yYVFPWGJMalRXaFB3bFhPWHZWOGx0TjN2aHh2bjNjVzdZck9WbFU2aFllMjRWc21ZakhYWDhuTkJLTWpEM0xRbTI4V1ViakJPZXFLM1ozSWhhaG5EQlZoeEdiU1N1bUMwejUtZE96SFhWa241LVVndWVNaER6ZUdvekpJd0ljanFyZEJBcGJLZ2FIRDZFekxCcGtOOXIwblRMWnRWdTRuQ3RTT3RuRF9LZjFMOXRfMXJYUlE5YzhqWno4YzBn?oc=5",
       "published": "2026-12-16T06:03:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
-      "published": "2026-12-16T05:47:30Z"
     },
     {
       "ticker": "SALME.OL",
@@ -448,6 +440,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdpeWZ2dGo3bFFWaVgyUi1YTjkxV2k4eXI2bWpPQ0s1a1JQdkRMUGFDSmFNY1MtSnd6RVVMOTE4a3RUWE5Pa0dkV244WE1HSVN5S0ZEM0NXVi1oakwycVpocnlfaFpMUm85azBEQ2I4V3ZNVWJ4cXRtQmVGQVJXZUg1aWI2b3Qza2NhMUotSQ?oc=5",
       "published": "2026-12-09T08:00:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Humanoida robotar utforskas för framtidens omsorg",
+      "source": "Cision News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGoxbTNiT0dscFc5b2lpdWxyd0NJREJ6SGppU25PZG5tdU9oQXJRRWJnUHJ3MDNPMEozSnQ3YTRlNkt0OTlHYmhiVE40NVVmXzBvek9oNjJWRGNNSTRsdHpsaXc5Z0NiMXBMMV9HT0x6TEluZ1VOc2pRNzVYQWNyMXFtQUwyUEFNV2o3SDV6VFNhLUszc1R5MA?oc=5",
+      "published": "2026-12-09T07:30:00Z"
     },
     {
       "ticker": "KIT.OL",
