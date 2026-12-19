@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:30:19Z",
+  "updated": "2026-12-19T20:28:29Z",
   "items": [
     {
       "ticker": "NELLY.ST",
@@ -224,14 +224,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
       "published": "2026-12-16T21:17:45Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "STRO.OL",
@@ -594,6 +586,14 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "published": "2026-12-07T21:24:06Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
@@ -615,6 +615,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Slik tjener investorene på datainnbruddsbølgen (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThRd0pyek4wWFBuYTR4d1hhVXBFZ041Um80aWxsOUd3aVBfX3RmakdUQjhMVDJkWm9sTEtGb1BDTFRDdzY2eG5pYUhmNWZTZXNqLTNCSjNLNi16Nk1CN2RWNWw1N1JCMnU5VkFLVng4WGgwbUNwb3hweUU3STUxWTFYc2pUNkpzeTlVTml6Uk9BSjUxbnN1WXJhbWJfT0V1bXpBTktWaXRWYjd4TFByWnRHM290bWstYjV6S3BQendUQ2p1M0diRjZIZw?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {

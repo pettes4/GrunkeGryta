@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:30:33Z",
+  "updated": "2026-12-19T20:28:43Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -194,6 +194,14 @@
       "published": "2026-12-18T01:01:00Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "DiaSorin S.p.A. (DSRLF) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U1VRRnFVT2lXVXhaS3M0UklteUFFdTJueEtnbVRJMkltcTNYZllvc252aUdoUnp1d3R0VTdId3prMzd1TzBGTjdYSmpyRk5rb0U0TTZGRlh3aEUyeEpNejY5dw?oc=5",
+      "published": "2026-12-17T21:00:00Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Demografisk trend talar för bolaget – vi säger köp",
@@ -232,14 +240,6 @@
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE4yQV91OWJkZS1ULUhzWVVmeUlwdjlBUVdHX3V4SXZIXzdha09ER2U5NHR0LWlwdHJCNkFTN2dMb0lIMjFrakpGMmRfbFJMYW11Y0lydGxKQU5hMlhwT09VOW9lRDlsMFlvNTFqV0Y3WnVCdUFhcDhUZFE0RkUwUlpMc3lzTzYyZF81T0R3RkE5cjZO?oc=5",
       "published": "2026-12-16T22:17:42Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -480,6 +480,14 @@
       "source": "Gjengangeren",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "published": "2026-12-07T21:24:06Z"
     },
     {
       "ticker": "PARB.OL",
