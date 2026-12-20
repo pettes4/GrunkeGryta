@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:42:42Z",
+  "updated": "2026-12-20T19:36:31Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -90,14 +90,6 @@
       "published": "2026-12-18T12:39:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
-      "published": "2026-12-18T12:37:26Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Stålproduktionen fortsätter öka kraftigt",
@@ -128,14 +120,6 @@
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SR01NcllndS0xTkpVVTBycXVQaThENG5PbXF2RDM4N2t5YkFHR1NGZ2xxMzEtNXFkSnFER2ZEaElaTENkUHRQTG9DUzBsRGZ2T1M0dDlIU2JGYldPX2RtMlBidi1NVFV6MjRySGpQOHA?oc=5",
       "published": "2026-12-18T11:43:21Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Volvo Cars säljer fabriker för 6 miljarder",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EM25naG9OVndqUTl0MGlOSDM5Ym5mYUtiQjM0NUt0RXNQSmUzOFJ3S2d5NUItS19YWWZzdnF2WmFaMkJkUHNGZkFuMVpOdXFGb05WaGEwZnhfaExSZklyOGlTTHJWZlV0SVR3S09ZbjNySFdUM1JhTm5jWlA?oc=5",
-      "published": "2026-12-18T11:29:58Z"
     },
     {
       "ticker": "VAR.OL",
@@ -194,14 +178,6 @@
       "published": "2026-12-18T05:00:14Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "DN mener: Mette-Marit fikk feil råd (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTFWXzdGaHZsd0o4YmJvLUZjTXF5UUhJLW1uUThEUDVSTE9KUVZnMUktMV9HRFJvUl9tLWZTeUN3Z0dncmNxNHhiU3U3WU5sVDNXRUQwRmdtejhrM192SEJiS1dRRWtYbGF2d2ZUcGZiZlBCWE42S1owc3NRVXZ0ZTJqaHB0d3Bqa0R1eVlXYXk5YU9YU1VHeDEzZTlNOVJlZ1Y1T0c1OFVWUQ?oc=5",
-      "published": "2026-12-18T00:16:00Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Fredly er ute av Vår Energi",
@@ -216,6 +192,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQTFZNGxnVTU2UUVuWU90VEttZ0xTNEp0SUs0SUpJNEtaN3l1aTQ4Qkt6aElGVHA0VFpISHA4aTJyTHljdjN4TTkzZzZSOWFqQ3kwdnRXWnVva25ERmNtNmVWbS02QVlXZGlENGRKUFZTWUpwc0h5Y3lrRmR0UnN1RjdwR2g3dTllbjJnQ3JIdGJOMUpkTGFEbEVkcWw3MjdLVE5sNTlKQ0Q0MzlzYlZlYTFLeWNySGxvWHJWUDhwQ0dDOHd1NmZRcUVTZk9JR3VEbW1obzZCNENqeC1iT0o2SEM1akIzRlY1b2Y1eERDMklGVWg3bGdfbkJBSzhLZ0pMZWN4WDY5azJsVy1xNmd1V0gwbThHY0Ztb3ZjdUVuelNtS1p0UXluN19iSGx5Rml2c2dfYmdiT1VPLXZfRUFJWUhObTdkZw?oc=5",
       "published": "2026-12-17T12:41:25Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "PARB: Rentefastsettelse",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
+      "published": "2026-12-17T12:21:43Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -240,6 +224,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
       "published": "2026-12-16T21:17:45Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "STRO.OL",
@@ -322,6 +314,14 @@
       "published": "2026-12-16T07:00:01Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Trump om Huang: Hård behandling kan få honom att jobba för Kina",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMG5xNVI3Vi1Xc1JPcWRmeGVXM2RydjdUZk1Bc09KeXJucThKc2pRSHNVaDcxZnVCZ0xObUlBZVczeUhiaHRaT0hrR21tT0ppY1h1V2V2UG9oUjFMY0NqdDFDcG1XMDlya1NsRGc4OS02aHhrd0dETTJhUEI3YTF5Qll4RWVHcGFfdDFYc1BQQzlfUFVJcjJwNVpjR2hXZERp?oc=5",
+      "published": "2026-12-16T06:29:31Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Peter Hermanrud",
@@ -344,6 +344,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T10:09:34Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence Group ASA - Fjord Defence AS signs NOK 140 million framework agreement with major European NATO nation",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQR2xUM3ZIcWJsalowUi1qOEZYNEtrU1ptY29VQ01BbGdvNzVTYVoxUWhXSl9pcGp6VnBlZlpjNUNRN21GQTByclFNX0NILXNHY2p4U25tZldoYWRuX0J3Rmt4R0ViX3hiQ1pJOXdNZ3NPWWRUdHlWTGZBUWRSOTNPdUpYQkhfQ29EcVhUaXBSMU8xRVJjZExlejFLVGVmdlIwWFFQMlFNWV9QcE1MTkVpU3p5dlhWbGVNUFFkYlMzUkJEUFJiQjhENFVZRHRKQ25qLXZJenZoZS10UEhuVEJtVHhRNDVpdHBPSEgyLU5xYTYtUURQdzNwcllMV1lXdkNFekY1STc0LVNFTGpJckphbUpvV01BM0FHQWhEOFJGRUFjZ1hvV2FwSndJQWY?oc=5",
+      "published": "2026-12-15T10:04:12Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -376,6 +384,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Veckans vinnare - Vecka 50",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5GRGZqeF9IeFVhNHp4OGFiMUxfcGRfZFFySTlRQUdwa01DTGdqQTc5Ym1rSjF4WmNpOVY0cEVVQU1PdXJHNHp5YUVfQ2JvRkxsTElYOGhCdmpqN3g5MUdoSmJnWVA3QWw0bGgxankzeVE5RGRJcHNBbnY4Z3BxOTV1dHZHV3hRYkNIUWlB?oc=5",
+      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -562,19 +578,19 @@
       "published": "2026-12-09T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Nordea roper kjøp på Kongsberg Maritime, noe som sender aksjen til værs. Oslo Børs stiger 0,3 prosent.",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk9vSG1nQVo1VWt1TEl4QjU5OV8zbXY3ai1hUXU5UkxXZ081OEFrbXU2ZjZMN2V1c3UwWmcwb2Npc3NDQWVVNG9qZU5sSmQ1eDZlSzF0bElZSEwteHUwOWVmWE5hdHVGaUVMNXlSRW9rdU9BaHcyY0t2YlFGUGZvYk9JYlFSX0NSUThLQnhZbV9aMDRPM2YyeUdPUk5kTldrRjFJTndIVlRUT05sSmRPR2NiSWdkUUZreXBpQzdONXNEaVRrODVqQnFiR0pycVR6YUZUcS1CWlRtXzIwbzdmbQ?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Förvaltarnas fynd: ”Spännande läge att få bra betalt”",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IaG5pNVJ2R3p2Z19SU3hFa3pIM0lxWjlNTnVlSDk1WXZ4OXpNdVRFd2hMZ2pGNlhBaUFJTWRuOTlFXzczLVBwQW9sS2xvdXJyR1M2NWlfVS1NakxsMllmOS02VHd6SWVQam1KQzJteGM1X2c?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
-      "source": "Gjengangeren",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
@@ -610,14 +626,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
-      "source": "NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
@@ -628,9 +636,9 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
