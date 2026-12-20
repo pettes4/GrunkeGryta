@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:36:46Z",
+  "updated": "2026-12-20T20:47:58Z",
   "items": [
     {
       "ticker": "ASML",
@@ -8,14 +8,6 @@
       "source": "Stock Traders Daily",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcTFVWHp6cWdSRHF2XzBIR0R2dEp5Qi0zV3VGSmFsRGpTWGgzdlNRdmRaRUYxbmxLUTgzano1ZkI2M0VjVjZ6cnJnYVFkc0lDVFlNRUV0M3VYbHJZWm9qQUVUaFFMeUFtYzRMQ0FRRnUxUXgzYXhnZUFVVkVVVnR6NnlMWFBmNDBDLUhyOUxXQzNLbDVBSFlVY1dBbWJ1Um01T1RwaXg1RktBVlJOUUVOSWhCeDJza3NTT1YzdV9GSUhWUFBuY205Ykh5cWFCNk9w?oc=5",
       "published": "2026-12-20T16:40:02Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Låsesmed vil slå boligprosjekt konkurs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
-      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "PARB.OL",
@@ -34,12 +26,12 @@
       "published": "2026-12-20T10:09:05Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV Tokenized Stock (Robinhood) price today, ASML to USD live price, marketcap and chart",
-      "source": "CoinMarketCap",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdk12VmlINUU2UWJFR3A1S1dfR1dqU2lXY0lpQWFLSmlnZE51ZnFfcWhIU0hsQXdDUU9pUWlCRTlBTzhzRHIxd2loZ2stR1Y2N2FHV2JRcThpWEIzRFRUS3RuZUZMYkdRX2c3YVJvSTZuU1N3bFFuRGhuN0d6N2JveGw3Mnptdw?oc=5",
-      "published": "2026-12-20T08:27:07Z"
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Varsler mer uro i markedene rundt kunstig intelligens (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5",
+      "published": "2026-12-20T09:10:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -47,7 +39,15 @@
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T01:04:00Z"
+      "published": "2026-12-20T09:04:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Tokenized Stock (Robinhood) price today, ASML to USD live price, marketcap and chart",
+      "source": "CoinMarketCap",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdk12VmlINUU2UWJFR3A1S1dfR1dqU2lXY0lpQWFLSmlnZE51ZnFfcWhIU0hsQXdDUU9pUWlCRTlBTzhzRHIxd2loZ2stR1Y2N2FHV2JRcThpWEIzRFRUS3RuZUZMYkdRX2c3YVJvSTZuU1N3bFFuRGhuN0d6N2JveGw3Mnptdw?oc=5",
+      "published": "2026-12-20T08:27:07Z"
     },
     {
       "ticker": "NDRA",
@@ -104,6 +104,14 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:11:30Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ENDRA Life Sciences Inc. (NDRA) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3WnN2dzNncFdvRjN5X0l2WWY2ZGU5RTBfdi1kc01DU0pyVnp6ZFNVczFsc19vcm55bDBQVlpicW5rNHMzN3pQOUNrVEE3QWwxclE?oc=5",
+      "published": "2026-12-18T21:00:00Z"
     },
     {
       "ticker": "ASML",
@@ -234,14 +242,6 @@
       "published": "2026-12-17T12:50:02Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "PARB: Rentefastsettelse",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
-      "published": "2026-12-17T12:21:43Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
@@ -256,14 +256,6 @@
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
       "published": "2026-12-16T22:24:16Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -458,14 +450,6 @@
       "published": "2026-12-09T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nordea roper kjøp på Kongsberg Maritime, noe som sender aksjen til værs. Oslo Børs stiger 0,3 prosent.",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk9vSG1nQVo1VWt1TEl4QjU5OV8zbXY3ai1hUXU5UkxXZ081OEFrbXU2ZjZMN2V1c3UwWmcwb2Npc3NDQWVVNG9qZU5sSmQ1eDZlSzF0bElZSEwteHUwOWVmWE5hdHVGaUVMNXlSRW9rdU9BaHcyY0t2YlFGUGZvYk9JYlFSX0NSUThLQnhZbV9aMDRPM2YyeUdPUk5kTldrRjFJTndIVlRUT05sSmRPR2NiSWdkUUZreXBpQzdONXNEaVRrODVqQnFiR0pycVR6YUZUcS1CWlRtXzIwbzdmbQ?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Oslo Børs åpner flatt mens tankaksjer stiger og Kitron faller",
@@ -514,11 +498,27 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nyhet, Næringsliv | Hortensselskap hedret i Paris: – Dette skal vi være stolte av",
+      "source": "Gjengangeren",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
       "published": "2026-12-07T08:00:00Z"
     }
   ],
