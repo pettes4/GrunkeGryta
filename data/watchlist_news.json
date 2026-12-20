@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:24:12Z",
+  "updated": "2026-12-20T00:41:51Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -130,14 +130,6 @@
       "published": "2026-12-18T10:52:12Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Små metallfragmenter: En oversett utfordring for fiskehelsen i oppdrett?",
-      "source": "LandbasedAQ.no",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzQ3SUhsWmUwXzEzT2V4SEdXZEgxeWJ4WV9NeXBnMUZjRkJHWUVVbVB4SF9QWjdXMWUycFJZWHdiak5EempBelQxamJaUTJpMHkwa1c0em9FR1FGVlVtN0VjWE5sbDdQdHRLVnM4NnlLOFItY0lCN1VaUndBMl96bXRhakpKaXZsNTNmTGVfWHdhdW5PUE8yZUNiQWRPX3hhUFJGdERuaUJJTVI5bzVlMGlUOVF3SVphTGZkUW11MzN2emUtQ2NvV091NA?oc=5",
-      "published": "2026-12-18T09:51:07Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "How to buy ASML Holding N.V. - New York Registry Shares (ASML) in United States",
@@ -210,6 +202,14 @@
       "published": "2026-12-17T19:30:00Z"
     },
     {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Små metallfragmenter: En oversett utfordring for fiskehelsen i oppdrett?",
+      "source": "LandbasedAQ.no",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzQ3SUhsWmUwXzEzT2V4SEdXZEgxeWJ4WV9NeXBnMUZjRkJHWUVVbVB4SF9QWjdXMWUycFJZWHdiak5EempBelQxamJaUTJpMHkwa1c0em9FR1FGVlVtN0VjWE5sbDdQdHRLVnM4NnlLOFItY0lCN1VaUndBMl96bXRhakpKaXZsNTNmTGVfWHdhdW5PUE8yZUNiQWRPX3hhUFJGdERuaUJJTVI5bzVlMGlUOVF3SVphTGZkUW11MzN2emUtQ2NvV091NA?oc=5",
+      "published": "2026-12-17T12:50:02Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "PARB: Rentefastsettelse",
@@ -240,14 +240,6 @@
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE4yQV91OWJkZS1ULUhzWVVmeUlwdjlBUVdHX3V4SXZIXzdha09ER2U5NHR0LWlwdHJCNkFTN2dMb0lIMjFrakpGMmRfbFJMYW11Y0lydGxKQU5hMlhwT09VOW9lRDlsMFlvNTFqV0Y3WnVCdUFhcDhUZFE0RkUwUlpMc3lzTzYyZF81T0R3RkE5cjZO?oc=5",
       "published": "2026-12-16T22:17:42Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -296,6 +288,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVFHT0pyelYzMExCWXFIbTN2b2FENmdUMmtZa2FfTDF4dlc0cy1oZ21hVHREZmVTVU1fYzJnS2h5NDNjdm5NRmdBWDRiQUpzMHlYTG9tT295dHRIQTlTa1RHYWtSSHZpcmhINUcyVmxudkNHaHJWTlBQSEZNdWJ6aHo1QTE4SmVJX3p4bE14RGRieG1HeDFjX01fZXVCRWloWmxaaUVMVEZ0a29Ya3p1QUNmSUVta0FhRU51Wk93?oc=5",
       "published": "2026-12-15T13:00:00Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Lars Brandeggen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWtNLUZkX2RxZ1VJbi0tRmVjb0Q1MkJWeEp1VEZBeTlmamhITUJ3a1NQclprN1Z2dWIxTlNnTGpJcC1QRWwtRzhmOS1BUWlpVmVLUXFMcXpiWVh0Q19KaF9vY3VpaHlDLVYzXzVnYWhpSFBLbkh5S2dMN1JLbkRCRktQb29FX29HTFJJeVllb3dxSHlNaHZBOFBaUXBFRlRQZThz?oc=5",
+      "published": "2026-12-15T11:00:12Z"
     },
     {
       "ticker": "KIT.OL",
@@ -367,7 +367,7 @@
       "title": "”Dansk modell kan lyfta svensk äldreomsorg”",
       "source": "Svenska Dagbladet",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFBiSDhTN3dmZTJBTjZWbGQtMVY1dU1ZM3IwNjA4U0swYlpfZ0tBRUlzelZkZzF3S095NnY3bmMzU1VoVUVHZ3JtQmQ5d2dnRWxNZUdVU0VOVXppWXdVbWZDVy1nWFVoR2JtU25wU2UyeEVBeklvbzlURUVNSVhRQ2dIaVdXbkZuaGZMd3RBT1Vnczg0WHlDNS1NY2lqQVFLUnBucQ?oc=5",
-      "published": "2026-12-10T18:45:00Z"
+      "published": "2026-12-10T08:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -488,6 +488,14 @@
       "source": "Gjengangeren",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2F6MlhqcjJmZ0pjVWkwSGoybmpkcHZXRkdYU1lwOG1mYnd2eHhKNTQ0NllnUFhucXZJcURUdUQ0eHUyZUJzY0RBYlJVaFdBbWhza0xRZXpZTUdYeXN5SkdGUzZSdlYwWmM0Q21jcF8yOGVRemMya0d2NEJXRmhLOTJGUVMxcWxyWVpIcUxvSVFJWFpCUWRWVmNZcGdiWUF2cmc?oc=5",
       "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "published": "2026-12-07T21:24:06Z"
     },
     {
       "ticker": "PARB.OL",
