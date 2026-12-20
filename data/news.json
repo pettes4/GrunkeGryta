@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-20T05:30:24Z",
+  "updated": "2026-12-20T06:44:08Z",
   "items": [
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Sleep Cycles nya VD köper aktier för 3 miljoner",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVVwMF9GZ1dldnRJaGprQXQ2UTE1bXNLdVhlTFpYallvd0lMNUt4dWJPa3E0SGhHcEFjdlI5M3RJRy01bEY2Q1F1b2NGTXVyWV9vY2l2Mzh2SkIyT042YmRYS3hwci03TU1VZXBiXzJEcTYxMHBKMWJfT3FyRlZLNHZOOFZFZHlUQ1g5UA?oc=5",
-      "published": "2026-12-19T13:16:37Z"
-    },
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
@@ -16,6 +8,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MclVHaDNvSWFnRDFsQ0JxbjQ4T3RNYTdHY3ZFcWxfLUFkSjlJM1dIMklONkE5Y2JoLXFQdU1rZmMyandrRVNlNnJRRXpxcW02UzVzNWtLbV9US2V1U0xMb0lSeGQ3cm1nZm12UGh1cEt5dU1pU1E0aw?oc=5",
       "published": "2026-12-19T11:29:23Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Stålproduktionen fortsätter öka kraftigt",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUV9GQ0dLYmk0RGlrRFo1YTg2Y0dsMzlNZGdHOFBkaU1UNExmWDJkZ21yRnkwUW9jbll1dURfa2JoRnJ5U2J0TnN0cGtKTzF0RW9uclROb0JTaHQ1aG1JNHhmR3JOR0czeng0ZnNEY0VPMmo0b2JUN1NXd1plUVRXM0dXMA?oc=5",
+      "published": "2026-12-19T09:14:31Z"
     },
     {
       "ticker": "NAS.OL",
@@ -76,10 +76,26 @@
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
+      "title": "Misstänkt cyberattack mot Polisens leverantör",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWJEXzhVbElaSHE5U2NqdVEwckNwdnhWMUZYd2tNZmxzUWF1cFJERmRCN2M3RjJmLWdIanVUMmFueWpqY0FQeUpMbjF0dlNld3dVdTh4NHpXcTJ6VEtuUWNBOWlLdXpWc21DUHp1Q0V0dTAwZmlXVUE4SFNtM1p5OW1ESG13YS1UVXc?oc=5",
+      "published": "2026-12-18T12:27:50Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
       "title": "Paradox kräver AI av anställda – vägran får konsekvenser",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmFJcWdpZWY0THY2SG1FamdMT2xVaG4wYWNzOThNLWVoN296MzR5dlVEN2dhaE1oYnFQRDhmS1dhS3hMNW53MDZmRndmODlraTRyUUZpa0wyMjN1UDdmZVJnQXhLOW56cV9mb1Q2TGFVdEVnajZUUk1VaktvX2xUSVk3ZmM2a2xOMFNoQ0JEdFg1UC1xX1E?oc=5",
       "published": "2026-12-18T12:05:36Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Insiderkollen: Tungviktaren tar storpost i industribolaget",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3pwUzVMWGtDQ3lud2VNZWIwRzZYMXNCNFFnMVJORDE0ODR1eXo4bHZIbDJrM3ZzdnBfSk5pMEN0ZDlqQnE1dE9IWXRHeHRoX1NsVlo0eWMtVTExSW02OVJRRE9JRkhPdXF3bk41d0NTZ1dmVlZzcktuNlFkS0Y1UUU2SVV2MzBYVXRJX0dzTV9BSURxeXdnTlpTS3M?oc=5",
+      "published": "2026-12-18T12:01:44Z"
     },
     {
       "ticker": "VAR.OL",
@@ -120,14 +136,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5OUXc0bVV6VzhxNVkwYUpHN19vc0FQTDRiQzhzUVVGLW9ERVgtVGtJdWZfa29VTWNkTFNwamVzeUwwT21lbmp0X1NRdXFRdVk5VEZEMFpabk5yLUdMYU1YbXN6bzlXbHAzaE16S1k5UU9VWktPRldoQ25IZnBmdmdUZkJycHJiOXFjRXQ3WE9pZHZPbmFsazd3SkFFcXRaMkdLcFZQd0hBQl85VGtzLXE1S09DdDdXbVJZVTBnS0F3UU43X09nN1BQeV9zamZVTGlj?oc=5",
       "published": "2026-12-18T10:03:51Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Uppgifter: Riskkapitaljätten vill sälja delar av Visma",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNakNyX3ZJVEpsRUZtdnNwdTRIOXBXV1RzdXhRQmJKZ01SR0kzcV9KQ1A4RkpmUzVxSEpZc3JFRV8wNURvcGc1MGtkM19vUlNtMHk0R2sxZFBDR0piT3B0LUtzanZYNE44TEJzWDkxWGVRLTN1R3AtZWppQVJpV2JyQk5SbWFuNnc0ckJZUXhwc0xldEVh?oc=5",
-      "published": "2026-12-18T09:52:46Z"
     },
     {
       "ticker": "VAR.OL",
@@ -322,14 +330,6 @@
       "published": "2026-12-15T17:04:03Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "NELLY stärker ledningen med ny roll som Chief Creative Officer",
-      "source": "Mynewsdesk",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYkdlanE2d3BEZVN4eTU3dzc3VUVJY20yVXM4b2U1Uk4zT1VRWnFoNmxiMWZQR0h3cFVmV3lxS180d0RPd1FmNkp2OWRJYzkyamQ1dWt4bnlfLWxuZnRwbVFLWC04azUySG5QNGhBdFVjSXB2WGJFa3lqamZsalZxRHE4TzF1dWVPV0o4NWZpc2ptZEVqNDlsN2FaX2pIN2t6MDdILXY1OUFRR3J6VUZJYkRoZVFNLWpjZ0F6VXp0bXFuT0F6R0NaRklfZFo2WWdDZ18yNElhU01vbTZSUFpwRXpGSDhGU25MdHdnX05WT2JBV216MUFGUG8xbW5ubTUwU0d2TThZMHBsX2lsU1hBUUdRTVZld3dicllXbnpBdHo?oc=5",
-      "published": "2026-12-15T14:55:29Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Kursfest og kontraktsrush for forsvarsfavoritt",
@@ -352,14 +352,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQR2xUM3ZIcWJsalowUi1qOEZYNEtrU1ptY29VQ01BbGdvNzVTYVoxUWhXSl9pcGp6VnBlZlpjNUNRN21GQTByclFNX0NILXNHY2p4U25tZldoYWRuX0J3Rmt4R0ViX3hiQ1pJOXdNZ3NPWWRUdHlWTGZBUWRSOTNPdUpYQkhfQ29EcVhUaXBSMU8xRVJjZExlejFLVGVmdlIwWFFQMlFNWV9QcE1MTkVpU3p5dlhWbGVNUFFkYlMzUkJEUFJiQjhENFVZRHRKQ25qLXZJenZoZS10UEhuVEJtVHhRNDVpdHBPSEgyLU5xYTYtUURQdzNwcllMV1lXdkNFekY1STc0LVNFTGpJckphbUpvV01BM0FHQWhEOFJGRUFjZ1hvV2FwSndJQWY?oc=5",
       "published": "2026-12-15T10:04:12Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
