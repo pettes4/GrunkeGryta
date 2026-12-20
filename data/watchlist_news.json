@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:28:36Z",
+  "updated": "2026-12-20T11:30:39Z",
   "items": [
     {
       "ticker": "ASML",
@@ -506,5 +506,17 @@
       "published": "2026-12-07T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "AMBEA.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "BOL.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "SALME.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "4ZT0.SG: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "KIT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "PARB.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "DDRIL.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "NDRA: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "ASML: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "KMAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "AUTO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
+  ]
 }
