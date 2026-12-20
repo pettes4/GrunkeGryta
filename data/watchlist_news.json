@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:35:31Z",
+  "updated": "2026-12-20T05:30:37Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -242,14 +242,6 @@
       "published": "2026-12-16T22:17:42Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
-    },
-    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
@@ -288,14 +280,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFY4X0NaMjN0UXJQRzFVeDdENlItSVdqWjVBcUI3TDhqa0w1ZklOd2Z1c0xsTUY0Z3RxUUMwcEktMHVrM0JmZHliUmFlQ3Y4NXdIOE5jZzBLU09vMHBGanByZ25zWDdISmFPUkdOTnppYndhNmhDS2UyMmwyYzdVQ01RMEZnNVJqcHNFLXg2WmcwcERFVDMzUGJ6NzY1Ni1jSVdfQjFZWmd6SDFzM0hnSzNfNkk4V0dnLU14WUs3alVsdWc?oc=5",
       "published": "2026-12-15T13:00:01Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Lars Brandeggen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWtNLUZkX2RxZ1VJbi0tRmVjb0Q1MkJWeEp1VEZBeTlmamhITUJ3a1NQclprN1Z2dWIxTlNnTGpJcC1QRWwtRzhmOS1BUWlpVmVLUXFMcXpiWVh0Q19KaF9vY3VpaHlDLVYzXzVnYWhpSFBLbkh5S2dMN1JLbkRCRktQb29FX29HTFJJeVllb3dxSHlNaHZBOFBaUXBFRlRQZThz?oc=5",
-      "published": "2026-12-15T11:00:12Z"
     },
     {
       "ticker": "KIT.OL",
@@ -503,6 +487,14 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
       "published": "2026-12-07T08:00:00Z"
     }
   ],

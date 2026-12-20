@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-20T04:35:17Z",
+  "updated": "2026-12-20T05:30:24Z",
   "items": [
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Sleep Cycles nya VD köper aktier för 3 miljoner",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVVwMF9GZ1dldnRJaGprQXQ2UTE1bXNLdVhlTFpYallvd0lMNUt4dWJPa3E0SGhHcEFjdlI5M3RJRy01bEY2Q1F1b2NGTXVyWV9vY2l2Mzh2SkIyT042YmRYS3hwci03TU1VZXBiXzJEcTYxMHBKMWJfT3FyRlZLNHZOOFZFZHlUQ1g5UA?oc=5",
+      "published": "2026-12-19T13:16:37Z"
+    },
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
@@ -210,14 +218,6 @@
       "published": "2026-12-16T21:17:45Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
@@ -330,14 +330,6 @@
       "published": "2026-12-15T14:55:29Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Tesla får grönt ljus i EU – aktien stiger",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlJiMmk0MFh4dVV1NkZqWmJ2bVcxQzRJOWFVUGJ3VGFIWjY2MjdhblR4Tm9yU1pZSGxjR1J2V1J0LXlKRXBweHdGNzZIYzkxbXh1MW5pRGhtTzc3SlVzbEU0T3owYm50bEdUTGwwZGxTSWt2T0F0VHdCazZsWkdydnJ3?oc=5",
-      "published": "2026-12-15T11:03:38Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Kursfest og kontraktsrush for forsvarsfavoritt",
@@ -360,6 +352,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQR2xUM3ZIcWJsalowUi1qOEZYNEtrU1ptY29VQ01BbGdvNzVTYVoxUWhXSl9pcGp6VnBlZlpjNUNRN21GQTByclFNX0NILXNHY2p4U25tZldoYWRuX0J3Rmt4R0ViX3hiQ1pJOXdNZ3NPWWRUdHlWTGZBUWRSOTNPdUpYQkhfQ29EcVhUaXBSMU8xRVJjZExlejFLVGVmdlIwWFFQMlFNWV9QcE1MTkVpU3p5dlhWbGVNUFFkYlMzUkJEUFJiQjhENFVZRHRKQ25qLXZJenZoZS10UEhuVEJtVHhRNDVpdHBPSEgyLU5xYTYtUURQdzNwcllMV1lXdkNFekY1STc0LVNFTGpJckphbUpvV01BM0FHQWhEOFJGRUFjZ1hvV2FwSndJQWY?oc=5",
       "published": "2026-12-15T10:04:12Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
+      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
@@ -482,14 +482,6 @@
       "published": "2026-12-11T08:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Analytiker Helene Kvihaug Brøndbo liker sol og slam",
@@ -600,6 +592,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3J6dzlIMWZMbTBMVndIMXpna1N5clA0dDBPeGRUWmY1Nkt3VXZsTktrT2tzQ2p0VFJ3RXBkMXlLMldzLXFZaUJWRHJuZlB3YU9YZWlTb2tXc1c4Q3JjMXZMbXBNZWN4a3lnRXNYc19qd3QwRWZnZ3pOWTdGclNidm9NOGI5ZWJBQUNCZ3dDTVZYX0NIN25Gb3IxVWlLNTdraGJ0Z2YtSUtpTTZkZmJ0OVBR?oc=5",
       "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "published": "2026-12-07T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
