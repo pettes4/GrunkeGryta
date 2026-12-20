@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-20T11:30:39Z",
+  "updated": "2026-12-20T12:41:36Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Kongsberg Terrasse begjært konkurs, Pareto Bank har pant på 300 millioner",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
+      "published": "2026-12-20T10:10:31Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -10,12 +26,12 @@
       "published": "2026-12-20T10:09:05Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Ture Wester: Snart väntar vinstfesten – köp Boliden",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DME9WWnZObmNjQkpuVDFQeDNIaGNxRlU0R0F3Y0toN1MzekZ1TEtoekJkbUFqMXpjMU9PLTBpWlFnMmNUNE0ya2xia3pkZUo0aUgzd0tYYUpZOFduZ2JCUlVuSHlncUhDZk5oZlMtcWM?oc=5",
-      "published": "2026-12-20T10:06:49Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Tokenized Stock (Robinhood) price today, ASML to USD live price, marketcap and chart",
+      "source": "CoinMarketCap",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdk12VmlINUU2UWJFR3A1S1dfR1dqU2lXY0lpQWFLSmlnZE51ZnFfcWhIU0hsQXdDUU9pUWlCRTlBTzhzRHIxd2loZ2stR1Y2N2FHV2JRcThpWEIzRFRUS3RuZUZMYkdRX2c3YVJvSTZuU1N3bFFuRGhuN0d6N2JveGw3Mnptdw?oc=5",
+      "published": "2026-12-20T08:27:07Z"
     },
     {
       "ticker": "PARB.OL",
@@ -39,6 +55,14 @@
       "title": "ASML Holding NV (ASML) Stock Price, Quote, News & History",
       "source": "Benzinga",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUnpBcXZ1S2UyV0VIbGc2UnJnVjg3RGx4TTV2dHFVSjUxTXJfcDEwTklNd1h6ZlQtT0tORFViLWVpdUZQb3l3RFN1RQ?oc=5",
+      "published": "2026-12-19T00:58:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Stock Price, Guru Trades & News | ASML Holding NV",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ycEpzdkwyTWtqS3NmUDRfcTFSckN6SWVpQnU3X0l6MEl2TlM3bllSR0hhNy15MHZZQnV4MGFsaGxaX1lqQTJnZlZsOXh3bmVGN1hZbV94Yw?oc=5",
       "published": "2026-12-19T00:58:00Z"
     },
     {
@@ -146,20 +170,12 @@
       "published": "2026-12-18T10:59:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkl0OVBKYzJvTTZ5a3hwNHBjQWhjMDZwVERxRlhFOVhfS0J4VkR4ZnR1a0RjQnhqaXI3bUZsUlprcHVfR3AtVDFLYllZVWdpaXlwY1JrNFRFMTBDRTZfMWR3U214dlFESnpqVzdUVEV6OEZBeDhOOU5LVDlmLW9JamlyYW11Zl9QN09hTGM4Q3RZMXBqcVFwaFQxdjhGY1E2QkRqS0FNMVVWXzBxR2RuWW91cw?oc=5",
-      "published": "2026-12-18T10:52:12Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (ENXTAM:ASML) Jumped, What Is Behind The Latest Attention?",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnlFZVJyNGNNUXdWdHhjanV2aXBKYkNVdmZ1b1l3S1NsbUt2d1N3c2FZVU9GWEc3enc2SkdtVDN2eVozWHdVc3RUSWM5QkNLNFdTSTdETHE0UEhFMFZhbjc4YnZBbEItOGx3SURHYWpXaTVmXzh5UnZPNzFOMTNXSWJkR3g4LVhjZWVkZGZyRkJXZno1Q2o1dUZiblZkamJEOXpuUFZMZTZWMkFjbUdpcWhIUUllODFsN1R4VkVCN1JoRFJJOEhRUVU0NW9USC1MQXFqNElSUWjSAd4BQVVfeXFMUFZXdWlBVk95VTU0d1ZMRTRwb21lWVoxYUxnc004X0NGYTB0cDQwZTdreFE4emlyRG5GcW9kTFdXaDEzWHhUQTNwLWxJRnUzMncyc2xtZTlRWTIwdXlfb3JaeG5XUkp1QTk5a2QzRXBRYkhWblpzVk16WTBCYWk1b0pnUW5aeXZJU0NaWHhXQmQ1dll2RHozMGpWWGRHSlBoekZ5YWs3a3ZWYkNnOHhDVzgtN2xWcnJnRDd6UFVSc3RIZ3p0X19WdWJ1RXpkWF82OEMxd0p6clpkZU1JbXdB?oc=5",
-      "published": "2026-12-18T07:15:06Z"
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden vill öppna nygammal gruva",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb056V2s3TFVfNl8yX3g0ZVZibFNRZlpVdkEtMExBTTlwcG1kN2RfYkNnakhqUlM4VU5wU3hJejVxdjdqLVpWWnJueWQxdEhFNEoyc0RlczhSVnNtZ052YW1DdTAzNWZMcUxXcjBuN1JEZS01UUpKQTlpNFU4bnB1N3lXZ296TkM0b3c?oc=5",
+      "published": "2026-12-18T06:10:18Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -240,14 +256,6 @@
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
       "published": "2026-12-16T22:24:16Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -492,31 +500,19 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
       "published": "2026-12-07T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "published": "2026-12-07T08:00:00Z"
     }
   ],
-  "errors": [
-    "AMBEA.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "BOL.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SALME.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "4ZT0.SG: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "KIT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "PARB.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "DDRIL.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NDRA: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "ASML: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "KMAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "AUTO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
-  ]
+  "errors": []
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-20T11:28:54Z",
+  "updated": "2026-12-20T12:41:23Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Kongsberg Terrasse begjært konkurs, Pareto Bank har pant på 300 millioner",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
+      "published": "2026-12-20T10:10:31Z"
+    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
@@ -18,28 +34,12 @@
       "published": "2026-12-19T11:29:23Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Stålproduktionen fortsätter öka kraftigt",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUV9GQ0dLYmk0RGlrRFo1YTg2Y0dsMzlNZGdHOFBkaU1UNExmWDJkZ21yRnkwUW9jbll1dURfa2JoRnJ5U2J0TnN0cGtKTzF0RW9uclROb0JTaHQ1aG1JNHhmR3JOR0czeng0ZnNEY0VPMmo0b2JUN1NXd1plUVRXM0dXMA?oc=5",
-      "published": "2026-12-19T09:14:31Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Program og resultater verdenscup skøyter Stavanger 2026",
       "source": "Sportsidioten.no",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
       "published": "2026-12-19T06:06:31Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Rutger Arnhult fortsätter köpa Corem-aktier",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEJrM2VYa3c5NXVZT0JxY0xWQ29XYzVDMWthN2tjRlViTHV2ZFJJT2V0bENhOGRVRXNTRHE5VXNOOW5yX0tONzB2Wl9YVGtwc2xKN1cxTWR6YlVSRV9mN1Bxa0w0SWo1NjNwX1BzOFZwYnk5UjI1RVFCTU0yQkRoX2RfVVFmMG8?oc=5",
-      "published": "2026-12-19T05:17:59Z"
     },
     {
       "ticker": "NAS.OL",
@@ -100,10 +100,10 @@
     {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
-      "title": "Misstänkt cyberattack mot Polisens leverantör",
+      "title": "Stålproduktionen fortsätter öka kraftigt",
       "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWJEXzhVbElaSHE5U2NqdVEwckNwdnhWMUZYd2tNZmxzUWF1cFJERmRCN2M3RjJmLWdIanVUMmFueWpqY0FQeUpMbjF0dlNld3dVdTh4NHpXcTJ6VEtuUWNBOWlLdXpWc21DUHp1Q0V0dTAwZmlXVUE4SFNtM1p5OW1ESG13YS1UVXc?oc=5",
-      "published": "2026-12-18T12:27:50Z"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUV9GQ0dLYmk0RGlrRFo1YTg2Y0dsMzlNZGdHOFBkaU1UNExmWDJkZ21yRnkwUW9jbll1dURfa2JoRnJ5U2J0TnN0cGtKTzF0RW9uclROb0JTaHQ1aG1JNHhmR3JOR0czeng0ZnNEY0VPMmo0b2JUN1NXd1plUVRXM0dXMA?oc=5",
+      "published": "2026-12-18T12:24:51Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -111,7 +111,7 @@
       "title": "Paradox kräver AI av anställda – vägran får konsekvenser",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmFJcWdpZWY0THY2SG1FamdMT2xVaG4wYWNzOThNLWVoN296MzR5dlVEN2dhaE1oYnFQRDhmS1dhS3hMNW53MDZmRndmODlraTRyUUZpa0wyMjN1UDdmZVJnQXhLOW56cV9mb1Q2TGFVdEVnajZUUk1VaktvX2xUSVk3ZmM2a2xOMFNoQ0JEdFg1UC1xX1E?oc=5",
-      "published": "2026-12-18T12:05:36Z"
+      "published": "2026-12-18T12:04:32Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -136,6 +136,14 @@
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SR01NcllndS0xTkpVVTBycXVQaThENG5PbXF2RDM4N2t5YkFHR1NGZ2xxMzEtNXFkSnFER2ZEaElaTENkUHRQTG9DUzBsRGZ2T1M0dDlIU2JGYldPX2RtMlBidi1NVFV6MjRySGpQOHA?oc=5",
       "published": "2026-12-18T11:43:21Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Volvo Cars säljer fabriker för 6 miljarder",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EM25naG9OVndqUTl0MGlOSDM5Ym5mYUtiQjM0NUt0RXNQSmUzOFJ3S2d5NUItS19YWWZzdnF2WmFaMkJkUHNGZkFuMVpOdXFGb05WaGEwZnhfaExSZklyOGlTTHJWZlV0SVR3S09ZbjNySFdUM1JhTm5jWlA?oc=5",
+      "published": "2026-12-18T11:29:58Z"
     },
     {
       "ticker": "VAR.OL",
@@ -210,6 +218,14 @@
       "published": "2026-12-17T12:21:43Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHIzOUR1TExobXlPOG42ZEdZc0ZzS21Wakk4TXJ2dFN0a3VZc1JxckFGVE5hUktRWGpzN1BSU0Y0SVB5blJ0V1pydkRoSm1NLVBGbXFGWDNsaVdTU2FYUkV2eEtucElzb0F4WkpmWTFfanE4cUp4Qno2LV9YZjZDNWdsUThZNXY2VXc2SDNR?oc=5",
+      "published": "2026-12-17T09:10:04Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Flagging Fjord Defence Group - DNB AM",
@@ -232,14 +248,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
       "published": "2026-12-16T21:17:45Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "STRO.OL",
@@ -322,14 +330,6 @@
       "published": "2026-12-16T07:00:01Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence Group ASA - Scanfiber Composites secures contracts worth NOK 54 million for advanced ballistic protection from major European OEM",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPeVlrN2ZwNFktY2REY2JPT3hUcElLWkt1ejFDaHc3MjdfVVJVdEd5c0FwQ09TQ2VUVWpkZUdqaVo1Ynk5bWdqZ0NaQW9qS1VHd2ZIOGlnWlZucXNjejFKNXF0elRkTnhYSEU3YWRhWDRaR3hVRG1VcWthMG9CUnlEdUx3RVo2MGFUUnE3X3p3amZ4WnhqbU1DZFRsQXdVTTFoVnJ3ejhsNnRKSzAtT0FfcmRKREszZTBNSE5EaEVSdUZfUWxyQ3VGRGxkWUI1Vi1XamlUaWVWaUwxb21wRU02Um1sMWNWOG10VnlDRV9iRWRJRjM5TnhYTHZUSE5YYXNfLVhJVVFsbDFMMllRbDdGN1Q3dDJ2Y0hldDNZa2VxR0pQWk5yOWpxWDN4M3ZRZ1NnM2M0T1JVVC1FbjJiVk9tVWxBSm45SEtEVUVLZjRtMm0?oc=5",
-      "published": "2026-12-16T07:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Peter Hermanrud",
@@ -362,6 +362,14 @@
       "published": "2026-12-15T10:04:12Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Kjendisaksje sikrer millionavtale med PST",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2psSzdlTTE2MFRWYTJTS3BaRG5vZFRROWpqOEp0dldwSTNxUnpBd195cXVTSTk0Z2RKanNyLTlIMzFCNmRYZFQtX1RBcldXUWM1eV9EMVBXNWpMTlJtWnBYWTJndUpuM1VZOUQ5eDJlUTJPSVNOU2NCeC1DbXZ1R2dOOTlHdVI3bjY2NS1NdGtjWkgyUUNrZlRkSQ?oc=5",
+      "published": "2026-12-15T09:48:09Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
@@ -384,6 +392,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Veckans vinnare - Vecka 50",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5GRGZqeF9IeFVhNHp4OGFiMUxfcGRfZFFySTlRQUdwa01DTGdqQTc5Ym1rSjF4WmNpOVY0cEVVQU1PdXJHNHp5YUVfQ2JvRkxsTElYOGhCdmpqN3g5MUdoSmJnWVA3QWw0bGgxankzeVE5RGRJcHNBbnY4Z3BxOTV1dHZHV3hRYkNIUWlB?oc=5",
+      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -602,19 +618,19 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
+      "source": "NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "published": "2026-12-07T08:00:00Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnBDdnN0Z25WUXlRVl8tRFJndE9YdTFvdU1mSmxxaGVpa0ZYY1ZFcXc2Uk9pSmFXS1hQSGg3YmpjQ0RyaUdlNE9BVUwzMW1VR2R5M2dVbGxndXIwakxwemRXeVdTY1FRbmNJckZEXzRGSEdZMS1icUxEVmpscG1lNjlPZVFtR05lX0VZelM5Qk9SS25RYWdsaW9TVDZGZHVseFgtT0ZVcXVPZjRCQTdWeW1nMjVCWmVyNFZxMmx3RDh5czA?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
@@ -634,18 +650,5 @@
       "published": "2026-12-07T08:00:00Z"
     }
   ],
-  "errors": [
-    "ASMDEE-B.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "ATEA.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "DFENS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "KMAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NELLY.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "NAS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "PARB.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "PROT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SCATC.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "SMOP.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "STRO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
-    "VAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
