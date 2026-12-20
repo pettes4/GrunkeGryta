@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:40:33Z",
+  "updated": "2026-12-20T23:34:53Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -16,6 +16,14 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaWRnRmt3UmZ3azNJSkR2cE95ZGdFSnRpUDBaNGM5WWZYbFRQT3dSU0lGN0pfMUt6Y1d2WWVTOWNlSUp3akR4YmRNUkJoMGMxTTc1ZC05TWpVSGVpTER2UHVHNHNwdUdUMTR5SlFvUU1GMEEwLVE?oc=5",
       "published": "2026-12-20T11:34:35Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "KrF: – Regjeringen undervurderer risikoen ved kinesisk teknologi (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGozcS1obWV0WFZGUHQycXJZY3ZheGVKckJvYldTd3hITmFuUkxYdFZZQnYzdmRDWUNkM0NobHZKeXB5ZlpYRFlOSjB3MjZ5NlpGQXBLX2tJUnkxclpVTUR5UEhxN0VxZFJaaTZ6MWJpOU1Ub2JnbjEtbU9Oa3ZXczAwcmRDb01pVDZINEtJb1JaMTVBRG5hbVFHZ0dCM2tUZHY1Zk1UeklaX0tKdGJ4Q1pONXgyTEhKanlWVm0yalZ0OUZ1MS1FT2l3?oc=5",
+      "published": "2026-12-20T10:51:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -66,28 +74,12 @@
       "published": "2026-12-18T15:51:12Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Dette er Paretos aksjefavoritter for 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
-      "published": "2026-12-18T13:40:38Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
       "source": "Börsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
       "published": "2026-12-18T12:39:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
-      "published": "2026-12-18T12:37:26Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -186,14 +178,6 @@
       "published": "2026-12-18T05:00:14Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Øystein Olsen (74) har fått ny jobb (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcms2QldaWVlNdWc2T3hDTjdOUlZ5dVhTX0U0N2NsLUxBV0hUd2thZWszWXlWOUJxV09RRDYtTTVrbENEVk1DSkxqV1BvbjVzWl9DYmJiRUVkY29OMGhFUHRZbTZuNVhkbVdTTklsa3hsanlnd3d1SFpuX1FOakJ5YTV3WkE1d3piM2N1VGZhUTY0dFlCNW5vc1IyTmlXakZZenNtR0F0TkQtS1E?oc=5",
-      "published": "2026-12-18T03:56:00Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Fredly er ute av Vår Energi",
@@ -224,6 +208,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
       "published": "2026-12-17T07:19:41Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
+      "published": "2026-12-16T21:17:45Z"
     },
     {
       "ticker": "STRO.OL",
@@ -298,6 +290,14 @@
       "published": "2026-12-16T07:17:59Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence: Scanfiber fått oppfølgingskontrakt, verdi ca. 54M",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkpDekZMNXhnWVJ3RDJBM3JxbkpwNmxTMnA5WmVDSzhILUg2THVaQk9kdzQzWmFSUnNJV0dPY1RzeFpSdFlxY1h3bTIwLWVmaFBVLWt1Q0ZGUDFsX0tXUHp1YUJiX2FJSzljMkp0TnhwYnBHZXVDSVIyZUhNUTM0TTBuald3M1RsREtERU5TVXdtTjFoV2Z3Mk5uT0pLMWNnNTRuQnFYY0E4Q2J2dkdlZHRESVM?oc=5",
+      "published": "2026-12-16T07:17:48Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
@@ -368,14 +368,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Veckans vinnare - Vecka 50",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5GRGZqeF9IeFVhNHp4OGFiMUxfcGRfZFFySTlRQUdwa01DTGdqQTc5Ym1rSjF4WmNpOVY0cEVVQU1PdXJHNHp5YUVfQ2JvRkxsTElYOGhCdmpqN3g5MUdoSmJnWVA3QWw0bGgxankzeVE5RGRJcHNBbnY4Z3BxOTV1dHZHV3hRYkNIUWlB?oc=5",
-      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -623,14 +615,6 @@
       "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnBDdnN0Z25WUXlRVl8tRFJndE9YdTFvdU1mSmxxaGVpa0ZYY1ZFcXc2Uk9pSmFXS1hQSGg3YmpjQ0RyaUdlNE9BVUwzMW1VR2R5M2dVbGxndXIwakxwemRXeVdTY1FRbmNJckZEXzRGSEdZMS1icUxEVmpscG1lNjlPZVFtR05lX0VZelM5Qk9SS25RYWdsaW9TVDZGZHVseFgtT0ZVcXVPZjRCQTdWeW1nMjVCWmVyNFZxMmx3RDh5czA?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {
