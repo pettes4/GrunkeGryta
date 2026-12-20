@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:44:08Z",
+  "updated": "2026-12-20T07:46:03Z",
   "items": [
     {
       "ticker": "NELLY.ST",
@@ -16,6 +16,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUV9GQ0dLYmk0RGlrRFo1YTg2Y0dsMzlNZGdHOFBkaU1UNExmWDJkZ21yRnkwUW9jbll1dURfa2JoRnJ5U2J0TnN0cGtKTzF0RW9uclROb0JTaHQ1aG1JNHhmR3JOR0czeng0ZnNEY0VPMmo0b2JUN1NXd1plUVRXM0dXMA?oc=5",
       "published": "2026-12-19T09:14:31Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Program og resultater verdenscup skøyter Stavanger 2026",
+      "source": "Sportsidioten.no",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVmc0VW9LVG1pU04zUkY4bHF1aWlDUmg2bk5UWG5KZXF1Sm0yOEE5OUJKM1ZObnJDMl9UdjlFQ1lQMTZXcjlXdktNelhEdDB6LXZlN0tjQlBpcHhLOFNPd2RjcW12X0F5b05ReWlCZElSblV3dklRb0RkTQ?oc=5",
+      "published": "2026-12-19T06:06:31Z"
     },
     {
       "ticker": "NAS.OL",
@@ -170,14 +178,6 @@
       "published": "2026-12-18T05:00:14Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Fredly er ute av Vår Energi",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
-      "published": "2026-12-17T16:48:05Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Fjord Defence Group ASA - Axxis Multi Client AS enters into seismic data licensing agreements generating NOK 26.7 million in net profit",
@@ -306,14 +306,6 @@
       "published": "2026-12-16T07:17:48Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence Group ASA - Scanfiber Composites secures contracts worth NOK 54 million for advanced ballistic protection from major European OEM",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPeVlrN2ZwNFktY2REY2JPT3hUcElLWkt1ejFDaHc3MjdfVVJVdEd5c0FwQ09TQ2VUVWpkZUdqaVo1Ynk5bWdqZ0NaQW9qS1VHd2ZIOGlnWlZucXNjejFKNXF0elRkTnhYSEU3YWRhWDRaR3hVRG1VcWthMG9CUnlEdUx3RVo2MGFUUnE3X3p3amZ4WnhqbU1DZFRsQXdVTTFoVnJ3ejhsNnRKSzAtT0FfcmRKREszZTBNSE5EaEVSdUZfUWxyQ3VGRGxkWUI1Vi1XamlUaWVWaUwxb21wRU02Um1sMWNWOG10VnlDRV9iRWRJRjM5TnhYTHZUSE5YYXNfLVhJVVFsbDFMMllRbDdGN1Q3dDJ2Y0hldDNZa2VxR0pQWk5yOWpxWDN4M3ZRZ1NnM2M0T1JVVC1FbjJiVk9tVWxBSm45SEtEVUVLZjRtMm0?oc=5",
-      "published": "2026-12-16T07:00:00Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
@@ -352,6 +344,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQR2xUM3ZIcWJsalowUi1qOEZYNEtrU1ptY29VQ01BbGdvNzVTYVoxUWhXSl9pcGp6VnBlZlpjNUNRN21GQTByclFNX0NILXNHY2p4U25tZldoYWRuX0J3Rmt4R0ViX3hiQ1pJOXdNZ3NPWWRUdHlWTGZBUWRSOTNPdUpYQkhfQ29EcVhUaXBSMU8xRVJjZExlejFLVGVmdlIwWFFQMlFNWV9QcE1MTkVpU3p5dlhWbGVNUFFkYlMzUkJEUFJiQjhENFVZRHRKQ25qLXZJenZoZS10UEhuVEJtVHhRNDVpdHBPSEgyLU5xYTYtUURQdzNwcllMV1lXdkNFekY1STc0LVNFTGpJckphbUpvV01BM0FHQWhEOFJGRUFjZ1hvV2FwSndJQWY?oc=5",
       "published": "2026-12-15T10:04:12Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Kjendisaksje sikrer millionavtale med PST",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2psSzdlTTE2MFRWYTJTS3BaRG5vZFRROWpqOEp0dldwSTNxUnpBd195cXVTSTk0Z2RKanNyLTlIMzFCNmRYZFQtX1RBcldXUWM1eV9EMVBXNWpMTlJtWnBYWTJndUpuM1VZOUQ5eDJlUTJPSVNOU2NCeC1DbXZ1R2dOOTlHdVI3bjY2NS1NdGtjWkgyUUNrZlRkSQ?oc=5",
+      "published": "2026-12-15T09:48:09Z"
     },
     {
       "ticker": "NAS.OL",
