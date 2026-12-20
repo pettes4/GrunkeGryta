@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:10:32Z",
+  "updated": "2026-12-20T05:12:06Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -96,7 +96,7 @@
   "figures": {
     "AMBEA.ST": {
       "market_cap": 17627889664,
-      "pe": 20.114285,
+      "pe": 20.307693,
       "forward_pe": 25.023697,
       "ev_ebitda": 16.928,
       "ebitda": 1750000000,
@@ -112,7 +112,8 @@
     },
     "BOL.ST": {
       "market_cap": 125312630784,
-      "pe": 8.782089,
+      "pe": 8.803111,
+      "forward_pe": 14.483098,
       "ev_ebitda": 4.978,
       "ebitda": 28746999808,
       "revenue": 112128000000,
@@ -142,7 +143,7 @@
     },
     "KIT.OL": {
       "market_cap": 20539060224,
-      "pe": 23.807108,
+      "pe": 24.684212,
       "forward_pe": 19.141056,
       "ev_ebitda": 172.052,
       "ebitda": 118800000,
@@ -209,13 +210,13 @@
       "price_to_book": 1231.6719,
       "dividend_yield": 0.0067000003,
       "debt_to_equity": 8.897,
-      "target_price": 1960.4515,
+      "target_price": 1960.0333,
       "analysts": 16,
       "currency": "USD",
       "financial_currency": "EUR"
     },
     "KMAR.OL": {
-      "pe": 22.683638,
+      "pe": 21.96479,
       "forward_pe": 17.969748,
       "ev_ebitda": 15.527,
       "ebitda": 3422000128,
@@ -230,7 +231,7 @@
       "financial_currency": "NOK"
     },
     "AUTO.OL": {
-      "market_cap": 57819643904,
+      "market_cap": 57812426752,
       "pe": 36.229168,
       "forward_pe": 27.339249,
       "ev_ebitda": 228.422,
