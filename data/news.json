@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-20T12:41:23Z",
+  "updated": "2026-12-20T13:48:32Z",
   "items": [
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "JP Morgan shortkonge på Oslo Børs: Vedder hardt mot norske milliardærer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlSWUpWVTBpN3JoeUY2LVJMVVhfbHBrZktKS0NYbXI5Tm5La0thQjdKZ09wWWgwaW83ejNTUHFJZEFCVkZ0YXYwUlBtRm5jclJWWlFxNzRQb0xjTWo3djFpdmVRNE01U0djRjRfQXM2b1Y0clRuTFI4T3psdDgxelhhNXZWT3ZEMVRRTXVYbUV5SGZkRnlpWmdxa0F4X0FyWjR0ajlXb0QyMmc3NHVyTHVCMlB1R0ppLWRIOXo5NE5hNFk?oc=5",
+      "published": "2026-12-20T13:03:50Z"
+    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
@@ -80,14 +88,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KdVJBV3ptLXI4aVdmT2lsQ3FTQnIzOTN6UzVfc0NUQjFfV1ZCUW1WYUg3cEpFR2xITVdpZFBvS2lsOWVhcU1XaklJTnkybVFScm1hZC1PTWNDMzkwSi1LbEdibks2UUZ0TERyQQ?oc=5",
       "published": "2026-12-18T15:51:12Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Dette er Paretos aksjefavoritter for 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
-      "published": "2026-12-18T13:40:38Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -250,6 +250,14 @@
       "published": "2026-12-16T21:17:45Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-16T20:40:03Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
@@ -392,14 +400,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Veckans vinnare - Vecka 50",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5GRGZqeF9IeFVhNHp4OGFiMUxfcGRfZFFySTlRQUdwa01DTGdqQTc5Ym1rSjF4WmNpOVY0cEVVQU1PdXJHNHp5YUVfQ2JvRkxsTElYOGhCdmpqN3g5MUdoSmJnWVA3QWw0bGgxankzeVE5RGRJcHNBbnY4Z3BxOTV1dHZHV3hRYkNIUWlB?oc=5",
-      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -618,14 +618,6 @@
       "published": "2026-12-08T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
-      "source": "NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Lars Erik Moen har slått indeks i 20 år: Dette er hans beste og verste handler",
@@ -636,9 +628,9 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T08:00:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:41:36Z",
+  "updated": "2026-12-20T13:48:46Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -98,6 +98,14 @@
       "published": "2026-12-18T21:11:30Z"
     },
     {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. (ASMLF) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JekNtWDRKX1MzOUptLVpRSVlITExHZ3k4VkV0RTlqUVhtWjE2R2hPbHprUzBTLVpncmN6YTZ2aGR2emhwSi1SeWh2NjA3a3E1Nzlr?oc=5",
+      "published": "2026-12-18T21:00:00Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "First Omani woman rider competes in FEI Endurance World Championship 2026",
@@ -152,14 +160,6 @@
       "source": "Börsvärlden",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2w4d3NUalRqNWo1bEVRdG94VUhwR2N6WXI0c2tuR2JKVEcxZ1dOdm5nUDVWRkx0UkdHSVluVlN5Q2RIRXkxTjZ6ZmtzMjRXTk9GRlVQY0ZXZW9wa3RCNDc2dERvQWxPNmV5ZldpTy10TVdFTU9TcVktN014NG5NbDdHZzFZbzYtMGk3NHBpUnFBZ25jQXJZ?oc=5",
       "published": "2026-12-18T14:43:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
-      "source": "The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNlBmbkQ0Ukk3MmdaWDdLd0l4LXpicF8yZl9UMERNUE1PS2lIS29EeHYxd3AtLU5SRk9LTGRxQl9aYmo5azJyWmRlZEtJNmZXdTZ3aUxxaFk3b2hGb1ZKNnRxLTlXRHk5WUdvWVd4eFJHNVJLWnBNMzFNS2JkazA0WUQ5bFcwaGpyMERIS2U1QTF2SUlfU085bWlNNVpOdE50eUF3My11ay11WWxHalYyZVVuT2dpSVBZbG9aYXNpUThfWVFJcExRZzdlZll1WTNEaWh0NnJkSQ?oc=5",
-      "published": "2026-12-18T11:30:01Z"
     },
     {
       "ticker": "BOL.ST",
@@ -256,6 +256,14 @@
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
       "published": "2026-12-16T22:24:16Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -500,17 +508,9 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
+      "title": "Pareto Bank Asa: Melding om førtidig innfrielse av ansvarlig lån (NO0012478413)",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
-      "source": "NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQajM4U0dWeE11bUFWQXUxeFVBb0Y2em1kMWstNXF6TjJEVDZlSG9Rd1ZLYkducXA3cnBVeXdYNjhmT0xwZjVTQ0Z0U0w3b2Flc2tUZEpLd1U0cVBfQXBCMjctNzNBYzA2bzZPcUgtajhZUktMQjdzWk81TThfajU5TmpEdGZlZWNrNGo1THVRbXY1cFFPN2c2dnlhX0hwQ1RyNVpJNW5nNmV1dGNLUl91X1FESEVxZWl0NHFDV1VjVVhDQjJDbDRmWEtndGxHOTRpdlZlSXlnWk56SEItalFuZ3hXcWxyODZmMkVZRzRkRk5fUnREem8wMzZ3?oc=5",
       "published": "2026-12-07T08:00:00Z"
     }
   ],
