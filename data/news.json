@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:50:53Z",
+  "updated": "2026-12-20T17:47:11Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -88,14 +88,6 @@
       "source": "Börsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
       "published": "2026-12-18T12:39:00Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
-      "published": "2026-12-18T12:37:26Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -194,6 +186,14 @@
       "published": "2026-12-18T09:16:18Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "NRK: Vedum gir seg som partileder i Senterpartiet",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbzQxOFlEZ2RpaVpqVEw3ak51MFUzbVJUUDI3WEJpdFlyUWNEVGxkb1FlQjAzVkNjUmt0MzdHV3VZdG83RWpJamZYQzlRQ21PeTBITFB6SUJULXhhRzBqbi1PNGJBb0loWGpzb3hQRjZsd2FGWV9ybkszNW1MN2R6cWFNV3VHQ3FrNkpET3NOeFR2aUFCUWxsb3U2VkVNbjhUa0dFcnpJUlRUcU9ENWx0ZjRYUGVsd0JfYmdtSk04VWJldVp3RFdGTA?oc=5",
+      "published": "2026-12-18T08:58:00Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Dette er oljetoppenes forventninger til petroleumsmeldingen",
@@ -224,14 +224,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQTFZNGxnVTU2UUVuWU90VEttZ0xTNEp0SUs0SUpJNEtaN3l1aTQ4Qkt6aElGVHA0VFpISHA4aTJyTHljdjN4TTkzZzZSOWFqQ3kwdnRXWnVva25ERmNtNmVWbS02QVlXZGlENGRKUFZTWUpwc0h5Y3lrRmR0UnN1RjdwR2g3dTllbjJnQ3JIdGJOMUpkTGFEbEVkcWw3MjdLVE5sNTlKQ0Q0MzlzYlZlYTFLeWNySGxvWHJWUDhwQ0dDOHd1NmZRcUVTZk9JR3VEbW1obzZCNENqeC1iT0o2SEM1akIzRlY1b2Y1eERDMklGVWg3bGdfbkJBSzhLZ0pMZWN4WDY5azJsVy1xNmd1V0gwbThHY0Ztb3ZjdUVuelNtS1p0UXluN19iSGx5Rml2c2dfYmdiT1VPLXZfRUFJWUhObTdkZw?oc=5",
       "published": "2026-12-17T12:41:25Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "PARB: Rentefastsettelse",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
-      "published": "2026-12-17T12:21:43Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -322,6 +314,14 @@
       "published": "2026-12-16T07:00:01Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence Group ASA - Scanfiber Composites secures contracts worth NOK 54 million for advanced ballistic protection from major European OEM",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPeVlrN2ZwNFktY2REY2JPT3hUcElLWkt1ejFDaHc3MjdfVVJVdEd5c0FwQ09TQ2VUVWpkZUdqaVo1Ynk5bWdqZ0NaQW9qS1VHd2ZIOGlnWlZucXNjejFKNXF0elRkTnhYSEU3YWRhWDRaR3hVRG1VcWthMG9CUnlEdUx3RVo2MGFUUnE3X3p3amZ4WnhqbU1DZFRsQXdVTTFoVnJ3ejhsNnRKSzAtT0FfcmRKREszZTBNSE5EaEVSdUZfUWxyQ3VGRGxkWUI1Vi1XamlUaWVWaUwxb21wRU02Um1sMWNWOG10VnlDRV9iRWRJRjM5TnhYTHZUSE5YYXNfLVhJVVFsbDFMMllRbDdGN1Q3dDJ2Y0hldDNZa2VxR0pQWk5yOWpxWDN4M3ZRZ1NnM2M0T1JVVC1FbjJiVk9tVWxBSm45SEtEVUVLZjRtMm0?oc=5",
+      "published": "2026-12-16T07:00:00Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Peter Hermanrud",
@@ -348,10 +348,26 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "Fjord Defence Group ASA - Fjord Defence AS signs NOK 140 million framework agreement with major European NATO nation",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQR2xUM3ZIcWJsalowUi1qOEZYNEtrU1ptY29VQ01BbGdvNzVTYVoxUWhXSl9pcGp6VnBlZlpjNUNRN21GQTByclFNX0NILXNHY2p4U25tZldoYWRuX0J3Rmt4R0ViX3hiQ1pJOXdNZ3NPWWRUdHlWTGZBUWRSOTNPdUpYQkhfQ29EcVhUaXBSMU8xRVJjZExlejFLVGVmdlIwWFFQMlFNWV9QcE1MTkVpU3p5dlhWbGVNUFFkYlMzUkJEUFJiQjhENFVZRHRKQ25qLXZJenZoZS10UEhuVEJtVHhRNDVpdHBPSEgyLU5xYTYtUURQdzNwcllMV1lXdkNFekY1STc0LVNFTGpJckphbUpvV01BM0FHQWhEOFJGRUFjZ1hvV2FwSndJQWY?oc=5",
+      "published": "2026-12-15T10:04:12Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
       "title": "Kjendisaksje sikrer millionavtale med PST",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2psSzdlTTE2MFRWYTJTS3BaRG5vZFRROWpqOEp0dldwSTNxUnpBd195cXVTSTk0Z2RKanNyLTlIMzFCNmRYZFQtX1RBcldXUWM1eV9EMVBXNWpMTlJtWnBYWTJndUpuM1VZOUQ5eDJlUTJPSVNOU2NCeC1DbXZ1R2dOOTlHdVI3bjY2NS1NdGtjWkgyUUNrZlRkSQ?oc=5",
       "published": "2026-12-15T09:48:09Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
+      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
@@ -362,20 +378,20 @@
       "published": "2026-12-15T06:13:06Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Kjendisaksje til værs: Hele Blystad-familien deltar",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW9HNXNuM29EUGpZWHpKX1hFZUJSc0lFSnIyTTlqRHZGR05TX0g4MXZXTHUzQlZlWUtUdjRDMzVZZk02b2J3cFRQYmxnN25VWVdXaDlsbHN5U1dzci15WXBkUU9WaEQ2dVEtOTVxRm5JZ0UzcThlMFVaWmQ0dU53UlVrZldsTjZGTk1INlJLNnVVaTJjRlpQUHZNamNtRlAyYUE3dFFFT2ZzQ2c?oc=5",
-      "published": "2026-12-14T15:15:34Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Børsmilliardær Thomas Ramm satser på årelangt tapsprosjekt",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T13:00:39Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Veckans vinnare - Vecka 50",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5GRGZqeF9IeFVhNHp4OGFiMUxfcGRfZFFySTlRQUdwa01DTGdqQTc5Ym1rSjF4WmNpOVY0cEVVQU1PdXJHNHp5YUVfQ2JvRkxsTElYOGhCdmpqN3g5MUdoSmJnWVA3QWw0bGgxankzeVE5RGRJcHNBbnY4Z3BxOTV1dHZHV3hRYkNIUWlB?oc=5",
+      "published": "2026-12-14T11:21:20Z"
     },
     {
       "ticker": "NAS.OL",
@@ -471,14 +487,6 @@
       "title": "Aasulv Tveitereid nesten dobler posisjonen – hamstrer aksjer for 76 millioner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3g0cnd2YlE2NERXanNvWVF6ZVNteGtZUnJsaFNEbmYxT3ZWTExxZEY3TFRCQkZFY3p5SzVzZE5oMGtZWlBDLVZ1bVRwUmZGTUxlaGRTSWJKVjRRU2h6VDZtTHZxYXRMSURLOU5YVXd1MjhTdDN1QzNDM3hfUXBORmhKdXdTNVBETjhmb3VKTWZKSC1laGtDUGoxZE5QaWNXYi1iMUcxSlF4cUgxakF4VmhYbUdQQWh4QjBvSlNRQnFGZXo3S053WnJzYmk?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {

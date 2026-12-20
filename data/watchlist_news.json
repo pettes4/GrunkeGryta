@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:51:27Z",
+  "updated": "2026-12-20T17:47:24Z",
   "items": [
     {
       "ticker": "ASML",
@@ -74,14 +74,6 @@
       "published": "2026-12-19T00:58:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden slår fast: Akuta risker för barn vid populär badstrand",
-      "source": "Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGNvc05aVmZwWGozSmdLLUs4a0F0TTF2WTFQRzFmYktUcE9icjFfTFExQnNmcFVueGUyWHJGVWtlaFhuZVFXRHROejNJT2laeGJIQmNXaDBSMTR4THcydDRPYzQyeGlmS1ZpV3JsbFN4S1MxWVJORmxxSHd4X3gzUU4tNjlWZ1FrYUl5UlVaM05JZG02VGlndmplbVdVUFE?oc=5",
-      "published": "2026-12-19T00:22:05Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
@@ -104,14 +96,6 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:11:30Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASMLF) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JekNtWDRKX1MzOUptLVpRSVlITExHZ3k4VkV0RTlqUVhtWjE2R2hPbHprUzBTLVpncmN6YTZ2aGR2emhwSi1SeWh2NjA3a3E1Nzlr?oc=5",
-      "published": "2026-12-18T21:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -154,6 +138,14 @@
       "published": "2026-12-18T15:32:26Z"
     },
     {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTlhWbWpvQkRpb0RWUF8zeU1Ga2NicERON1ZVQWdScDN5U0NvM1U0S1RkQzVOR2p1N1hKUW9UV3FtYVdoZVFJdjYxWGk0dUExS2g2UDJfR3lxbUE4b19Ba1JoZ0hvV2szNlJiWG9rNmVxTUtGX2d5N2p2bUFwTGFFWDR6dVB3UWhQbENJ?oc=5",
+      "published": "2026-12-18T15:06:02Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Pareto behåller köp på Boliden trots svag guidning för 2027",
@@ -164,10 +156,26 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Boliden slår fast: Akuta risker för barn vid populär badstrand",
+      "source": "Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGNvc05aVmZwWGozSmdLLUs4a0F0TTF2WTFQRzFmYktUcE9icjFfTFExQnNmcFVueGUyWHJGVWtlaFhuZVFXRHROejNJT2laeGJIQmNXaDBSMTR4THcydDRPYzQyeGlmS1ZpV3JsbFN4S1MxWVJORmxxSHd4X3gzUU4tNjlWZ1FrYUl5UlVaM05JZG02VGlndmplbVdVUFE?oc=5",
+      "published": "2026-12-18T14:03:54Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "INSÄNDARE: Näsuddens miljöskuld – vilka bär ansvaret? Boliden svarar direkt",
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHMtRTQzQWZRMXY4eDMyQkI1cUxmeWI3SmY0TWcyLTYtb3hPd3lzeWVUR1JQUHJOb0s5MzVFclZWT1BiZHJRYVVpRnN4d29NU2xFVmpJT0FfZDJsTnZyaUlPVWIyVXF0eUZCRVhrMG9meFBxS0lUejhLMFdaYnpYSVltaC1sSVlYR3dBX2FMYm5tSHowQ1E2b0dWQ0tocTlwN05TN1pHcy1qZVVFMFNv?oc=5",
       "published": "2026-12-18T10:59:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "NRK: Vedum gir seg som partileder i Senterpartiet",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbzQxOFlEZ2RpaVpqVEw3ak51MFUzbVJUUDI3WEJpdFlyUWNEVGxkb1FlQjAzVkNjUmt0MzdHV3VZdG83RWpJamZYQzlRQ21PeTBITFB6SUJULXhhRzBqbi1PNGJBb0loWGpzb3hQRjZsd2FGWV9ybkszNW1MN2R6cWFNV3VHQ3FrNkpET3NOeFR2aUFCUWxsb3U2VkVNbjhUa0dFcnpJUlRUcU9ENWx0ZjRYUGVsd0JfYmdtSk04VWJldVp3RFdGTA?oc=5",
+      "published": "2026-12-18T08:58:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -226,14 +234,6 @@
       "published": "2026-12-17T12:50:02Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "PARB: Rentefastsettelse",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
-      "published": "2026-12-17T12:21:43Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
@@ -284,10 +284,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Kitron expands group management",
+      "title": "KIT: Kitron expands group management",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVFHT0pyelYzMExCWXFIbTN2b2FENmdUMmtZa2FfTDF4dlc0cy1oZ21hVHREZmVTVU1fYzJnS2h5NDNjdm5NRmdBWDRiQUpzMHlYTG9tT295dHRIQTlTa1RHYWtSSHZpcmhINUcyVmxudkNHaHJWTlBQSEZNdWJ6aHo1QTE4SmVJX3p4bE14RGRieG1HeDFjX01fZXVCRWloWmxaaUVMVEZ0a29Ya3p1QUNmSUVta0FhRU51Wk93?oc=5",
-      "published": "2026-12-15T13:00:00Z"
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFY4X0NaMjN0UXJQRzFVeDdENlItSVdqWjVBcUI3TDhqa0w1ZklOd2Z1c0xsTUY0Z3RxUUMwcEktMHVrM0JmZHliUmFlQ3Y4NXdIOE5jZzBLU09vMHBGanByZ25zWDdISmFPUkdOTnppYndhNmhDS2UyMmwyYzdVQ01RMEZnNVJqcHNFLXg2WmcwcERFVDMzUGJ6NzY1Ni1jSVdfQjFZWmd6SDFzM0hnSzNfNkk4V0dnLU14WUs3alVsdWc?oc=5",
+      "published": "2026-12-15T13:00:01Z"
     },
     {
       "ticker": "SALME.OL",
