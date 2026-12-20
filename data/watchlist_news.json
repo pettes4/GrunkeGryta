@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-20T07:46:37Z",
+  "updated": "2026-12-20T08:38:39Z",
   "items": [
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Nyheterna Story: \"IS-terroristen\" i Boliden - Säpos största miss",
-      "source": "TV4 Play",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlFMZGRLTTJ6ejJ6OFZBdVNBMC1YU2Y0bDlOc0dpUjk1TkdhSDMyenhPa2NBVnNvMTY1cWdJa0ZuMnY0Vmh3TWFnQzQ3VVJvNW16SmllVFVqU2hBbTkzVHZDcUx4Z0dsR293WG9qZU5CYzkweXZBQjNPelh3MWN2QjA2aGtJUUJVaEhKSWVjWTBjNDdTeDUzaFE1b2VDWjdMY1Z6bF9lS3Z2MDJ0a0E?oc=5",
-      "published": "2026-12-19T16:21:34Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "1 ASMLX to SOL - ASML xStock to Solana Live Exchange Rate",
+      "source": "Bleap",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzM0UzNF9NT1FBVWFna2lKRWQ1SUVqYWhlWVl3UEh3UXl3MDZVbFZ3S2dTSDNNdV9xZjdaQnZxQjd4V1lqRHU4SFpwYnJybzdvcjFYZTZpclB4Mm8y?oc=5",
+      "published": "2026-12-19T08:20:03Z"
     },
     {
       "ticker": "ASML",
@@ -138,6 +138,14 @@
       "published": "2026-12-18T07:15:06Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden vill öppna nygammal gruva",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb056V2s3TFVfNl8yX3g0ZVZibFNRZlpVdkEtMExBTTlwcG1kN2RfYkNnakhqUlM4VU5wU3hJejVxdjdqLVpWWnJueWQxdEhFNEoyc0RlczhSVnNtZ052YW1DdTAzNWZMcUxXcjBuN1JEZS01UUpKQTlpNFU4bnB1N3lXZ296TkM0b3c?oc=5",
+      "published": "2026-12-18T06:10:18Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
@@ -176,14 +184,6 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
       "published": "2026-12-18T01:01:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Too Late to Buy ASML Holding (ASML) After 5.0% Rally?",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY25JWHl3OXBvdkZwckZJSVdtZFRXMEYxTTFCWjA0QjdlLU5UaEcwLUg0Z3RlS2tDRGJFNG05QW9WNFExTzVjQlFkaFd1ci1nbHd1N3pPNURlcVNpbk5SZUZVU0ZnNjZMZlBOT1I4UlBweEx3OS1nY1BQbnRYRW9sb1RnVExQRVBQd0NRNkRVdUw?oc=5",
-      "published": "2026-12-17T22:33:22Z"
     },
     {
       "ticker": "NDRA",
@@ -232,6 +232,14 @@
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
       "published": "2026-12-16T22:24:16Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-16T20:40:03Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -487,14 +495,6 @@
       "title": "Pareto Bank Asa: Melding om førtidig innfrielse av fondsobligasjonslån (NO0012478397)",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVTTlZEdjVFcUhzcl9FZEVEVThoLTB3b0RveDNLdXlSS0phdjBFNm1SVnp5eHJaSU55Mm05RGVvYzhXakswYzNROTgybktZYkZfYlAxWFBsaW1XYXdJeEJZQ2hxcmFHTjZlcDQzZEFHTUpheW9EeDIzMHdzOUdKQmVKbHJ1V1pmREk0VDNFcFdhQUdiZzVGNmRBT2ZOUkZCRGVHUW0yT0Rzb1E5QVBTSGRuNGljSTJmNk1zdDdyaDVKTXBna0g1YmpFWTAtbmRiQUhZd3FTdjV5MHBleTNVaXJUclBtM1Z4QzNzWDdzb19XR1B6OE1WZGdScWRaWEg1bVE?oc=5",
-      "published": "2026-12-07T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime styrker sin portefølje gjennom oppkjøp av Berg Propulsion",
-      "source": "NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ1FzeGxvaF9wYjNHcDlwVEtIVHhQbWJLUlhoUFpERm1kWGJjOXJZcFlKbmJ3VkpEVWMwRGN2T213NEZkT1FmQkJVNzJRZHk1aFFMRHloaHY1N2I3RU1YXzlGdGllWkpiaENUR2s3NDlJQUpvUnY5VmxSZm5nTkZ6azc3V3NPcnJkUGVxTjlwaHM1d293aGZZaDJTbWdicXFJZGxGZUFONkMtOHJGUkxJZm9nNjlSTG1KNUtodEw5MGZKUTVoYTUtNDdhRmNhREdRSkxENVZ4cmlUNzRycjFJZmI3YmlmT1ZZdGY4VlRR?oc=5",
       "published": "2026-12-07T08:00:00Z"
     }
   ],
