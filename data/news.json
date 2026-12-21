@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T13:56:41Z",
+  "updated": "2026-12-21T14:48:39Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yQ2VnWHBIQldMNXdpRl9GRGs5dFlWbzRwZ3UzQWRwR1BCS1JJNHlQVGI0czR2TnVFLWpZcS1VUWE5ZFlub2w1X0VyRUpEbEtiT0JSOHlSTkdvLWV2djFqWDhJNTRGQQ?oc=5",
+      "published": "2026-12-21T14:14:58Z"
+    },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
@@ -8,6 +16,14 @@
       "source": "Dagligvarehandelen",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVEhpZ2RObXV4dDhpTzdDeV9EV1ZibTFLWWRDRkh0YUQyRXlWYzZaZ1FrWHFVaU1rN18weXlfNWxnWXc2YlJibXNsZ244MWpOZ3lqcW95UTI0VEw1UU45aElSTWl6T1BFejZibXNUVDQtSkdraGZhcXBTWXF5N1YxclJBR094Ri1rZGtycFpEVm5BQWdZeDlPUy14TVl5NHZma1p6VlBHOGFUWUxPV3FIcmZvQ3ozcTcxMmF2RG1YU1NrWmh4YWt6b1NuMXBPUHl3ZVpscElpb2ZRZ0lBcUNQZQ?oc=5",
       "published": "2026-12-21T11:39:59Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Hvilken planet er næringslivet på? (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
+      "published": "2026-12-21T01:01:00Z"
     },
     {
       "ticker": "VAR.OL",
@@ -26,6 +42,14 @@
       "published": "2026-12-20T13:03:50Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Live teknisk analys av Asmodee Group AB (publ)-aktien (ASMDEE-B/SEK)",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
+      "published": "2026-12-20T12:57:57Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Nelly: Upplagt för revansch",
@@ -40,14 +64,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
       "published": "2026-12-20T10:10:31Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Varsler mer uro i markedene rundt kunstig intelligens (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5",
-      "published": "2026-12-20T09:10:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -220,14 +236,6 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "STRO: Disclosure of large shareholding in StrongPoint ASA (STRO)",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3hmS2FBWTB6ZFo3XzlOelpOTlpfZ0dlRnAxZ1g2N285THYtcVI3LURTckhyTFV1Unh0bnJWYzRFbVhyTldpNWp6TFpfV21jTWRoTzJIbUFIVkE2elBzTUFLOG93SWZOZEhjSmt3MTRLbEhTSldoUFI3RzlMQ1doaE1ZbTVGZlVzN3RDU1d1WGNLdWZ3VkdvTkt0X0syZ0VvcEJleHJoaFZ5X0RuM2R6eDVUSURVTm41MUY4OGcxQnlRMWZtZ0k5MlB2TVd3elh2VTREVWZiM3c0SEI0Y1JqOV9DY0h2Zw?oc=5",
-      "published": "2026-12-16T11:54:13Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
       "title": "StrongPoint ASA - Disclosure of shareholding by Tohatt AS",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
@@ -256,6 +264,14 @@
       "source": "TechWatch",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
       "published": "2026-12-16T07:17:59Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
+      "published": "2026-12-16T07:00:01Z"
     },
     {
       "ticker": "PROT.OL",
@@ -548,17 +564,17 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "Espedal selger seg helt ut av Pareto Bank",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hVXBtcnlucnMyOXVCbjcxbjdnNXpRalFaSXJOdlg5aUhWVzZVUE1aTjBiWVZKbFNRRkVRSE16ZzBpQUZUVFIzWnAzbGNOWHdCRy0yNlZXYUV0NXFlbjdEd1BqRC14QQ?oc=5",
+      "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
+      "title": "Espedal selger seg helt ut av Pareto Bank",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hVXBtcnlucnMyOXVCbjcxbjdnNXpRalFaSXJOdlg5aUhWVzZVUE1aTjBiWVZKbFNRRkVRSE16ZzBpQUZUVFIzWnAzbGNOWHdCRy0yNlZXYUV0NXFlbjdEd1BqRC14QQ?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
