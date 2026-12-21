@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:54:56Z",
+  "updated": "2026-12-21T07:12:21Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -16,6 +16,14 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaWRnRmt3UmZ3azNJSkR2cE95ZGdFSnRpUDBaNGM5WWZYbFRQT3dSU0lGN0pfMUt6Y1d2WWVTOWNlSUp3akR4YmRNUkJoMGMxTTc1ZC05TWpVSGVpTER2UHVHNHNwdUdUMTR5SlFvUU1GMEEwLVE?oc=5",
       "published": "2026-12-20T11:34:35Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "KrF: – Regjeringen undervurderer risikoen ved kinesisk teknologi (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGozcS1obWV0WFZGUHQycXJZY3ZheGVKckJvYldTd3hITmFuUkxYdFZZQnYzdmRDWUNkM0NobHZKeXB5ZlpYRFlOSjB3MjZ5NlpGQXBLX2tJUnkxclpVTUR5UEhxN0VxZFJaaTZ6MWJpOU1Ub2JnbjEtbU9Oa3ZXczAwcmRDb01pVDZINEtJb1JaMTVBRG5hbVFHZ0dCM2tUZHY1Zk1UeklaX0tKdGJ4Q1pONXgyTEhKanlWVm0yalZ0OUZ1MS1FT2l3?oc=5",
+      "published": "2026-12-20T10:51:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -50,36 +58,12 @@
       "published": "2026-12-18T21:04:40Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
-      "published": "2026-12-18T12:37:26Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Stålproduktionen fortsätter öka kraftigt",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUV9GQ0dLYmk0RGlrRFo1YTg2Y0dsMzlNZGdHOFBkaU1UNExmWDJkZ21yRnkwUW9jbll1dURfa2JoRnJ5U2J0TnN0cGtKTzF0RW9uclROb0JTaHQ1aG1JNHhmR3JOR0czeng0ZnNEY0VPMmo0b2JUN1NXd1plUVRXM0dXMA?oc=5",
-      "published": "2026-12-18T12:24:51Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
       "published": "2026-12-18T11:48:55Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Eon spår lägre elpriser efter årsskiftet",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX3Myb0hIVUk0djMwM2EzeVJDVnVUelZzZWViSXdDVWhwMDNsTHo4amtwVU9ZczdzQkszSGtWWE80LUdZa3JHVG1xa0JkM19aRGJNMDRNcmNJMmlfLVFUVnBoMzJBenFBTWJEeXpmbHNUSGtKcEgxaHRmZ24xbHlURUxXbw?oc=5",
-      "published": "2026-12-18T11:48:39Z"
     },
     {
       "ticker": "VAR.OL",
@@ -100,6 +84,14 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
+      "published": "2026-12-18T10:06:42Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
@@ -162,22 +154,6 @@
       "published": "2026-12-17T16:48:05Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Fireflys VD avgår",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaQW9xYUJJb1N1bWNmMTVzYi1ZSGNyTVF5MTh0Mm10R0tzOWpOWFN0VUJnYTdiOHZyajBrOWVCTm5hLVhPOHoxQ0pxQ0RhWGRaeGdhY0htc0RvejRFZlNKdEc5T1Y?oc=5",
-      "published": "2026-12-17T15:10:11Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Uppgifter: Volvo Cars problem med EX60 större än känt",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDl2anVZcjhaR0FhcE9VelRSU2hsWlFudEpNdEk5M1BTQ3lYMFY2blhVUExQeE1Zbm5IZDJZcHNETHRSZFZxRTBkRGJLdl95Y2ZseDIyUDJReUNJdFRkQ2tCVHRHNXFyUkNDY2o1UG4xZldXNmxRRTNtNHNVWjlmb09oX0lIelZiMVhpR2RvVjFhQlk?oc=5",
-      "published": "2026-12-17T13:14:44Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Fjord Defence Group ASA - Axxis Multi Client AS enters into seismic data licensing agreements generating NOK 26.7 million in net profit",
@@ -186,36 +162,12 @@
       "published": "2026-12-17T12:41:25Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHIzOUR1TExobXlPOG42ZEdZc0ZzS21Wakk4TXJ2dFN0a3VZc1JxckFGVE5hUktRWGpzN1BSU0Y0SVB5blJ0V1pydkRoSm1NLVBGbXFGWDNsaVdTU2FYUkV2eEtucElzb0F4WkpmWTFfanE4cUp4Qno2LV9YZjZDNWdsUThZNXY2VXc2SDNR?oc=5",
-      "published": "2026-12-17T09:10:04Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Flagging Fjord Defence Group - DNB AM",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
       "published": "2026-12-17T07:19:41Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Skanska får order på 16 miljarder",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXUlJ3Szh5THVYTS1PNlByMjFxdUhqRmdtMGIzQndsSkZtOUJNZzJ4TzZPNkxWM1Fwa1oweDB2UFhwNVE3dEg0THgxNUp2ZkRUa1psR0RSZmRTeGcxdHZ5TnZJdFdxa1RQTDJpSkYyUXhWUEt0TXNrME5n?oc=5",
-      "published": "2026-12-17T07:14:43Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1NEUGhSVkpReXBDbldpanprVWN6UTJsM2o3VWtrNlJjd0hnSFh5UXUzM1J3RHZsYnhLWDIxNU90T3pDZUl1X3VUeEVEYnUybVoxUmlEU1E2RkRlR3NraDRMUHlWZ0tKM3NBVkIwUUVtNHl3ZWl2Q01laGJaYVhMZ190YVRXR3ZpX2RhYU9nWnJma0JsQy13NDJraw?oc=5",
-      "published": "2026-12-16T21:17:45Z"
     },
     {
       "ticker": "STRO.OL",
@@ -232,6 +184,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUduU0xaeTY1U2xfWm55ME9sTkI4bGI3NElVUDl0QjRvcVNSd1p2LUtWM0JiNHZUb3p0SWdIdEVkeGNKTi1hQ3lsTkZYdWx0OXdmSXQ2RU4wdDZudVFsQmVnTG5lMjVPYkwyd29KXzI5MGtoWVBmYVBFdW0zRk1rSU5oeUoxQ0g1Q29aOW1pU2VoUTU0N0RtRmMzNFpqX1ZTQUp6dVZxakRXQQ?oc=5",
       "published": "2026-12-16T12:39:43Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "STRO: Disclosure of large shareholding in StrongPoint ASA (STRO)",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3hmS2FBWTB6ZFo3XzlOelpOTlpfZ0dlRnAxZ1g2N285THYtcVI3LURTckhyTFV1Unh0bnJWYzRFbVhyTldpNWp6TFpfV21jTWRoTzJIbUFIVkE2elBzTUFLOG93SWZOZEhjSmt3MTRLbEhTSldoUFI3RzlMQ1doaE1ZbTVGZlVzN3RDU1d1WGNLdWZ3VkdvTkt0X0syZ0VvcEJleHJoaFZ5X0RuM2R6eDVUSURVTm41MUY4OGcxQnlRMWZtZ0k5MlB2TVd3elh2VTREVWZiM3c0SEI0Y1JqOV9DY0h2Zw?oc=5",
+      "published": "2026-12-16T11:54:13Z"
     },
     {
       "ticker": "STRO.OL",
@@ -258,20 +218,20 @@
       "published": "2026-12-16T08:53:15Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Kraftig ökning av dataintrång: \"Exceptionellt läge\"",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUm11SThBaXhVeGd5eGN6dm95TFJSc05fMlRwVmtZT2J4ZTJGdE9xamQ5a3JURTdVbDY1TWdSNWRqRnV6SG9SUEtvMkFnSFFVaGR3YWc3LUl2VnJrb21Xd21KUFRNekpNZjVTWDdKV21FZ2FFN2FJclFEN0xBc3Q0dVhFX00zclV1emFRS01R?oc=5",
-      "published": "2026-12-16T07:18:54Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "Strongpoint vinner ny britisk kontrakt",
       "source": "TechWatch",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
       "published": "2026-12-16T07:17:59Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Fjord Defence: Scanfiber fått oppfølgingskontrakt, verdi ca. 54M",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkpDekZMNXhnWVJ3RDJBM3JxbkpwNmxTMnA5WmVDSzhILUg2THVaQk9kdzQzWmFSUnNJV0dPY1RzeFpSdFlxY1h3bTIwLWVmaFBVLWt1Q0ZGUDFsX0tXUHp1YUJiX2FJSzljMkp0TnhwYnBHZXVDSVIyZUhNUTM0TTBuald3M1RsREtERU5TVXdtTjFoV2Z3Mk5uT0pLMWNnNTRuQnFYY0E4Q2J2dkdlZHRESVM?oc=5",
+      "published": "2026-12-16T07:17:48Z"
     },
     {
       "ticker": "STRO.OL",
@@ -290,20 +250,20 @@
       "published": "2026-12-16T05:47:30Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA - Mandatory notification of trade - Private Placement",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0gzN2haRGE3VE5DeHpraHZtYVozRzhvTU9KR3FsZ0ZfVmozMW8tcHZsOVNVaTAycUVwZ085dXBwYTJJcDlwVWxlX3F0Nmkwb09CMkdqdTg3N0VVYjJSeVVwU1NPT2l3YzVoT29Lc083dVp4bTRGQUdDM1Y2MjVIcE1YYnoxODZTSzVzRVpRV2lZaDJ1RmdIbWJnek5USnI3b0gtSWQtVzduWFNXbGJQaUZvUVhKbmxGU1JucVJsUGN0LWpKdC0yeDN3dEZvLUhiYzRnU2VXY3BBRk5Cd1M4djBxSTFNX0R2Tm1n?oc=5",
-      "published": "2026-12-15T22:42:59Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Peter Hermanrud",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
       "published": "2026-12-15T17:04:03Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "NELLY stärker ledningen med ny roll som Chief Creative Officer",
+      "source": "Mynewsdesk",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3hXZnhFOUJRWW9fQ2JQQ0VUb25VWEFjWFBmdWloeEN4eHcxcngzZmgzR29aN2x2MXEyTTdGZWNPSFl6THhZU0tmeDdHdWJDc215eWFRcXZiM0pzVW5SbjlramFDS0xFZkE3NWdsVVJodG1za3ZPMVR5ak04azNnSURURmN6NS00NElKZUlIbmc2dnREMVh1NGRUcGZxLUU4aW0xTzg3Mm5NQ1JVazZVd3hvMTBhSWh5clJEeGxn?oc=5",
+      "published": "2026-12-15T14:55:29Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -330,12 +290,12 @@
       "published": "2026-12-15T09:48:09Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T07:35:08Z"
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Nelly Group appoints Josefin Dalum as interim CEO until Lars Gezelius takes office",
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmNxUjNXSllqZzJ3MUZVSHdWNVVNbG1xZFBXcGZxSXJURjF6SExydXNOaHAwVllya1lZbUtYLWJmZDQ5UzdCaE1rQWhuLW5Td0d0OUd3SjRQa1VNM2UwZ3dpdWdWTE1VdUZTY3VMUGF4TmE0NjJyTGlWbzI0M3hoU0U4U1kzVVI4TTc5Q0FaNjZtQWhGMGFKU2ZxUGhvTUY3aTdzYlVXQ0hQYTRNdDBSZ0dlb1dmMkNFVEpvcg?oc=5",
+      "published": "2026-12-15T09:41:15Z"
     },
     {
       "ticker": "NAS.OL",
@@ -416,14 +376,6 @@
       "source": "Dagen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjE3c0Z1UU1jYWpLT3hPaGs5UTRiQ3hsM0NGbzRsUE1mU09VX3RSVTJibnI5LWgwN1V5dFFSbGpTcHhaMXM3ODhuWXpwWTg2NEJhamNxV0huUlZjT0dpU21RY2xoNFR3UGZiZ3JEekRqVmU0QVo2eFFDa3JsSUNkSGdtcHB5eUJodFpz?oc=5",
       "published": "2026-12-13T04:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Norwegians charter-kjøp forsinket – aksjesmell for selgerne (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS1BqNUQ0QzNHc2ptQkFEZ1l1WXY1c08wdWFtUjN6anp1OExaVXlrdGprU3FCcGw5S0s3NmRrMDIwTXJaajVjaU9LTUR0VzFWbVhCaVhmVDlNNVN4RlQ2M0RhOUsyQm9KWWN0cXZlZVJ3NFBrWTNsLTlDMXNXS1Z0Q0ZHWjJuQ1hoLVJCMGVCR0s1YWJHUklFWHhIVkVaUVIxN1RWaEFkRmtqZEUxbGRtNGdQb1dBNHdLc3p1U1huLWJnMElieFdFbmlGQkd0NGxwcWYwdGc1ckJqdmlNY3VTaTFWLWpqazg?oc=5",
-      "published": "2026-12-13T01:56:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -511,6 +463,14 @@
       "title": "– Ingen dramatikk i dette",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Petter Slyngstadli tror AI-festen snart er slutt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29zWUFfejE5bF9TamprVlROd2ZIWnRiWHhmVUFqT2ZOckdQYXhzeDkyUWswN3YxZUp1NzBzakVNZjd6eGtBZEtkd2g0TUZFbFQ0UmJRYjRJN0FyWUdLNjF3Qk5mLTlDZ3ZWQUdyeHJkM01UTndOMEllbm5LbnJBWndNLUcxWXc4V1dxSGpzZlhTT1dIc05sSDRUemhlYzNRYWNaQURteHM?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
