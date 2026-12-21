@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:40:38Z",
+  "updated": "2026-12-21T20:35:13Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -24,14 +24,6 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaWRnRmt3UmZ3azNJSkR2cE95ZGdFSnRpUDBaNGM5WWZYbFRQT3dSU0lGN0pfMUt6Y1d2WWVTOWNlSUp3akR4YmRNUkJoMGMxTTc1ZC05TWpVSGVpTER2UHVHNHNwdUdUMTR5SlFvUU1GMEEwLVE?oc=5",
       "published": "2026-12-21T08:13:47Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "DN mener: Senterpartiet i spill (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFBxZ0pGcVRCUGUzR2Z0dkNlbmlmNDB6Q2Z2X1VEY1pGWjZhMVlaNTZmejE4RHh6TXRsVGt6a1VTNkdBbHNjZDBNX1NISHZLcmFXeTlVb1drNVJoVzBicVhYWmltRDNuYlJJTXpsQ25kV1B5VG42ZEZNeWlfUXV6M0xtakhsbGlwUDg4aV9MMDV1SW1tUUhYck80NUlpZE1xXzBqVWFHSm9xdUg2Z2FZWGZ3?oc=5",
-      "published": "2026-12-21T06:51:00Z"
     },
     {
       "ticker": "VAR.OL",
@@ -60,6 +52,14 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
       "title": "Kongsberg Terrasse begjært konkurs, Pareto Bank har pant på 300 millioner",
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
@@ -68,10 +68,26 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
+      "title": "Varsler mer uro i markedene rundt kunstig intelligens (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5",
+      "published": "2026-12-20T09:10:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
       "published": "2026-12-20T01:04:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Kristian Falnes",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3JsVDBsSnhmcjd4LXBTY3lNeXpNN3o4UnFTandZMmJrQWZ2czUxTEd1aldJUklQZW03aExBblViNEtrdndkS3pDSTU5TW1QOUVBaWxVYWswWXViUGVSMVhQZFllTUN3aWUxbm9CdGtiTlhSalJTNHB5blFjM1ktcmRraHJHbFhueWppQkk5UnN1WjRaTGEtTWFqN24zd2kxdGVLNg?oc=5",
+      "published": "2026-12-19T14:37:25Z"
     },
     {
       "ticker": "NAS.OL",
@@ -194,14 +210,6 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
-      "published": "2026-12-18T05:43:40Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Åtte nøtter til Aasland",
@@ -224,6 +232,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
       "published": "2026-12-16T15:50:17Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Mandatory notification of trade - Protector Forsikring ASA",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUJRQkhMeHppVlIxazlKb3lKTXpfbTN0RkFRVVJtVFl2VVhNa1NzRExtSzZQR2hJMnNrUm5oT29aVGlvZVZnT0lkZmdEN3QzTXg0UlVScS1scVRjMFBaUjZ1Q2lYUVFTVGFoR2JWdV94NlN0WjF1YUNtWlhKbUdkSzAxc1VJN3gtX2dBOVo3T3ZQMEpKUzBXQUk3QUoxMHU1YkRnOTVHemt0ZHlrMXFXXzNCVGNKa3pQbjZlT094eURNLUxpbG42S3VuM295LWs4WkhydTFYdzdDT0Q2ZmVF?oc=5",
+      "published": "2026-12-16T13:11:00Z"
     },
     {
       "ticker": "STRO.OL",
@@ -274,14 +290,6 @@
       "published": "2026-12-16T07:00:01Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Investor solgte Snarøya-villa med 40 mill. i rabatt – her er den nye eierens plan for eiendommen",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ3Y4MmY2R0ozV3Y1aTNkVHhGaGtUVERTcUJNOFR5LU9IbzBzc3psLTNxZXdaZ24tSWh6TEI4d2xhQjhGSkNJRGgwZGpXalN4OEZRZnZGbXFSd1FJR21vUzNjNkZJU084dUdVZjJRSGhzbXZzOFR2WC12a0lyUjc1a2F4RDZjNUVRcmlnZWVvejhUSmNvT1ZHWDNkZXZLWmloU3dESS1RNENLcTFCZWJLTUFTRTFUWGdfQWNwREI1b0trdEU2cjhjME55TFF0MXV4RGg1NGc4R3lPMnNEdmt0NGV2V3hoRXRx?oc=5",
-      "published": "2026-12-16T05:49:00Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
@@ -296,14 +304,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
       "published": "2026-12-15T17:04:03Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Geir Karlsen: – Norse var ikke et alternativ",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
-      "published": "2026-12-15T15:38:25Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -322,6 +322,14 @@
       "published": "2026-12-15T10:42:32Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "DN mener: La Putin få høre det (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWNXanByODBTSDI4RVhXbFZDTFU1S20zSHRjNTFZTkRuSlE3MGpRR3UtWk9lY05HUzQ2cVFDVGM3ZUNIaGlLbFN4dk9JOGRWeE9RRExlSUZCNTNaUG1VdjhrZ09hSHhDaUdOMGtjeFlGMmxwWXlIbjRtdmhXa2QxelVtdlBKby1uVWFPUVdpV1VHc1Ff?oc=5",
+      "published": "2026-12-15T10:21:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Egil Dahl inn i Kongsberg-aksje",
@@ -336,22 +344,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2psSzdlTTE2MFRWYTJTS3BaRG5vZFRROWpqOEp0dldwSTNxUnpBd195cXVTSTk0Z2RKanNyLTlIMzFCNmRYZFQtX1RBcldXUWM1eV9EMVBXNWpMTlJtWnBYWTJndUpuM1VZOUQ5eDJlUTJPSVNOU2NCeC1DbXZ1R2dOOTlHdVI3bjY2NS1NdGtjWkgyUUNrZlRkSQ?oc=5",
       "published": "2026-12-15T09:48:09Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Nelly Group appoints Josefin Dalum as interim CEO until Lars Gezelius takes office",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmNxUjNXSllqZzJ3MUZVSHdWNVVNbG1xZFBXcGZxSXJURjF6SExydXNOaHAwVllya1lZbUtYLWJmZDQ5UzdCaE1rQWhuLW5Td0d0OUd3SjRQa1VNM2UwZ3dpdWdWTE1VdUZTY3VMUGF4TmE0NjJyTGlWbzI0M3hoU0U4U1kzVVI4TTc5Q0FaNjZtQWhGMGFKU2ZxUGhvTUY3aTdzYlVXQ0hQYTRNdDBSZ0dlb1dmMkNFVEpvcg?oc=5",
-      "published": "2026-12-15T09:41:15Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
@@ -567,14 +559,6 @@
       "title": "Nordea roper kjøp på Kongsberg Maritime, noe som sender aksjen til værs. Oslo Børs stiger 0,3 prosent.",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk9vSG1nQVo1VWt1TEl4QjU5OV8zbXY3ai1hUXU5UkxXZ081OEFrbXU2ZjZMN2V1c3UwWmcwb2Npc3NDQWVVNG9qZU5sSmQ1eDZlSzF0bElZSEwteHUwOWVmWE5hdHVGaUVMNXlSRW9rdU9BaHcyY0t2YlFGUGZvYk9JYlFSX0NSUThLQnhZbV9aMDRPM2YyeUdPUk5kTldrRjFJTndIVlRUT05sSmRPR2NiSWdkUUZreXBpQzdONXNEaVRrODVqQnFiR0pycVR6YUZUcS1CWlRtXzIwbzdmbQ?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Senket av skyhøy momsregning (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTE8zR0tGWWFXNUMwb3RvZWVHZ3NBazB3WjUtcG5hVDNEYUExVmMwOUV3TzVNM1pFdUx6bDQ3UGtjMWZZWmlpZkduZUJKVlhVY193cUJVbk1VYklxcjZGTE13UUxQYVB1cEVJTHVwTWRNMnlNVU5oYktqTVM5QUtSRXF3dEtOTGx4SkdCOThlM2ptSlp1dlBxSUxtZHk?oc=5",
       "published": "2026-12-09T08:00:00Z"
     },
     {

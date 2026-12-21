@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T19:40:52Z",
+  "updated": "2026-12-21T20:35:26Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden ingår avtal med Viscaria",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
+      "published": "2026-12-21T19:53:32Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjYyRkFfOVhhUURIVFJwazNWSHUwbmxJd2ttTTdiTVRaYTdWeFNvSWVGb05zZ3h3UllYRlNnT2dPbXpDRVZoTXBjVnVoYUF3RjdNRmZtV0VzeGVRNElMUFBjNXVObkRrcDJQWF9JeUpIWGxhVExoVktIR3oyZnRXWGJqOFhINGd5X01NcXhNUU1BWUhnbTA4LWszZnF4czlJWHpDVXJsWFJsQU56WENnczMyWklRQWJ4eG5wS3FwdE1rQkk?oc=5",
+      "published": "2026-12-21T19:26:11Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -60,26 +76,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML) Options Chain - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0htUHZoeWxEU0FDbkxZUjRXY05YOTI3UTd3aFEwNWJzNWNabkRFZ3U5QmlvUEdvZTNYNkNsUm5tMmtPWnZ6c213SHJUa3gwYnRDODA5eW9GQmgwMk1XMWRlYzZ1cUx2dVRJMXkxQW5WdENTc18xdTVYT0ZfbFNOZmFsVjBWNmhYUkZtZVBCcGdJUQ?oc=5",
-      "published": "2026-12-21T07:44:50Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Minister Sveçla: It's strange how a criminal with 136 criminal offenses is walking free",
-      "source": "Bota Sot",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzg1WHI3dC1qbEctc1lUSkhhdXltY0hNaHg2Z2dIcnZUeklkNUZGSUNMZFJmNDdIQ185N0kxM0VkQzFTS2RBUk5DUlBSV2dxTEtIUDRqT3VvSld1OTE5LTFRbHhPQzFyNEVrLTRlbU53ZW04VlBHTnc1MVEyVjl0T20wU3M2MElWc3htc3hzWDI2MGVfY2ptVGdaSXlzd0h3ZFBEd1Z1OFZCMkJrVlFhbWRJd2JpX2FEZU9JdjVJV1dpZlpyQ2VNTS1KX3VRUGwtMXc?oc=5",
-      "published": "2026-12-21T07:27:03Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "DN mener: Senterpartiet i spill (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFBxZ0pGcVRCUGUzR2Z0dkNlbmlmNDB6Q2Z2X1VEY1pGWjZhMVlaNTZmejE4RHh6TXRsVGt6a1VTNkdBbHNjZDBNX1NISHZLcmFXeTlVb1drNVJoVzBicVhYWmltRDNuYlJJTXpsQ25kV1B5VG42ZEZNeWlfUXV6M0xtakhsbGlwUDg4aV9MMDV1SW1tUUhYck80NUlpZE1xXzBqVWFHSm9xdUg2Z2FZWGZ3?oc=5",
-      "published": "2026-12-21T06:51:00Z"
+      "title": "ASML Stock: US Export Law Costs Just Over 2 Percent",
+      "source": "AktienCheck.de",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMVhqNkhhbkdXZ3hNajlWc3JUSmcwbVFFa255LXhtb29QbjdIMDdnRVpTTnlDY3hFY3A5cUNMVjJ1SVZVYWhEWW4wTy1YTGtKMDVHelFPR1hGNDBXbVlyckQ4a0UxRXpob3M1cUhEYmRVRWVoTnI1Y2pNVkFHOGs2OWZmNG1XTnV0djNoSi1Ka0Zpckh5Qm1SZHJIRURlZE9sSjlPT19ldXB2TURRMEY3bDI5WQ?oc=5",
+      "published": "2026-12-21T11:12:17Z"
     },
     {
       "ticker": "ASML",
@@ -98,12 +98,12 @@
       "published": "2026-12-21T05:00:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Breaks Above $1423.87 Resistance",
-      "source": "Stock Traders Daily",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcTFVWHp6cWdSRHF2XzBIR0R2dEp5Qi0zV3VGSmFsRGpTWGgzdlNRdmRaRUYxbmxLUTgzano1ZkI2M0VjVjZ6cnJnYVFkc0lDVFlNRUV0M3VYbHJZWm9qQUVUaFFMeUFtYzRMQ0FRRnUxUXgzYXhnZUFVVkVVVnR6NnlMWFBmNDBDLUhyOUxXQzNLbDVBSFlVY1dBbWJ1Um01T1RwaXg1RktBVlJOUUVOSWhCeDJza3NTT1YzdV9GSUhWUFBuY205Ykh5cWFCNk9w?oc=5",
-      "published": "2026-12-20T16:40:02Z"
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "PARB.OL",
@@ -112,6 +112,14 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
       "published": "2026-12-20T10:10:31Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Varsler mer uro i markedene rundt kunstig intelligens (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5",
+      "published": "2026-12-20T09:10:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -226,14 +234,6 @@
       "published": "2026-12-18T11:21:14Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "INSÄNDARE: Näsuddens miljöskuld – vilka bär ansvaret? Boliden svarar direkt",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHMtRTQzQWZRMXY4eDMyQkI1cUxmeWI3SmY0TWcyLTYtb3hPd3lzeWVUR1JQUHJOb0s5MzVFclZWT1BiZHJRYVVpRnN4d29NU2xFVmpJT0FfZDJsTnZyaUlPVWIyVXF0eUZCRVhrMG9meFBxS0lUejhLMFdaYnpYSVltaC1sSVlYR3dBX2FMYm5tSHowQ1E2b0dWQ0tocTlwN05TN1pHcy1qZVVFMFNv?oc=5",
-      "published": "2026-12-18T10:59:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Små metallfragmenter: En oversett utfordring for fiskehelsen i oppdrett?",
@@ -272,6 +272,14 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
       "published": "2026-12-18T01:01:00Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Endúr ASA (OB:ENDUR) completed the acquisition of Romarheim Entreprenor As including its subsidiaries, from a group of shareholders for approximately NOK 710 million.",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQkRrTDFGREZXXzdXelg3Y0NLV0hQU0hfdF9tbUotU2VFVWZ2cTFya0hxb09ZYk1MenBFU2p2aFMwby05b3lxLVRLTFJReHFVMXpsS210Zzc3NTJaN3ZKQ1ZwTnZzMzdDb3Nic09RNXRMZ3RRaVNCNjAxUmtZSUw0bEdMM1htRzNNU0FnRk9YeHB4MVJGVWl3ck94YUZrR3NXWUZ4b29temFGVlVlSVlaMmxNM3JQZjZ2NldrMjR4QTU1cDdUZVlrSEpXZkpsQUE3T0s0QmtfSU1yUEIzOW5iZUh5b2J1UQ?oc=5",
+      "published": "2026-12-17T23:00:00Z"
     },
     {
       "ticker": "NDRA",
@@ -322,14 +330,6 @@
       "published": "2026-12-16T06:03:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Investor solgte Snarøya-villa med 40 mill. i rabatt – her er den nye eierens plan for eiendommen",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ3Y4MmY2R0ozV3Y1aTNkVHhGaGtUVERTcUJNOFR5LU9IbzBzc3psLTNxZXdaZ24tSWh6TEI4d2xhQjhGSkNJRGgwZGpXalN4OEZRZnZGbXFSd1FJR21vUzNjNkZJU084dUdVZjJRSGhzbXZzOFR2WC12a0lyUjc1a2F4RDZjNUVRcmlnZWVvejhUSmNvT1ZHWDNkZXZLWmloU3dESS1RNENLcTFCZWJLTUFTRTFUWGdfQWNwREI1b0trdEU2cjhjME55TFF0MXV4RGg1NGc4R3lPMnNEdmt0NGV2V3hoRXRx?oc=5",
-      "published": "2026-12-16T05:49:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Jakob Hatteland | Aksjebeholdning og transaksjoner",
@@ -360,6 +360,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWtNLUZkX2RxZ1VJbi0tRmVjb0Q1MkJWeEp1VEZBeTlmamhITUJ3a1NQclprN1Z2dWIxTlNnTGpJcC1QRWwtRzhmOS1BUWlpVmVLUXFMcXpiWVh0Q19KaF9vY3VpaHlDLVYzXzVnYWhpSFBLbkh5S2dMN1JLbkRCRktQb29FX29HTFJJeVllb3dxSHlNaHZBOFBaUXBFRlRQZThz?oc=5",
       "published": "2026-12-15T11:00:12Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "DN mener: La Putin få høre det (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWNXanByODBTSDI4RVhXbFZDTFU1S20zSHRjNTFZTkRuSlE3MGpRR3UtWk9lY05HUzQ2cVFDVGM3ZUNIaGlLbFN4dk9JOGRWeE9RRExlSUZCNTNaUG1VdjhrZ09hSHhDaUdOMGtjeFlGMmxwWXlIbjRtdmhXa2QxelVtdlBKby1uVWFPUVdpV1VHc1Ff?oc=5",
+      "published": "2026-12-15T10:21:00Z"
     },
     {
       "ticker": "KIT.OL",
@@ -490,14 +498,6 @@
       "published": "2026-12-09T08:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Senket av skyhøy momsregning (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTE8zR0tGWWFXNUMwb3RvZWVHZ3NBazB3WjUtcG5hVDNEYUExVmMwOUV3TzVNM1pFdUx6bDQ3UGtjMWZZWmlpZkduZUJKVlhVY193cUJVbk1VYklxcjZGTE13UUxQYVB1cEVJTHVwTWRNMnlNVU5oYktqTVM5QUtSRXF3dEtOTGx4SkdCOThlM2ptSlp1dlBxSUxtZHk?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
@@ -524,10 +524,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
-      "published": "2026-12-08T08:00:00Z"
+      "title": "Norsk økonomi i dag: Kitron fremskynder milliardmål – nye kontrakter til DOF",
+      "source": "inyheter.no",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEdMbnYwLXZIa0Z2dXZ1R2VKSE0tdG5LVUd5cWw5T0dla1J4aXEydmRyTFNzOWZnTUhSZC14SFk4NHJCaW1DTGd5TldWTER2TEQ0ZmNGS0ZPb1ZnR0paTUprSEdiMDAyUmQyZWZzZW55b2pkNmxYM1JSYVMzZHIzTVNBRnc3VTB2cTlDR0ZjMVhwNFVoZUc3NEFIYXc4Z2w2RzVkMTZNR2M?oc=5",
+      "published": "2026-12-09T05:31:35Z"
     },
     {
       "ticker": "PARB.OL",
