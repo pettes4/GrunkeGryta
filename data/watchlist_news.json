@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:48:53Z",
+  "updated": "2026-12-21T15:44:20Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -20,26 +20,18 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML (ASML) Completes Share Buyback Program",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM3NmTmNRMjd0MHRta1JlZzNoR2N2dXJHQXc2TzlySjNPMTdtWEcteUYyaE9pU3I4cDYtaE9BNjhyWmxPNU55UVBLeExLWGdSeHl6VkZUYzE2M1p4cnVFWTloZDljMGU4WjFVTkpyRUhzLUFTNU83YzdxcXE0cGU5MU9fUHF1cFJ5S0VCeFJncFg0YlNXRzc4YlAtOS04VW9nSlhTZDh3?oc=5",
-      "published": "2026-12-21T13:00:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Espiria 90 ökade 2,1 procent i november - köpte tillbaka Boliden och Sandvik (Finwire Funds)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yNlBBRU5KQWZTcExYTzd6QmxFZHU2NHNZRlF5cko4WGJRLVpHM1FWZnJNaWpLTDJUZTFYSEVYOHdjMFY0aHhFNlJQUkNfUE5jdzJWQlRjVnRqd045cGtB?oc=5",
-      "published": "2026-12-21T09:09:57Z"
+      "title": "ASML reports transactions and completion of its current share buyback program",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYlNUX2ZTUmZpdlFGcFFsVGt2VzBXQmhwVGk5elh3NFIxUm5rM0FsRXpzRzRIc2JObTNXMTdybk1ZbWplRm9vdEtHWF81Tlg2ZFlLcEVnc1VyWUdfLTNST2tRUGJOTTZjSlk1RE1NNERWN2d1N1o3SzFlNWszamZrZTAzS0NzRWJDNGladEZqWl9pQkRZQ3NEa3p4d1pNb2JCMC03OWlPcDhpUm81cWJTYVF5Q1MwRGdUNmVxbHlfM1liVHRVakZNblFRSTJTUWs0TGdpMDJFRUlwc1VtNUJzZzloUFREQdIB6wFBVV95cUxNRkRuVl8wS1VZZ2dJVGk2d0Ztc1d6RzhkSU9QZElpMWs4d28tOHlOMGhXX0VSVlYxdmdRQ0loMmFaRV9keElOMHVKenZOSUNWaVMtQ0ZtYTI3T3B3UFpjYUJXQkxFYnVxSS1LVngtT0N3cDNuSmE0MUxZNFYxMGU5R2tPWHBrUmdwaFFBVVF1OGNKcWN3Zl9Rekc1UzFHYms0SlJUZXlTWFlUUk10S1B5d3ZacTJTV3ZTSlJYY3A2US1kcUwxZFFnQkdnQXhpT0kxbDd1N0JneG9nLVFBWHZtUVd0dnhUdzlRb2xr?oc=5",
+      "published": "2026-12-21T13:12:23Z"
     },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML) Options Chain - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0htUHZoeWxEU0FDbkxZUjRXY05YOTI3UTd3aFEwNWJzNWNabkRFZ3U5QmlvUEdvZTNYNkNsUm5tMmtPWnZ6c213SHJUa3gwYnRDODA5eW9GQmgwMk1XMWRlYzZ1cUx2dVRJMXkxQW5WdENTc18xdTVYT0ZfbFNOZmFsVjBWNmhYUkZtZVBCcGdJUQ?oc=5",
-      "published": "2026-12-21T07:44:50Z"
+      "title": "ASML (ASML) Completes Share Buyback Program",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM3NmTmNRMjd0MHRta1JlZzNoR2N2dXJHQXc2TzlySjNPMTdtWEcteUYyaE9pU3I4cDYtaE9BNjhyWmxPNU55UVBLeExLWGdSeHl6VkZUYzE2M1p4cnVFWTloZDljMGU4WjFVTkpyRUhzLUFTNU83YzdxcXE0cGU5MU9fUHF1cFJ5S0VCeFJncFg0YlNXRzc4YlAtOS04VW9nSlhTZDh3?oc=5",
+      "published": "2026-12-21T13:00:00Z"
     },
     {
       "ticker": "ASML",
@@ -58,20 +50,28 @@
       "published": "2026-12-21T05:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Hvilken planet er næringslivet på? (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
-      "published": "2026-12-21T01:01:00Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Breaks Above $1423.87 Resistance",
       "source": "Stock Traders Daily",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcTFVWHp6cWdSRHF2XzBIR0R2dEp5Qi0zV3VGSmFsRGpTWGgzdlNRdmRaRUYxbmxLUTgzano1ZkI2M0VjVjZ6cnJnYVFkc0lDVFlNRUV0M3VYbHJZWm9qQUVUaFFMeUFtYzRMQ0FRRnUxUXgzYXhnZUFVVkVVVnR6NnlMWFBmNDBDLUhyOUxXQzNLbDVBSFlVY1dBbWJ1Um01T1RwaXg1RktBVlJOUUVOSWhCeDJza3NTT1YzdV9GSUhWUFBuY205Ykh5cWFCNk9w?oc=5",
       "published": "2026-12-20T16:40:02Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "KrF: – Regjeringen undervurderer risikoen ved kinesisk teknologi (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGozcS1obWV0WFZGUHQycXJZY3ZheGVKckJvYldTd3hITmFuUkxYdFZZQnYzdmRDWUNkM0NobHZKeXB5ZlpYRFlOSjB3MjZ5NlpGQXBLX2tJUnkxclpVTUR5UEhxN0VxZFJaaTZ6MWJpOU1Ub2JnbjEtbU9Oa3ZXczAwcmRDb01pVDZINEtJb1JaMTVBRG5hbVFHZ0dCM2tUZHY1Zk1UeklaX0tKdGJ4Q1pONXgyTEhKanlWVm0yalZ0OUZ1MS1FT2l3?oc=5",
+      "published": "2026-12-20T10:51:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -242,6 +242,14 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden vill öppna nygammal gruva",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb056V2s3TFVfNl8yX3g0ZVZibFNRZlpVdkEtMExBTTlwcG1kN2RfYkNnakhqUlM4VU5wU3hJejVxdjdqLVpWWnJueWQxdEhFNEoyc0RlczhSVnNtZ052YW1DdTAzNWZMcUxXcjBuN1JEZS01UUpKQTlpNFU4bnB1N3lXZ296TkM0b3c?oc=5",
+      "published": "2026-12-18T06:10:18Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
@@ -312,6 +320,14 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1fMk5yYVFPWGJMalRXaFB3bFhPWHZWOGx0TjN2aHh2bjNjVzdZck9WbFU2aFllMjRWc21ZakhYWDhuTkJLTWpEM0xRbTI4V1ViakJPZXFLM1ozSWhhaG5EQlZoeEdiU1N1bUMwejUtZE96SFhWa241LVVndWVNaER6ZUdvekpJd0ljanFyZEJBcGJLZ2FIRDZFekxCcGtOOXIwblRMWnRWdTRuQ3RTT3RuRF9LZjFMOXRfMXJYUlE5YzhqWno4YzBn?oc=5",
       "published": "2026-12-16T06:03:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Investor solgte Snarøya-villa med 40 mill. i rabatt – her er den nye eierens plan for eiendommen",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ3Y4MmY2R0ozV3Y1aTNkVHhGaGtUVERTcUJNOFR5LU9IbzBzc3psLTNxZXdaZ24tSWh6TEI4d2xhQjhGSkNJRGgwZGpXalN4OEZRZnZGbXFSd1FJR21vUzNjNkZJU084dUdVZjJRSGhzbXZzOFR2WC12a0lyUjc1a2F4RDZjNUVRcmlnZWVvejhUSmNvT1ZHWDNkZXZLWmloU3dESS1RNENLcTFCZWJLTUFTRTFUWGdfQWNwREI1b0trdEU2cjhjME55TFF0MXV4RGg1NGc4R3lPMnNEdmt0NGV2V3hoRXRx?oc=5",
+      "published": "2026-12-16T05:49:00Z"
     },
     {
       "ticker": "SALME.OL",
@@ -500,10 +516,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Doblet forsvarssalget på ett år – nå heves ambisjonene igjen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzlyMXBWTm5uQnFPLVVCcFZKMlJEMUt1MDFkSlg0Wl81d1g3MDE3QmNkODEzcmdDeExuUVBlS3o3U0Mtc2dGRVpBa1pteHhTVV9vbnJ4UEkyNmQ4NkJvVUZ2OU1tVENWWFctMlBJZHlDVFhqRXZHejh0dEtyRmlQTmlHWnNyazhVdklsUHpHNG9PeXBuY05saXRIaE1WMzc3ZlR4MU91ZkVrYTYtN3cwWExuRWNIdw?oc=5",
-      "published": "2026-12-08T08:00:00Z"
+      "title": "Norsk økonomi i dag: Kitron fremskynder milliardmål – nye kontrakter til DOF",
+      "source": "inyheter.no",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEdMbnYwLXZIa0Z2dXZ1R2VKSE0tdG5LVUd5cWw5T0dla1J4aXEydmRyTFNzOWZnTUhSZC14SFk4NHJCaW1DTGd5TldWTER2TEQ0ZmNGS0ZPb1ZnR0paTUprSEdiMDAyUmQyZWZzZW55b2pkNmxYM1JSYVMzZHIzTVNBRnc3VTB2cTlDR0ZjMVhwNFVoZUc3NEFIYXc4Z2w2RzVkMTZNR2M?oc=5",
+      "published": "2026-12-09T05:31:35Z"
     },
     {
       "ticker": "PARB.OL",
@@ -511,14 +527,6 @@
       "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Espedal selger seg helt ut av Pareto Bank",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hVXBtcnlucnMyOXVCbjcxbjdnNXpRalFaSXJOdlg5aUhWVzZVUE1aTjBiWVZKbFNRRkVRSE16ZzBpQUZUVFIzWnAzbGNOWHdCRy0yNlZXYUV0NXFlbjdEd1BqRC14QQ?oc=5",
       "published": "2026-12-08T08:00:00Z"
     }
   ],
