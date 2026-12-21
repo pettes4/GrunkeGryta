@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:44:06Z",
+  "updated": "2026-12-21T16:42:42Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -16,6 +16,14 @@
       "source": "Dagligvarehandelen",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVEhpZ2RObXV4dDhpTzdDeV9EV1ZibTFLWWRDRkh0YUQyRXlWYzZaZ1FrWHFVaU1rN18weXlfNWxnWXc2YlJibXNsZ244MWpOZ3lqcW95UTI0VEw1UU45aElSTWl6T1BFejZibXNUVDQtSkdraGZhcXBTWXF5N1YxclJBR094Ri1rZGtycFpEVm5BQWdZeDlPUy14TVl5NHZma1p6VlBHOGFUWUxPV3FIcmZvQ3ozcTcxMmF2RG1YU1NrWmh4YWt6b1NuMXBPUHl3ZVpscElpb2ZRZ0lBcUNQZQ?oc=5",
       "published": "2026-12-21T11:39:59Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "DN mener: Senterpartiet i spill (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFBxZ0pGcVRCUGUzR2Z0dkNlbmlmNDB6Q2Z2X1VEY1pGWjZhMVlaNTZmejE4RHh6TXRsVGt6a1VTNkdBbHNjZDBNX1NISHZLcmFXeTlVb1drNVJoVzBicVhYWmltRDNuYlJJTXpsQ25kV1B5VG42ZEZNeWlfUXV6M0xtakhsbGlwUDg4aV9MMDV1SW1tUUhYck80NUlpZE1xXzBqVWFHSm9xdUg2Z2FZWGZ3?oc=5",
+      "published": "2026-12-21T06:51:00Z"
     },
     {
       "ticker": "VAR.OL",
@@ -40,14 +48,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
       "published": "2026-12-20T12:57:57Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Låsesmed vil slå boligprosjekt konkurs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
-      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -234,6 +234,14 @@
       "published": "2026-12-16T15:50:17Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Mandatory notification of trade - Protector Forsikring ASA",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUJRQkhMeHppVlIxazlKb3lKTXpfbTN0RkFRVVJtVFl2VVhNa1NzRExtSzZQR2hJMnNrUm5oT29aVGlvZVZnT0lkZmdEN3QzTXg0UlVScS1scVRjMFBaUjZ1Q2lYUVFTVGFoR2JWdV94NlN0WjF1YUNtWlhKbUdkSzAxc1VJN3gtX2dBOVo3T3ZQMEpKUzBXQUk3QUoxMHU1YkRnOTVHemt0ZHlrMXFXXzNCVGNKa3pQbjZlT094eURNLUxpbG42S3VuM295LWs4WkhydTFYdzdDT0Q2ZmVF?oc=5",
+      "published": "2026-12-16T13:11:00Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "Hamstrer i børsmygg – 85 aksjer under flaggegrensen",
@@ -290,6 +298,14 @@
       "published": "2026-12-16T05:49:00Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjFVcjZmS1QzV1FtNHBZOExGMTlzbHJLU0RUa3QzSTA3S256VWhlU0FxZjFpV0tYNVkxUzF0S2Raakx2cXpjVThScEl3M2gtTHV2WjRuNHNUU3EyZnhRdjRXa3IzODZJak44eml5TlR4b2pZM1NBenkxTW9Ra1QzZDAwaUJ1S0JuM2U2S0tVSks3cUk4NXozcWsyMlRvNTlXUjdNcGhiM1RVcGI3eE5nSm9STEFmOElHZUoyWC1Yb0Q4S3drWmFRaFZ3?oc=5",
+      "published": "2026-12-16T03:46:23Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Peter Hermanrud",
@@ -336,14 +352,6 @@
       "source": "TradeVenue",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmNxUjNXSllqZzJ3MUZVSHdWNVVNbG1xZFBXcGZxSXJURjF6SExydXNOaHAwVllya1lZbUtYLWJmZDQ5UzdCaE1rQWhuLW5Td0d0OUd3SjRQa1VNM2UwZ3dpdWdWTE1VdUZTY3VMUGF4TmE0NjJyTGlWbzI0M3hoU0U4U1kzVVI4TTc5Q0FaNjZtQWhGMGFKU2ZxUGhvTUY3aTdzYlVXQ0hQYTRNdDBSZ0dlb1dmMkNFVEpvcg?oc=5",
       "published": "2026-12-15T09:41:15Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T07:35:08Z"
     },
     {
       "ticker": "NAS.OL",
@@ -442,6 +450,14 @@
       "published": "2026-12-12T08:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "LUFTFART: PASSASJERTRAFIKKEN +2,8% ÅR/ÅR PÅ AVINORS LUFTHAVNER I NOVEMBER",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEZmTVJNZnY3ckh5ei1uWkp1a2luYUQ3U1VRaDRFODlTU0xiR3dYVXIxdVEtczU5eW84R1FjQUhMdzNoTDVneFFhYWVuZkYzSnRYS1NTZ2pLXy1DdGp3U0k3c2J2Q2tYc3JzYV9jVXFSM3NXOEpVZk1XcHlKUDJrOXRWN1NtUTk0TWJ0VkJ2eDZLSmRzb0Y2alBaNUJJZHl3djRrcjdmV2x1TV9BUWJOMlhyQy0tVFFWblJfNDBvYw?oc=5",
+      "published": "2026-12-11T10:03:18Z"
+    },
+    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "22 tips på julklappar till husägaren",
@@ -487,14 +503,6 @@
       "title": "Analytiker Andreas Grimsmo mener fornybaraksje har 130 prosent oppside",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHF4QjJfZ2c3QmFjWGJOY2V2Z2x2Q2N0NURjU0wwRWNDR2JVandpRHZMckVUbG92SnlYZ3VLaFI4andNa2g1bVpRYjlKenVEbi1GLXVwc19OaDNGRzlYaEJ3UzZ4eElOMmowaENOeEp6Wjk0ZF9CLTBxVHhjRm50amtIaE1QYmx5blB3NGM5Zm0yS1Rmcmg2ZW9vaHhLTGV6Q3RHc3FHTWdjLUNfdnRWbVJlaEdVampGam10eXU0YjFTZw?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {
