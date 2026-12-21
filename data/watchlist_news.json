@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-21T12:52:00Z",
+  "updated": "2026-12-21T13:56:54Z",
   "items": [
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
+      "published": "2026-12-21T13:13:05Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML reports transactions and completion of its current share buyback program",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdHhJa2pLdkszSzFmT3BOV1ZmbkxaR2F0ZnRKa01FZ1J6QVdiNE9ZOUlDbmtFaktkaTVhZUNvNnN2M3JKSkI1QnB5Ql81TGxtazVockZ1aC1GQ3BUTW54aEp1ZjRDWXZFRGtKWFpMZERvU0VuaFNHc2VkUTlfRWYxUFBtYUZ3OU5CdkFvMVR0TFZuOFFsMHJ2Zg?oc=5",
+      "published": "2026-12-21T13:00:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML (ASML) Completes Share Buyback Program",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM3NmTmNRMjd0MHRta1JlZzNoR2N2dXJHQXc2TzlySjNPMTdtWEcteUYyaE9pU3I4cDYtaE9BNjhyWmxPNU55UVBLeExLWGdSeHl6VkZUYzE2M1p4cnVFWTloZDljMGU4WjFVTkpyRUhzLUFTNU83YzdxcXE0cGU5MU9fUHF1cFJ5S0VCeFJncFg0YlNXRzc4YlAtOS04VW9nSlhTZDh3?oc=5",
+      "published": "2026-12-21T13:00:00Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -26,28 +50,12 @@
       "published": "2026-12-21T05:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Hvilken planet er næringslivet på? (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
-      "published": "2026-12-21T01:01:00Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Breaks Above $1423.87 Resistance",
       "source": "Stock Traders Daily",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcTFVWHp6cWdSRHF2XzBIR0R2dEp5Qi0zV3VGSmFsRGpTWGgzdlNRdmRaRUYxbmxLUTgzano1ZkI2M0VjVjZ6cnJnYVFkc0lDVFlNRUV0M3VYbHJZWm9qQUVUaFFMeUFtYzRMQ0FRRnUxUXgzYXhnZUFVVkVVVnR6NnlMWFBmNDBDLUhyOUxXQzNLbDVBSFlVY1dBbWJ1Um01T1RwaXg1RktBVlJOUUVOSWhCeDJza3NTT1YzdV9GSUhWUFBuY205Ykh5cWFCNk9w?oc=5",
       "published": "2026-12-20T16:40:02Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "KrF: – Regjeringen undervurderer risikoen ved kinesisk teknologi (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGozcS1obWV0WFZGUHQycXJZY3ZheGVKckJvYldTd3hITmFuUkxYdFZZQnYzdmRDWUNkM0NobHZKeXB5ZlpYRFlOSjB3MjZ5NlpGQXBLX2tJUnkxclpVTUR5UEhxN0VxZFJaaTZ6MWJpOU1Ub2JnbjEtbU9Oa3ZXczAwcmRDb01pVDZINEtJb1JaMTVBRG5hbVFHZ0dCM2tUZHY1Zk1UeklaX0tKdGJ4Q1pONXgyTEhKanlWVm0yalZ0OUZ1MS1FT2l3?oc=5",
-      "published": "2026-12-20T10:51:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -64,6 +72,14 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcjkwRzVPMVVlZ21Nc3Jha0txaDliemdhQzJ4N0gwY0I4eUNzcW9Gd0RtQ0V5MFpsYU81a1NUWkhOV083eHZ2U3NXeEQxeWZabDV6SWxQNXZVLUVYN2dBQTAxNkppSG1OczhJaHdQdm5RV3RmZ3paY1czTzFMcFhRcTY0a3NzSVRZTEJRczlYVTkxLU11amRScllHNmdsWGswS2k0TldzV0JTZ2sxeGttUDNPQ0hqWkczSU1BVDQtX0cybTB5NEZDQ0JxNElUX193a000clZ1TFDSAd4BQVVfeXFMTWpWc0NSVzhtd2NTNkFvM1dYOEFveWNCNnVzbFNpRktGeGRRQjh3WU1HckRVV1hRUGdrNEFwc2N4MFplNzZJWi1BQVZQUmh3QnBKSEpzYWpXS0l1Mm5xdkVORkJRa1k4SGRpbkhKcW9sYzlnTmFsaExHZ1RXeFJ1dUs2R3JJQUE3VHRCRExDUXI5YWJoMk9pcFRSc2s3SHl2V3VCQW00THZKaVdqSS10WHk1MDA5eUxaVlM0X0loQjZRZmFwczBaRnBZLTVNdUhQc19xVlBnUU1Ecnl0Q0pR?oc=5",
       "published": "2026-12-20T10:09:05Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Varsler mer uro i markedene rundt kunstig intelligens (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5",
+      "published": "2026-12-20T09:10:00Z"
     },
     {
       "ticker": "ASML",
@@ -88,14 +104,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DakNuNlc3SFFpcVVOUEtEWmx2ZlN5Vm1KdUVSVnByX1NSLXdkamY3V3RrY0VnVU5jVWZWLUswbFRDb2VUUGtyRlZTNXFPbUstR1pqUjA1bjY0a0dCTFdr?oc=5",
       "published": "2026-12-19T16:38:12Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock Price, Guru Trades & News | ASML Holding NV",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ycEpzdkwyTWtqS3NmUDRfcTFSckN6SWVpQnU3X0l6MEl2TlM3bllSR0hhNy15MHZZQnV4MGFsaGxaX1lqQTJnZlZsOXh3bmVGN1hZbV94Yw?oc=5",
-      "published": "2026-12-19T00:58:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -151,14 +159,6 @@
       "title": "ASML Holding N.V. (ASML) Stock Price, News, Quote & History",
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xYTJNLWlrdEl5bkZ5REJDbzVqREU2amNmcFY1bXp3TU5fQjJfaWtlTUN2NHViZUVtTmIxV18zWUZ5QWx4Y0lRWTJmcHhXQTREcHc?oc=5",
-      "published": "2026-12-18T21:00:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASMLF) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JekNtWDRKX1MzOUptLVpRSVlITExHZ3k4VkV0RTlqUVhtWjE2R2hPbHprUzBTLVpncmN6YTZ2aGR2emhwSi1SeWh2NjA3a3E1Nzlr?oc=5",
       "published": "2026-12-18T21:00:00Z"
     },
     {
@@ -519,14 +519,6 @@
       "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "With helium output stable at Renergen, ASP Isotopes (ASPI) says the gas producer has a new CEO.",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU1ZcnZnT1J2bElsekh4OE4zMVFRMlloT2plRnBPZW5mamlXTjdZWkVwNGV3VUY0ZV9fUVBCNnozaDFaTkplVkxRMk51MWk4V0RYUlhXcXVnWHgxRkkyZHl2RWRyYy1DeGhsZFZjaXBBeEU3dEJZYWozTURaM01wbHF4R3d5NGd4R2lfM3R1am9iMHNaS1hfb1RPQUxQUURlOTlMV1J4eEhoOXpYOTZpb1pBMHZBWXlf?oc=5",
       "published": "2026-12-08T08:00:00Z"
     }
   ],
