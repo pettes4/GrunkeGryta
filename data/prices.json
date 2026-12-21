@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:00:09Z",
+  "updated": "2026-12-21T06:15:09Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 166.5,
@@ -77,7 +77,7 @@
   "fx": {
     "NOK": 1.0,
     "SEK": 0.9465,
-    "USD": 9.9648
+    "USD": 9.965
   },
   "benchmarks": [
     {
