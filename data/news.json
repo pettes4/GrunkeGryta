@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:55:39Z",
+  "updated": "2026-12-21T05:54:56Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -8,14 +8,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlSWUpWVTBpN3JoeUY2LVJMVVhfbHBrZktKS0NYbXI5Tm5La0thQjdKZ09wWWgwaW83ejNTUHFJZEFCVkZ0YXYwUlBtRm5jclJWWlFxNzRQb0xjTWo3djFpdmVRNE01U0djRjRfQXM2b1Y0clRuTFI4T3psdDgxelhhNXZWT3ZEMVRRTXVYbUV5SGZkRnlpWmdxa0F4X0FyWjR0ajlXb0QyMmc3NHVyTHVCMlB1R0ppLWRIOXo5NE5hNFk?oc=5",
       "published": "2026-12-20T13:03:50Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Live teknisk analys av Asmodee Group AB (publ)-aktien (ASMDEE-B/SEK)",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
-      "published": "2026-12-20T12:57:57Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -58,20 +50,12 @@
       "published": "2026-12-18T21:04:40Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVhRYU5lbHJId3YwWFY3Nl9sNFJEdkp4cFN6RnZMMTAtZ0hWdTVnWmJYWDdwYWJscGxWRkpHU1BJcjl6MFFzdkgwV1RnWFdDak9RWS05UXo0UjVDaHNNNXdaelZ6M2pjSmYyYWJJakVaNG9sNzNuZU9ZeGJQdzcyRC1JQzhlVGJPWE5CaVpsMlVWMm9pdEotUnhkZUI4QXgxbkh3NnBFLXBOUlk?oc=5",
-      "published": "2026-12-18T17:19:49Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Verisure handelsstoppad",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KdVJBV3ptLXI4aVdmT2lsQ3FTQnIzOTN6UzVfc0NUQjFfV1ZCUW1WYUg3cEpFR2xITVdpZFBvS2lsOWVhcU1XaklJTnkybVFScm1hZC1PTWNDMzkwSi1LbEdibks2UUZ0TERyQQ?oc=5",
-      "published": "2026-12-18T15:51:12Z"
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
+      "published": "2026-12-18T12:37:26Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -154,6 +138,14 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
+      "published": "2026-12-18T05:43:40Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Åtte nøtter til Aasland",
@@ -208,6 +200,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
       "published": "2026-12-17T07:19:41Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Skanska får order på 16 miljarder",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXUlJ3Szh5THVYTS1PNlByMjFxdUhqRmdtMGIzQndsSkZtOUJNZzJ4TzZPNkxWM1Fwa1oweDB2UFhwNVE3dEg0THgxNUp2ZkRUa1psR0RSZmRTeGcxdHZ5TnZJdFdxa1RQTDJpSkYyUXhWUEt0TXNrME5n?oc=5",
+      "published": "2026-12-17T07:14:43Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -272,14 +272,6 @@
       "source": "TechWatch",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
       "published": "2026-12-16T07:17:59Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence: Scanfiber fått oppfølgingskontrakt, verdi ca. 54M",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkpDekZMNXhnWVJ3RDJBM3JxbkpwNmxTMnA5WmVDSzhILUg2THVaQk9kdzQzWmFSUnNJV0dPY1RzeFpSdFlxY1h3bTIwLWVmaFBVLWt1Q0ZGUDFsX0tXUHp1YUJiX2FJSzljMkp0TnhwYnBHZXVDSVIyZUhNUTM0TTBuald3M1RsREtERU5TVXdtTjFoV2Z3Mk5uT0pLMWNnNTRuQnFYY0E4Q2J2dkdlZHRESVM?oc=5",
-      "published": "2026-12-16T07:17:48Z"
     },
     {
       "ticker": "STRO.OL",
@@ -448,14 +440,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2wwRGNEWkV2bnUySnpFa0NIVzNpSTl4dEF0Y3EwUGMteW9EU2xsbXpZS1pKeFNDbDJRRGRXcGg5ZGtVbThLTHlBaUpNRkIyeDNlTi1jdE9xS3JsNkRBZGdUQ0tkSkl2V0czWktKekxuVzNsNlZLMDFOeGxGdENsbzlfUFkzMkFRdmhoRXJ2eFQzNWJLWlFpTm9fNUQycDMzZTY5LUItY2F4SHJZMC1LenBENGpUSEExVFNGRA?oc=5",
       "published": "2026-12-12T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "LUFTFART: PASSASJERTRAFIKKEN +2,8% ÅR/ÅR PÅ AVINORS LUFTHAVNER I NOVEMBER",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEZmTVJNZnY3ckh5ei1uWkp1a2luYUQ3U1VRaDRFODlTU0xiR3dYVXIxdVEtczU5eW84R1FjQUhMdzNoTDVneFFhYWVuZkYzSnRYS1NTZ2pLXy1DdGp3U0k3c2J2Q2tYc3JzYV9jVXFSM3NXOEpVZk1XcHlKUDJrOXRWN1NtUTk0TWJ0VkJ2eDZLSmRzb0Y2alBaNUJJZHl3djRrcjdmV2x1TV9BUWJOMlhyQy0tVFFWblJfNDBvYw?oc=5",
-      "published": "2026-12-11T10:03:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",

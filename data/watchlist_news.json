@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:55:52Z",
+  "updated": "2026-12-21T05:55:31Z",
   "items": [
     {
       "ticker": "ASML",
@@ -160,6 +160,14 @@
       "source": "Sveriges Radio",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGNvc05aVmZwWGozSmdLLUs4a0F0TTF2WTFQRzFmYktUcE9icjFfTFExQnNmcFVueGUyWHJGVWtlaFhuZVFXRHROejNJT2laeGJIQmNXaDBSMTR4THcydDRPYzQyeGlmS1ZpV3JsbFN4S1MxWVJORmxxSHd4X3gzUU4tNjlWZ1FrYUl5UlVaM05JZG02VGlndmplbVdVUFE?oc=5",
       "published": "2026-12-18T14:03:54Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
+      "published": "2026-12-18T11:21:14Z"
     },
     {
       "ticker": "BOL.ST",
@@ -456,14 +464,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk9vSG1nQVo1VWt1TEl4QjU5OV8zbXY3ai1hUXU5UkxXZ081OEFrbXU2ZjZMN2V1c3UwWmcwb2Npc3NDQWVVNG9qZU5sSmQ1eDZlSzF0bElZSEwteHUwOWVmWE5hdHVGaUVMNXlSRW9rdU9BaHcyY0t2YlFGUGZvYk9JYlFSX0NSUThLQnhZbV9aMDRPM2YyeUdPUk5kTldrRjFJTndIVlRUT05sSmRPR2NiSWdkUUZreXBpQzdONXNEaVRrODVqQnFiR0pycVR6YUZUcS1CWlRtXzIwbzdmbQ?oc=5",
       "published": "2026-12-09T08:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oslo Børs åpner flatt mens tankaksjer stiger og Kitron faller",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDI3TlVlekFJTFotRjJ1TU1TT2Z6QmlWc1gxdFJ3Z09OREJ0aktoX0VEaWFqZ1AyVjR0OXNXa3l6UXdiTUMxb0dJajNVckpGYWc4anlBdERWSWU0d0s2UVFLRlVOcDMzVFJaSW5SOEpGNE5vSF8zUnRhRFZXejNsaV9USnJoS01DX2RYSkp0OU9FbUdVcVRZSGxzV0M?oc=5",
-      "published": "2026-12-08T08:11:48Z"
     },
     {
       "ticker": "KIT.OL",
