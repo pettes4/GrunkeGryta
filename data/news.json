@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:40:59Z",
+  "updated": "2026-12-21T19:40:38Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -12,10 +12,10 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "(+) StrongPoint hentet 81 millioner til internasjonal vekst",
-      "source": "Retailmagasinet",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1JPU1kxdTNISDJ2RU5za0kyN0dkR0pEaEFsRFhPanJsVGwxVTdGWGZQbFNTdTFlM29fWTU0UFh4UjNqM2N5NTAzd2xENmJzY09reVRBdExpQldzWVpYU18ydXlFM2R5THBwQWxGMkxUZGRwT3FYdndIV1E0eGNvam9VUnQ5S0ljNzBhRGZ2bzhMNGdCSXgxRF84aF96OEpZWG9MeEJkMll0NmxEbXFhcnl6MWo4S2FzT19YRUg2OG5zWndGRVBvenNhd2Q?oc=5",
-      "published": "2026-12-21T12:12:43Z"
+      "title": "(+) StrongPoint hentet 81 millioner – skal finansiere internasjonal vekst",
+      "source": "Dagligvarehandelen",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVEhpZ2RObXV4dDhpTzdDeV9EV1ZibTFLWWRDRkh0YUQyRXlWYzZaZ1FrWHFVaU1rN18weXlfNWxnWXc2YlJibXNsZ244MWpOZ3lqcW95UTI0VEw1UU45aElSTWl6T1BFejZibXNUVDQtSkdraGZhcXBTWXF5N1YxclJBR094Ri1rZGtycFpEVm5BQWdZeDlPUy14TVl5NHZma1p6VlBHOGFUWUxPV3FIcmZvQ3ozcTcxMmF2RG1YU1NrWmh4YWt6b1NuMXBPUHl3ZVpscElpb2ZRZ0lBcUNQZQ?oc=5",
+      "published": "2026-12-21T11:39:59Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -24,6 +24,14 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaWRnRmt3UmZ3azNJSkR2cE95ZGdFSnRpUDBaNGM5WWZYbFRQT3dSU0lGN0pfMUt6Y1d2WWVTOWNlSUp3akR4YmRNUkJoMGMxTTc1ZC05TWpVSGVpTER2UHVHNHNwdUdUMTR5SlFvUU1GMEEwLVE?oc=5",
       "published": "2026-12-21T08:13:47Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "DN mener: Senterpartiet i spill (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFBxZ0pGcVRCUGUzR2Z0dkNlbmlmNDB6Q2Z2X1VEY1pGWjZhMVlaNTZmejE4RHh6TXRsVGt6a1VTNkdBbHNjZDBNX1NISHZLcmFXeTlVb1drNVJoVzBicVhYWmltRDNuYlJJTXpsQ25kV1B5VG42ZEZNeWlfUXV6M0xtakhsbGlwUDg4aV9MMDV1SW1tUUhYck80NUlpZE1xXzBqVWFHSm9xdUg2Z2FZWGZ3?oc=5",
+      "published": "2026-12-21T06:51:00Z"
     },
     {
       "ticker": "VAR.OL",
@@ -48,14 +56,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
       "published": "2026-12-20T12:57:57Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Låsesmed vil slå boligprosjekt konkurs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
-      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "PARB.OL",
@@ -266,14 +266,6 @@
       "published": "2026-12-16T07:17:59Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Fjord Defence: Scanfiber fått oppfølgingskontrakt, verdi ca. 54M",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkpDekZMNXhnWVJ3RDJBM3JxbkpwNmxTMnA5WmVDSzhILUg2THVaQk9kdzQzWmFSUnNJV0dPY1RzeFpSdFlxY1h3bTIwLWVmaFBVLWt1Q0ZGUDFsX0tXUHp1YUJiX2FJSzljMkp0TnhwYnBHZXVDSVIyZUhNUTM0TTBuald3M1RsREtERU5TVXdtTjFoV2Z3Mk5uT0pLMWNnNTRuQnFYY0E4Q2J2dkdlZHRESVM?oc=5",
-      "published": "2026-12-16T07:17:48Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
@@ -471,6 +463,14 @@
       "title": "22 tips på julklappar till husägaren",
       "source": "Byggahus.se",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcUJSZE1leV9VZlJSYzJnRVlrMTljS3F3Rktra3g1YU1FN3NiQ1B2QXFjT1pldkhrYW93bmM3b0doaTl2eEtBVnN2T0J5RU9RT3hWa2hiclJzVUFMMVY3SWVSbUlEMjcz?oc=5",
+      "published": "2026-12-11T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {
