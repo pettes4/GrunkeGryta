@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:42:56Z",
+  "updated": "2026-12-21T17:37:48Z",
   "items": [
     {
       "ticker": "ASML",
@@ -44,10 +44,10 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "DN mener: Senterpartiet i spill (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFBxZ0pGcVRCUGUzR2Z0dkNlbmlmNDB6Q2Z2X1VEY1pGWjZhMVlaNTZmejE4RHh6TXRsVGt6a1VTNkdBbHNjZDBNX1NISHZLcmFXeTlVb1drNVJoVzBicVhYWmltRDNuYlJJTXpsQ25kV1B5VG42ZEZNeWlfUXV6M0xtakhsbGlwUDg4aV9MMDV1SW1tUUhYck80NUlpZE1xXzBqVWFHSm9xdUg2Z2FZWGZ3?oc=5",
-      "published": "2026-12-21T06:51:00Z"
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "ASML",
@@ -76,10 +76,10 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "KrF: – Regjeringen undervurderer risikoen ved kinesisk teknologi (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGozcS1obWV0WFZGUHQycXJZY3ZheGVKckJvYldTd3hITmFuUkxYdFZZQnYzdmRDWUNkM0NobHZKeXB5ZlpYRFlOSjB3MjZ5NlpGQXBLX2tJUnkxclpVTUR5UEhxN0VxZFJaaTZ6MWJpOU1Ub2JnbjEtbU9Oa3ZXczAwcmRDb01pVDZINEtJb1JaMTVBRG5hbVFHZ0dCM2tUZHY1Zk1UeklaX0tKdGJ4Q1pONXgyTEhKanlWVm0yalZ0OUZ1MS1FT2l3?oc=5",
-      "published": "2026-12-20T10:51:00Z"
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "PARB.OL",
@@ -378,6 +378,14 @@
       "published": "2026-12-15T10:09:34Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Mads Syversen og kona kjøper seg inn i luksusprosjekt – må ut med kjempesum (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWUdQX1g4WnpUV0ktbE1VbmlnWWZ1Z0VvcGZZeHNBYmF5VHRaY212S2RsSXFzZTEzVi1xOV9qbks4bGNGTzdlMWF6RWZaX0pNanNrX1poQlVQMVh0Uzh5MDNkUG5VMHRLNjBVclpqbEVtVnpqRldlYmtway10bVR1ank3SmNOcGhGaS1iSkUzaWR6Wl9wOEdYNU44NWd2WW5nQk5udW1lcV9vUTFtTVA0WFRTWkJ6ZzRxNm1YU3V1UmJ3c3RGbDFJNjhfLUdOaVZpLVNFOQ?oc=5",
+      "published": "2026-12-15T00:18:00Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Houston vs Washington: 4th Quarter Both Teams to Score",
@@ -520,14 +528,6 @@
       "source": "inyheter.no",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEdMbnYwLXZIa0Z2dXZ1R2VKSE0tdG5LVUd5cWw5T0dla1J4aXEydmRyTFNzOWZnTUhSZC14SFk4NHJCaW1DTGd5TldWTER2TEQ0ZmNGS0ZPb1ZnR0paTUprSEdiMDAyUmQyZWZzZW55b2pkNmxYM1JSYVMzZHIzTVNBRnc3VTB2cTlDR0ZjMVhwNFVoZUc3NEFIYXc4Z2w2RzVkMTZNR2M?oc=5",
       "published": "2026-12-09T05:31:35Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Åtte år som aksjonær: Nå har Espedal solgt alt i Pareto Bank",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHRJVGR5ZnNJaWpEUE1fNC1XNG8tbXZFdUVqZFEtMWhPd1pfYmxqVmFCOVNoVGVzb0FJOFVaaGZwSlo0UmhSSGpUeE85dFQ3RkF2UmNuZHhfVWZhRV9JVXZJZExHSElkOXVkWXRyUk9BYWxxblNzaHFCUC1icDdMbHFiSlFtMWdCQ204ZHNTWEJLTDFvLTFnb2IyWHdHWk9Rd0xTR0dTZllwZG9GZjI2MmlGcUE?oc=5",
-      "published": "2026-12-08T08:00:00Z"
     }
   ],
   "errors": []
