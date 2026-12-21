@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:35:52Z",
+  "updated": "2026-12-21T23:32:20Z",
   "items": [
     {
       "ticker": "DFENS.OL",
@@ -594,5 +594,18 @@
       "published": "2026-12-08T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "ASMDEE-B.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "ATEA.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "DFENS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "KMAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "NELLY.ST: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "NAS.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "PARB.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "PROT.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "SCATC.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "SMOP.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "STRO.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)",
+    "VAR.OL: HTTP Error 503: Service Unavailable (beholder forrige nyheter)"
+  ]
 }
