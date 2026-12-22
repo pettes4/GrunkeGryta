@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:49:30Z",
+  "updated": "2026-12-22T01:57:12Z",
   "items": [
     {
       "ticker": "NDRA",
@@ -130,12 +130,28 @@
       "published": "2026-12-21T05:00:00Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Börspanelen: Fem aktier att köpa nu",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQllBbkJ5UFJFcjRPQnk1VXhNWk5ZZ0txREFaVlQtb3BDUjlXdXMtVjRVQnZVY19aN2tTd3FhWU8ta054OU1va3psYXNnWlB4al82N05iNTl2Y1k0andNOXMySVVnVVMzUTBKcTNkTENhM2lmRW9kQ28zN19QSm1IZkhyRm5saFQ4a0lYWU54UEZKTXdZRElJRnRvTQ?oc=5",
+      "published": "2026-12-20T19:30:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Låsesmed vil slå boligprosjekt konkurs",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "KrF: – Regjeringen undervurderer risikoen ved kinesisk teknologi (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGozcS1obWV0WFZGUHQycXJZY3ZheGVKckJvYldTd3hITmFuUkxYdFZZQnYzdmRDWUNkM0NobHZKeXB5ZlpYRFlOSjB3MjZ5NlpGQXBLX2tJUnkxclpVTUR5UEhxN0VxZFJaaTZ6MWJpOU1Ub2JnbjEtbU9Oa3ZXczAwcmRDb01pVDZINEtJb1JaMTVBRG5hbVFHZ0dCM2tUZHY1Zk1UeklaX0tKdGJ4Q1pONXgyTEhKanlWVm0yalZ0OUZ1MS1FT2l3?oc=5",
+      "published": "2026-12-20T10:51:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -292,9 +308,9 @@
     {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
-      "title": "Endúr ASA (OB:ENDUR) completed the acquisition of Romarheim Entreprenor As including its subsidiaries, from a group of shareholders for approximately NOK 710 million.",
+      "title": "Endúr ASA (OB:ENDUR) agreed to acquire Backstrom Anlaggning Ab from Bäckström Anläggning Holding Ab for SEK 1 billion",
       "source": "www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQkRrTDFGREZXXzdXelg3Y0NLV0hQU0hfdF9tbUotU2VFVWZ2cTFya0hxb09ZYk1MenBFU2p2aFMwby05b3lxLVRLTFJReHFVMXpsS210Zzc3NTJaN3ZKQ1ZwTnZzMzdDb3Nic09RNXRMZ3RRaVNCNjAxUmtZSUw0bEdMM1htRzNNU0FnRk9YeHB4MVJGVWl3ck94YUZrR3NXWUZ4b29temFGVlVlSVlaMmxNM3JQZjZ2NldrMjR4QTU1cDdUZVlrSEpXZkpsQUE3T0s0QmtfSU1yUEIzOW5iZUh5b2J1UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSkJfdUtRakZKbEk3TkdEYzVVUHRxRWZJV0llNjJ4UnBtUU1SUFJzU1VvcXoyY3I1SFQ2VVlBYkppR3BGOU9INERRRW54VmdEellFNmZHUzJlRnJiMWQzejR0Vm13ZF9lSkVEbnpxU2tXQVZia3NmZng3MFBkZFRuVFptSUs1YjMzcGt2RVhSRUxfRHVjN21TdDRyeWJXRDlpZEN1YmdXa01GVjVKM0tJd0RDQnNaNjlNTWtudnRxZzVNYUxBQ1VfVVhoRnAtZTJReFBJbzQ3ZWMwZzlQeE9MTnRpTHM?oc=5",
       "published": "2026-12-17T23:00:00Z"
     },
     {
@@ -344,14 +360,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
       "published": "2026-12-16T02:38:30Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Alfred Berg Nordic Small Cap ökade 1,84 procent i november - Ambea och ISS bidrog positivt",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlktcEotTjZoZXNvMDIycTRXVlJDWnFnOElGRGoySG9VV2lYVlVvY0J2QmFteHNQRmJOMHc0Mldueno5OUdURG9oV05ab2ZxOGdpUkdyYjB1YXNTWU4zbzRvWWNHb05fMzA3bGhfMlRzQlFkMVpoSWd3blhnQjhVV2hJUkg1UjFreDU0X0hnOGowN3M0ZDRQZnV6MUo1UDNCbVNEVkFsU3Faajd1V09LcmNLaWhSUUxSSjNCUk5lXzRxQQ?oc=5",
-      "published": "2026-12-15T13:50:08Z"
     },
     {
       "ticker": "KIT.OL",
@@ -447,14 +455,6 @@
       "title": "Celebrating Life: Bishop Zziwa hails Cardinal Wamala's endur",
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Nå skal Røkke få kjørt seg (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XOFJCX3ZSaUwxLW1vMDlEUUJCQUluM19DeVpjLUtIamZ4VlZ2bVlxeFA1ZkgyZ3VhampLelpHSTR0cDk2YlFfVmJMNVhnQWtfLWdITXVsempRRXE2bWFQRWNyOENVemNsWTdVWU9FVnlxWEZGRmRwTmRB?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
