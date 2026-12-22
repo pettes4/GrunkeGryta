@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-22T10:43:54Z",
+  "updated": "2026-12-22T11:38:54Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Ny pengeinnsprøytning for Lunar",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbFlNaXhEZHVZaG1YWXNnTFU3bFE0S2VHUFJpdUN4YWctLW1fN2p3UlFKcHIyZVZtZDN0NHVIWnh6bmYxbHl0RTl2cUJ3LWZnOHVqeGlyUHFSNHE4eFNDdlBod3ByZw?oc=5",
+      "published": "2026-12-22T08:45:31Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -471,14 +479,6 @@
       "title": "22 tips på julklappar till husägaren",
       "source": "Byggahus.se",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcUJSZE1leV9VZlJSYzJnRVlrMTljS3F3Rktra3g1YU1FN3NiQ1B2QXFjT1pldkhrYW93bmM3b0doaTl2eEtBVnN2T0J5RU9RT3hWa2hiclJzVUFMMVY3SWVSbUlEMjcz?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Sjeføkonom tror Norges Bank kan åpne for ny renteheving",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SUGx2dktpelF5VEhUM09ieFRlV0tuWk1JSnR5MHpReENlWFVvbTFzd1NYRGFMTWI4al9BbVFWTHdEZkxCT1d6cjhfeFZCcGpHSXM3cjA5UWhnTWpPdWxDdlJlYzF4Zw?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {
