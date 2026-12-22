@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:57:01Z",
+  "updated": "2026-12-22T14:45:33Z",
   "items": [
     {
       "ticker": "ASML",
@@ -74,14 +74,6 @@
       "published": "2026-12-22T10:06:03Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden ingår avtal med Viscaria",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
-      "published": "2026-12-22T09:46:39Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Ny pengeinnsprøytning for Lunar",
@@ -128,6 +120,22 @@
       "source": "Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SNmZ5dEhPYlJ3cm1fNWdaYkgtWURfR25YbEd3TVhJMjFVa01mVTZOZzE3ZjY3MTNCZGc3V1gyellWS2p5c3REWkFsdEhCb1NFR2VsQ09OSW1pUlNkczRrTU1n?oc=5",
       "published": "2026-12-21T21:39:45Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Viscaria tecknar avtal med Boliden",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnh0ZHl5Z2h6X1h3aVlMbVlhZEhONmhEMmZnX0pWcmVtbDNhbVVXVFNSSGcxSmE0X0U1SjVrdTl0VmVYNUdRczVNRHAtd0tpbE5HbmlHR2tFbnl0SU5IWG9QaTMzakhNT1J2M2RLSTNBa1Z6b0dPbkNGN001andzQVdfUWVFR0tITXlvYg?oc=5",
+      "published": "2026-12-21T21:08:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden ingår avtal med Viscaria",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
+      "published": "2026-12-21T19:53:51Z"
     },
     {
       "ticker": "BOL.ST",
@@ -232,14 +240,6 @@
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDg3V1N6cGxXcmwxV2c0YWZWSFlKRWdSamJ0YnVxa3V0Skw3eG1RZ294LS1BU0NOUEIwTTJoUDByTzlpN2U2VVZ2U1JWRjQydDl3TXg4M2VPSVFFb3JyZWtzanhXb09vZ2ZTNVZjQ0tGY3g2NWlMX3RYV0pWUnhYSU5Ial9hYjhJX1d2V0E0UU5ESFBWNGY0ejFfVUFLRmtr?oc=5",
       "published": "2026-12-18T19:00:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Målfest för Clemensnäs på bortaplan mot Boliden",
-      "source": "Västerbotten | Folkbladet",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUDZLWmFka0FINGdNZi1jMWtyd0FpSWhjSnN4ZDVWSTZpMkJPQ1NpbXJuY3ZpVGhiR3d6akNEVlJoUUU0YlRidFczVzRDQkVzeGtWWkozUVlqWGVodFhOajVoSmlGT3E2SG56R054U0Z1YlU5ZjJiMHBrRnNSbVVuRTVNVDRUWFZ0bmg2OWVpVV9NSWZs?oc=5",
-      "published": "2026-12-18T17:12:09Z"
     },
     {
       "ticker": "KIT.OL",
