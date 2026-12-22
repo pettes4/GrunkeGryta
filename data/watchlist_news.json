@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-22T09:47:24Z",
+  "updated": "2026-12-22T10:44:08Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Why Is ASML Stock Falling Tuesday? - ASML Holding (NASDAQ:ASML)",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSk9Gd1BjZjZxRnFvVWlhQjRWay1JdFpvakVXUkQ0djJ5dXZnNzNYelcwUVpXZGNOdmNJWWtZVWwyeEh4Y2pYdFlOcHowWGpOWDJpQVhBMmpuQVZFQzJULTNmREF2a1RmX3lid3pzbkI0R0JZV204cHRtd19QOWtSM3AtTkRlTm9XWVk5OG1mSk9VWHNwak9jX2N1anpQSlhuNWpMZmJSdU91eWZPWUNvcXFtS3VOTG1rQjB1UEpYUzNhNkliaml4eXZvTUNEcUJTQlA0cA?oc=5",
+      "published": "2026-12-22T10:24:20Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "What Could Metrology Growth Mean For ASML Holding (ENXTAM:ASML)?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOE1JVktuQ1RRUkNXWTJsMy1lZTRrZmxkRXAyY29sRWYzczV4SnZ1S0lsZTZZNFk5VGVqempnQzFwQ1FZT1dtWVVlS3JxbEF0djZRSmNuaHRtUFdOVllQQ2lhM2V5cU5LN09KWnBSNVRDUGFLclh5Q3VLd2lLUXoxLUFfU0pqa1QtVEpwZ0NoMDJDcnI2d09mdA?oc=5",
+      "published": "2026-12-22T10:07:22Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Trump Announces 100% Tariff on Anthracit",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTRwdzV6dG1uaDFhRTdZVG50VHNNZmFCVTN6anZVQjlPZnlSWktKQjhXYWdIcnNScEk2RXY5VFFma01MdnZndnlac0NWeE1FWWxYRkZ4a2lpclBTZWdzQzVMM1NhOWlwUzRheG11MUE5TUhGVHlUeXFWdXVlVk9oYVVoOXd6MW5XaE1KWXRoRXlRT3hyaEpfUzdZUm41QmVYd05TNVRENVhkV2Z4cnZKcVVDMWhyb2NZM3JNME5BVTNpZC15ajlRV3QyMXhxQ2hUSTZJX0JUT1JmQnc4THhaUmNIdEl1dlk4S040b2hpQ0w2M3FsWmQ5UTFVZWRzc2RsdFRhSEw2TUFuMzBpY3Y3U3JPeUl6MGM?oc=5",
+      "published": "2026-12-22T10:06:03Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -12,10 +36,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "EU Expresses Dismay Over US Chip Curb Vote, Vows to Seeks Relief",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
-      "published": "2026-12-22T07:48:00Z"
+      "title": "ASML warns new US export curbs may worsen global chip shortages",
+      "source": "The Edge Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wWVA3MXZKNUgwZlA2MERES3JMZENocHdkcTdFaUFlcFJXUUtMVDVaX2RjdjBqdnFjS1NzTVFnZTNnLTRrR2hiQkNFZWkxZENS?oc=5",
+      "published": "2026-12-22T09:03:48Z"
     },
     {
       "ticker": "ASML",
@@ -48,14 +72,6 @@
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamxlVFZWbkRFOGhsdXY1T0FycGVmRGVCeTF6MDZ2MlBUQUFidTJrTGpNZ1M2OTZBdDFsX3I1S21kdFVMa0pOV0FKUXNuSzdCU2V0Zml5OEN0UG15bnJTbFhwdGNtajlLSWxDWlFpRE5HOGtQLXA4ckctaFBOTHBzbkpCSmRSckh1SWd4Uk9yckhFcXdkRy1pY0NvNDI0WllmUlpaLWhzdkQ5VTVNN2ZoWg?oc=5",
       "published": "2026-12-22T06:00:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock: US Chip Law Raises Alarm Partner Zeiss",
-      "source": "AktienCheck.de",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVB1NnJ0U2JrQXVlRldQaFhFbWlKS1dNeXFPRjRIeWFpTW5LYkdXM1dhdkZPUXYyWEU5RndpSHdBM1N4d19ta1poSFdmOTRKS2c2cDJJVXB4Z1RWSmtLYnJEdVhRbUhacXRjOXFTUXFlNjZlSWQ2bTZnbElsalRwSE45c1VCY1lW?oc=5",
-      "published": "2026-12-22T05:30:53Z"
     },
     {
       "ticker": "BOL.ST",
@@ -114,28 +130,12 @@
       "published": "2026-12-21T19:53:51Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjYyRkFfOVhhUURIVFJwazNWSHUwbmxJd2ttTTdiTVRaYTdWeFNvSWVGb05zZ3h3UllYRlNnT2dPbXpDRVZoTXBjVnVoYUF3RjdNRmZtV0VzeGVRNElMUFBjNXVObkRrcDJQWF9JeUpIWGxhVExoVktIR3oyZnRXWGJqOFhINGd5X01NcXhNUU1BWUhnbTA4LWszZnF4czlJWHpDVXJsWFJsQU56WENnczMyWklRQWJ4eG5wS3FwdE1rQkk?oc=5",
-      "published": "2026-12-21T19:26:11Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Boliden ska köpa koppar av Viscaria",
       "source": "DI",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
       "published": "2026-12-21T19:11:29Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML falls as Washington advances tougher China chip-equipment curbs",
-      "source": "Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORkNkaFVpSlpDUmZRdjlEQkkwQXNENVhibUxsblRyMUdWMk50TldmT2Y0S01nd1ZMaC03WHk3WFIzdVZWd1RzcE1lYURyMVNkMlJUQzVrZUNCVmxFaC1RUUNTNWY1TEJsWlhDSHhZS2kzdmJCc09XMUhWbXFQaGc2MGY4ckFmd0hHWDhlTDZmcEZreTVIMjNveTR1bFVyWTJDb1dR?oc=5",
-      "published": "2026-12-21T17:34:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -202,28 +202,20 @@
       "published": "2026-12-18T23:18:03Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Endra Life Sciences Stock Price Forecast. Should You Buy NDRA?",
-      "source": "StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrblBzclIwMDhldGhwVTZnQWdXN1NNQm9pUnpNX2hWU3NWSFF4MUYzLUVOMTkyTE40NkFZd3R1ZGY2cHh5SndmNA?oc=5",
-      "published": "2026-12-18T22:31:36Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Målfest för Clemensnäs mot Boliden",
-      "source": "Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54UHJPZHduZTZ5c3d6ZW1kSkUtZmRsaTZMSEdjalNhaFBFT0FMN2pqdFhUZGRKODFqUzQxOWJEd3R2TjhVbmZYSWJDalVqUUFRRnVhYXYyRHdmZm9UdFdwelRTaTBPWkpZM3RySzZoZFRnY1lQWnJFYw?oc=5",
-      "published": "2026-12-18T21:41:51Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endúr Subsidiary Awarded Approximately NOK ~105 Million Bridge Framework Agreement for 2027-2028",
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Målfest för Clemensnäs mot Boliden",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0tIcjVwYVVac0ZhT1JIRXBwaFpRWnhINUZUdXJXTmRhSXhjcXpPSGRwaEVrZ0pUajZ2NWk1N2Q4WERJZk5FcUk5MHc0VTItOTNmVVJoaGNpeF9faGx0TDM5YTF2V3lhWWlzMC00UDhIY0syZVZueXNwUUozT1ZMaHd0azczN2p5ZVByQlE1QzNXdw?oc=5",
+      "published": "2026-12-18T20:47:41Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -274,12 +266,28 @@
       "published": "2026-12-18T05:30:31Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FmbU45eFRUdVhBaXF4elh0STltRVhaNVhuQnpSNEVEeEpHbGZiS3RTVmZQeVlpbG1Ockc4dnlxZUoxRWx6U1dXdkJDRVZpa2c?oc=5",
+      "published": "2026-12-18T03:42:24Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
       "published": "2026-12-18T01:01:00Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Endúr ASA (OB:ENDUR) completed the acquisition of Romarheim Entreprenor As including its subsidiaries, from a group of shareholders for approximately NOK 710 million.",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQkRrTDFGREZXXzdXelg3Y0NLV0hQU0hfdF9tbUotU2VFVWZ2cTFya0hxb09ZYk1MenBFU2p2aFMwby05b3lxLVRLTFJReHFVMXpsS210Zzc3NTJaN3ZKQ1ZwTnZzMzdDb3Nic09RNXRMZ3RRaVNCNjAxUmtZSUw0bEdMM1htRzNNU0FnRk9YeHB4MVJGVWl3ck94YUZrR3NXWUZ4b29temFGVlVlSVlaMmxNM3JQZjZ2NldrMjR4QTU1cDdUZVlrSEpXZkpsQUE3T0s0QmtfSU1yUEIzOW5iZUh5b2J1UQ?oc=5",
+      "published": "2026-12-17T23:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",
