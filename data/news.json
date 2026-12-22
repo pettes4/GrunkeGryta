@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:42:53Z",
+  "updated": "2026-12-22T16:44:04Z",
   "items": [
     {
       "ticker": "DFENS.OL",
@@ -72,6 +72,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlSWUpWVTBpN3JoeUY2LVJMVVhfbHBrZktKS0NYbXI5Tm5La0thQjdKZ09wWWgwaW83ejNTUHFJZEFCVkZ0YXYwUlBtRm5jclJWWlFxNzRQb0xjTWo3djFpdmVRNE01U0djRjRfQXM2b1Y0clRuTFI4T3psdDgxelhhNXZWT3ZEMVRRTXVYbUV5SGZkRnlpWmdxa0F4X0FyWjR0ajlXb0QyMmc3NHVyTHVCMlB1R0ppLWRIOXo5NE5hNFk?oc=5",
       "published": "2026-12-20T13:03:50Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Live teknisk analys av Asmodee Group AB (publ)-aktien (ASMDEE-B/SEK)",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
+      "published": "2026-12-20T12:57:57Z"
     },
     {
       "ticker": "PARB.OL",
@@ -354,14 +362,6 @@
       "published": "2026-12-15T09:48:09Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Nelly Group appoints Josefin Dalum as interim CEO until Lars Gezelius takes office",
-      "source": "TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmNxUjNXSllqZzJ3MUZVSHdWNVVNbG1xZFBXcGZxSXJURjF6SExydXNOaHAwVllya1lZbUtYLWJmZDQ5UzdCaE1rQWhuLW5Td0d0OUd3SjRQa1VNM2UwZ3dpdWdWTE1VdUZTY3VMUGF4TmE0NjJyTGlWbzI0M3hoU0U4U1kzVVI4TTc5Q0FaNjZtQWhGMGFKU2ZxUGhvTUY3aTdzYlVXQ0hQYTRNdDBSZ0dlb1dmMkNFVEpvcg?oc=5",
-      "published": "2026-12-15T09:41:15Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
@@ -376,6 +376,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
       "published": "2026-12-15T06:13:06Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Får to nye skolefartøy",
+      "source": "forsvaretsforum",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3VWbEM0SlZ3S0stVWVBSTM4U3FPYU1DYThGUEhPbVdXS2xlc3ZSanhXQXJqNy1BOVRLeGxjRG40bDUyaDVwak8yMUNMcHdkUTNPZl9vN2F0NUtqazRwNlkxZVhOYlpjTTFlcDVrb0VhQnl0aldkczN5XzlJZnBlY2NTUlRVajYzbWtmVWdkU19lTFQtMmNoT1NVUkpKYWN6aUFCa3ZUQmc?oc=5",
+      "published": "2026-12-14T13:06:55Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -424,6 +432,14 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
       "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Norsk økonomi i dag: Scatec sikrer storprosjekt – oppdrettsselskap får grønt lys for restrukturering",
+      "source": "inyheter.no",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTRGcHN0d3RscU5wVEM5TmQyVDZ3X3hsOEtWUFU4TFN4ckVHVG5XSWNGYXpPTUx0a3IySmxWcmpIcWU2QjJvN1VHd2IxVDZqcUpGRXdPQmlLWXp5T3NaQ052M3VuWGdqRVVBbm5hX1Q3QkVEdWt2U0YwRk1keVdPdjRZbXlTZ1d2VDZ1eUt6VU1ucjdVbHlZNVViVEx3ZmFMVUxDcFkwcmdPbEkzOXBwemVXdjR0Z3dVNFpyQ0MwYTlDWUkwRzZJTg?oc=5",
+      "published": "2026-12-14T05:44:22Z"
     },
     {
       "ticker": "PROT.OL",
@@ -498,14 +514,6 @@
       "published": "2026-12-11T08:00:00Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Håper på en tosifret avkastning: Analysesjefens nyttårsraketter",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRXM2VRZEVQakxGMjFRTU1wemdoYk0wdmctMmdEZU8xZzFSZ3h5NFhLajlSazl4cUxaS3BvQ0FUNHpQNHY1OVk5N25xcWJ3YU1xZnJWQmRwYWJteElxaVVlM3k4QU9tZ2d0UkRMS1Z0QlMzOTM2eFowWW40bkl3NG1mdHZPT2duUHlNb1NHdE1nUEVTbEFzUzNQcWJ1TTU5N0dXYTB0QVpMckMwMjJQTzZZU3U1cFk?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -551,14 +559,6 @@
       "title": "Embracer bland börsens vinnare: ”Vill delta i avknoppningen”",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhVUJVajV0TENnTXVYekFZT0tYVm9ib3pVaGFKWDFuT0xpZVZfUVQ1VVFaZ3hQaUl4Y3JfQjR3RXRFLWV0M25XU1dKUGZQM1I0UzZMNHpwalh5c0lvWDBuT3Q3M2tadTR3X3g5RWc4YzdrWTRkdjFrQTlRbS0?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
       "published": "2026-12-09T08:00:00Z"
     },
     {
