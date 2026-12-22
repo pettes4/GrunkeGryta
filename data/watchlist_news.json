@@ -1,10 +1,26 @@
 {
-  "updated": "2026-12-22T12:49:40Z",
+  "updated": "2026-12-22T13:57:01Z",
   "items": [
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Warns New US Export Curbs May Worsen Chip Shortages",
+      "title": "ASML vs SK Hynix: which holds up better amid sector volatility",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlR4RXV1aDV1OFJzamRBa1o5azNTcG1uamJHYS1JbnpGU2Y2ZTAycEdfR2lMYmhSNlM1TkNTXzhlX2wtbHFhMmk2cHdmdUVfWmdEeXVFRXN3RUFxUE5HODZFb25obVpyeDRuMC13czFGZkc5QjdaR3NqWmFlV0hwUlRMVXJtdGM3aFExQlgtNm9rb3dOVFdUN0JmU20wREF5dXppMUkwLUNoRGZGV1dOX2MySjlDWVNQQkxsY0VGNko?oc=5",
+      "published": "2026-12-22T12:57:28Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Market Cap – EURONEXT:ASML",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ETlhmaUpIU1VjOFI5blNUOUJYako2VnhQZHIxYkFfeDhuSlJuRE9iZXNUV2tieDIxN01zYTROQnN2WXN6NmpZWGR1bDNpRE5HdkUwaTdtTmtWTWhQZTRVZENYVDJBS3VSelFidks0R0F1OEVLbld3eG56Zng?oc=5",
+      "published": "2026-12-22T12:20:41Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Warns New US Export Curbs May Worsen Global Chip Shortages",
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
       "published": "2026-12-22T11:46:43Z"
@@ -64,22 +80,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
       "published": "2026-12-22T09:46:39Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML warns new U.S. export curbs could deepen chip shortages",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUhjZEJyTXJoaGJvSkdZQ0swN2tncDZ0OG5QSWRKbThsdllPRktDYVY5b05uT2N4ckRUVDIwQnN2QUVCWEtFdklGYmJPc1lzUWhtSDdWWG5rUXRtU25DbWxLZWdoTGJDaTRzZ0pTZ1ZfSjVmWDlFOE9iMk96UTlQNEFSNlQ4SnZsc0N4c1R6WjFlbDF6elNqT3pqSk8?oc=5",
-      "published": "2026-12-22T09:16:55Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML warns new US export curbs may worsen global chip shortages",
-      "source": "The Edge Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wWVA3MXZKNUgwZlA2MERES3JMZENocHdkcTdFaUFlcFJXUUtMVDVaX2RjdjBqdnFjS1NzTVFnZTNnLTRrR2hiQkNFZWkxZENS?oc=5",
-      "published": "2026-12-22T09:03:48Z"
     },
     {
       "ticker": "PARB.OL",
@@ -246,8 +246,8 @@
       "name": "Kitron ASA",
       "title": "Peter Hermanrud",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
-      "published": "2026-12-18T11:21:14Z"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnFvZnFUT0lOQlV2OHJWZzRpSERqZ0VMbVZqdUhBVHhpSkp6NlNvb2RtVzhaN2t5NFRaZ1RhVXBFUTZEWjN6ODJSSmVJSVNCUzE0ZmdubkdSdWZIYkdZMTdZdS04dkpwa3NKM1NiSTlNVUpSTk82R0xTUFE0ZzBiSFZicDltVUZOdkpmc2Y5Zw?oc=5",
+      "published": "2026-12-18T11:52:50Z"
     },
     {
       "ticker": "SALME.OL",
@@ -346,12 +346,12 @@
       "published": "2026-12-16T02:38:30Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Alfred Berg Nordic Small Cap ökade 1,84 procent i november - Ambea och ISS bidrog positivt",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlktcEotTjZoZXNvMDIycTRXVlJDWnFnOElGRGoySG9VV2lYVlVvY0J2QmFteHNQRmJOMHc0Mldueno5OUdURG9oV05ab2ZxOGdpUkdyYjB1YXNTWU4zbzRvWWNHb05fMzA3bGhfMlRzQlFkMVpoSWd3blhnQjhVV2hJUkg1UjFreDU0X0hnOGowN3M0ZDRQZnV6MUo1UDNCbVNEVkFsU3Faajd1V09LcmNLaWhSUUxSSjNCUk5lXzRxQQ?oc=5",
-      "published": "2026-12-15T13:50:08Z"
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Fortsatt muligheter for Vinmonopolet: – På dem som en klegg",
+      "source": "agderposten.no",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGhZV0MwTjRBR0l5dWV6VnRUYnZwSG85VVNGMVF4cm9YQmhiWHBLMDZiaWNwVjFsbmdfajNYM2xrSUNTSzJocnpaYmV2RjAtc1BvalZ6aVhpWUxoWkNmUnlyQzdOczFZZGFmZEdnVThhLW1HeUU1LWZObFA1aHF1WUFFaDNQYW8?oc=5",
+      "published": "2026-12-15T13:17:23Z"
     },
     {
       "ticker": "KIT.OL",
@@ -402,6 +402,14 @@
       "published": "2026-12-14T10:12:14Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "SSB spår fire rentekutt i 2027 og 2028",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Houston vs Washington: 4th Quarter Both Teams to Score",
@@ -431,14 +439,6 @@
       "title": "Ukens mest populære aksjer: Traderfavoritt fikk 1.000 nye aksjonærer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnFBeW5sSDdfZlNkTzJPRTdsTFYwZnpUZmNiSUktejRjdktfNWdUMXIyclZ1Rk9NeE1Na2NOcEVzOXMtQTRDbzZWM184amh6S2ZMazNGX01BY25HVEY0c18wZkNyc1k4cXZUcW9LVjlSaGpDeUkzUWVySENzWUFJUVJRZjA4TGVaam91MWh1YldKVnNpYnl1XzlvMXl0Vm54eVBmbzBYU1NBc3pGNHpYdzYzWHRKWWdHczVVRmxIWTY?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Sjeføkonom tror Norges Bank kan åpne for ny renteheving",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SUGx2dktpelF5VEhUM09ieFRlV0tuWk1JSnR5MHpReENlWFVvbTFzd1NYRGFMTWI4al9BbVFWTHdEZkxCT1d6cjhfeFZCcGpHSXM3cjA5UWhnTWpPdWxDdlJlYzF4Zw?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {
@@ -482,14 +482,6 @@
       "published": "2026-12-10T08:00:00Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
@@ -514,19 +506,19 @@
       "published": "2026-12-10T08:00:00Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Ambea utforskar användning av humanoida robotar inom äldreomsorgen",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTBhbG92SUd5eWVGS2trYXVTS283UVoyLW01Q05wSlpLejNpVm9xTVBDMzM4Smw3ZVpTTEhVd3p0Y3pMUjlVcnhDTm9tdHNrTVhIQzR1Q0JtUlJqb04tVko5U3gyTzc2YlhBcnJaaEJrSkp4UUxndnU0dl90UGxraGxNNnpXZjNfbFR2ODN3cVRjUjRpX204NTdBenB5OGJwM2lxMDF3?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Investtech-analyse: Selg disse aksjene nå",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU1RZWS1zYXF1bWgxY3BPdjVES0t4UW5EWFJNLTJ2a3I5VVdGZVZHQ2tzaFZfOFBZLWxXOWhUcGFFbmNFSExZR0loeHdJd1FmTlpOeWxTVXZXRnJQUVZYRjVteG9rMElQU0E3WWJCVVM0N0dzNnNfZHZKc1JucnBleDhKZ0poYU8wMGc?oc=5",
-      "published": "2026-12-09T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "KONGSBERG MARITIME(NY): NORDEA STARTER DEKNING MED KJØP, KURSMÅL 75",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQThzX0pLRTNGUzNrOEFxWG1KVlRFYlVBejVsVFJMd1RCN3ktVXpBNDNxXzBnUElkSFpmTnJVWVYtdXU4WEUyTlZQUm52QkYta2pOX0xXa2p3WFpCdk1lay1UZ3ExMWdvYXJpQXlUc0trREMxVFR3SFVacWdVdEFEQTY0UUhJd3oxeVRZdG9OQ3VnNGZ1cVJ2SWlJS3Q5MHB2ZENzRGppNkZEVjVyR1lQbmJzeV9KVkk?oc=5",
       "published": "2026-12-09T08:00:00Z"
     },
     {
@@ -543,6 +535,14 @@
       "title": "Nordea roper kjøp på Kongsberg Maritime, noe som sender aksjen til værs. Oslo Børs stiger 0,3 prosent.",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk9vSG1nQVo1VWt1TEl4QjU5OV8zbXY3ai1hUXU5UkxXZ081OEFrbXU2ZjZMN2V1c3UwWmcwb2Npc3NDQWVVNG9qZU5sSmQ1eDZlSzF0bElZSEwteHUwOWVmWE5hdHVGaUVMNXlSRW9rdU9BaHcyY0t2YlFGUGZvYk9JYlFSX0NSUThLQnhZbV9aMDRPM2YyeUdPUk5kTldrRjFJTndIVlRUT05sSmRPR2NiSWdkUUZreXBpQzdONXNEaVRrODVqQnFiR0pycVR6YUZUcS1CWlRtXzIwbzdmbQ?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Meglerhus sender aksje til værs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTRLZU9LeHRMaEFtNVhNTVZPNkZ4dVlOdTA0S0lwT29KYXBQaUphQmczaGVNMnBlaExVNEhieFY2d1JvUlIxWkx3X1U2aFZ0M2drVllVcnh2SHFCelJjOS15c1BSM3JENkFmX3NBN1FQbVNZQTRLdENQU0Z2ZzhBVGJuN0NlOTVDbmhmRDVndw?oc=5",
       "published": "2026-12-09T08:00:00Z"
     }
   ],
