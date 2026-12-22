@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T16:00:09Z",
+  "updated": "2026-12-22T16:15:09Z",
   "quotes": {
     "ASMDEE-B.ST": {
-      "price": 160.2,
+      "price": 160.4,
       "previous_close": 162.5,
       "currency": "SEK",
-      "market_time": 1797955167
+      "market_time": 1797955996
     },
     "ATEA.OL": {
       "price": 188.0,
@@ -26,10 +26,10 @@
       "market_time": 1797953117
     },
     "NELLY.ST": {
-      "price": 35.18,
+      "price": 35.16,
       "previous_close": 34.48,
       "currency": "SEK",
-      "market_time": 1797954966
+      "market_time": 1797956099
     },
     "NAS.OL": {
       "price": 14.255,
@@ -76,33 +76,33 @@
   },
   "fx": {
     "NOK": 1.0,
-    "SEK": 0.9444,
-    "USD": 9.9249
+    "SEK": 0.944,
+    "USD": 9.9295
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2145.05,
+      "price": 2145.06,
       "previous_close": 2103.42,
-      "market_time": 1797954300
+      "market_time": 1797955200
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "price": 7301.81,
+      "price": 7297.31,
       "previous_close": 7349.16,
-      "market_time": 1797955207
+      "market_time": 1797956108
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 49755.76,
+      "price": 49737.93,
       "previous_close": 49799.83,
-      "market_time": 1797955208
+      "market_time": 1797956108
     }
   ],
   "errors": []
