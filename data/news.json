@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:47:11Z",
+  "updated": "2026-12-22T03:45:24Z",
   "items": [
     {
       "ticker": "DFENS.OL",
@@ -42,6 +42,14 @@
       "published": "2026-12-21T08:13:47Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Støre varsler endringer i regjeringen",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY1hNV1kyeFJZTHIzcGNXVnNUSnVuSnExNkJJTkI0Q19qU1Y3U0FJZWpBd3FTODZZNVdhNzg4QWFvbmNocEtGX3lzNmJLVGc1bXhMQWU3ei1LTnJRVXZka0hZdGRJV05WSkdWRWxFXzBORzNpWmFnMWJHZWVySTlpYkxGdw?oc=5",
+      "published": "2026-12-20T23:03:00Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Utsiktene for Oslo Børs i 2027",
@@ -68,14 +76,6 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "KrF: – Regjeringen undervurderer risikoen ved kinesisk teknologi (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGozcS1obWV0WFZGUHQycXJZY3ZheGVKckJvYldTd3hITmFuUkxYdFZZQnYzdmRDWUNkM0NobHZKeXB5ZlpYRFlOSjB3MjZ5NlpGQXBLX2tJUnkxclpVTUR5UEhxN0VxZFJaaTZ6MWJpOU1Ub2JnbjEtbU9Oa3ZXczAwcmRDb01pVDZINEtJb1JaMTVBRG5hbVFHZ0dCM2tUZHY1Zk1UeklaX0tKdGJ4Q1pONXgyTEhKanlWVm0yalZ0OUZ1MS1FT2l3?oc=5",
-      "published": "2026-12-20T10:51:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
       "title": "Kongsberg Terrasse begjært konkurs, Pareto Bank har pant på 300 millioner",
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
@@ -88,6 +88,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
       "published": "2026-12-20T01:04:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Kristian Falnes",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3JsVDBsSnhmcjd4LXBTY3lNeXpNN3o4UnFTandZMmJrQWZ2czUxTEd1aldJUklQZW03aExBblViNEtrdndkS3pDSTU5TW1QOUVBaWxVYWswWXViUGVSMVhQZFllTUN3aWUxbm9CdGtiTlhSalJTNHB5blFjM1ktcmRraHJHbFhueWppQkk5UnN1WjRaTGEtTWFqN24zd2kxdGVLNg?oc=5",
+      "published": "2026-12-19T14:37:25Z"
     },
     {
       "ticker": "NAS.OL",
@@ -202,14 +210,6 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
-      "published": "2026-12-18T05:43:40Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Åtte nøtter til Aasland",
@@ -250,6 +250,14 @@
       "published": "2026-12-16T11:22:32Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Emisjon sender aksje ned 18 prosent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWQzR0RuRFV3Tlo5S0U0eXgxemgtb250YmxjcmxndjdtbmFlNWpXcFFsTVpYdVVuUDh0bkxyY3ppUjBSM2RUeWVyVGUxTUJkNTJ4TzdMMnlNNHJQQXFfY2FCNS1wSkFfYVgyTGQyWDdtc0JkcTVnY3BhTjNOU2tubE9jLXA1WVZkb2xwTkYyLXR1c0k?oc=5",
+      "published": "2026-12-16T11:06:34Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Investtech-analyse: Kjøp disse tre forsvarsaksjene",
@@ -282,14 +290,6 @@
       "published": "2026-12-16T07:17:59Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
-      "published": "2026-12-16T07:00:01Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
@@ -304,14 +304,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
       "published": "2026-12-15T17:04:03Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Geir Karlsen: – Norse var ikke et alternativ",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
-      "published": "2026-12-15T15:38:25Z"
     },
     {
       "ticker": "NELLY.ST",
