@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:00:33Z",
+  "updated": "2026-12-23T08:50:24Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -32,14 +32,6 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWFuUndXTzJCWWJYTndaVjVVXzM0R3lXNnRYYnNvZjZLaER6Z3hwcGFldDlFN0pnRmUxd3NuV0t6dVpMVFJfWnJneU44VTl6QzFQSUlKdEVMVVpCNWtVTE02cXRzR2djNkE2dDZsQmIwWTFUUUVETDdZUl9RQmZCY291NmhCbmRnN1cxemFCNTJTYXhxdkE?oc=5",
       "published": "2026-12-22T21:11:24Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Västerbotten, resultat från några av dagens trafikkontroller i Västerbottens län",
-      "source": "Brottsplatskartan",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMi0xZGJrSU00MHl0OGhXU1p1YUk0LXBCZFl0SjRFN3JsMURmTm1xaXdYaGlGLS1NSFRCLXFvNnZqWW9kMkJWc3FDQlJCTWhrYWE5Z09vTmlYSmdlNl9KcGRvdmJydUdQRzUxcDNoVU81YWNvbVdlcFE4cUZLVHY3WWlZTGp4VzlVRWlFYkZDNFpyeGtjN1hVdmtkcGRDMnFZ?oc=5",
-      "published": "2026-12-22T21:00:11Z"
     },
     {
       "ticker": "ASML",
@@ -202,6 +194,14 @@
       "published": "2026-12-21T07:27:03Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Hvilken planet er næringslivet på? (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
+      "published": "2026-12-21T01:01:00Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Börspanelen: Fem aktier att köpa nu",
@@ -266,6 +266,14 @@
       "published": "2026-12-18T21:00:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Målfest för Clemensnäs mot Boliden",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0tIcjVwYVVac0ZhT1JIRXBwaFpRWnhINUZUdXJXTmRhSXhjcXpPSGRwaEVrZ0pUajZ2NWk1N2Q4WERJZk5FcUk5MHc0VTItOTNmVVJoaGNpeF9faGx0TDM5YTF2V3lhWWlzMC00UDhIY0syZVZueXNwUUozT1ZMaHd0azczN2p5ZVByQlE1QzNXdw?oc=5",
+      "published": "2026-12-18T20:47:41Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "First Omani woman rider competes in FEI Endurance World Championship 2026",
@@ -288,6 +296,14 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzQ3SUhsWmUwXzEzT2V4SEdXZEgxeWJ4WV9NeXBnMUZjRkJHWUVVbVB4SF9QWjdXMWUycFJZWHdiak5EempBelQxamJaUTJpMHkwa1c0em9FR1FGVlVtN0VjWE5sbDdQdHRLVnM4NnlLOFItY0lCN1VaUndBMl96bXRhakpKaXZsNTNmTGVfWHdhdW5PUE8yZUNiQWRPX3hhUFJGdERuaUJJTVI5bzVlMGlUOVF3SVphTGZkUW11MzN2emUtQ2NvV091NA?oc=5",
       "published": "2026-12-18T09:51:07Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -402,12 +418,12 @@
       "published": "2026-12-15T10:09:34Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkhHMXA3OWFIZk55NDJGY21mSHJkWnFQVEg3UzFOODgyQmpySzhRSFVSTXRxRFZDVjRTV21LWm1PVHYyN01zZ0ZRTnJHbU1TaXdHOUR3TjczVE9RcXh3WVpibmJhd0RDbmxMZEdDalFwdDRjSl8zdWpuY0RoM1NuUHM1cnhYNGkzOGgxekowZWJOYnZaWVNZVHBHUzZiR21UOW8yN3VhWlU1QWRyMUJRSg?oc=5",
-      "published": "2026-12-14T10:12:14Z"
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "source": "adressa.no",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0pHX0dfNzh3NDNXUWhwUm9ZVDFSdEpKTjcyMlhWRGdKVnFUUlNYX0xaWjZvcHJoc3NRNU93WjZDdWVTWWNaU0pMVkN5VUNPOGVDMmJITjNvbkxsM1AtZjNlRUZqc3ZOM3lIaG5vcnB2RTF1cG50M2JRZmpwZm5ZTFl4emROLWFVUVRyLWRqS0N5WVNSNy0tZkhSeGtLNXZiSXc?oc=5",
+      "published": "2026-12-14T11:38:11Z"
     },
     {
       "ticker": "PARB.OL",
@@ -482,11 +498,11 @@
       "published": "2026-12-10T08:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Nå skal Røkke få kjørt seg (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XOFJCX3ZSaUwxLW1vMDlEUUJCQUluM19DeVpjLUtIamZ4VlZ2bVlxeFA1ZkgyZ3VhampLelpHSTR0cDk2YlFfVmJMNVhnQWtfLWdITXVsempRRXE2bWFQRWNyOENVemNsWTdVWU9FVnlxWEZGRmRwTmRB?oc=5",
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
