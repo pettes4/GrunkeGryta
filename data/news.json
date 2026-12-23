@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:46:58Z",
+  "updated": "2026-12-23T15:44:17Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -26,20 +26,20 @@
       "published": "2026-12-23T07:40:13Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Analytiker spår Oslo Børs svakt opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
-      "published": "2026-12-23T06:57:15Z"
-    },
-    {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "SEB höjer riktkursen för Addlife till 190 kronor (186), upprepar behåll (Finwire News)",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZWlpFZ0xFTHZTdHYwVHJEb1drTXZoTVUyMThBRnNxdXp6XzN5LXlWRFduM2dDSzZHSWpnd1MzQ0JRWGhZbjJWMFhGNEV5U3NCajA1THlCSVlyLVIxd2Nn?oc=5",
       "published": "2026-12-23T06:40:18Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Frykten for hva som skal komme (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QlM3bW9SR2hOUmpTLVJCODBDVmNCUkdNdEhpNlI2U1FHUzR5c05sVnl0dHdydlhsSU5WNkdiV0R1RC1aYjJZYk5LSV9ic0p2b2RpUmZ2TlZDUUt6dUNoSWRKY1pDM2dpbEJabWMtTHJsTzhZLVpoZHV0N3dvZFE?oc=5",
+      "published": "2026-12-23T00:18:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -64,14 +64,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWlIX3FTd0VUaU9KSnRETEd2dFdxRnBqTjJpX2ZzMXRkeFVYY193dmhVWTZ3VTdLZUk1emYwcEJtVUdvbllyWFRZMkdETEY3QVUwQk9fT0JZY3AzeWk1cFdiOEwyeHcyYXMtdWVaRHVTcDVHUzNhUzR5bVNpNTdhQUtaTzgzWWd4ckNmeFJETGNoR1U5YlNtaVRfNm9qc1B6?oc=5",
       "published": "2026-12-22T12:14:28Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Han blir Trumps nye kommunikasjonssjef",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOck1EQzFmOVJ2SFZyWHNQbVFKVG5lZFpXeTRXS1F1U3BCUWtDQk5rb0VjZ252U2NtaG9RYjVuNTBiTDdVQVh4RkNnM2JCa3ZTQ0pTSWgtTGEzWFVDSXhNTjF6c3VvOEtzSklXdUhkVEhTTnA5STZYZEJHUWRSX0szbHBzVQ?oc=5",
-      "published": "2026-12-22T11:37:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -112,14 +104,6 @@
       "source": "Retailmagasinet",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1JPU1kxdTNISDJ2RU5za0kyN0dkR0pEaEFsRFhPanJsVGwxVTdGWGZQbFNTdTFlM29fWTU0UFh4UjNqM2N5NTAzd2xENmJzY09reVRBdExpQldzWVpYU18ydXlFM2R5THBwQWxGMkxUZGRwT3FYdndIV1E0eGNvam9VUnQ5S0ljNzBhRGZ2bzhMNGdCSXgxRF84aF96OEpZWG9MeEJkMll0NmxEbXFhcnl6MWo4S2FzT19YRUg2OG5zWndGRVBvenNhd2Q?oc=5",
       "published": "2026-12-21T12:12:43Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-21T09:28:21Z"
     },
     {
       "ticker": "PARB.OL",
@@ -178,6 +162,14 @@
       "published": "2026-12-19T14:37:25Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Får ny stilling i Ålesund",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
+      "published": "2026-12-18T15:16:25Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
@@ -220,6 +212,14 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
+      "published": "2026-12-18T10:06:42Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
@@ -290,14 +290,6 @@
       "published": "2026-12-16T11:22:32Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
-      "published": "2026-12-16T11:12:50Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Investtech-analyse: Kjøp disse tre forsvarsaksjene",
@@ -344,14 +336,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
       "published": "2026-12-16T01:00:57Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
-      "published": "2026-12-15T17:04:03Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -418,14 +402,6 @@
       "published": "2026-12-14T13:00:39Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
-      "source": "adressa.no",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0pHX0dfNzh3NDNXUWhwUm9ZVDFSdEpKTjcyMlhWRGdKVnFUUlNYX0xaWjZvcHJoc3NRNU93WjZDdWVTWWNaU0pMVkN5VUNPOGVDMmJITjNvbkxsM1AtZjNlRUZqc3ZOM3lIaG5vcnB2RTF1cG50M2JRZmpwZm5ZTFl4emROLWFVUVRyLWRqS0N5WVNSNy0tZkhSeGtLNXZiSXc?oc=5",
-      "published": "2026-12-14T11:38:11Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
@@ -450,6 +426,14 @@
       "published": "2026-12-14T10:00:00Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Kjendisaksje til værs: Hele Blystad-familien deltar",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW9HNXNuM29EUGpZWHpKX1hFZUJSc0lFSnIyTTlqRHZGR05TX0g4MXZXTHUzQlZlWUtUdjRDMzVZZk02b2J3cFRQYmxnN25VWVdXaDlsbHN5U1dzci15WXBkUU9WaEQ2dVEtOTVxRm5JZ0UzcThlMFVaWmQ0dU53UlVrZldsTjZGTk1INlJLNnVVaTJjRlpQUHZNamNtRlAyYUE3dFFFT2ZzQ2c?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "SAS har funnet ny toppsjef",
@@ -463,6 +447,14 @@
       "title": "Tror Norges Bank vil åpne for både renteøkning og rentekutt",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EbFJPejE5dmtpNVVKSi1haXNVWi0tWFJBdkE5eTJvMzhFVG44Ym9BVmxRV0tJWnVoOXlJaHBVN3ljanA5R2JndHFsMXZLeW5xT1FqSnFrM2Q2TjFWUWd4aUxJTFhoZw?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "SSB spår fire rentekutt i 2027 og 2028",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -480,14 +472,6 @@
       "source": "inyheter.no",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTRGcHN0d3RscU5wVEM5TmQyVDZ3X3hsOEtWUFU4TFN4ckVHVG5XSWNGYXpPTUx0a3IySmxWcmpIcWU2QjJvN1VHd2IxVDZqcUpGRXdPQmlLWXp5T3NaQ052M3VuWGdqRVVBbm5hX1Q3QkVEdWt2U0YwRk1keVdPdjRZbXlTZ1d2VDZ1eUt6VU1ucjdVbHlZNVViVEx3ZmFMVUxDcFkwcmdPbEkzOXBwemVXdjR0Z3dVNFpyQ0MwYTlDWUkwRzZJTg?oc=5",
       "published": "2026-12-14T05:44:22Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-13T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
