@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-23T02:44:56Z",
+  "updated": "2026-12-23T03:45:09Z",
   "items": [
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Afv-portföljen i maj: Bättre än index",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
-      "published": "2026-12-22T19:12:18Z"
-    },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
@@ -66,6 +58,14 @@
       "published": "2026-12-21T14:03:15Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNva0lNZ1BuNTRqYUJOaktOS3dwUWltSnRzTEFLY09ZNGFLTGlNZ25WNnVrQjVybng2SkVqWUpHMDlqdXpMT3pXVHdyREo1ZGw5SWpwZG5Qa3R0WjBlNUVweXpyMW41YWxZRzFSd1lRNkM2UThVYVdVbkx1RjF3cnpsbjJFOWdyMGc0V3B5N1hZRS0yZHBaQkNnYVAtM2ViOXFTOW5WYmF2LTRiUE9BUQ?oc=5",
+      "published": "2026-12-21T13:15:01Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "(+) StrongPoint hentet 81 millioner til internasjonal vekst",
@@ -92,10 +92,10 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "Hvilken planet er næringslivet på? (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
-      "published": "2026-12-21T01:01:00Z"
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "VAR.OL",
@@ -120,6 +120,14 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
       "published": "2026-12-20T12:57:57Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "PARB.OL",
@@ -154,12 +162,12 @@
       "published": "2026-12-18T23:18:03Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
-      "published": "2026-12-18T23:18:03Z"
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Afv-portföljen i maj: Bättre än index",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
+      "published": "2026-12-18T21:04:40Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -210,6 +218,14 @@
       "published": "2026-12-18T10:06:42Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
+      "published": "2026-12-18T10:06:42Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA: Mandatory notification of trade",
@@ -248,14 +264,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZTJfNmo0VmFUSW1xSXRkSGhvRmZGdEo0LVdPRGRSZVhYRk1YYkNwalhnQ1VBNUZHZnZVWTBpcXJjcVlzUHJMLWNtcF9QcDNyZmJzclhlbklSbWpvMUhSQkk0ZlpyOGpsNkRXWA?oc=5",
       "published": "2026-12-18T06:53:42Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Fredly er ute av Vår Energi",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
-      "published": "2026-12-17T16:48:05Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -394,14 +402,6 @@
       "published": "2026-12-15T06:13:06Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Får to nye skolefartøy",
-      "source": "forsvaretsforum",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3VWbEM0SlZ3S0stVWVBSTM4U3FPYU1DYThGUEhPbVdXS2xlc3ZSanhXQXJqNy1BOVRLeGxjRG40bDUyaDVwak8yMUNMcHdkUTNPZl9vN2F0NUtqazRwNlkxZVhOYlpjTTFlcDVrb0VhQnl0aldkczN5XzlJZnBlY2NTUlRVajYzbWtmVWdkU19lTFQtMmNoT1NVUkpKYWN6aUFCa3ZUQmc?oc=5",
-      "published": "2026-12-14T13:06:55Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Børsmilliardær Thomas Ramm satser på årelangt tapsprosjekt",
@@ -508,6 +508,14 @@
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
+      "title": "Ukens mest populære aksjer: Traderfavoritt fikk 1.000 nye aksjonærer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnFBeW5sSDdfZlNkTzJPRTdsTFYwZnpUZmNiSUktejRjdktfNWdUMXIyclZ1Rk9NeE1Na2NOcEVzOXMtQTRDbzZWM184amh6S2ZMazNGX01BY25HVEY0c18wZkNyc1k4cXZUcW9LVjlSaGpDeUkzUWVySENzWUFJUVJRZjA4TGVaam91MWh1YldKVnNpYnl1XzlvMXl0Vm54eVBmbzBYU1NBc3pGNHpYdzYzWHRKWWdHczVVRmxIWTY?oc=5",
+      "published": "2026-12-11T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
       "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
@@ -554,14 +562,6 @@
       "published": "2026-12-10T08:00:00Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
@@ -591,6 +591,14 @@
       "title": "Nordea roper kjøp på Kongsberg Maritime, noe som sender aksjen til værs. Oslo Børs stiger 0,3 prosent.",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk9vSG1nQVo1VWt1TEl4QjU5OV8zbXY3ai1hUXU5UkxXZ081OEFrbXU2ZjZMN2V1c3UwWmcwb2Npc3NDQWVVNG9qZU5sSmQ1eDZlSzF0bElZSEwteHUwOWVmWE5hdHVGaUVMNXlSRW9rdU9BaHcyY0t2YlFGUGZvYk9JYlFSX0NSUThLQnhZbV9aMDRPM2YyeUdPUk5kTldrRjFJTndIVlRUT05sSmRPR2NiSWdkUUZreXBpQzdONXNEaVRrODVqQnFiR0pycVR6YUZUcS1CWlRtXzIwbzdmbQ?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Meglerhus sender aksje til værs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTRLZU9LeHRMaEFtNVhNTVZPNkZ4dVlOdTA0S0lwT29KYXBQaUphQmczaGVNMnBlaExVNEhieFY2d1JvUlIxWkx3X1U2aFZ0M2drVllVcnh2SHFCelJjOS15c1BSM3JENkFmX3NBN1FQbVNZQTRLdENQU0Z2ZzhBVGJuN0NlOTVDbmhmRDVndw?oc=5",
       "published": "2026-12-09T08:00:00Z"
     }
   ],

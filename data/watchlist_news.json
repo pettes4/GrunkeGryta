@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:45:09Z",
+  "updated": "2026-12-23T03:45:23Z",
   "items": [
     {
       "ticker": "ASML",
@@ -178,6 +178,14 @@
       "published": "2026-12-21T09:28:21Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Minister Sveçla: It's strange how a criminal with 136 criminal offenses is walking free",
@@ -188,10 +196,10 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Hvilken planet er næringslivet på? (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
-      "published": "2026-12-21T01:01:00Z"
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "PARB.OL",
@@ -216,14 +224,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DakNuNlc3SFFpcVVOUEtEWmx2ZlN5Vm1KdUVSVnByX1NSLXdkamY3V3RrY0VnVU5jVWZWLUswbFRDb2VUUGtyRlZTNXFPbUstR1pqUjA1bjY0a0dCTFdr?oc=5",
       "published": "2026-12-19T16:38:12Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
-      "published": "2026-12-18T23:18:03Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -286,8 +286,8 @@
       "name": "Kitron ASA",
       "title": "Peter Hermanrud",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
-      "published": "2026-12-18T11:21:14Z"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnFvZnFUT0lOQlV2OHJWZzRpSERqZ0VMbVZqdUhBVHhpSkp6NlNvb2RtVzhaN2t5NFRaZ1RhVXBFUTZEWjN6ODJSSmVJSVNCUzE0ZmdubkdSdWZIYkdZMTdZdS04dkpwa3NKM1NiSTlNVUpSTk82R0xTUFE0ZzBiSFZicDltVUZOdkpmc2Y5Zw?oc=5",
+      "published": "2026-12-18T11:52:50Z"
     },
     {
       "ticker": "SALME.OL",
@@ -408,14 +408,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T10:09:34Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Får to nye skolefartøy",
-      "source": "forsvaretsforum",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3VWbEM0SlZ3S0stVWVBSTM4U3FPYU1DYThGUEhPbVdXS2xlc3ZSanhXQXJqNy1BOVRLeGxjRG40bDUyaDVwak8yMUNMcHdkUTNPZl9vN2F0NUtqazRwNlkxZVhOYlpjTTFlcDVrb0VhQnl0aldkczN5XzlJZnBlY2NTUlRVajYzbWtmVWdkU19lTFQtMmNoT1NVUkpKYWN6aUFCa3ZUQmc?oc=5",
-      "published": "2026-12-14T13:06:55Z"
     },
     {
       "ticker": "KIT.OL",
@@ -543,6 +535,14 @@
       "title": "Nordea roper kjøp på Kongsberg Maritime, noe som sender aksjen til værs. Oslo Børs stiger 0,3 prosent.",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk9vSG1nQVo1VWt1TEl4QjU5OV8zbXY3ai1hUXU5UkxXZ081OEFrbXU2ZjZMN2V1c3UwWmcwb2Npc3NDQWVVNG9qZU5sSmQ1eDZlSzF0bElZSEwteHUwOWVmWE5hdHVGaUVMNXlSRW9rdU9BaHcyY0t2YlFGUGZvYk9JYlFSX0NSUThLQnhZbV9aMDRPM2YyeUdPUk5kTldrRjFJTndIVlRUT05sSmRPR2NiSWdkUUZreXBpQzdONXNEaVRrODVqQnFiR0pycVR6YUZUcS1CWlRtXzIwbzdmbQ?oc=5",
+      "published": "2026-12-09T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Meglerhus sender aksje til værs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTRLZU9LeHRMaEFtNVhNTVZPNkZ4dVlOdTA0S0lwT29KYXBQaUphQmczaGVNMnBlaExVNEhieFY2d1JvUlIxWkx3X1U2aFZ0M2drVllVcnh2SHFCelJjOS15c1BSM3JENkFmX3NBN1FQbVNZQTRLdENQU0Z2ZzhBVGJuN0NlOTVDbmhmRDVndw?oc=5",
       "published": "2026-12-09T08:00:00Z"
     }
   ],
