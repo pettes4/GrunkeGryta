@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:45:23Z",
+  "updated": "2026-12-23T04:48:02Z",
   "items": [
     {
       "ticker": "ASML",
@@ -7,7 +7,7 @@
       "title": "ASML Holding (ASML) Down 4.2%: GF Value $1415.25 vs $1350.00",
       "source": "GuruFocus",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczhSSkxrV1dCNkg1bldrR1JtRWI5THdwSURoOV9WYnplRkF6QUN1WG44WHZBXzhJTEl2Z3UxRFhPRXVqZzlVR0ZzQXgzczM4ZkdkVFZ2ZDJVYjYyUUtzbFJ6WkJ6N1BFaEtBY3dTRzhNMVNoYlFlWFVvTXpaT3QwNl80SURYWDdjNzBESFNxai00Mm95?oc=5",
-      "published": "2026-12-22T22:19:51Z"
+      "published": "2026-12-22T22:23:05Z"
     },
     {
       "ticker": "ASML",
@@ -98,14 +98,6 @@
       "published": "2026-12-22T10:59:46Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "DN mener: En av årets mest alvorlige hendelser (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTTVHMWc2UnZoek5FbUpaZ3dsaXRKSTRUcTlEdDB3VFRpVnctdGlOS1VBX3c5NjNyZTRqWmFPWnFrUHYzaGlxZFoya0xzSG5ZdE9YOG5kdC1BNVRkTnpyYW9PSi1ZMHJEaF92OGk4YWIwMGhja2dFcFdlX1ZUUnBjeng0a2IxeDNVRlF1bzNmb19Ub090NUMxZERuaktteHFQeFl3eHNIQXhmMlZwNGlSOFlmeGo?oc=5",
-      "published": "2026-12-22T07:06:00Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Veidekke får nytt uppdrag åt Boliden i Garpenbergsgruvan",
@@ -146,6 +138,14 @@
       "published": "2026-12-21T19:11:29Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "22-åring tillbaks i Boliden",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3J4c0JrR3o4S21hWUpHSVdFYUl1Q01tcFZXNU1hOU9RTFROa09ubGxGcEttUFhGNmhVdVlGbFdiOVhTdVFGMWZMTTczREZLWjlRbmJyN3VwR2V0Zi1qc1B1d29sWV9vUjZubEcyTThLcF9venlnbUFIWU5HN2hJM2Rn?oc=5",
+      "published": "2026-12-21T15:58:47Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -178,14 +178,6 @@
       "published": "2026-12-21T09:28:21Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
-      "source": "EiendomsWatch",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
-      "published": "2026-12-21T07:28:35Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Minister Sveçla: It's strange how a criminal with 136 criminal offenses is walking free",
@@ -196,10 +188,10 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Låsesmed vil slå boligprosjekt konkurs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
-      "published": "2026-12-20T12:10:16Z"
+      "title": "Hvilken planet er næringslivet på? (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
+      "published": "2026-12-21T01:01:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -272,22 +264,6 @@
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDg3V1N6cGxXcmwxV2c0YWZWSFlKRWdSamJ0YnVxa3V0Skw3eG1RZ294LS1BU0NOUEIwTTJoUDByTzlpN2U2VVZ2U1JWRjQydDl3TXg4M2VPSVFFb3JyZWtzanhXb09vZ2ZTNVZjQ0tGY3g2NWlMX3RYV0pWUnhYSU5Ial9hYjhJX1d2V0E0UU5ESFBWNGY0ejFfVUFLRmtr?oc=5",
       "published": "2026-12-18T19:00:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Målfest för Clemensnäs på bortaplan mot Boliden",
-      "source": "Västerbotten | Folkbladet",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUDZLWmFka0FINGdNZi1jMWtyd0FpSWhjSnN4ZDVWSTZpMkJPQ1NpbXJuY3ZpVGhiR3d6akNEVlJoUUU0YlRidFczVzRDQkVzeGtWWkozUVlqWGVodFhOajVoSmlGT3E2SG56R054U0Z1YlU5ZjJiMHBrRnNSbVVuRTVNVDRUWFZ0bmg2OWVpVV9NSWZs?oc=5",
-      "published": "2026-12-18T17:12:09Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnFvZnFUT0lOQlV2OHJWZzRpSERqZ0VMbVZqdUhBVHhpSkp6NlNvb2RtVzhaN2t5NFRaZ1RhVXBFUTZEWjN6ODJSSmVJSVNCUzE0ZmdubkdSdWZIYkdZMTdZdS04dkpwa3NKM1NiSTlNVUpSTk82R0xTUFE0ZzBiSFZicDltVUZOdkpmc2Y5Zw?oc=5",
-      "published": "2026-12-18T11:52:50Z"
     },
     {
       "ticker": "SALME.OL",
@@ -380,6 +356,14 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
+      "published": "2026-12-15T17:04:03Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
       "title": "Fortsatt muligheter for Vinmonopolet: – På dem som en klegg",
       "source": "agderposten.no",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGhZV0MwTjRBR0l5dWV6VnRUYnZwSG85VVNGMVF4cm9YQmhiWHBLMDZiaWNwVjFsbmdfajNYM2xrSUNTSzJocnpaYmV2RjAtc1BvalZ6aVhpWUxoWkNmUnlyQzdOczFZZGFmZEdnVThhLW1HeUU1LWZObFA1aHF1WUFFaDNQYW8?oc=5",
@@ -450,6 +434,14 @@
       "published": "2026-12-11T08:00:00Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Sjeføkonom tror Norges Bank kan åpne for ny renteheving",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SUGx2dktpelF5VEhUM09ieFRlV0tuWk1JSnR5MHpReENlWFVvbTFzd1NYRGFMTWI4al9BbVFWTHdEZkxCT1d6cjhfeFZCcGpHSXM3cjA5UWhnTWpPdWxDdlJlYzF4Zw?oc=5",
+      "published": "2026-12-11T08:00:00Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "”Dansk modell kan lyfta svensk äldreomsorg”",
@@ -479,6 +471,14 @@
       "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Shortet bitcoin før nedturen: Knalldebut for kryptofond (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGxDT2pzWXotVHhpT2IyUWFfcVBvc0ZTS3JiYkhsQ1l3YVd3dHdMR04tS1VpZ1RxMHV2Y28yWlMxVzh2bzFha1UzWWZXa3FmdzdFT0VkMG10dU1CM180NXFWTVRJeGtVclNHVFpFR19ORTBxbGtSTUFMUWlYZFloT0UySTlLamlKU2VHU0NXX2l3b2VhZGZQbmJUU1dJcEVyNG1fWlVPNXBKaUZuT20tRFczaUJ2UGdtZW0tcVVYeVQzZEdISmpJODR3?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
