@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23T06:54:14Z",
+  "updated": "2026-12-23T08:00:19Z",
   "items": [
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec har finansieringen klar for rumensk batteriprosjekt",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zYnJhaXlEc2NhQ2l4RmVOOGFkM3djdDRKTl9tMlFoYUpQM3hZRHZvMnBxM3JZZVVrdkRJcVB3MF90aDU1RmlqTGFqeVJrX1FuVGQ3YjJ0ck1VWUc0d0l6LUVLN3RtU1NvZ2dn?oc=5",
+      "published": "2026-12-23T07:40:13Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -136,14 +144,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3JsVDBsSnhmcjd4LXBTY3lNeXpNN3o4UnFTandZMmJrQWZ2czUxTEd1aldJUklQZW03aExBblViNEtrdndkS3pDSTU5TW1QOUVBaWxVYWswWXViUGVSMVhQZFllTUN3aWUxbm9CdGtiTlhSalJTNHB5blFjM1ktcmRraHJHbFhueWppQkk5UnN1WjRaTGEtTWFqN24zd2kxdGVLNg?oc=5",
       "published": "2026-12-19T14:37:25Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Dette er Paretos aksjefavoritter for 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
-      "published": "2026-12-18T13:40:38Z"
     },
     {
       "ticker": "DFENS.OL",
