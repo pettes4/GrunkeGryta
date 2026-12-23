@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T08:00:09Z",
+  "updated": "2026-12-23T08:15:09Z",
   "quotes": {
     "ASMDEE-B.ST": {
-      "price": 160.5,
-      "previous_close": 162.5,
+      "price": 161.1,
+      "previous_close": 160.5,
       "currency": "SEK",
-      "market_time": 1797956974
+      "market_time": 1798013692
     },
     "ATEA.OL": {
       "price": 188.0,
@@ -26,10 +26,10 @@
       "market_time": 1797953117
     },
     "NELLY.ST": {
-      "price": 35.0,
-      "previous_close": 34.48,
+      "price": 35.46,
+      "previous_close": 35.0,
       "currency": "SEK",
-      "market_time": 1797956992
+      "market_time": 1798013645
     },
     "NAS.OL": {
       "price": 14.255,
@@ -38,10 +38,10 @@
       "market_time": 1797953191
     },
     "PARB.OL": {
-      "price": 49.7,
-      "previous_close": 48.6,
+      "price": 49.85,
+      "previous_close": 49.7,
       "currency": "NOK",
-      "market_time": 1797953121
+      "market_time": 1798012803
     },
     "PROT.OL": {
       "price": 522.0,
@@ -50,10 +50,10 @@
       "market_time": 1797953191
     },
     "SCATC.OL": {
-      "price": 92.1,
-      "previous_close": 91.5,
+      "price": 92.65,
+      "previous_close": 92.1,
       "currency": "NOK",
-      "market_time": 1797953205
+      "market_time": 1798012803
     },
     "SMOP.OL": {
       "price": 67.4,
@@ -76,33 +76,33 @@
   },
   "fx": {
     "NOK": 1.0,
-    "SEK": 0.9444,
-    "USD": 9.9569
+    "SEK": 0.9449,
+    "USD": 9.9707
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2145.06,
-      "previous_close": 2103.42,
-      "market_time": 1797959704
+      "price": 2146.46,
+      "previous_close": 2145.06,
+      "market_time": 1798012806
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "price": 7318.07,
+      "price": 7349.16,
       "previous_close": 7301.33,
-      "market_time": 1797975415
+      "market_time": 1797886800
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 49781.23,
+      "price": 49799.8,
       "previous_close": 49574.6,
-      "market_time": 1797975424
+      "market_time": 1797886800
     }
   ],
   "errors": []
