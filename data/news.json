@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23T15:44:17Z",
+  "updated": "2026-12-23T16:43:21Z",
   "items": [
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Simkus: ECB kommer sannolikt att behöva höja räntan ytterligare (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NdFQyTUdmSGZxRl9wUFg2YUozZWktalBjZjg0NGxqUjlTVnhUbUctZFRrLVVXX3lMMkxCMjZaSUoySS1pSm1RTTVFcE5sRkxXQjZxLVJQYXQ3UWkwS3ZN?oc=5",
-      "published": "2026-12-23T11:30:19Z"
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Tørr brønn for Equinor, Aker BP og Vår Energi",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
+      "published": "2026-12-23T16:39:20Z"
     },
     {
       "ticker": "PROT.OL",
@@ -18,6 +18,14 @@
       "published": "2026-12-23T11:03:25Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Producentpriserna i Spanien +19,6 procent i årstakt i november (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dlNGU2k1T2JNSF9yeVp0NDRpRG9la0dFM2F1cE15WWJXZHlRUVdTSTJnOUNHMWVsbzVvbXlRV20xTkZzRkwwUWtEeE5DUWJUUGVZd1FKd29CeXpzc3Br?oc=5",
+      "published": "2026-12-23T08:30:18Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Scatec har finansieringen klar for rumensk batteriprosjekt",
@@ -26,28 +34,12 @@
       "published": "2026-12-23T07:40:13Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "SEB höjer riktkursen för Addlife till 190 kronor (186), upprepar behåll (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZWlpFZ0xFTHZTdHYwVHJEb1drTXZoTVUyMThBRnNxdXp6XzN5LXlWRFduM2dDSzZHSWpnd1MzQ0JRWGhZbjJWMFhGNEV5U3NCajA1THlCSVlyLVIxd2Nn?oc=5",
-      "published": "2026-12-23T06:40:18Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Frykten for hva som skal komme (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QlM3bW9SR2hOUmpTLVJCODBDVmNCUkdNdEhpNlI2U1FHUzR5c05sVnl0dHdydlhsSU5WNkdiV0R1RC1aYjJZYk5LSV9ic0p2b2RpUmZ2TlZDUUt6dUNoSWRKY1pDM2dpbEJabWMtTHJsTzhZLVpoZHV0N3dvZFE?oc=5",
-      "published": "2026-12-23T00:18:00Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Afv-portföljen i maj: Bättre än index",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
-      "published": "2026-12-22T19:12:18Z"
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Analytiker spår Oslo Børs svakt opp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
+      "published": "2026-12-23T06:57:15Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -64,6 +56,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWlIX3FTd0VUaU9KSnRETEd2dFdxRnBqTjJpX2ZzMXRkeFVYY193dmhVWTZ3VTdLZUk1emYwcEJtVUdvbllyWFRZMkdETEY3QVUwQk9fT0JZY3AzeWk1cFdiOEwyeHcyYXMtdWVaRHVTcDVHUzNhUzR5bVNpNTdhQUtaTzgzWWd4ckNmeFJETGNoR1U5YlNtaVRfNm9qc1B6?oc=5",
       "published": "2026-12-22T12:14:28Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Han blir Trumps nye kommunikasjonssjef",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOck1EQzFmOVJ2SFZyWHNQbVFKVG5lZFpXeTRXS1F1U3BCUWtDQk5rb0VjZ252U2NtaG9RYjVuNTBiTDdVQVh4RkNnM2JCa3ZTQ0pTSWgtTGEzWFVDSXhNTjF6c3VvOEtzSklXdUhkVEhTTnA5STZYZEJHUWRSX0szbHBzVQ?oc=5",
+      "published": "2026-12-22T11:37:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -104,6 +104,14 @@
       "source": "Retailmagasinet",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1JPU1kxdTNISDJ2RU5za0kyN0dkR0pEaEFsRFhPanJsVGwxVTdGWGZQbFNTdTFlM29fWTU0UFh4UjNqM2N5NTAzd2xENmJzY09reVRBdExpQldzWVpYU18ydXlFM2R5THBwQWxGMkxUZGRwT3FYdndIV1E0eGNvam9VUnQ5S0ljNzBhRGZ2bzhMNGdCSXgxRF84aF96OEpZWG9MeEJkMll0NmxEbXFhcnl6MWo4S2FzT19YRUg2OG5zWndGRVBvenNhd2Q?oc=5",
       "published": "2026-12-21T12:12:43Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-21T09:28:21Z"
     },
     {
       "ticker": "PARB.OL",
@@ -162,12 +170,12 @@
       "published": "2026-12-19T14:37:25Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Får ny stilling i Ålesund",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
-      "published": "2026-12-18T15:16:25Z"
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Afv-portföljen i maj: Bättre än index",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
+      "published": "2026-12-18T21:04:40Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -218,14 +226,6 @@
       "published": "2026-12-18T10:06:42Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
-      "published": "2026-12-18T10:06:42Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA: Mandatory notification of trade",
@@ -248,14 +248,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
       "published": "2026-12-18T09:49:20Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Statsforvalteren: Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
-      "source": "RA Stavanger",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
-      "published": "2026-12-18T09:43:12Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -288,6 +280,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
       "published": "2026-12-16T11:22:32Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
+      "published": "2026-12-16T11:12:50Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -402,6 +402,14 @@
       "published": "2026-12-14T13:00:39Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "source": "adressa.no",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0pHX0dfNzh3NDNXUWhwUm9ZVDFSdEpKTjcyMlhWRGdKVnFUUlNYX0xaWjZvcHJoc3NRNU93WjZDdWVTWWNaU0pMVkN5VUNPOGVDMmJITjNvbkxsM1AtZjNlRUZqc3ZOM3lIaG5vcnB2RTF1cG50M2JRZmpwZm5ZTFl4emROLWFVUVRyLWRqS0N5WVNSNy0tZkhSeGtLNXZiSXc?oc=5",
+      "published": "2026-12-14T11:38:11Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
@@ -426,14 +434,6 @@
       "published": "2026-12-14T10:00:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Kjendisaksje til værs: Hele Blystad-familien deltar",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW9HNXNuM29EUGpZWHpKX1hFZUJSc0lFSnIyTTlqRHZGR05TX0g4MXZXTHUzQlZlWUtUdjRDMzVZZk02b2J3cFRQYmxnN25VWVdXaDlsbHN5U1dzci15WXBkUU9WaEQ2dVEtOTVxRm5JZ0UzcThlMFVaWmQ0dU53UlVrZldsTjZGTk1INlJLNnVVaTJjRlpQUHZNamNtRlAyYUE3dFFFT2ZzQ2c?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "SAS har funnet ny toppsjef",
@@ -447,14 +447,6 @@
       "title": "Tror Norges Bank vil åpne for både renteøkning og rentekutt",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EbFJPejE5dmtpNVVKSi1haXNVWi0tWFJBdkE5eTJvMzhFVG44Ym9BVmxRV0tJWnVoOXlJaHBVN3ljanA5R2JndHFsMXZLeW5xT1FqSnFrM2Q2TjFWUWd4aUxJTFhoZw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "SSB spår fire rentekutt i 2027 og 2028",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -472,6 +464,14 @@
       "source": "inyheter.no",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTRGcHN0d3RscU5wVEM5TmQyVDZ3X3hsOEtWUFU4TFN4ckVHVG5XSWNGYXpPTUx0a3IySmxWcmpIcWU2QjJvN1VHd2IxVDZqcUpGRXdPQmlLWXp5T3NaQ052M3VuWGdqRVVBbm5hX1Q3QkVEdWt2U0YwRk1keVdPdjRZbXlTZ1d2VDZ1eUt6VU1ucjdVbHlZNVViVEx3ZmFMVUxDcFkwcmdPbEkzOXBwemVXdjR0Z3dVNFpyQ0MwYTlDWUkwRzZJTg?oc=5",
       "published": "2026-12-14T05:44:22Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-13T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -504,14 +504,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEZmTVJNZnY3ckh5ei1uWkp1a2luYUQ3U1VRaDRFODlTU0xiR3dYVXIxdVEtczU5eW84R1FjQUhMdzNoTDVneFFhYWVuZkYzSnRYS1NTZ2pLXy1DdGp3U0k3c2J2Q2tYc3JzYV9jVXFSM3NXOEpVZk1XcHlKUDJrOXRWN1NtUTk0TWJ0VkJ2eDZLSmRzb0Y2alBaNUJJZHl3djRrcjdmV2x1TV9BUWJOMlhyQy0tVFFWblJfNDBvYw?oc=5",
       "published": "2026-12-11T10:03:18Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "22 tips på julklappar till husägaren",
-      "source": "Byggahus.se",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcUJSZE1leV9VZlJSYzJnRVlrMTljS3F3Rktra3g1YU1FN3NiQ1B2QXFjT1pldkhrYW93bmM3b0doaTl2eEtBVnN2T0J5RU9RT3hWa2hiclJzVUFMMVY3SWVSbUlEMjcz?oc=5",
-      "published": "2026-12-11T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -575,6 +567,14 @@
       "title": "– Ingen dramatikk i dette",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
