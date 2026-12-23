@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23T18:44:30Z",
+  "updated": "2026-12-23T19:42:55Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+      "source": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
+      "published": "2026-12-23T18:39:00Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -24,14 +32,6 @@
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPckd1c0ltYTlRSEFwRHE1TUR0THg1QmFQdDNKZmR0T0l0eWh4VHNDSnFYSURiWW54V1pxd0w1RV9wQzRINFd1a0YxaVpFbkN3bXB3MVVfMjF6ZVpzVVhVTnVfcEtmSnlMa0NEQkhTSUhPYVluS1ltLWpTU0t5bzZkTjQ4d3c0dGNzR1F5UWc3ZUdGa01tWWpxTHBPQzV4ZjlS?oc=5",
       "published": "2026-12-23T16:03:26Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Fem attraktive aksjefavoritter utenfor olje og shipping inn mot 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
-      "published": "2026-12-23T16:02:35Z"
     },
     {
       "ticker": "ASML",
@@ -98,12 +98,12 @@
       "published": "2026-12-23T04:55:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (ASML) Down 4.2%: GF Value $1415.25 vs $1350.00",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczhSSkxrV1dCNkg1bldrR1JtRWI5THdwSURoOV9WYnplRkF6QUN1WG44WHZBXzhJTEl2Z3UxRFhPRXVqZzlVR0ZzQXgzczM4ZkdkVFZ2ZDJVYjYyUUtzbFJ6WkJ6N1BFaEtBY3dTRzhNMVNoYlFlWFVvTXpaT3QwNl80SURYWDdjNzBESFNxai00Mm95?oc=5",
-      "published": "2026-12-22T22:23:05Z"
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Frykten for hva som skal komme (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QlM3bW9SR2hOUmpTLVJCODBDVmNCUkdNdEhpNlI2U1FHUzR5c05sVnl0dHdydlhsSU5WNkdiV0R1RC1aYjJZYk5LSV9ic0p2b2RpUmZ2TlZDUUt6dUNoSWRKY1pDM2dpbEJabWMtTHJsTzhZLVpoZHV0N3dvZFE?oc=5",
+      "published": "2026-12-23T00:18:00Z"
     },
     {
       "ticker": "NDRA",
@@ -184,14 +184,6 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yQ2VnWHBIQldMNXdpRl9GRGs5dFlWbzRwZ3UzQWRwR1BCS1JJNHlQVGI0czR2TnVFLWpZcS1VUWE5ZFlub2w1X0VyRUpEbEtiT0JSOHlSTkdvLWV2djFqWDhJNTRGQQ?oc=5",
       "published": "2026-12-21T14:14:58Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Svenske Bank-ID utsatt for dataangrep",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taFFzV0VOS08teUZmYTkyS1V5QTl2WGZaZEljcEl0enJoU01yWE4xX0lURDJybnJoeVhZRHdKamUyQm82ek5aakJkOFlwRllzWU5aalg5LUI2R1QwYThtS2VOT3lYeW1BT2c?oc=5",
-      "published": "2026-12-21T14:03:15Z"
     },
     {
       "ticker": "KIT.OL",
@@ -280,14 +272,6 @@
       "source": "UrduPoint",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODFVNGhpOHIyRWtjbTNMZEFRajdQMDBaaWc1a2ZISG1TVDBYenpsWTBmYVZPb3NkS0s1aFFZV3BvQkdaOG9tb0cxYkk3RkpGNXlrU1pmbjFyQm4xbDhVZDFDVHVnS1F6dzh3R1R4OGdBVmxNQ3M4eWk0QVE1RWdvaDNHU21uU0Zzckk3WFk1d1ItUXFVUDBrWW5kYWtxSDdU?oc=5",
       "published": "2026-12-18T19:45:11Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
-      "published": "2026-12-18T18:13:00Z"
     },
     {
       "ticker": "SALME.OL",
@@ -396,10 +380,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Fem kommuner slår seg sammen om nytt prosjekt",
-      "source": "agderposten.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2o3a2dXalV6enBPaWNxaFFXWHBpU1pCaXAtdmxCQTU4RVQtLVpSMGdLdXpQaEpjX2NSSk1SdXlaVU9PUEVfR3pMUW93dGxoek1wcFVIUkJCVV9tVjFKOW9YQmZpd1NwWFh3V0draXVXZGtQMm5pSjdYNkNYSnA1cTVwVEZtRTFTaEE?oc=5",
-      "published": "2026-12-15T13:17:23Z"
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
+      "published": "2026-12-15T17:04:03Z"
     },
     {
       "ticker": "KIT.OL",
@@ -424,22 +408,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T10:09:34Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
-      "source": "adressa.no",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0pHX0dfNzh3NDNXUWhwUm9ZVDFSdEpKTjcyMlhWRGdKVnFUUlNYX0xaWjZvcHJoc3NRNU93WjZDdWVTWWNaU0pMVkN5VUNPOGVDMmJITjNvbkxsM1AtZjNlRUZqc3ZOM3lIaG5vcnB2RTF1cG50M2JRZmpwZm5ZTFl4emROLWFVUVRyLWRqS0N5WVNSNy0tZkhSeGtLNXZiSXc?oc=5",
-      "published": "2026-12-14T11:38:11Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Tror Norges Bank vil åpne for både renteøkning og rentekutt",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EbFJPejE5dmtpNVVKSi1haXNVWi0tWFJBdkE5eTJvMzhFVG44Ym9BVmxRV0tJWnVoOXlJaHBVN3ljanA5R2JndHFsMXZLeW5xT1FqSnFrM2Q2TjFWUWd4aUxJTFhoZw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -474,14 +442,6 @@
       "published": "2026-12-11T08:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Sjeføkonom tror Norges Bank kan åpne for ny renteheving",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SUGx2dktpelF5VEhUM09ieFRlV0tuWk1JSnR5MHpReENlWFVvbTFzd1NYRGFMTWI4al9BbVFWTHdEZkxCT1d6cjhfeFZCcGpHSXM3cjA5UWhnTWpPdWxDdlJlYzF4Zw?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "”Dansk modell kan lyfta svensk äldreomsorg”",
@@ -503,6 +463,22 @@
       "title": "Celebrating Life: Bishop Zziwa hails Cardinal Wamala's endur",
       "source": "NewVision.co.ug",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
