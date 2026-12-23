@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:49:50Z",
+  "updated": "2026-12-23T09:47:02Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -7,7 +7,7 @@
       "title": "Producentpriserna i Spanien +19,6 procent i årstakt i november (Finwire News)",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dlNGU2k1T2JNSF9yeVp0NDRpRG9la0dFM2F1cE15WWJXZHlRUVdTSTJnOUNHMWVsbzVvbXlRV20xTkZzRkwwUWtEeE5DUWJUUGVZd1FKd29CeXpzc3Br?oc=5",
-      "published": "2026-12-23T08:31:07Z"
+      "published": "2026-12-23T08:30:18Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -16,14 +16,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zYnJhaXlEc2NhQ2l4RmVOOGFkM3djdDRKTl9tMlFoYUpQM3hZRHZvMnBxM3JZZVVrdkRJcVB3MF90aDU1RmlqTGFqeVJrX1FuVGQ3YjJ0ck1VWUc0d0l6LUVLN3RtU1NvZ2dn?oc=5",
       "published": "2026-12-23T07:40:13Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Afv-portföljen i maj: Bättre än index",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
-      "published": "2026-12-22T19:12:18Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -48,6 +40,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZHV4ZnZfdUFqcHdEcEdhdEZTTTI3NXhNNElnMEVZc1RmUnBHZjRsM2ZCN3NuY0pmaWNHcWxlTmh2QW9LTEw1UnV4ZnpGbXUtZ1oyWlFlcFFwU0ZkRFYyMHI3TTdWYUlJNEltRDU5WVpUclk?oc=5",
       "published": "2026-12-21T22:00:43Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T16:37:21Z"
     },
     {
       "ticker": "PARB.OL",
@@ -88,14 +88,6 @@
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaWRnRmt3UmZ3azNJSkR2cE95ZGdFSnRpUDBaNGM5WWZYbFRQT3dSU0lGN0pfMUt6Y1d2WWVTOWNlSUp3akR4YmRNUkJoMGMxTTc1ZC05TWpVSGVpTER2UHVHNHNwdUdUMTR5SlFvUU1GMEEwLVE?oc=5",
       "published": "2026-12-21T08:13:47Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Hvilken planet er næringslivet på? (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
-      "published": "2026-12-21T01:01:00Z"
     },
     {
       "ticker": "VAR.OL",
@@ -154,6 +146,22 @@
       "published": "2026-12-19T14:37:25Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
+      "published": "2026-12-18T23:18:03Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Afv-portföljen i maj: Bättre än index",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
+      "published": "2026-12-18T21:04:40Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
@@ -188,6 +196,14 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
+      "published": "2026-12-18T10:06:42Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
@@ -242,14 +258,6 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Fredly er ute av Vår Energi",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
-      "published": "2026-12-17T16:48:05Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Flagging Fjord Defence Group - DNB AM",
@@ -280,6 +288,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
       "published": "2026-12-16T11:22:32Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
+      "published": "2026-12-16T11:12:50Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -322,20 +338,20 @@
       "published": "2026-12-16T07:00:01Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
+      "published": "2026-12-16T01:00:57Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Peter Hermanrud",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
       "published": "2026-12-15T17:04:03Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Geir Karlsen: – Norse var ikke et alternativ",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
-      "published": "2026-12-15T15:38:25Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -567,14 +583,6 @@
       "title": "– Ingen dramatikk i dette",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
