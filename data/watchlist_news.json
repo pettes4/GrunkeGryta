@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:39:17Z",
+  "updated": "2026-12-23T12:50:17Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -20,10 +20,10 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "DNs helgequiz uke 52: Hvilket år kom «Love Actually» ut? (+)",
+      "title": "Frykten for hva som skal komme (+)",
       "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVVLN1pSbUtBaTVKX1otdmRMZ2ZMWXNpTXR3bVAyZVZPR3dLXzVtTFVNdE1VamJnZUk0OWo1VkZmQ1hfcGhvQmVyWFduZlpSVzZSUjF3Wm02Z056NEhtbmM4NjVvajVXT21PUDkxZmxFM1p4Y1pLMlVWUWxSYWtiaVZsWng0TUxNWnowUXhodU5GNkRnM1MzR2Zub1k1OEE4VDlZ?oc=5",
-      "published": "2026-12-23T01:04:00Z"
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QlM3bW9SR2hOUmpTLVJCODBDVmNCUkdNdEhpNlI2U1FHUzR5c05sVnl0dHdydlhsSU5WNkdiV0R1RC1aYjJZYk5LSV9ic0p2b2RpUmZ2TlZDUUt6dUNoSWRKY1pDM2dpbEJabWMtTHJsTzhZLVpoZHV0N3dvZFE?oc=5",
+      "published": "2026-12-23T00:18:00Z"
     },
     {
       "ticker": "ASML",
@@ -178,14 +178,6 @@
       "published": "2026-12-21T14:03:15Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNva0lNZ1BuNTRqYUJOaktOS3dwUWltSnRzTEFLY09ZNGFLTGlNZ25WNnVrQjVybng2SkVqWUpHMDlqdXpMT3pXVHdyREo1ZGw5SWpwZG5Qa3R0WjBlNUVweXpyMW41YWxZRzFSd1lRNkM2UThVYVdVbkx1RjF3cnpsbjJFOWdyMGc0V3B5N1hZRS0yZHBaQkNnYVAtM2ViOXFTOW5WYmF2LTRiUE9BUQ?oc=5",
-      "published": "2026-12-21T13:15:01Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
@@ -282,6 +274,14 @@
       "published": "2026-12-18T19:45:11Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Får ny stilling i Ålesund",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
+      "published": "2026-12-18T15:16:25Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Små metallfragmenter: En oversett utfordring for fiskehelsen i oppdrett?",
@@ -290,12 +290,12 @@
       "published": "2026-12-18T09:51:07Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Peter Hermanrud",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
-      "published": "2026-12-18T09:49:20Z"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmsxSFpVNDA2bFlybW1icFQ1M2pnbUxKdS1MY1FsM2o1bTZDT2dGQUNkTlJBVXo4Y2ZsdXVIRzZXX2NvVUlFaXEtSTl3bTRzcy1VV0thNTZNY3dkYUhIaDNISUlMaEtjZnFwaXBBdklUeUhvbFNpWktpdjV4dlFnVW9jN2RNeGJtRUcwakJpNklYSzNNbVBiMkNCWG9mMGZzZThtWg?oc=5",
+      "published": "2026-12-18T09:31:57Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -362,14 +362,6 @@
       "published": "2026-12-16T13:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
-      "published": "2026-12-16T11:12:50Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -392,14 +384,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
       "published": "2026-12-16T01:00:57Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
-      "published": "2026-12-15T17:04:03Z"
     },
     {
       "ticker": "KIT.OL",
@@ -439,14 +423,6 @@
       "title": "Tror Norges Bank vil åpne for både renteøkning og rentekutt",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EbFJPejE5dmtpNVVKSi1haXNVWi0tWFJBdkE5eTJvMzhFVG44Ym9BVmxRV0tJWnVoOXlJaHBVN3ljanA5R2JndHFsMXZLeW5xT1FqSnFrM2Q2TjFWUWd4aUxJTFhoZw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -503,6 +479,14 @@
       "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {

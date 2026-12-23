@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23T11:39:03Z",
+  "updated": "2026-12-23T12:50:03Z",
   "items": [
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Dette er julens mest populære aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOclFTTGZ4dG1hMmZRcm9zcXJVRnFrU3pjMldYcUNuTGpYN0tyYUx3emY0SVl0YmdTRnFnUkgtV3MwTk9hcEZLVHVHU0IxaGNBR1ZGclNTaU5Ya2pBWXREby14QmFxcFJkaGZENGJtTUVETXZ4MFlCV19tb3A2R3lfYzVLZEpNNHhKQmxHQ05PS25NU1o5WlE?oc=5",
+      "published": "2026-12-23T12:20:18Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -8,14 +16,6 @@
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NdFQyTUdmSGZxRl9wUFg2YUozZWktalBjZjg0NGxqUjlTVnhUbUctZFRrLVVXX3lMMkxCMjZaSUoySS1pSm1RTTVFcE5sRkxXQjZxLVJQYXQ3UWkwS3ZN?oc=5",
       "published": "2026-12-23T11:30:19Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOclFTTGZ4dG1hMmZRcm9zcXJVRnFrU3pjMldYcUNuTGpYN0tyYUx3emY0SVl0YmdTRnFnUkgtV3MwTk9hcEZLVHVHU0IxaGNBR1ZGclNTaU5Ya2pBWXREby14QmFxcFJkaGZENGJtTUVETXZ4MFlCV19tb3A2R3lfYzVLZEpNNHhKQmxHQ05PS25NU1o5WlE?oc=5",
-      "published": "2026-12-23T11:03:25Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -34,20 +34,12 @@
       "published": "2026-12-23T07:40:13Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Analytiker spår Oslo Børs svakt opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
-      "published": "2026-12-23T06:57:15Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "DNs helgequiz uke 52: Hvilket år kom «Love Actually» ut? (+)",
+      "title": "Frykten for hva som skal komme (+)",
       "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVVLN1pSbUtBaTVKX1otdmRMZ2ZMWXNpTXR3bVAyZVZPR3dLXzVtTFVNdE1VamJnZUk0OWo1VkZmQ1hfcGhvQmVyWFduZlpSVzZSUjF3Wm02Z056NEhtbmM4NjVvajVXT21PUDkxZmxFM1p4Y1pLMlVWUWxSYWtiaVZsWng0TUxNWnowUXhodU5GNkRnM1MzR2Zub1k1OEE4VDlZ?oc=5",
-      "published": "2026-12-23T01:04:00Z"
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QlM3bW9SR2hOUmpTLVJCODBDVmNCUkdNdEhpNlI2U1FHUzR5c05sVnl0dHdydlhsSU5WNkdiV0R1RC1aYjJZYk5LSV9ic0p2b2RpUmZ2TlZDUUt6dUNoSWRKY1pDM2dpbEJabWMtTHJsTzhZLVpoZHV0N3dvZFE?oc=5",
+      "published": "2026-12-23T00:18:00Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -162,12 +154,28 @@
       "published": "2026-12-19T14:37:25Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
+      "published": "2026-12-18T23:18:03Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
       "published": "2026-12-18T23:18:03Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Får ny stilling i Ålesund",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
+      "published": "2026-12-18T15:16:25Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -218,28 +226,12 @@
       "published": "2026-12-18T10:06:42Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
-      "published": "2026-12-18T10:06:42Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA: Mandatory notification of trade",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5OUXc0bVV6VzhxNVkwYUpHN19vc0FQTDRiQzhzUVVGLW9ERVgtVGtJdWZfa29VTWNkTFNwamVzeUwwT21lbmp0X1NRdXFRdVk5VEZEMFpabk5yLUdMYU1YbXN6bzlXbHAzaE16S1k5UU9VWktPRldoQ25IZnBmdmdUZkJycHJiOXFjRXQ3WE9pZHZPbmFsazd3SkFFcXRaMkdLcFZQd0hBQl85VGtzLXE1S09DdDdXbVJZVTBnS0F3UU43X09nN1BQeV9zamZVTGlj?oc=5",
       "published": "2026-12-18T10:03:51Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
-      "published": "2026-12-18T09:49:20Z"
     },
     {
       "ticker": "VAR.OL",
@@ -274,6 +266,14 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Flagging Fjord Defence Group - DNB AM",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
+      "published": "2026-12-17T07:19:41Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
@@ -296,14 +296,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
       "published": "2026-12-16T11:22:32Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
-      "published": "2026-12-16T11:12:50Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -394,14 +386,6 @@
       "published": "2026-12-15T09:48:09Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Geir Karlsen: – Norse var ikke et alternativ",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
@@ -448,14 +432,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
       "published": "2026-12-14T10:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
@@ -543,6 +519,14 @@
       "title": "Ukens mest populære aksjer: Traderfavoritt fikk 1.000 nye aksjonærer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnFBeW5sSDdfZlNkTzJPRTdsTFYwZnpUZmNiSUktejRjdktfNWdUMXIyclZ1Rk9NeE1Na2NOcEVzOXMtQTRDbzZWM184amh6S2ZMazNGX01BY25HVEY0c18wZkNyc1k4cXZUcW9LVjlSaGpDeUkzUWVySENzWUFJUVJRZjA4TGVaam91MWh1YldKVnNpYnl1XzlvMXl0Vm54eVBmbzBYU1NBc3pGNHpYdzYzWHRKWWdHczVVRmxIWTY?oc=5",
+      "published": "2026-12-11T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {
