@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:43:35Z",
+  "updated": "2026-12-23T17:41:44Z",
   "items": [
     {
       "ticker": "ASML",
@@ -74,6 +74,14 @@
       "published": "2026-12-23T04:55:00Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "DN mener: Et brennhett, globalpolitisk spørsmål (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDZzTGJxbDUwaWhRRnRHMG9jdWltZGUxVnlvVFVUbFdpZk9na09HalJ3Wlktb2cyenVReFZ3Vkp2VHZ6dzVtbkJocU9DaW1lNE5hVVBqaFdGTzZrNEtLRUdqSmRWd1dEcEwtcFVYRm5GXzloek5jaDNlR0dleDJ3Uy0zYnZWcWQtNnNsSmlzYTg3MjBiMFZtZjJVVmh2XzVpTUZxWHRVZkdObi0zSEVlUUJCWjFDMFR2?oc=5",
+      "published": "2026-12-23T04:48:00Z"
+    },
+    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Holding (ASML) Down 4.2%: GF Value $1415.25 vs $1350.00",
@@ -120,14 +128,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2dDc2MzFOV3BGQWVfVkFKWS1TdTdjRzBUQnFPLWxSbEpOSjBQdG1LWWlCQ3FjSjVxbnhISWg4ZS0yOHN0RVFmWGVWcEs4YjlBMUd1VkwtUlZTbEF3bW1XUWdqX2MwcWpNdmkwZ1ZjbDdTRmNLdTk0?oc=5",
       "published": "2026-12-22T15:43:19Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Han blir Trumps nye kommunikasjonssjef",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOck1EQzFmOVJ2SFZyWHNQbVFKVG5lZFpXeTRXS1F1U3BCUWtDQk5rb0VjZ252U2NtaG9RYjVuNTBiTDdVQVh4RkNnM2JCa3ZTQ0pTSWgtTGEzWFVDSXhNTjF6c3VvOEtzSklXdUhkVEhTTnA5STZYZEJHUWRSX0szbHBzVQ?oc=5",
-      "published": "2026-12-22T11:37:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -224,14 +224,6 @@
       "source": "Bota Sot",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzg1WHI3dC1qbEctc1lUSkhhdXltY0hNaHg2Z2dIcnZUeklkNUZGSUNMZFJmNDdIQ185N0kxM0VkQzFTS2RBUk5DUlBSV2dxTEtIUDRqT3VvSld1OTE5LTFRbHhPQzFyNEVrLTRlbU53ZW04VlBHTnc1MVEyVjl0T20wU3M2MElWc3htc3hzWDI2MGVfY2ptVGdaSXlzd0h3ZFBEd1Z1OFZCMkJrVlFhbWRJd2JpX2FEZU9JdjVJV1dpZlpyQ2VNTS1KX3VRUGwtMXc?oc=5",
       "published": "2026-12-21T07:27:03Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Hvilken planet er næringslivet på? (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFNPd3Q3X0U0Q01sajlibk83N0hkcmo0R01EbXdrWTVoMnNoWUZEZS1uMXJ0TGRQcmJ6bm1YaFFkYk5SaVYxTDlvRVlxYVJhMnEycWFaZUl0UG0wMk9tU05OaDAtT1F5VVhoYlYxRkFBQmtiS0drZ1dqZFozZjJ6cXBkSktuMXpZMzFnRVFfR19wdDdpTDRoU0JzczFYUkhpRzNaTmk0M3o?oc=5",
-      "published": "2026-12-21T01:01:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -378,14 +370,6 @@
       "published": "2026-12-16T13:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
-      "published": "2026-12-16T11:12:50Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -455,6 +439,14 @@
       "title": "Tror Norges Bank vil åpne for både renteøkning og rentekutt",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EbFJPejE5dmtpNVVKSi1haXNVWi0tWFJBdkE5eTJvMzhFVG44Ym9BVmxRV0tJWnVoOXlJaHBVN3ljanA5R2JndHFsMXZLeW5xT1FqSnFrM2Q2TjFWUWd4aUxJTFhoZw?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "SSB spår fire rentekutt i 2027 og 2028",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
