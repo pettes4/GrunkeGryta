@@ -1,13 +1,29 @@
 {
-  "updated": "2026-12-23T12:50:17Z",
+  "updated": "2026-12-23T13:55:22Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Viscaria tecknar stort kopparkontrakt med Boliden",
+      "source": "Bergsmannen",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZDRVXzRPM1VFQmY1N21HeG12N2hlaUYxTHFMZG9uRE1LMFBCZ0JSLTBLN0VfQ3Vua0Z6TUNmcHk2Z194QWItMUlHUldZTnN5cjJSRzV6YkdmcTZPMnQ4SzJmeWwtelBUeENPb0RzQm4tRlBNa0tEM3B6RlcwRGhYYUFMQmdKanZDQlB3WW9lRkJFSUlYZkVZ?oc=5",
+      "published": "2026-12-23T11:34:12Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Veidekke fortsätter ortdrivningen i Garpenberg",
+      "source": "Bergsmannen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObEdfcDVhRzZtQzVGN3lROXVJLURMOG9sZEtNV0ZYYkVnMng0MDZXNnZ0YkxqdjRDOXNfcDRfUGh1RVFPV2pRZ2lGRkMyMTN6V291bloyRjl0MGo3cmlpMHdrc0dhTU1saHFrZ3dOV25VRnpwZmktekFNWnNITnMwVW9BSDkxcm8wb0prYU5nSVBzMmM?oc=5",
+      "published": "2026-12-23T11:34:12Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Comeback-gruvan tecknar avtal med Boliden",
       "source": "NSD",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkdENmt4OTRxZkFsQ0lmanJvajJ0TWpJT0tuaXdtNjkwcUZndnRZRlIxMFZVU0g0SDR4eXA3eTlGTkUzR2pXWmVWalJaazlxd1k4ZmxGcHcxTnVFREdNMXVHUHRUak40MXZ5eTJ0QVJISW12UWEtUWRjY3k1aVR0UVN3U2htUFhlY2ZaZkVjSzA3aEFjVUE?oc=5",
-      "published": "2026-12-23T10:01:02Z"
+      "published": "2026-12-23T06:47:00Z"
     },
     {
       "ticker": "ASML",
@@ -16,14 +32,6 @@
       "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lWXBpYkFYdHRyT2pQRnVRX0E4bktHdmY2X2FPalRsckotMUw3TXFYaWh1Y1JZRkJiZUZ4c0ZSMVR4NGotWFZEb0hZR3AycV9ldkhfQ18tWmlvSUU2TnFGVXFEMXVZVEE5YWJxNmZoN1FOdjh4a0E?oc=5",
       "published": "2026-12-23T04:55:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Frykten for hva som skal komme (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QlM3bW9SR2hOUmpTLVJCODBDVmNCUkdNdEhpNlI2U1FHUzR5c05sVnl0dHdydlhsSU5WNkdiV0R1RC1aYjJZYk5LSV9ic0p2b2RpUmZ2TlZDUUt6dUNoSWRKY1pDM2dpbEJabWMtTHJsTzhZLVpoZHV0N3dvZFE?oc=5",
-      "published": "2026-12-23T00:18:00Z"
     },
     {
       "ticker": "ASML",
@@ -106,6 +114,14 @@
       "published": "2026-12-22T15:43:19Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Han blir Trumps nye kommunikasjonssjef",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOck1EQzFmOVJ2SFZyWHNQbVFKVG5lZFpXeTRXS1F1U3BCUWtDQk5rb0VjZ252U2NtaG9RYjVuNTBiTDdVQVh4RkNnM2JCa3ZTQ0pTSWgtTGEzWFVDSXhNTjF6c3VvOEtzSklXdUhkVEhTTnA5STZYZEJHUWRSX0szbHBzVQ?oc=5",
+      "published": "2026-12-22T11:37:00Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Boliden ska köpa hälften av produktionen från Viscariagruvan",
@@ -154,14 +170,6 @@
       "published": "2026-12-21T19:11:29Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "22-åring tillbaks i Boliden",
-      "source": "TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3J4c0JrR3o4S21hWUpHSVdFYUl1Q01tcFZXNU1hOU9RTFROa09ubGxGcEttUFhGNmhVdVlGbFdiOVhTdVFGMWZMTTczREZLWjlRbmJyN3VwR2V0Zi1qc1B1d29sWV9vUjZubEcyTThLcF9venlnbUFIWU5HN2hJM2Rn?oc=5",
-      "published": "2026-12-21T15:58:47Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -178,12 +186,28 @@
       "published": "2026-12-21T14:03:15Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNva0lNZ1BuNTRqYUJOaktOS3dwUWltSnRzTEFLY09ZNGFLTGlNZ25WNnVrQjVybng2SkVqWUpHMDlqdXpMT3pXVHdyREo1ZGw5SWpwZG5Qa3R0WjBlNUVweXpyMW41YWxZRzFSd1lRNkM2UThVYVdVbkx1RjF3cnpsbjJFOWdyMGc0V3B5N1hZRS0yZHBaQkNnYVAtM2ViOXFTOW5WYmF2LTRiUE9BUQ?oc=5",
+      "published": "2026-12-21T13:15:01Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
       "source": "The Manila Times",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
       "published": "2026-12-21T13:13:05Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -204,18 +228,18 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Kongsberg Terrasse begjært konkurs, Pareto Bank har pant på 300 millioner",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
-      "published": "2026-12-20T10:10:31Z"
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
+      "published": "2026-12-20T12:10:16Z"
     },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T01:04:00Z"
+      "title": "Kongsberg Terrasse begjært konkurs, Pareto Bank har pant på 300 millioner",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM09DN1d4aTktZDBibTlKcXZvSHBDME83VGVfamFKM0RhdlZrUURxYmc5M25NRWFhS0lCV3h4bENQYUx6NkNUTFpXZTg0cDYtX1BxRF8xTjRMall2U2ljcURGNkRhM1R5V0k5RHJGeFU3NlVfaG9lSDFJZ19tZ2hSaGQ4NlhDU2Q0S1FERTdyVTFEU2ZpZ29sUW5wVEFud241anlhVmRn?oc=5",
+      "published": "2026-12-20T10:10:31Z"
     },
     {
       "ticker": "NDRA",
@@ -224,14 +248,6 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DakNuNlc3SFFpcVVOUEtEWmx2ZlN5Vm1KdUVSVnByX1NSLXdkamY3V3RrY0VnVU5jVWZWLUswbFRDb2VUUGtyRlZTNXFPbUstR1pqUjA1bjY0a0dCTFdr?oc=5",
       "published": "2026-12-19T16:38:12Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHNsb2dhYTViTXp6TmdvblhRWS1HQ1ZXNDJMOTlLVXVTZmFkSTBEdXNULUJ6UWZFVjIyVDI0ZnNsU3dIVG5YUnppSjhsYWlyVDJlSE00ejlXaE10Rkx5NUhjZEFoS0dHaGh0UGlZZ2k1WGJPc2lqYzFNakhWbEJLbEVJTWdzR09hOXBR?oc=5",
-      "published": "2026-12-18T23:18:03Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -258,20 +274,20 @@
       "published": "2026-12-18T21:00:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Målfest för Clemensnäs mot Boliden",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0tIcjVwYVVac0ZhT1JIRXBwaFpRWnhINUZUdXJXTmRhSXhjcXpPSGRwaEVrZ0pUajZ2NWk1N2Q4WERJZk5FcUk5MHc0VTItOTNmVVJoaGNpeF9faGx0TDM5YTF2V3lhWWlzMC00UDhIY0syZVZueXNwUUozT1ZMaHd0azczN2p5ZVByQlE1QzNXdw?oc=5",
-      "published": "2026-12-18T20:47:41Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "First Omani woman rider competes in FEI Endurance World Championship 2026",
       "source": "UrduPoint",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODFVNGhpOHIyRWtjbTNMZEFRajdQMDBaaWc1a2ZISG1TVDBYenpsWTBmYVZPb3NkS0s1aFFZV3BvQkdaOG9tb0cxYkk3RkpGNXlrU1pmbjFyQm4xbDhVZDFDVHVnS1F6dzh3R1R4OGdBVmxNQ3M4eWk0QVE1RWdvaDNHU21uU0Zzckk3WFk1d1ItUXFVUDBrWW5kYWtxSDdU?oc=5",
       "published": "2026-12-18T19:45:11Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
+      "published": "2026-12-18T18:13:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -290,12 +306,12 @@
       "published": "2026-12-18T09:51:07Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmsxSFpVNDA2bFlybW1icFQ1M2pnbUxKdS1MY1FsM2o1bTZDT2dGQUNkTlJBVXo4Y2ZsdXVIRzZXX2NvVUlFaXEtSTl3bTRzcy1VV0thNTZNY3dkYUhIaDNISUlMaEtjZnFwaXBBdklUeUhvbFNpWktpdjV4dlFnVW9jN2RNeGJtRUcwakJpNklYSzNNbVBiMkNCWG9mMGZzZThtWg?oc=5",
-      "published": "2026-12-18T09:31:57Z"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -378,19 +394,11 @@
       "published": "2026-12-16T02:38:30Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
-      "published": "2026-12-16T01:00:57Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Flere var uten vann - nå er problemet løst",
+      "title": "Fem kommuner slår seg sammen om nytt prosjekt",
       "source": "agderposten.no",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTAtT014WnUwSG9tQThzLXlOTEZSVVEtMFlLUk1qQm83VngwWU9qV3ZSQjladVRlZlgzYkZRQnFqR2JCSE5WRFhYc0Q1RTU2X3JKWjlKX3hyd0Z4UmVaOExON1ZUMUs0TG8zM1pkZkMwYzZpRE9sWnJoZldULXBWWVpLSjNHOEl4bGllamZXaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2o3a2dXalV6enBPaWNxaFFXWHBpU1pCaXAtdmxCQTU4RVQtLVpSMGdLdXpQaEpjX2NSSk1SdXlaVU9PUEVfR3pMUW93dGxoek1wcFVIUkJCVV9tVjFKOW9YQmZpd1NwWFh3V0draXVXZGtQMm5pSjdYNkNYSnA1cTVwVEZtRTFTaEE?oc=5",
       "published": "2026-12-15T13:17:23Z"
     },
     {
@@ -423,6 +431,14 @@
       "title": "Tror Norges Bank vil åpne for både renteøkning og rentekutt",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EbFJPejE5dmtpNVVKSi1haXNVWi0tWFJBdkE5eTJvMzhFVG44Ym9BVmxRV0tJWnVoOXlJaHBVN3ljanA5R2JndHFsMXZLeW5xT1FqSnFrM2Q2TjFWUWd4aUxJTFhoZw?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "SSB spår fire rentekutt i 2027 og 2028",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -479,14 +495,6 @@
       "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
