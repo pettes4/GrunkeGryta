@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:47:02Z",
+  "updated": "2026-12-23T10:44:26Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -18,12 +18,28 @@
       "published": "2026-12-23T07:40:13Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Afv-portföljen i maj: Bättre än index",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
+      "published": "2026-12-22T19:12:18Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Scatec starter bygging av nytt anlegg i Romania",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHLTZUeDNaalQ3RjA1c29PRUJQSmV1QnJyWFpPbjZKYXVEa29UTDctT3R1LXlPemdNdk5mTlkxbFZBRGdwWWZqaFZ5UGFRZw?oc=5",
       "published": "2026-12-22T18:01:59Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Oslo Børs stiger pent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
+      "published": "2026-12-22T12:27:58Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -154,14 +170,6 @@
       "published": "2026-12-18T23:18:03Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Afv-portföljen i maj: Bättre än index",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
-      "published": "2026-12-18T21:04:40Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
@@ -258,14 +266,6 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Flagging Fjord Defence Group - DNB AM",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
-      "published": "2026-12-17T07:19:41Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
@@ -288,14 +288,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
       "published": "2026-12-16T11:22:32Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
-      "published": "2026-12-16T11:12:50Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -336,14 +328,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
       "published": "2026-12-16T07:00:01Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
-      "published": "2026-12-16T01:00:57Z"
     },
     {
       "ticker": "PROT.OL",
@@ -583,6 +567,14 @@
       "title": "– Ingen dramatikk i dette",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Nå skal Røkke få kjørt seg (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XOFJCX3ZSaUwxLW1vMDlEUUJCQUluM19DeVpjLUtIamZ4VlZ2bVlxeFA1ZkgyZ3VhampLelpHSTR0cDk2YlFfVmJMNVhnQWtfLWdITXVsempRRXE2bWFQRWNyOENVemNsWTdVWU9FVnlxWEZGRmRwTmRB?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {

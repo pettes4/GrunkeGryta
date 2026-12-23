@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:47:36Z",
+  "updated": "2026-12-23T10:44:39Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -7,7 +7,7 @@
       "title": "Comeback-gruvan tecknar avtal med Boliden",
       "source": "NSD",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkdENmt4OTRxZkFsQ0lmanJvajJ0TWpJT0tuaXdtNjkwcUZndnRZRlIxMFZVU0g0SDR4eXA3eTlGTkUzR2pXWmVWalJaazlxd1k4ZmxGcHcxTnVFREdNMXVHUHRUak40MXZ5eTJ0QVJISW12UWEtUWRjY3k1aVR0UVN3U2htUFhlY2ZaZkVjSzA3aEFjVUE?oc=5",
-      "published": "2026-12-23T06:47:00Z"
+      "published": "2026-12-23T10:01:02Z"
     },
     {
       "ticker": "ASML",
@@ -132,14 +132,6 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "MBody AI Ltd. (MBAI) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yOTJEaDhpcTUwd1JFYk9SZ2huZmNtTDJMTlBMUGh1MDk0RU8xb0JNd21GeFhGOGk5VTRMRTBCSnNicTNlUFFFV1VZQ195d0wwTklISjhsZGlnUHdYWDE1S2Zn?oc=5",
-      "published": "2026-12-21T22:08:20Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
       "title": "MBody AI Ltd. (MBAI) Seasonal returns chart",
       "source": "Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SNmZ5dEhPYlJ3cm1fNWdaYkgtWURfR25YbEd3TVhJMjFVa01mVTZOZzE3ZjY3MTNCZGc3V1gyellWS2p5c3REWkFsdEhCb1NFR2VsQ09OSW1pUlNkczRrTU1n?oc=5",
@@ -162,6 +154,14 @@
       "published": "2026-12-21T15:58:47Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -176,6 +176,14 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taFFzV0VOS08teUZmYTkyS1V5QTl2WGZaZEljcEl0enJoU01yWE4xX0lURDJybnJoeVhZRHdKamUyQm82ek5aakJkOFlwRllzWU5aalg5LUI2R1QwYThtS2VOT3lYeW1BT2c?oc=5",
       "published": "2026-12-21T14:03:15Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNva0lNZ1BuNTRqYUJOaktOS3dwUWltSnRzTEFLY09ZNGFLTGlNZ25WNnVrQjVybng2SkVqWUpHMDlqdXpMT3pXVHdyREo1ZGw5SWpwZG5Qa3R0WjBlNUVweXpyMW41YWxZRzFSd1lRNkM2UThVYVdVbkx1RjF3cnpsbjJFOWdyMGc0V3B5N1hZRS0yZHBaQkNnYVAtM2ViOXFTOW5WYmF2LTRiUE9BUQ?oc=5",
+      "published": "2026-12-21T13:15:01Z"
     },
     {
       "ticker": "NDRA",
@@ -258,6 +266,14 @@
       "published": "2026-12-18T21:15:02Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Verici Dx plc (VRCDF) Seasonal Returns Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hTGpIQV8xejc1YVB3UUpKcUhOcG1RVGVkUzloRnh5TUV1U1VoWFhNRi1VR0JIbU5GUzdqOW9yMmNwYnFuTzdQQXRPSGh3UUZLUTdYYTROSjBET2E0RlVERFphbw?oc=5",
+      "published": "2026-12-18T21:00:00Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Målfest för Clemensnäs mot Boliden",
@@ -278,8 +294,8 @@
       "name": "Kitron ASA",
       "title": "Peter Hermanrud",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnFvZnFUT0lOQlV2OHJWZzRpSERqZ0VMbVZqdUhBVHhpSkp6NlNvb2RtVzhaN2t5NFRaZ1RhVXBFUTZEWjN6ODJSSmVJSVNCUzE0ZmdubkdSdWZIYkdZMTdZdS04dkpwa3NKM1NiSTlNVUpSTk82R0xTUFE0ZzBiSFZicDltVUZOdkpmc2Y5Zw?oc=5",
-      "published": "2026-12-18T11:52:50Z"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
+      "published": "2026-12-18T18:13:00Z"
     },
     {
       "ticker": "SALME.OL",
@@ -362,14 +378,6 @@
       "published": "2026-12-16T13:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
-      "published": "2026-12-16T11:12:50Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -386,19 +394,11 @@
       "published": "2026-12-16T02:38:30Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
-      "published": "2026-12-16T01:00:57Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Flere var uten vann - nå er problemet løst",
+      "title": "Fortsatt muligheter for Vinmonopolet: – På dem som en klegg",
       "source": "agderposten.no",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTAtT014WnUwSG9tQThzLXlOTEZSVVEtMFlLUk1qQm83VngwWU9qV3ZSQjladVRlZlgzYkZRQnFqR2JCSE5WRFhYc0Q1RTU2X3JKWjlKX3hyd0Z4UmVaOExON1ZUMUs0TG8zM1pkZkMwYzZpRE9sWnJoZldULXBWWVpLSjNHOEl4bGllamZXaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGhZV0MwTjRBR0l5dWV6VnRUYnZwSG85VVNGMVF4cm9YQmhiWHBLMDZiaWNwVjFsbmdfajNYM2xrSUNTSzJocnpaYmV2RjAtc1BvalZ6aVhpWUxoWkNmUnlyQzdOczFZZGFmZEdnVThhLW1HeUU1LWZObFA1aHF1WUFFaDNQYW8?oc=5",
       "published": "2026-12-15T13:17:23Z"
     },
     {
@@ -498,19 +498,11 @@
       "published": "2026-12-10T08:00:00Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Denne aksjen ville Kongslie eid de neste tre årene: – Renters rente der, altså!",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWUtRjZqZ1FTekJoX0NEUERyNVEweW83TzI0ai00RUJycHd3Zk0weUt1Z1ZNc1hSTjhIWkdWbnZRcE1waWVOYWZTOTdyUnlJbGlaWHFOT2Z3TTVBd1IxOXJqMG4xalgwaEpkNjV4cnN0eGRUZHl1ZGxmTnZaOXViaTVYQnNrWEVab2FsaTl4Tjd4S0FkUnFicE5BMEdPWVA2TEl4RF93OF9kQmpyZm9kZi01aDlhX0lEcjczNFZHOU5vcjVFYklz?oc=5",
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Nå skal Røkke få kjørt seg (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XOFJCX3ZSaUwxLW1vMDlEUUJCQUluM19DeVpjLUtIamZ4VlZ2bVlxeFA1ZkgyZ3VhampLelpHSTR0cDk2YlFfVmJMNVhnQWtfLWdITXVsempRRXE2bWFQRWNyOENVemNsWTdVWU9FVnlxWEZGRmRwTmRB?oc=5",
       "published": "2026-12-10T08:00:00Z"
     },
     {
