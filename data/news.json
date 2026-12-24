@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:45:27Z",
+  "updated": "2026-12-24T04:48:39Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -186,6 +186,14 @@
       "published": "2026-12-18T15:16:25Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Dette er Paretos aksjefavoritter for 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
+      "published": "2026-12-18T13:40:38Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
@@ -256,6 +264,14 @@
       "source": "RA Stavanger",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
       "published": "2026-12-18T09:43:12Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Apollo endevender flyselskaper – lanserer suksessformel",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWEyN3l5MEQ0MTdON1RXYVhRaFY1QzRTanljRnpkNWhNWDRENWc3VlZOcHpVbDdyRkxnaVFTczFxNGxlUldWUTZtZ190ZkVXZU82Q1YxYUhvdWdqVG5OQmFlMFZ5dTlfeHpVVXRBNldMUnlJYnZXekVXUVpydkMxZFNCMWpTWjlnZmJnUmpIbm8yVWFicU5WbUFDRnJTT0pJVEYtVkRuaDZmb3ozWEZSbTgzRERfZm8?oc=5",
+      "published": "2026-12-18T08:51:21Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -412,14 +428,6 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
-      "published": "2026-12-14T10:13:02Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
       "title": "Proposed acquisition of Nordic Leisure Travel Group (NLTG): European Commission filing and consideration shares",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
@@ -440,14 +448,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRrNHpUN3psRGN3RHBJRUMwbUp0S2szaWxBSFBVQWdxSmVCNGh3UEdrdEx0SGNBcTdkNDVtOW40YTRkby1ZVHRLZWFIc3FueHp4V0NpR1BfZHF2ZUNHVllKYXBnOFd3Q3JiSUtFdzBYSFBialNYSXpvMlJ5S1NTSF9LYXY3RUdldVE4MmdnOE80S0dUX002dGFkcUlJNjMwcl9hVEY2azVZbTJQYWRUZW5sNDRzeFJ1?oc=5",
       "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Norsk økonomi i dag: Scatec sikrer storprosjekt – oppdrettsselskap får grønt lys for restrukturering",
-      "source": "inyheter.no",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTRGcHN0d3RscU5wVEM5TmQyVDZ3X3hsOEtWUFU4TFN4ckVHVG5XSWNGYXpPTUx0a3IySmxWcmpIcWU2QjJvN1VHd2IxVDZqcUpGRXdPQmlLWXp5T3NaQ052M3VuWGdqRVVBbm5hX1Q3QkVEdWt2U0YwRk1keVdPdjRZbXlTZ1d2VDZ1eUt6VU1ucjdVbHlZNVViVEx3ZmFMVUxDcFkwcmdPbEkzOXBwemVXdjR0Z3dVNFpyQ0MwYTlDWUkwRzZJTg?oc=5",
-      "published": "2026-12-14T05:44:22Z"
     },
     {
       "ticker": "PROT.OL",
