@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:45:11Z",
+  "updated": "2026-12-24T05:53:24Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 160.2,
@@ -76,33 +76,33 @@
   },
   "fx": {
     "NOK": 1.0,
-    "SEK": 0.9462,
-    "USD": 9.9626
+    "SEK": 0.947,
+    "USD": 9.9288
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2154.97,
-      "previous_close": 2145.06,
-      "market_time": 1798043400
+      "price": 2154.98,
+      "previous_close": 2121.03,
+      "market_time": 1798046105
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "price": 7330.82,
-      "previous_close": 7318.07,
-      "market_time": 1798044308
+      "price": 7378.44,
+      "previous_close": 7349.16,
+      "market_time": 1798061484
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 49860.54,
-      "previous_close": 49781.23,
-      "market_time": 1798044309
+      "price": 50106.46,
+      "previous_close": 49799.8,
+      "market_time": 1798061703
     }
   ],
   "errors": []
