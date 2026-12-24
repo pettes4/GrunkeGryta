@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:40:04Z",
+  "updated": "2026-12-24T20:34:51Z",
   "items": [
     {
       "ticker": "ASML",
@@ -90,6 +90,14 @@
       "published": "2026-12-23T16:02:35Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "DEBATT: 71 kronor om dagen är inte värdigt",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWWhacTZCeGdOSGRiMTRZRkl6UWJSQlA5RXc1Z3g2N2d3U1NxZzhHWGVkdEtQQ2VhZjhiVDEzRzlGaWxiekdEdEVmWF9MTEpIdmctRmNuZ2RreGk2dVJOV251THIxcl9ONnItdA?oc=5",
+      "published": "2026-12-23T13:00:00Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Viscaria tecknar stort kopparkontrakt med Boliden",
@@ -140,14 +148,6 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Elpriset i Norden rasar",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ERW9HeFJVSUpCcTdmSWd5TldQdElpMmFPY1BYTlJyeEs4LWotYlM4YW52bkg2c0YyOG5lZ2R1UW9MdWtGMzV6QkNGRnJONDA?oc=5",
-      "published": "2026-12-22T13:40:34Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Boliden ska köpa hälften av produktionen från Viscariagruvan",
       "source": "METALLERochGRUVOR.se",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWU5zUW9mUXowWVMyc0drTkNTT0ZjdHNsWXFnMjJNTzZkVnQ3ZWR0MU4zemFCeWhzVXRtdy1VbnA5RkxKdjZSZFl2SGRqRkN3LW1kWFA2dW12RFdJdUhSSk1NejZVbEFkeHFKVU5mOWF6M0hwNlkwdWVHNjVMM21yLVhLUGhyeWJweGpNbUlCU2lPcGoyNms0alNqZlpKandPcF9WZGlkdFdCZ19F?oc=5",
@@ -192,6 +192,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
       "published": "2026-12-21T19:53:51Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden ska köpa koppar av Viscaria",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
+      "published": "2026-12-21T19:11:29Z"
     },
     {
       "ticker": "PARB.OL",
@@ -480,14 +488,6 @@
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Personalen räcker inte till – nu undersöks robotar",
-      "source": "Bulletin",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uRmZoTkFPS2ViUDE3eDJVX0VGOGVvWlNhOVhnUkwzRmU5NFB6MWU4WHhrMVV6dm56UlFybndoS3lkaVhLdVZxZ2Y2OUNyS2xYWk5GajlBbG9HTDBHRy1sTWlva1RMYlUtbkFsVHBWTFNyWEZEWE1F?oc=5",
-      "published": "2026-12-11T08:00:00Z"
     },
     {
       "ticker": "KIT.OL",
