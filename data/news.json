@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:48:12Z",
+  "updated": "2026-12-24T01:56:08Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -18,6 +18,14 @@
       "published": "2026-12-23T11:03:25Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Producentpriserna i Spanien +19,6 procent i årstakt i november (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dlNGU2k1T2JNSF9yeVp0NDRpRG9la0dFM2F1cE15WWJXZHlRUVdTSTJnOUNHMWVsbzVvbXlRV20xTkZzRkwwUWtEeE5DUWJUUGVZd1FKd29CeXpzc3Br?oc=5",
+      "published": "2026-12-23T08:30:18Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Scatec har finansieringen klar for rumensk batteriprosjekt",
@@ -32,14 +40,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
       "published": "2026-12-23T06:57:15Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "SEB höjer riktkursen för Addlife till 190 kronor (186), upprepar behåll (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZWlpFZ0xFTHZTdHYwVHJEb1drTXZoTVUyMThBRnNxdXp6XzN5LXlWRFduM2dDSzZHSWpnd1MzQ0JRWGhZbjJWMFhGNEV5U3NCajA1THlCSVlyLVIxd2Nn?oc=5",
-      "published": "2026-12-23T06:40:18Z"
     },
     {
       "ticker": "PARB.OL",
@@ -112,6 +112,14 @@
       "source": "Retailmagasinet",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1JPU1kxdTNISDJ2RU5za0kyN0dkR0pEaEFsRFhPanJsVGwxVTdGWGZQbFNTdTFlM29fWTU0UFh4UjNqM2N5NTAzd2xENmJzY09reVRBdExpQldzWVpYU18ydXlFM2R5THBwQWxGMkxUZGRwT3FYdndIV1E0eGNvam9VUnQ5S0ljNzBhRGZ2bzhMNGdCSXgxRF84aF96OEpZWG9MeEJkMll0NmxEbXFhcnl6MWo4S2FzT19YRUg2OG5zWndGRVBvenNhd2Q?oc=5",
       "published": "2026-12-21T12:12:43Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "VAR.OL",
@@ -372,6 +380,14 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
+      "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Geir Karlsen: – Norse var ikke et alternativ",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2J5Y285eVUzLXlKTkYyZWZPQnZRZjFEU2IxU015ckp6akw2WGpQNXI2Ui0tUzlrVk1zY1htVXRiaVI4VEFFWXRhRDF3SlBTWGxKVi12Q1pwU1Y1WTg2QTBQOERDcjRKdUh0b2hUbXFITXUwV05BOWNEYnpFX29kVzlUa2pZM0lTbkpxbHl1OGlpRURqd3RsZHpWc1Zqa05XRjItZjNycw?oc=5",
@@ -384,14 +400,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
       "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
-      "published": "2026-12-15T06:13:06Z"
     },
     {
       "ticker": "NAS.OL",
@@ -416,14 +424,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
       "published": "2026-12-14T10:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "SSB spår fire rentekutt i 2027 og 2028",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "SMOP.OL",
@@ -500,17 +500,17 @@
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
-      "title": "Ukens mest populære aksjer: Traderfavoritt fikk 1.000 nye aksjonærer",
+      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnFBeW5sSDdfZlNkTzJPRTdsTFYwZnpUZmNiSUktejRjdktfNWdUMXIyclZ1Rk9NeE1Na2NOcEVzOXMtQTRDbzZWM184amh6S2ZMazNGX01BY25HVEY0c18wZkNyc1k4cXZUcW9LVjlSaGpDeUkzUWVySENzWUFJUVJRZjA4TGVaam91MWh1YldKVnNpYnl1XzlvMXl0Vm54eVBmbzBYU1NBc3pGNHpYdzYzWHRKWWdHczVVRmxIWTY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
-      "title": "Knuser Oslo Børs: Innsidefavoritt har tatt fyr",
+      "title": "Ukens mest populære aksjer: Traderfavoritt fikk 1.000 nye aksjonærer",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU25JcDBaWUMteVJ6WDg3UnhMc0g1VnliLTJPWnNIWDZaelBvLTB0cUQ1dXBLQ1VJSVZuVEZKTTVKWUJ1a0xIdnVvbWN5eGhmYmxiU3pZSVdMQXQ1UmRvak9tNGJEd3hHbHJPUnZLRUtrRzZGN2twWFI3R3hKM08wSk9rTFJtRFZ0dDAycWhqcTg3bWdzYnNHQ2MtRFg3emlh?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnFBeW5sSDdfZlNkTzJPRTdsTFYwZnpUZmNiSUktejRjdktfNWdUMXIyclZ1Rk9NeE1Na2NOcEVzOXMtQTRDbzZWM184amh6S2ZMazNGX01BY25HVEY0c18wZkNyc1k4cXZUcW9LVjlSaGpDeUkzUWVySENzWUFJUVJRZjA4TGVaam91MWh1YldKVnNpYnl1XzlvMXl0Vm54eVBmbzBYU1NBc3pGNHpYdzYzWHRKWWdHczVVRmxIWTY?oc=5",
       "published": "2026-12-11T08:00:00Z"
     },
     {

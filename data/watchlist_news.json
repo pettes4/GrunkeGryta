@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T00:48:26Z",
+  "updated": "2026-12-24T01:56:22Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding (ASML) Up 1.1%: GF Value $1416.77 vs $1365.01",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXlZaml6VndVRlBYbXF4MUk2WW90WmxSMWg1RDJPUVpqMG50blFzVUdDSkoweC14UU5NS0JzLWNuYWRBYUJ6NE91SldNMUxFWUp1eldCQkFuR2VsZ040clA4SXVfZVd6eXNPUUxuMDgzM0VlazZvTE45R1JxemptNW1Da2kxQ0JRbnJ3eGh0UTZmdw?oc=5",
+      "published": "2026-12-24T01:31:44Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -56,14 +64,6 @@
       "source": "Barchart.com",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVNJekZfcjVJN3Rvck54UFhvUVBmdHhLUl8ydjBNQk9pdVBWNFQ1NWZvLTZCRXpVVjF6azBHWFAtNTVQcHZNNnVJODBMaE51d29XNEMwUWc3ejdxSFI1R3hVekUxUG9EZFduNHFZTHkxelU4Y25oZk0wVFZHZ0pBNkpPczBfSDZUM1RyZWhSNldKTjJjaWRqeG1KRGs1VjZfeDY3emZFZVVPSFdmTmhneTMwbG9Dd0Q2cm84?oc=5",
       "published": "2026-12-23T16:52:18Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
-      "published": "2026-12-23T16:24:03Z"
     },
     {
       "ticker": "KIT.OL",
@@ -194,12 +194,28 @@
       "published": "2026-12-21T14:03:15Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNva0lNZ1BuNTRqYUJOaktOS3dwUWltSnRzTEFLY09ZNGFLTGlNZ25WNnVrQjVybng2SkVqWUpHMDlqdXpMT3pXVHdyREo1ZGw5SWpwZG5Qa3R0WjBlNUVweXpyMW41YWxZRzFSd1lRNkM2UThVYVdVbkx1RjF3cnpsbjJFOWdyMGc0V3B5N1hZRS0yZHBaQkNnYVAtM2ViOXFTOW5WYmF2LTRiUE9BUQ?oc=5",
+      "published": "2026-12-21T13:15:01Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
       "source": "The Manila Times",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
       "published": "2026-12-21T13:13:05Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -404,14 +420,6 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Fem kommuner slår seg sammen om nytt prosjekt",
-      "source": "agderposten.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2o3a2dXalV6enBPaWNxaFFXWHBpU1pCaXAtdmxCQTU4RVQtLVpSMGdLdXpQaEpjX2NSSk1SdXlaVU9PUEVfR3pMUW93dGxoek1wcFVIUkJCVV9tVjFKOW9YQmZpd1NwWFh3V0draXVXZGtQMm5pSjdYNkNYSnA1cTVwVEZtRTFTaEE?oc=5",
-      "published": "2026-12-15T13:17:23Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
       "title": "KIT: Kitron expands group management",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFY4X0NaMjN0UXJQRzFVeDdENlItSVdqWjVBcUI3TDhqa0w1ZklOd2Z1c0xsTUY0Z3RxUUMwcEktMHVrM0JmZHliUmFlQ3Y4NXdIOE5jZzBLU09vMHBGanByZ25zWDdISmFPUkdOTnppYndhNmhDS2UyMmwyYzdVQ01RMEZnNVJqcHNFLXg2WmcwcERFVDMzUGJ6NzY1Ni1jSVdfQjFZWmd6SDFzM0hnSzNfNkk4V0dnLU14WUs3alVsdWc?oc=5",
@@ -432,14 +440,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T10:09:34Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "SSB spår fire rentekutt i 2027 og 2028",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
