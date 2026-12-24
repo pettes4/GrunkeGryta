@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:46:01Z",
+  "updated": "2026-12-24T06:54:49Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -338,14 +338,6 @@
       "published": "2026-12-16T07:00:01Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
-      "published": "2026-12-16T01:00:57Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - Mandatory notification of trade - Private Placement",
@@ -362,14 +354,6 @@
       "published": "2026-12-15T14:55:29Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T10:09:34Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Kjendisaksje sikrer millionavtale med PST",
@@ -383,6 +367,14 @@
       "title": "Kursfest og kontraktsrush for forsvarsfavoritt",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDBNR0tLQ3NHbEVWbVBsaVRyOTIzWTN5SW5OZmRFa0hPNFZITGg1MS1NLUxFR1lrSTlRZzBTdWlSZG1Ta3BMSl9FVHVfU3Y3UEFrWVowbk1DcnplcGVBZzM1UGsxOXdsWnVHcWlLeDRtZVUxYTM0aFZZd0l3RkZDdktPUGdXbXYyS0Y0bzVsMzZmTjRIdmF3bWxfb3o2a2ZNbDlkcQ?oc=5",
+      "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Egil Dahl inn i Kongsberg-aksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T08:00:00Z"
     },
     {
@@ -431,14 +423,6 @@
       "title": "SSB spår fire rentekutt i 2027 og 2028",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UV9obkJzbjJrcUx1cC1VNE8zU3VkWXp6V2lJcGFRcW9rOWt1U0o2UDVHeXlLMDI3VHllaFBUME1WS3MzVUFlMjZuaWQ3V01VYzE4d3lhbDE5ajVMVXpfWGtDaTI3Zw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "SMOP.OL",
-      "name": "Smartoptics Group",
-      "title": "Børsmilliardær Thomas Ramm satser på årelangt tapsprosjekt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {

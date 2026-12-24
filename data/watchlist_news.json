@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T05:46:14Z",
+  "updated": "2026-12-24T06:55:03Z",
   "items": [
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
+      "source": "LandbasedAQ.no",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY015ZGMwZzdqcGdPdklnVl80WWEtVi12MWh6UWk1Zi1VM1BvRExIcDJCSlJ6VTNrYVBtRGk4aElqNzVvSkU3Vk9jUXRCOWtZZDVNSFpjUFdtX3JQaE44UWI5X3FKR1o1UmU2cExrNnNYYWk2b1lkZ3ViM0RhTjZLYVg0dkFNamtoUXV4NTB3a1lVNUh4QWRUNWMtMGZuaEpDckhDaVNxQy1LMVZNNmgxRzFKUzNRMFZEaXd1OQ?oc=5",
+      "published": "2026-12-24T06:43:57Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -402,14 +410,6 @@
       "published": "2026-12-16T02:38:30Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
-      "published": "2026-12-16T01:00:57Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "KIT: Kitron expands group management",
@@ -423,7 +423,7 @@
       "title": "Egil Dahl inn i Kongsberg-aksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T10:09:34Z"
+      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -431,7 +431,7 @@
       "title": "Egil Dahl inn i Kongsberg-aksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T10:09:34Z"
+      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
