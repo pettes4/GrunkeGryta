@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24T08:51:50Z",
+  "updated": "2026-12-24T09:47:20Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Component shortages stall China’s top DUV toolmaker as it lags ASML: report",
+      "source": "South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnRBbkFDSUwyUFUyakp6UGlLWDd2NG0yMVM2enMwU3pvOUdSUWQxUkFiZERRMllSYmxiYXBON0I2bHlvYTNWZnVyZXZZYkVQU21ZVjhHLXRLajRLeUxuYXJ1ekR0Uk1mQnRLMUhuXy1wcG9uWXgwNW5vRWRScmZQM1pvbVd2MGdqWHJIQXNXWDNnM1FLZzhkUElOZE9UZVVab2ludG1XR2h2Z0p0VW1mSHBFaldmMkJZWXpJUWFVRkQ4YU9ha2NIck03cGbSAcwBQVVfeXFMUHJrbEFhTHFCZnhZb0owRjNLcjFMSVRUXzNCZ3pMZjYyX0RvUUtianIwMGhHXzQyemVFQTgtT0ZyU3pCVGV3YklRQ3dhTFJ3VV9YRkktZ2JVY2VZakRqMThhOW9lODdSdG9ITmNWS1VHUUlkVVJLZ09xVUc5R2tvUllvSkFrZkxHZnM2alRjYURBMnhnTlFnUFBiSkxfa0VWcm9CLTJPbHk3Y3RtN1l0UFBWTzBlY3RuUXZac1BiX2Q0cGpuVVR1RHFMN3Bh?oc=5",
+      "published": "2026-12-24T09:00:31Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Nå skal skalldyrteknologien bli butikk",
+      "source": "LandbasedAQ.no",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90V2lrWVNLLXJZSjdSREhjUVlyYzg0OGFxTFRTWFZWa3JrNUQ0MWg0MG5TQkhnMjhLMFRkREZYekJSYWFuQ1EwTGNPdklDU2RSVnhhMXBzbE83SUFCY1EwTnZuZUdGVFlaNjVJQ002cEJPUjcyLTdHRGRFaVljdw?oc=5",
+      "published": "2026-12-24T08:58:01Z"
+    },
     {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
@@ -24,6 +40,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUJjNmRLZ05Xb0lYTkMwZ2NTeHAwTDU5SkJzTjR3aS11QUJVRTJnQ0RKdnZMWF91TXJCakxWV2ZFZHVLYlRsNzhueUJka0dpaGJZT2xhUGpJSGluR25uV19zdlFwZ3dnMUFIOS1NeDQ1MGlsZ25TQmdlQWtIeE5CbXNIbkN6VHFlN1BxVDBwLUhhZDdiaDkwSXFB?oc=5",
       "published": "2026-12-23T23:32:01Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML to Lobby US Congress to Ease China Curbs, Preserve Equipment Servicing",
+      "source": "bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pRmFzMndOTU5kV2xXSEwtSUVkeWZvTFowaGtNUHd2LWVMcF92SXNVS0g3d1RfdHlmbmVMY2ItOWxrcHpvX0FncmRVQ3B6V0Rxd0ZXcQ?oc=5",
+      "published": "2026-12-23T21:12:39Z"
     },
     {
       "ticker": "ASML",
@@ -56,22 +80,6 @@
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3pJamZzTF9vdk50VXg1YkdadTIyNk1COG1hVk1rNVA3ZnN0cnRGeTRwbkhfcDNsY2dpSGZyYkx4Y2xhWlJucDZlQXFONG9CQThYVHBuLVVDZ3VzNFlpNXVad3ZiWV9YZkRnV0V6bXNYWDJLMkJiNDFkMTJHN3p6UjV1bkZ4OFlQZURSRmM1NHFEYllfWDdTSXFpQTZ3S2JpTmc?oc=5",
       "published": "2026-12-23T18:19:15Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML pushes back against bundled US chip export bill: report",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEZwOXVBeDVqWHdIeGFLbVNCS3dMSnF0NWdqU1JHa0RqS2s4cTNMVHlGS25HMDBlWWVVQ3R5cGREd3Z0cmtKRlZkbVdVWlJoZE1JVlVZWTVtOUlEYUZtX25Ea2FmaEItTTRFakRZQVZvRlNSTmxrTjlsZlNVTEIyY1V6RHFpR3F1V0lNSXlVVEJKd01lOE9rN2tNYW95QQ?oc=5",
-      "published": "2026-12-23T18:10:21Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock Alert: Why the Match Act Could Be Bad News for ASML and Its Peers",
-      "source": "Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVNJekZfcjVJN3Rvck54UFhvUVBmdHhLUl8ydjBNQk9pdVBWNFQ1NWZvLTZCRXpVVjF6azBHWFAtNTVQcHZNNnVJODBMaE51d29XNEMwUWc3ejdxSFI1R3hVekUxUG9EZFduNHFZTHkxelU4Y25oZk0wVFZHZ0pBNkpPczBfSDZUM1RyZWhSNldKTjJjaWRqeG1KRGs1VjZfeDY3emZFZVVPSFdmTmhneTMwbG9Dd0Q2cm84?oc=5",
-      "published": "2026-12-23T16:52:18Z"
     },
     {
       "ticker": "KIT.OL",
