@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:32:14Z",
+  "updated": "2026-12-24T22:34:21Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -120,6 +120,14 @@
       "source": "Retailmagasinet",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1JPU1kxdTNISDJ2RU5za0kyN0dkR0pEaEFsRFhPanJsVGwxVTdGWGZQbFNTdTFlM29fWTU0UFh4UjNqM2N5NTAzd2xENmJzY09reVRBdExpQldzWVpYU18ydXlFM2R5THBwQWxGMkxUZGRwT3FYdndIV1E0eGNvam9VUnQ5S0ljNzBhRGZ2bzhMNGdCSXgxRF84aF96OEpZWG9MeEJkMll0NmxEbXFhcnl6MWo4S2FzT19YRUg2OG5zWndGRVBvenNhd2Q?oc=5",
       "published": "2026-12-21T12:12:43Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Kongsberg-oppgang etter Pareto-rapport",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc093TU8tdjFpazRoQ3U0Z1hob2VDTmpRcFVhcVV3eEZ0bmQ2WXd0bjhKYWVfS2Rxd19va0syUHpyZUJhNXpGWjQtalNQQzFDbm1KeXA1T1dWWDdZMWEtdV8xWm1JTHlTcDliU1pFVmhoN0VuVTBXQ2ROWDZPWW9zZzJXT3VGY0txc29ROFFRaGs2cDhsbldz?oc=5",
+      "published": "2026-12-21T11:22:15Z"
     },
     {
       "ticker": "PARB.OL",
@@ -380,10 +388,10 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "StrongPoint ASA - Mandatory notification of trade - Private Placement",
+      "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0gzN2haRGE3VE5DeHpraHZtYVozRzhvTU9KR3FsZ0ZfVmozMW8tcHZsOVNVaTAycUVwZ085dXBwYTJJcDlwVWxlX3F0Nmkwb09CMkdqdTg3N0VVYjJSeVVwU1NPT2l3YzVoT29Lc083dVp4bTRGQUdDM1Y2MjVIcE1YYnoxODZTSzVzRVpRV2lZaDJ1RmdIbWJnek5USnI3b0gtSWQtVzduWFNXbGJQaUZvUVhKbmxGU1JucVJsUGN0LWpKdC0yeDN3dEZvLUhiYzRnU2VXY3BBRk5Cd1M4djBxSTFNX0R2Tm1n?oc=5",
-      "published": "2026-12-15T22:42:59Z"
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
+      "published": "2026-12-15T22:42:42Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -392,14 +400,6 @@
       "source": "Mynewsdesk",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3hXZnhFOUJRWW9fQ2JQQ0VUb25VWEFjWFBmdWloeEN4eHcxcngzZmgzR29aN2x2MXEyTTdGZWNPSFl6THhZU0tmeDdHdWJDc215eWFRcXZiM0pzVW5SbjlramFDS0xFZkE3NWdsVVJodG1za3ZPMVR5ak04azNnSURURmN6NS00NElKZUlIbmc2dnREMVh1NGRUcGZxLUU4aW0xTzg3Mm5NQ1JVazZVd3hvMTBhSWh5clJEeGxn?oc=5",
       "published": "2026-12-15T14:55:29Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Kursfest og kontraktsrush for forsvarsfavoritt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDBNR0tLQ3NHbEVWbVBsaVRyOTIzWTN5SW5OZmRFa0hPNFZITGg1MS1NLUxFR1lrSTlRZzBTdWlSZG1Ta3BMSl9FVHVfU3Y3UEFrWVowbk1DcnplcGVBZzM1UGsxOXdsWnVHcWlLeDRtZVUxYTM0aFZZd0l3RkZDdktPUGdXbXYyS0Y0bzVsMzZmTjRIdmF3bWxfb3o2a2ZNbDlkcQ?oc=5",
-      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",

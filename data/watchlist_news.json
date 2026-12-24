@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:32:28Z",
+  "updated": "2026-12-24T22:34:36Z",
   "items": [
     {
       "ticker": "ASML",
@@ -186,20 +186,20 @@
       "published": "2026-12-22T05:06:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Kopparpriset på lägsta nivån på ett år",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c3E3MHJkUzM4WUd4OHUtRFJCN3F3OUlCdUg4MHh5YUV3YlAtUTlsVG02eHVLWWpEaXd1VkR1WDNZZ2tXYXBxUXQtU3VsV2FlQllIMjMzc0FqM3B4TXpYOWxIOA?oc=5",
+      "published": "2026-12-21T23:40:30Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "MBody AI Ltd. (MBAI) Seasonal returns chart",
       "source": "Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SNmZ5dEhPYlJ3cm1fNWdaYkgtWURfR25YbEd3TVhJMjFVa01mVTZOZzE3ZjY3MTNCZGc3V1gyellWS2p5c3REWkFsdEhCb1NFR2VsQ09OSW1pUlNkczRrTU1n?oc=5",
       "published": "2026-12-21T21:39:45Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden ingår avtal med Viscaria",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
-      "published": "2026-12-21T19:53:51Z"
     },
     {
       "ticker": "PARB.OL",
