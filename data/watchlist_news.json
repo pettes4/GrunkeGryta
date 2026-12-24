@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23T23:32:34Z",
+  "updated": "2026-12-24T00:48:26Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUJjNmRLZ05Xb0lYTkMwZ2NTeHAwTDU5SkJzTjR3aS11QUJVRTJnQ0RKdnZMWF91TXJCakxWV2ZFZHVLYlRsNzhueUJka0dpaGJZT2xhUGpJSGluR25uV19zdlFwZ3dnMUFIOS1NeDQ1MGlsZ25TQmdlQWtIeE5CbXNIbkN6VHFlN1BxVDBwLUhhZDdiaDkwSXFB?oc=5",
+      "published": "2026-12-23T23:32:01Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -24,6 +32,14 @@
       "source": "Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
       "published": "2026-12-23T18:39:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Plans to Lobby for Changes to US Chip Bill",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3pJamZzTF9vdk50VXg1YkdadTIyNk1COG1hVk1rNVA3ZnN0cnRGeTRwbkhfcDNsY2dpSGZyYkx4Y2xhWlJucDZlQXFONG9CQThYVHBuLVVDZ3VzNFlpNXVad3ZiWV9YZkRnV0V6bXNYWDJLMkJiNDFkMTJHN3p6UjV1bkZ4OFlQZURSRmM1NHFEYllfWDdTSXFpQTZ3S2JpTmc?oc=5",
+      "published": "2026-12-23T18:19:15Z"
     },
     {
       "ticker": "ASML",
@@ -56,22 +72,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Bears Have Cramer’s Ear, Yet I’m Still Buying the Pullback",
-      "source": "24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1prRE5RZFQzTjdiRzl2UDI1R2lKNExlTnBjSlBPSDVzcHdnWEJ0c3Ffb2lub1I5YVJ6M2dPX29DdjVoa2hLWnlnbW51RWZkWDVCbnRvVDJjck13blc2VTVhUVRONGd3WnVyNnItRjVkMGxxcENHdFNTdjBmTk9ZUU5EUHY1d0wtNmgwdWV0Wmt2Z2Vqa210Qm9VazV0MWlzVWdDc3FLcw?oc=5",
-      "published": "2026-12-23T15:56:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML sends blunt warning as Congress targets its China business",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORlRSaHYxNW5GNU83aThidmpVUnNneFl2MXBmVlVRUm5VY3R5eDViSmlCS3J2Y0hOQjVkY3p5RGxTcHdld25LOHlIcGxsSENWNlozSmpQSmN3SlZDdnRia09YUXV0OWlpc1V6T3ZKdGt3aFJTSjF2QTBGeHBNcWtZbkJHMURoZUYwZlE?oc=5",
-      "published": "2026-12-23T15:37:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -194,14 +194,6 @@
       "published": "2026-12-21T14:03:15Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNva0lNZ1BuNTRqYUJOaktOS3dwUWltSnRzTEFLY09ZNGFLTGlNZ25WNnVrQjVybng2SkVqWUpHMDlqdXpMT3pXVHdyREo1ZGw5SWpwZG5Qa3R0WjBlNUVweXpyMW41YWxZRzFSd1lRNkM2UThVYVdVbkx1RjF3cnpsbjJFOWdyMGc0V3B5N1hZRS0yZHBaQkNnYVAtM2ViOXFTOW5WYmF2LTRiUE9BUQ?oc=5",
-      "published": "2026-12-21T13:15:01Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
@@ -290,6 +282,14 @@
       "published": "2026-12-18T19:45:11Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
+      "published": "2026-12-18T18:13:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Får ny stilling i Ålesund",
@@ -304,6 +304,14 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzQ3SUhsWmUwXzEzT2V4SEdXZEgxeWJ4WV9NeXBnMUZjRkJHWUVVbVB4SF9QWjdXMWUycFJZWHdiak5EempBelQxamJaUTJpMHkwa1c0em9FR1FGVlVtN0VjWE5sbDdQdHRLVnM4NnlLOFItY0lCN1VaUndBMl96bXRhakpKaXZsNTNmTGVfWHdhdW5PUE8yZUNiQWRPX3hhUFJGdERuaUJJTVI5bzVlMGlUOVF3SVphTGZkUW11MzN2emUtQ2NvV091NA?oc=5",
       "published": "2026-12-18T09:51:07Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -396,10 +404,10 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNIMUgtV2pIdHgyaHRMOTRNSVFNaTFtUlNVOWNzRTdNTHZBMzFhbU5haXJFQmM3UldQMWZqT2ZTVVlIazJVczZCQ01yOUVHQ3J6bXZ4aW9jTW0wQjRQSFdPV0l0YmN0WEpiVVZxb2dWcS1HNlIwLUhWNHRyc3phN3lDcnJUcFFxcWFpWUhvakgyWEtabm1iaTJBV0QyRTdqUUZDXw?oc=5",
-      "published": "2026-12-15T17:04:03Z"
+      "title": "Fem kommuner slår seg sammen om nytt prosjekt",
+      "source": "agderposten.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2o3a2dXalV6enBPaWNxaFFXWHBpU1pCaXAtdmxCQTU4RVQtLVpSMGdLdXpQaEpjX2NSSk1SdXlaVU9PUEVfR3pMUW93dGxoek1wcFVIUkJCVV9tVjFKOW9YQmZpd1NwWFh3V0draXVXZGtQMm5pSjdYNkNYSnA1cTVwVEZtRTFTaEE?oc=5",
+      "published": "2026-12-15T13:17:23Z"
     },
     {
       "ticker": "KIT.OL",

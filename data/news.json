@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:32:20Z",
+  "updated": "2026-12-24T00:48:12Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -226,12 +226,12 @@
       "published": "2026-12-18T10:06:42Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA: Mandatory notification of trade",
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5OUXc0bVV6VzhxNVkwYUpHN19vc0FQTDRiQzhzUVVGLW9ERVgtVGtJdWZfa29VTWNkTFNwamVzeUwwT21lbmp0X1NRdXFRdVk5VEZEMFpabk5yLUdMYU1YbXN6bzlXbHAzaE16S1k5UU9VWktPRldoQ25IZnBmdmdUZkJycHJiOXFjRXQ3WE9pZHZPbmFsazd3SkFFcXRaMkdLcFZQd0hBQl85VGtzLXE1S09DdDdXbVJZVTBnS0F3UU43X09nN1BQeV9zamZVTGlj?oc=5",
-      "published": "2026-12-18T10:03:51Z"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
     },
     {
       "ticker": "VAR.OL",
@@ -328,6 +328,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
       "published": "2026-12-16T01:00:57Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA - Mandatory notification of trade - Private Placement",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0gzN2haRGE3VE5DeHpraHZtYVozRzhvTU9KR3FsZ0ZfVmozMW8tcHZsOVNVaTAycUVwZ085dXBwYTJJcDlwVWxlX3F0Nmkwb09CMkdqdTg3N0VVYjJSeVVwU1NPT2l3YzVoT29Lc083dVp4bTRGQUdDM1Y2MjVIcE1YYnoxODZTSzVzRVpRV2lZaDJ1RmdIbWJnek5USnI3b0gtSWQtVzduWFNXbGJQaUZvUVhKbmxGU1JucVJsUGN0LWpKdC0yeDN3dEZvLUhiYzRnU2VXY3BBRk5Cd1M4djBxSTFNX0R2Tm1n?oc=5",
+      "published": "2026-12-15T22:42:59Z"
     },
     {
       "ticker": "NELLY.ST",
