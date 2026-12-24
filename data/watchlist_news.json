@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T11:42:37Z",
+  "updated": "2026-12-24T12:49:24Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Warns U.S. Export Bill Could Spur Rival Chipmaking Technology",
+      "source": "Caixin Global",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOckdtbEVudHMyV2VFRkJDYWMzbWRJNHBZTl9yZDI3VUxUaktoUU9JaVRoNDFYcnZiZjVBOXdCRjBMZEZ1TUF2dU5IUmpuNC14QUU5bU5mRmV2Y0x5blh5eTBIRlJtWnpFTDJ0U3JNS1BsMkNkOVRnb2JHU1dpNEg3eTA0OThOUTAzc3Q1X2ZXanV5TWlCajk0UFFSM0FkbFMteHgxVjJ2WWd6SDBhOG1oczVXOEhCN09nUHdF?oc=5",
+      "published": "2026-12-24T11:58:00Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -72,14 +80,6 @@
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSk1FY3BkSmF0WVJ5V1ByNjV5YU10ZldNeWpPTnhkYTlpSVp4cUs2VkFvZEFXMko3UGFsaXlXRXB4alpOSjFRR19VZTczRmQ5UUhRN1ozZW5HSDNkakNCSVdhVzRaX2xZM0dQeGtqRkhCYVI0bnVrYWRSSjhqSTBrR0gycGlmQU00LVZqQXBub3BEUy1KOXo0UVZXN3JhV1k?oc=5",
       "published": "2026-12-23T20:15:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-      "source": "Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
-      "published": "2026-12-23T18:39:00Z"
     },
     {
       "ticker": "KIT.OL",
@@ -180,18 +180,18 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Viscaria tecknar avtal med Boliden",
-      "source": "Privata Affärer",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnh0ZHl5Z2h6X1h3aVlMbVlhZEhONmhEMmZnX0pWcmVtbDNhbVVXVFNSSGcxSmE0X0U1SjVrdTl0VmVYNUdRczVNRHAtd0tpbE5HbmlHR2tFbnl0SU5IWG9QaTMzakhNT1J2M2RLSTNBa1Z6b0dPbkNGN001andzQVdfUWVFR0tITXlvYg?oc=5",
-      "published": "2026-12-21T21:08:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Boliden ingår avtal med Viscaria",
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
       "published": "2026-12-21T19:53:51Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden ska köpa koppar av Viscaria",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
+      "published": "2026-12-21T19:11:29Z"
     },
     {
       "ticker": "PARB.OL",
