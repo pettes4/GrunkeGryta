@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:55:03Z",
+  "updated": "2026-12-24T08:00:47Z",
   "items": [
     {
       "ticker": "SALME.OL",
@@ -162,14 +162,6 @@
       "published": "2026-12-22T05:06:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
-      "published": "2026-12-22T02:09:40Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "MBody AI Ltd. (MBAI) Seasonal Returns Chart - Yahoo Finance",
@@ -189,9 +181,9 @@
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Boliden ingår avtal med Viscaria",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
-      "published": "2026-12-21T19:53:51Z"
+      "source": "TradeVenue",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96NWJ5ZVJtNzhQcC1tZ19tTmN0dmtyTlJ4aFFic05wNWNoSG5LMjlXOFY5SEw4THlZWkQtZW56ODFNT2JmR1JhcUFpS2ZmbE8zdHg3aTZRQnNlSUNHbnB6QkhFcGJMU0tTNVA4c0FNeVZWdk5lQTBDa25B?oc=5",
+      "published": "2026-12-21T20:29:24Z"
     },
     {
       "ticker": "PARB.OL",
@@ -348,6 +340,14 @@
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
+      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
+      "published": "2026-12-18T02:36:30Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
       "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
@@ -394,6 +394,22 @@
       "published": "2026-12-16T13:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
+      "published": "2026-12-16T11:12:50Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Hemnet och Truecaller åker ur Large Cap",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
+      "published": "2026-12-16T09:33:34Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -408,6 +424,22 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
       "published": "2026-12-16T02:38:30Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
+      "published": "2026-12-16T01:00:57Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Alcur satsar på sport – tar in New Wave och Dormy",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHhiV0ZqR1ppNm9PWUgwaHkyWVFDVU5QVmRVbDB3SmRwa0l5RU4ybnpKY1RaMGNnNzZTaWhDckd0UDFlVFNYSGliY3pzT21IcUo1cmc5dzRyYk9ZcVN2bkkxSUJmQ21GU2NvR0lkYXJwc2c4QVk0THhiRzBjUkJabDh0dG01Wm16ZFUtNG5uMnVPOUVoVldfOG1tNk4?oc=5",
+      "published": "2026-12-15T14:27:50Z"
     },
     {
       "ticker": "KIT.OL",
@@ -442,6 +474,22 @@
       "published": "2026-12-14T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Børsopptur i Asia",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Personalen räcker inte till – nu undersöks robotar",
@@ -466,60 +514,20 @@
       "published": "2026-12-11T08:00:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "”Dansk modell kan lyfta svensk äldreomsorg”",
-      "source": "Svenska Dagbladet",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFBiSDhTN3dmZTJBTjZWbGQtMVY1dU1ZM3IwNjA4U0swYlpfZ0tBRUlzelZkZzF3S095NnY3bmMzU1VoVUVHZ3JtQmQ5d2dnRWxNZUdVU0VOVXppWXdVbWZDVy1nWFVoR2JtU25wU2UyeEVBeklvbzlURUVNSVhRQ2dIaVdXbkZuaGZMd3RBT1Vnczg0WHlDNS1NY2lqQVFLUnBucQ?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Humanoida robotar utforskas för framtidens omsorg",
-      "source": "Medicinsk Access",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR2xLemxhZ05TeWFqRlY0N2MwTXlTZVNKZURjSmdFdXhXLXhndUdSeUdtakVMdXpRVzVpZnFINnZ6RktyLWUtaDJ3THBrTUhtUzNEdE9zOEU2bHNSWlF3TzA0S2Y5YXc4TWdKVmV3SGh5UmVPWERleHF5SnlNQjBPVGwtUU1zemk0ajJOM19oZTU?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Celebrating Life: Bishop Zziwa hails Cardinal Wamala's endur",
-      "source": "NewVision.co.ug",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmx4NjZnWGVsT205c2NLcGZXaC1iSkdXdlNxTlJCMUZrck9VSEplcjh0VElSUVpXX0xUa1VfcTFyUVRPVWRCTWFQQlJQX3JxTmJLVXliUW9FT3l2bFlVcy1Ld3BXSGtIeS15b29idThMay1zSkw4X1Z5ZkhrSmNRUW1NTVhVc3R2V1U3d2djam03UTFidS1MSTFxT1QyUW9OUWlSVFF1VXFGMVFXR1Naa0NvcFk2QQ?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Gambak gjør flere endringer: Dette er favorittaksjene",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2NqUVlMLVdwcWo1cWdkQjFYWHJ5VjBWc2xPcjc3eVZuUlR5dXBvU1l4RWpQMkNvZUJZQTBaaVVNbFJhNXR3cGpQT043MDNOUWtrOGo4T1BtdzFMVk9pTGhxNVYtS2V0Sy1FVWZDSUZUaWljTXMzTV93TGt0OE0yOVJWSlF0cWxZSHRiNzNnazZDR2ZTQzlOOUxabnNIX3pwVF9jT2Jrc1RyZw?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime kutter 70 ansatte i Norge",
+      "title": "Børsnedturen sprer seg til Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelAyZDBBa01ZQUFPaU9oUGg1VjhhN25LMllkU25oYkdTSmNpTEcyVUd5Z2JhTWRHMUtlZWlWbUdWcWI1WE1lZ2dKUGhrcFNoVUJkZ1lIdVV1bF9wQXpuR2owUlpzY2RJekVfWkVzMWNpMlAwOTVzVWRhbWJIZUpmZG1LY0lPQk5VV1JQYUhWN3hOUnNIcmdGSg?oc=5",
-      "published": "2026-12-10T08:00:00Z"
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTVaaGc1YnpYZG5lLUMzSnNuQmdUaGVsOGVwM20zMXVqR3pqbFFJX2p0STJNYkljZTZQVW1TRnM3ak01cW8wMk9VRG1RMEhERG1zMWJFYVlQUjVEZ0Y3a3I4SHlrVHdGeFdRcE9lZ01nZG1fNVROMUVpODZHRWxjUzRTeW5WX0E?oc=5",
+      "published": "2026-12-11T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime i Norge: Reduserer med 70 ansatte",
-      "source": "Laagendalsposten",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNwbTh5VHNnREk5Sm93ZllzX1RqOWtHMXltdWxkSUg4Sk93NDBnVUVpeEtnMFhFdGkyNGhUX0UxamZOZi0xcmVSUEhpOW9qS2JhMUZINk40SE5GOXRSaGRaLWt5Nk1IMHVwSWNEcHJkb0lxXzJvaW1MOEVXU2xBZzJ5LUUxbmtaRkQ4SWZnZHdnYWs2V3hPbXdSVExkUQ?oc=5",
-      "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "– Ingen dramatikk i dette",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGxMcXJTZU00em9vampDRDRWcFo2UDZtQVduTTZ5SmNOYThxUVVUYUF2OGZuOWloM0tUZnZmVHkwamZkY0IyZWUzY1JXNFVBQ19Uc2UxNjJGdGJRS01sekhxN0hVWTRjLTgtOGRXZnVfQ0lMS0dyTEZvc3I4bjV4VFkycnBzblJ1VUpNamRSQWM?oc=5",
-      "published": "2026-12-10T08:00:00Z"
+      "title": "Går i taket etter Kina-avtale",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdFlvdFI2b05BdmFvRkptTk5VYVg4MUc3S2pUWXVHbGExTS1KeDlBSndGYzd3Rmw2SmtCTlJMQWtfb2xlUnlfMDRSdGtrcjJaTklKYTl3ejhCTkZsOGQ3NHVGRENiZnhsSk05V3JzSm4wb1N6b1hwMVRpbVJZRHFfSmtJRGloUEl2dEdPSy1sRzlydw?oc=5",
+      "published": "2026-12-11T08:00:00Z"
     }
   ],
   "errors": []
