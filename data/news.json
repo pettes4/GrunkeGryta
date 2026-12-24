@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:56:08Z",
+  "updated": "2026-12-24T02:46:53Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -18,14 +18,6 @@
       "published": "2026-12-23T11:03:25Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Producentpriserna i Spanien +19,6 procent i årstakt i november (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dlNGU2k1T2JNSF9yeVp0NDRpRG9la0dFM2F1cE15WWJXZHlRUVdTSTJnOUNHMWVsbzVvbXlRV20xTkZzRkwwUWtEeE5DUWJUUGVZd1FKd29CeXpzc3Br?oc=5",
-      "published": "2026-12-23T08:30:18Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Scatec har finansieringen klar for rumensk batteriprosjekt",
@@ -40,6 +32,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
       "published": "2026-12-23T06:57:15Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "SEB höjer riktkursen för Addlife till 190 kronor (186), upprepar behåll (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZWlpFZ0xFTHZTdHYwVHJEb1drTXZoTVUyMThBRnNxdXp6XzN5LXlWRFduM2dDSzZHSWpnd1MzQ0JRWGhZbjJWMFhGNEV5U3NCajA1THlCSVlyLVIxd2Nn?oc=5",
+      "published": "2026-12-23T06:40:18Z"
     },
     {
       "ticker": "PARB.OL",
@@ -234,6 +234,14 @@
       "published": "2026-12-18T10:06:42Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA: Mandatory notification of trade",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5OUXc0bVV6VzhxNVkwYUpHN19vc0FQTDRiQzhzUVVGLW9ERVgtVGtJdWZfa29VTWNkTFNwamVzeUwwT21lbmp0X1NRdXFRdVk5VEZEMFpabk5yLUdMYU1YbXN6bzlXbHAzaE16S1k5UU9VWktPRldoQ25IZnBmdmdUZkJycHJiOXFjRXQ3WE9pZHZPbmFsazd3SkFFcXRaMkdLcFZQd0hBQl85VGtzLXE1S09DdDdXbVJZVTBnS0F3UU43X09nN1BQeV9zamZVTGlj?oc=5",
+      "published": "2026-12-18T10:03:51Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
@@ -336,14 +344,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
       "published": "2026-12-16T01:00:57Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA - Mandatory notification of trade - Private Placement",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0gzN2haRGE3VE5DeHpraHZtYVozRzhvTU9KR3FsZ0ZfVmozMW8tcHZsOVNVaTAycUVwZ085dXBwYTJJcDlwVWxlX3F0Nmkwb09CMkdqdTg3N0VVYjJSeVVwU1NPT2l3YzVoT29Lc083dVp4bTRGQUdDM1Y2MjVIcE1YYnoxODZTSzVzRVpRV2lZaDJ1RmdIbWJnek5USnI3b0gtSWQtVzduWFNXbGJQaUZvUVhKbmxGU1JucVJsUGN0LWpKdC0yeDN3dEZvLUhiYzRnU2VXY3BBRk5Cd1M4djBxSTFNX0R2Tm1n?oc=5",
-      "published": "2026-12-15T22:42:59Z"
     },
     {
       "ticker": "NELLY.ST",
