@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:49:06Z",
+  "updated": "2026-12-24T11:42:03Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -88,6 +88,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZHV4ZnZfdUFqcHdEcEdhdEZTTTI3NXhNNElnMEVZc1RmUnBHZjRsM2ZCN3NuY0pmaWNHcWxlTmh2QW9LTEw1UnV4ZnpGbXUtZ1oyWlFlcFFwU0ZkRFYyMHI3TTdWYUlJNEltRDU5WVpUclk?oc=5",
       "published": "2026-12-21T22:00:43Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -384,14 +392,6 @@
       "source": "Mynewsdesk",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3hXZnhFOUJRWW9fQ2JQQ0VUb25VWEFjWFBmdWloeEN4eHcxcngzZmgzR29aN2x2MXEyTTdGZWNPSFl6THhZU0tmeDdHdWJDc215eWFRcXZiM0pzVW5SbjlramFDS0xFZkE3NWdsVVJodG1za3ZPMVR5ak04azNnSURURmN6NS00NElKZUlIbmc2dnREMVh1NGRUcGZxLUU4aW0xTzg3Mm5NQ1JVazZVd3hvMTBhSWh5clJEeGxn?oc=5",
       "published": "2026-12-15T14:55:29Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Kjendisaksje sikrer millionavtale med PST",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2psSzdlTTE2MFRWYTJTS3BaRG5vZFRROWpqOEp0dldwSTNxUnpBd195cXVTSTk0Z2RKanNyLTlIMzFCNmRYZFQtX1RBcldXUWM1eV9EMVBXNWpMTlJtWnBYWTJndUpuM1VZOUQ5eDJlUTJPSVNOU2NCeC1DbXZ1R2dOOTlHdVI3bjY2NS1NdGtjWkgyUUNrZlRkSQ?oc=5",
-      "published": "2026-12-15T09:48:09Z"
     },
     {
       "ticker": "DFENS.OL",
