@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:43:59Z",
+  "updated": "2026-12-25T10:41:55Z",
   "items": [
     {
       "ticker": "ASML",
@@ -180,6 +180,14 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Mest köpta och sålda aktier – vecka 51, 2026",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTl81QXlybzNFUWRlS3l0SjRHN1d3ZGpJNGFpWk01OGh5eVhlajkxdXR3YU9RUk1lTTNMOVNHbXY0ZURHcnZSS2xQWmJwRmFxd09oYXdYcGVlcFlDZzJjU0VmRVhEZXdEN0RtYmlJdldHMVYzTUxpX1BURFdzamlXOFFtQmN4MnF6eTFlampZRTE3bjNaM3Axb1VBaw?oc=5",
+      "published": "2026-12-22T09:05:10Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "Veidekke går ned i Sveriges äldsta gruvområde",
       "source": "Branschaktuellt",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeW1YNUtVUVJkeFhRYXZya0p0UmxaYWY5N2NlTml1T2xpNjd6RnowZ1R6RlcxbmZaWm9oX0VhN08zUzBtX3dleDJnbTNHWldsTTM4WV9WVUlPWEtsRjlWemVaR1FFcTFBZGRGZlpnbWpXQmFxa2lfalhzd2JTZnJJYVpKWWRoV3BYZmNLZjA5bVcxa0todmhjNEhR?oc=5",
@@ -202,12 +210,12 @@
       "published": "2026-12-22T06:00:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Viscaria tecknar långsiktigt leveransavtal med Boliden",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmhycnFOY284SUQwM25qZVNTWVRWX01xWW96QzN2VWtJMW5VYXEtZi1VTWYzYmUwcnVOQzNkVkQ0X19xMkJsMUxfMWdTd3UxbFVqZG1iS09oNTUxY1NPemxqVWpuZndrbTdkS1UzN3ZkWUdoOEFMVk9iZ1dOcXlvZEx5TFNLV2dVTTg1bmxNVC0?oc=5",
-      "published": "2026-12-22T05:06:00Z"
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "– 50 års nedbetaling er feil svar på byggekrisen",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KR3NuTGpCUGRPLTAtUGdqazhDeHRBTnlRZzlCTzRGejZ0R3FRdVVweFh5Q1JPSjR1akdtSTBfWjF0ZC1VUWk1VWQyZWl6dE1qLWhCSUQyLXR2VThHWGFfdjlfQ2xjQQ?oc=5",
+      "published": "2026-12-22T05:42:30Z"
     },
     {
       "ticker": "NDRA",
@@ -224,6 +232,14 @@
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -296,14 +312,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T12:10:16Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T01:04:00Z"
     },
     {
       "ticker": "NDRA",
@@ -426,6 +434,14 @@
       "published": "2026-12-17T19:30:00Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
+      "published": "2026-12-16T22:24:16Z"
+    },
+    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
@@ -448,14 +464,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
       "published": "2026-12-16T09:33:34Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T08:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",
