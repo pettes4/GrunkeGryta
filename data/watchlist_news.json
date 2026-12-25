@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:48:53Z",
+  "updated": "2026-12-25T01:55:59Z",
   "items": [
     {
       "ticker": "ASML",
@@ -170,12 +170,12 @@
       "published": "2026-12-22T08:42:14Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Nordea fjerner bærekraftsvurdering i analysene",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kay10bVdNaUpPckJqbC1aQTFCUFhJaGt5VWVISDZoSWQ4bTVQdzE5b1laOWV4SXVpc1Z5Ym9DNHlNUnVUc2pyZnpYYmtpSk1sQzlDUUViVVUtTXdiNzNLM1cwN2REUQ?oc=5",
-      "published": "2026-12-22T06:20:37Z"
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Veidekke får nytt uppdrag åt Boliden i Garpenbergsgruvan",
+      "source": "Cision News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamxlVFZWbkRFOGhsdXY1T0FycGVmRGVCeTF6MDZ2MlBUQUFidTJrTGpNZ1M2OTZBdDFsX3I1S21kdFVMa0pOV0FKUXNuSzdCU2V0Zml5OEN0UG15bnJTbFhwdGNtajlLSWxDWlFpRE5HOGtQLXA4ckctaFBOTHBzbkpCSmRSckh1SWd4Uk9yckhFcXdkRy1pY0NvNDI0WllmUlpaLWhzdkQ5VTVNN2ZoWg?oc=5",
+      "published": "2026-12-22T06:00:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -186,28 +186,20 @@
       "published": "2026-12-22T05:06:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Kopparpriset på lägsta nivån på ett år",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c3E3MHJkUzM4WUd4OHUtRFJCN3F3OUlCdUg4MHh5YUV3YlAtUTlsVG02eHVLWWpEaXd1VkR1WDNZZ2tXYXBxUXQtU3VsV2FlQllIMjMzc0FqM3B4TXpYOWxIOA?oc=5",
+      "published": "2026-12-21T23:40:30Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "MBody AI Ltd. (MBAI) Seasonal returns chart",
       "source": "Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SNmZ5dEhPYlJ3cm1fNWdaYkgtWURfR25YbEd3TVhJMjFVa01mVTZOZzE3ZjY3MTNCZGc3V1gyellWS2p5c3REWkFsdEhCb1NFR2VsQ09OSW1pUlNkczRrTU1n?oc=5",
       "published": "2026-12-21T21:39:45Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden ingår avtal med Viscaria",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWmYtM0FRNWhVLU4yMmRZM2gwRngzN1M5YWdPMlE3WEFHWVd1aFlETGlQa2FoNFIyR04yTFRFejhrRlROYU83WGFacGE5NWZ6NUgwTENqZk5CZVU?oc=5",
-      "published": "2026-12-21T19:53:51Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden ska köpa koppar av Viscaria",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
-      "published": "2026-12-21T19:11:29Z"
     },
     {
       "ticker": "PARB.OL",
@@ -388,14 +380,6 @@
     {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
-      "title": "Endúr ASA (OB:ENDUR) completed the acquisition of Romarheim Entreprenor As including its subsidiaries, from a group of shareholders for approximately NOK 710 million.",
-      "source": "www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQkRrTDFGREZXXzdXelg3Y0NLV0hQU0hfdF9tbUotU2VFVWZ2cTFya0hxb09ZYk1MenBFU2p2aFMwby05b3lxLVRLTFJReHFVMXpsS210Zzc3NTJaN3ZKQ1ZwTnZzMzdDb3Nic09RNXRMZ3RRaVNCNjAxUmtZSUw0bEdMM1htRzNNU0FnRk9YeHB4MVJGVWl3ck94YUZrR3NXWUZ4b29temFGVlVlSVlaMmxNM3JQZjZ2NldrMjR4QTU1cDdUZVlrSEpXZkpsQUE3T0s0QmtfSU1yUEIzOW5iZUh5b2J1UQ?oc=5",
-      "published": "2026-12-17T23:00:00Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
       "title": "Endúr ASA (OB:ENDUR) agreed to acquire Backstrom Anlaggning Ab from Bäckström Anläggning Holding Ab for SEK 1 billion",
       "source": "www.marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSkJfdUtRakZKbEk3TkdEYzVVUHRxRWZJV0llNjJ4UnBtUU1SUFJzU1VvcXoyY3I1SFQ2VVlBYkppR3BGOU9INERRRW54VmdEellFNmZHUzJlRnJiMWQzejR0Vm13ZF9lSkVEbnpxU2tXQVZia3NmZng3MFBkZFRuVFptSUs1YjMzcGt2RVhSRUxfRHVjN21TdDRyeWJXRDlpZEN1YmdXa01GVjVKM0tJd0RDQnNaNjlNTWtudnRxZzVNYUxBQ1VfVVhoRnAtZTJReFBJbzQ3ZWMwZzlQeE9MTnRpTHM?oc=5",
@@ -448,6 +432,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
       "published": "2026-12-16T02:38:30Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
+      "published": "2026-12-16T01:00:57Z"
     },
     {
       "ticker": "AMBEA.ST",
