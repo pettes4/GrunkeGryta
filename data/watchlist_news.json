@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:36:39Z",
+  "updated": "2026-12-25T23:30:28Z",
   "items": [
     {
       "ticker": "ASML",
@@ -250,14 +250,6 @@
       "published": "2026-12-21T21:18:12Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
-      "published": "2026-12-21T15:32:28Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -336,14 +328,6 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "DiaSorin S.p.A. (DSRLF) Seasonal returns chart",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U1VRRnFVT2lXVXhaS3M0UklteUFFdTJueEtnbVRJMkltcTNYZllvc252aUdoUnp1d3R0VTdId3prMzd1TzBGTjdYSmpyRk5rb0U0TTZGRlh3aEUyeEpNejY5dw?oc=5",
-      "published": "2026-12-18T21:15:02Z"
     },
     {
       "ticker": "NDRA",
@@ -482,14 +466,6 @@
       "published": "2026-12-16T02:38:30Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Alcur satsar på sport – tar in New Wave och Dormy",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHhiV0ZqR1ppNm9PWUgwaHkyWVFDVU5QVmRVbDB3SmRwa0l5RU4ybnpKY1RaMGNnNzZTaWhDckd0UDFlVFNYSGliY3pzT21IcUo1cmc5dzRyYk9ZcVN2bkkxSUJmQ21GU2NvR0lkYXJwc2c4QVk0THhiRzBjUkJabDh0dG01Wm16ZFUtNG5uMnVPOUVoVldfOG1tNk4?oc=5",
-      "published": "2026-12-15T14:27:50Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "KIT: Kitron expands group management",
@@ -512,6 +488,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Kuppforsøket (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVk1Ndm94aURqX1hhX3lNWS1UR09vR3dkeVVwU3FVUWRoakVxaHZIUzhpZTlldmhrSFlENmo1VXRVaVNYbU9tZnVCcFNpWmFQT0E2cnJZcHBfVXFFM1FDTWkydE1jdEdRVnRtN0Nvd3RUczFMR0VLWTZ5RDJBQnJKazBnWWpTNnluQzRuQWY4dFFwMDlQbGRMa2lTbmF0NDMzZ0s5T1BLU0FqWU0?oc=5",
+      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
