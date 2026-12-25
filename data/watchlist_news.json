@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25T16:39:23Z",
+  "updated": "2026-12-25T17:34:06Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "The Chip Bill Means “a 10 to 20 Percent Revenue Impact” to ASML. Its 30% DUV Expansion Says Otherwise. Who’s Right?",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMmo5V1ZaRjMza3FRQllGOE4tWVRsNWVwUWJ0RmhFR0hkSTZCMk1JSXltd1FwZ2ZZUG84djVkYzRDYU1PaW1neEs4LVQ2U3cwd1RUaGViWUdMX3NlVXZRUS05b0lRY2lUWld1blcxcG1vaDlDREVzSWwza3Z0TkMwQVVFMEJjc0NFS3RnSTFoOUxQMTVONVpmZzJ0NDVBakQwY3pPZnd0LW1QdUNvQXBnQUtTVl9HTkg0QXZSV3hSMl9pRXJocjU4bWh4QlVjekk?oc=5",
+      "published": "2026-12-25T16:07:30Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -48,14 +56,6 @@
       "source": "Caixin Global",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOckdtbEVudHMyV2VFRkJDYWMzbWRJNHBZTl9yZDI3VUxUaktoUU9JaVRoNDFYcnZiZjVBOXdCRjBMZEZ1TUF2dU5IUmpuNC14QUU5bU5mRmV2Y0x5blh5eTBIRlJtWnpFTDJ0U3JNS1BsMkNkOVRnb2JHU1dpNEg3eTA0OThOUTAzc3Q1X2ZXanV5TWlCajk0UFFSM0FkbFMteHgxVjJ2WWd6SDBhOG1oczVXOEhCN09nUHdF?oc=5",
       "published": "2026-12-24T11:58:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "What ASML (ENXTAM:ASML) Doubters Overlooked",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnh5UktTWXBVOHJFY1ZvaGNFZzdzaU1hYndnczhwOF9zWnlZcldUazVxWEFSanljWXVTaHo5N05jcXBoMG56aUZ4UFhBWkZBM21JQjRlNnRqOV9WQzJIVUoyX21XMWZmX3pkLUllRGRaZEZDSFdQLUJMX0swanNEWkpLUFpkU2h3ZlZwdk0tbFhGNy1NNDUzN2pvc1pmNWtKVXVtbUg5VS0wVERuXy1nVThzYWQ0Z3JHNFpPdWdn0gHDAUFVX3lxTE92Tm5GNldmNE5UMnUtTFBuZVpycDE0b3p2UWN2cFJlNzRBLUdiZXZ6ZnpwT1BFYVg2UUVfTUNvcDB5SXYyV2s0NzRpZ2pEQ0ZHVm5UbHNlbXVDUmZtOHpNdmhvRTJVMkFpb3AxUDFvdlVIX3hMdmYwX1FUQm5KMWVNcVBOeUZBUzJOYXhmcnl6UGtxcGZSVWgzdXg5YURWNlRNUTR1WmZaNVVCR3hCenhQczE0Y3dzTWVxeXRsbmVGcm54Yw?oc=5",
-      "published": "2026-12-24T10:11:09Z"
     },
     {
       "ticker": "ASML",
@@ -130,6 +130,14 @@
       "published": "2026-12-23T11:03:25Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
+      "published": "2026-12-23T11:03:25Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Comeback-gruvan tecknar avtal med Boliden",
@@ -154,6 +162,22 @@
       "published": "2026-12-23T05:34:23Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Mest köpta och sålda aktier – vecka 51, 2026",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDlDdWQ2ZS05TlJlUDI3eEp0UER3alhyeHl6ek1FdkFCU0xNZzNkQ1BJRkZydnBMdml4WjNIZmNheXlKRUttMERKT2VSaUFIVG14ZGZTeWNRU1ZpUl8xUlphWWJ1YnhzcEhvTnFWTVMwa2ZKTjRTQ0J5NFRlZ1k2a1pROG1HU3pmdEJsc3UyWlk?oc=5",
+      "published": "2026-12-23T02:58:22Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Daré Bioscience, Inc. (DARE) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV09yRXQ1aDMwWWRFWFByY3QyeXA3X0pYQy1rQi1BWUNzVmRRRGZGbzZ5ZGFQYTVxUmk3cl9NY1hOX0JhZDIzdFRnTERHWDc3VlE?oc=5",
+      "published": "2026-12-22T18:37:34Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ENDRA Life Sciences Inc. Market Cap – NASDAQ:NDRA",
@@ -168,6 +192,14 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2dDc2MzFOV3BGQWVfVkFKWS1TdTdjRzBUQnFPLWxSbEpOSjBQdG1LWWlCQ3FjSjVxbnhISWg4ZS0yOHN0RVFmWGVWcEs4YjlBMUd1VkwtUlZTbEF3bW1XUWdqX2MwcWpNdmkwZ1ZjbDdTRmNLdTk0?oc=5",
       "published": "2026-12-22T15:43:19Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "God julestemning på Oslo Børs:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
+      "published": "2026-12-22T15:30:16Z"
     },
     {
       "ticker": "BOL.ST",
@@ -200,14 +232,6 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KR3NuTGpCUGRPLTAtUGdqazhDeHRBTnlRZzlCTzRGejZ0R3FRdVVweFh5Q1JPSjR1akdtSTBfWjF0ZC1VUWk1VWQyZWl6dE1qLWhCSUQyLXR2VThHWGFfdjlfQ2xjQQ?oc=5",
       "published": "2026-12-22T05:42:30Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Viscaria tecknar långsiktigt leveransavtal med Boliden",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmhycnFOY284SUQwM25qZVNTWVRWX01xWW96QzN2VWtJMW5VYXEtZi1VTWYzYmUwcnVOQzNkVkQ0X19xMkJsMUxfMWdTd3UxbFVqZG1iS09oNTUxY1NPemxqVWpuZndrbTdkS1UzN3ZkWUdoOEFMVk9iZ1dOcXlvZEx5TFNLV2dVTTg1bmxNVC0?oc=5",
-      "published": "2026-12-22T05:06:00Z"
     },
     {
       "ticker": "NDRA",
@@ -324,14 +348,6 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "DiaSorin S.p.A. (DSRLF) Seasonal returns chart",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U1VRRnFVT2lXVXhaS3M0UklteUFFdTJueEtnbVRJMkltcTNYZllvc252aUdoUnp1d3R0VTdId3prMzd1TzBGTjdYSmpyRk5rb0U0TTZGRlh3aEUyeEpNejY5dw?oc=5",
-      "published": "2026-12-18T21:15:02Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
       "title": "Verici Dx plc (VRCDF) Seasonal Returns Chart - Yahoo Finance",
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hTGpIQV8xejc1YVB3UUpKcUhOcG1RVGVkUzloRnh5TUV1U1VoWFhNRi1VR0JIbU5GUzdqOW9yMmNwYnFuTzdQQXRPSGh3UUZLUTdYYTROSjBET2E0RlVERFphbw?oc=5",
@@ -388,14 +404,6 @@
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
-      "published": "2026-12-18T02:36:30Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
       "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
@@ -416,6 +424,22 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
       "published": "2026-12-17T19:30:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
+      "published": "2026-12-17T08:00:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
+      "published": "2026-12-16T22:24:16Z"
     },
     {
       "ticker": "AUTO.OL",
@@ -442,14 +466,6 @@
       "published": "2026-12-16T09:33:34Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -464,14 +480,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
       "published": "2026-12-16T02:38:30Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Alcur satsar på sport – tar in New Wave och Dormy",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHhiV0ZqR1ppNm9PWUgwaHkyWVFDVU5QVmRVbDB3SmRwa0l5RU4ybnpKY1RaMGNnNzZTaWhDckd0UDFlVFNYSGliY3pzT21IcUo1cmc5dzRyYk9ZcVN2bkkxSUJmQ21GU2NvR0lkYXJwc2c4QVk0THhiRzBjUkJabDh0dG01Wm16ZFUtNG5uMnVPOUVoVldfOG1tNk4?oc=5",
-      "published": "2026-12-15T14:27:50Z"
     },
     {
       "ticker": "KIT.OL",
