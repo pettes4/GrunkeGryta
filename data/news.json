@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:51:19Z",
+  "updated": "2026-12-25T09:43:46Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -48,14 +48,6 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGV6WlpOQ3VheGo4eURTNmw0WjRxS1BlZWN0WWtIeFBoT0REdXdRSWQ5NkJVaERzSmxiNTgyeHNhbG5xY204X05xbzFERXloUEdGOGxHTDBNRmxpZlU2WFBHTXAtcW9kc3MxWFFHNXZfNFBuVlVGV21mYXZfMWNDOVhGTHBTaUJVZ0dseWpYanpNX01DMTVjZXdYN1FwdTBudWVSSXRUTkwxV2NGU3c?oc=5",
       "published": "2026-12-23T06:13:00Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Afv-portföljen i maj: Bättre än index",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
-      "published": "2026-12-22T19:12:18Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -178,6 +170,14 @@
       "published": "2026-12-20T01:04:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Kristian Falnes",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3JsVDBsSnhmcjd4LXBTY3lNeXpNN3o4UnFTandZMmJrQWZ2czUxTEd1aldJUklQZW03aExBblViNEtrdndkS3pDSTU5TW1QOUVBaWxVYWswWXViUGVSMVhQZFllTUN3aWUxbm9CdGtiTlhSalJTNHB5blFjM1ktcmRraHJHbFhueWppQkk5UnN1WjRaTGEtTWFqN24zd2kxdGVLNg?oc=5",
+      "published": "2026-12-19T14:37:25Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Får ny stilling i Ålesund",
@@ -296,14 +296,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZTJfNmo0VmFUSW1xSXRkSGhvRmZGdEo0LVdPRGRSZVhYRk1YYkNwalhnQ1VBNUZHZnZVWTBpcXJjcVlzUHJMLWNtcF9QcDNyZmJzclhlbklSbWpvMUhSQkk0ZlpyOGpsNkRXWA?oc=5",
       "published": "2026-12-18T06:53:42Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
-      "published": "2026-12-18T05:43:40Z"
     },
     {
       "ticker": "VAR.OL",

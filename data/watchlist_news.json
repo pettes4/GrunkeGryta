@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:51:33Z",
+  "updated": "2026-12-25T09:43:59Z",
   "items": [
     {
       "ticker": "ASML",
@@ -180,14 +180,6 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Mest köpta och sålda aktier – vecka 51, 2026",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDlDdWQ2ZS05TlJlUDI3eEp0UER3alhyeHl6ek1FdkFCU0xNZzNkQ1BJRkZydnBMdml4WjNIZmNheXlKRUttMERKT2VSaUFIVG14ZGZTeWNRU1ZpUl8xUlphWWJ1YnhzcEhvTnFWTVMwa2ZKTjRTQ0J5NFRlZ1k2a1pROG1HU3pmdEJsc3UyWlk?oc=5",
-      "published": "2026-12-22T09:10:16Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Veidekke går ned i Sveriges äldsta gruvområde",
       "source": "Branschaktuellt",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeW1YNUtVUVJkeFhRYXZya0p0UmxaYWY5N2NlTml1T2xpNjd6RnowZ1R6RlcxbmZaWm9oX0VhN08zUzBtX3dleDJnbTNHWldsTTM4WV9WVUlPWEtsRjlWemVaR1FFcTFBZGRGZlpnbWpXQmFxa2lfalhzd2JTZnJJYVpKWWRoV3BYZmNLZjA5bVcxa0todmhjNEhR?oc=5",
@@ -210,6 +202,14 @@
       "published": "2026-12-22T06:00:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Viscaria tecknar långsiktigt leveransavtal med Boliden",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmhycnFOY284SUQwM25qZVNTWVRWX01xWW96QzN2VWtJMW5VYXEtZi1VTWYzYmUwcnVOQzNkVkQ0X19xMkJsMUxfMWdTd3UxbFVqZG1iS09oNTUxY1NPemxqVWpuZndrbTdkS1UzN3ZkWUdoOEFMVk9iZ1dOcXlvZEx5TFNLV2dVTTg1bmxNVC0?oc=5",
+      "published": "2026-12-22T05:06:00Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "MBody AI Ltd. (MBAI) Seasonal returns chart",
@@ -224,14 +224,6 @@
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
-      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -434,14 +426,6 @@
       "published": "2026-12-17T19:30:00Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T22:24:16Z"
-    },
-    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
@@ -464,6 +448,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
       "published": "2026-12-16T09:33:34Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
+      "published": "2026-12-16T08:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",
