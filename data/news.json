@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:44:57Z",
+  "updated": "2026-12-25T13:50:19Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -244,34 +244,10 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
-      "published": "2026-12-18T09:49:20Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Statsforvalteren: Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
       "source": "RA Stavanger",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
       "published": "2026-12-18T09:43:12Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Apollo endevender flyselskaper – lanserer suksessformel",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWEyN3l5MEQ0MTdON1RXYVhRaFY1QzRTanljRnpkNWhNWDRENWc3VlZOcHpVbDdyRkxnaVFTczFxNGxlUldWUTZtZ190ZkVXZU82Q1YxYUhvdWdqVG5OQmFlMFZ5dTlfeHpVVXRBNldMUnlJYnZXekVXUVpydkMxZFNCMWpTWjlnZmJnUmpIbm8yVWFicU5WbUFDRnJTT0pJVEYtVkRuaDZmb3ozWEZSbTgzRERfZm8?oc=5",
-      "published": "2026-12-18T08:51:21Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
-      "published": "2026-12-18T07:50:48Z"
     },
     {
       "ticker": "VAR.OL",
@@ -296,6 +272,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T16:48:05Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Kundene holder Aker BPs CCS-satsing tilbake",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tX2pxY0lKQU9Edkttc2xzMDE4dVRKejJwb2JBcURyQzJaQ09nWlA0NnE0dmlLVG1iaWU5TTBwUnNzRm92UFN0bEZuZFlMODExaGtCSGk4ejdqZ3YtU05zUW1zaEctTzQ2bTlqMQ?oc=5",
+      "published": "2026-12-17T12:55:02Z"
     },
     {
       "ticker": "STRO.OL",
@@ -452,6 +436,14 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
+      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
+      "published": "2026-12-14T10:13:02Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Proposed acquisition of Nordic Leisure Travel Group (NLTG): European Commission filing and consideration shares",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
@@ -471,14 +463,6 @@
       "title": "Børsopptur i Asia",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
