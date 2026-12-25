@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:45:29Z",
+  "updated": "2026-12-25T03:46:56Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -74,20 +74,20 @@
       "published": "2026-12-22T12:14:28Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Nordea fjerner bærekraftsvurdering i analysene",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kay10bVdNaUpPckJqbC1aQTFCUFhJaGt5VWVISDZoSWQ4bTVQdzE5b1laOWV4SXVpc1Z5Ym9DNHlNUnVUc2pyZnpYYmtpSk1sQzlDUUViVVUtTXdiNzNLM1cwN2REUQ?oc=5",
+      "published": "2026-12-22T06:20:37Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZHV4ZnZfdUFqcHdEcEdhdEZTTTI3NXhNNElnMEVZc1RmUnBHZjRsM2ZCN3NuY0pmaWNHcWxlTmh2QW9LTEw1UnV4ZnpGbXUtZ1oyWlFlcFFwU0ZkRFYyMHI3TTdWYUlJNEltRDU5WVpUclk?oc=5",
       "published": "2026-12-21T22:00:43Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
-      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -294,8 +294,8 @@
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
-      "published": "2026-12-16T15:50:02Z"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
+      "published": "2026-12-16T15:50:17Z"
     },
     {
       "ticker": "STRO.OL",
@@ -364,10 +364,10 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "StrongPoint ASA - Mandatory notification of trade - Private Placement",
+      "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0gzN2haRGE3VE5DeHpraHZtYVozRzhvTU9KR3FsZ0ZfVmozMW8tcHZsOVNVaTAycUVwZ085dXBwYTJJcDlwVWxlX3F0Nmkwb09CMkdqdTg3N0VVYjJSeVVwU1NPT2l3YzVoT29Lc083dVp4bTRGQUdDM1Y2MjVIcE1YYnoxODZTSzVzRVpRV2lZaDJ1RmdIbWJnek5USnI3b0gtSWQtVzduWFNXbGJQaUZvUVhKbmxGU1JucVJsUGN0LWpKdC0yeDN3dEZvLUhiYzRnU2VXY3BBRk5Cd1M4djBxSTFNX0R2Tm1n?oc=5",
-      "published": "2026-12-15T22:42:59Z"
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
+      "published": "2026-12-15T22:42:42Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -376,6 +376,14 @@
       "source": "Mynewsdesk",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3hXZnhFOUJRWW9fQ2JQQ0VUb25VWEFjWFBmdWloeEN4eHcxcngzZmgzR29aN2x2MXEyTTdGZWNPSFl6THhZU0tmeDdHdWJDc215eWFRcXZiM0pzVW5SbjlramFDS0xFZkE3NWdsVVJodG1za3ZPMVR5ak04azNnSURURmN6NS00NElKZUlIbmc2dnREMVh1NGRUcGZxLUU4aW0xTzg3Mm5NQ1JVazZVd3hvMTBhSWh5clJEeGxn?oc=5",
       "published": "2026-12-15T14:55:29Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Kjendisaksje sikrer millionavtale med PST",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2psSzdlTTE2MFRWYTJTS3BaRG5vZFRROWpqOEp0dldwSTNxUnpBd195cXVTSTk0Z2RKanNyLTlIMzFCNmRYZFQtX1RBcldXUWM1eV9EMVBXNWpMTlJtWnBYWTJndUpuM1VZOUQ5eDJlUTJPSVNOU2NCeC1DbXZ1R2dOOTlHdVI3bjY2NS1NdGtjWkgyUUNrZlRkSQ?oc=5",
+      "published": "2026-12-15T09:48:09Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -431,6 +439,14 @@
       "title": "Børsopptur i Asia",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Børsmilliardær Thomas Ramm satser på årelangt tapsprosjekt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2xFMEdjZmxsMkltenpPLUpYYW10NHhXWC1qZldUNmthRzlxaHF5OENoSlBnQXlfeTFpN2J5Z2RDMWtOWkMzQkRZQ29BajByM1JuUjVrck9HcDNMaXlZYUlMOFhZMDBOVW5yOEJNUW1IaHBUa19ZUXFHMVo3WXNoTU41S2NzUVlqcFc0YW1kN3VaOVRCYXEtamRkUzdDTUctY05oUkVMNkxBa2JpMkxOeTRFUmtLMWs?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
