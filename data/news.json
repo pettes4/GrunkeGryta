@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:40:14Z",
+  "updated": "2026-12-25T19:39:36Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -76,6 +76,14 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
+      "title": "Ny pengeinnsprøytning for Lunar",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbFlNaXhEZHVZaG1YWXNnTFU3bFE0S2VHUFJpdUN4YWctLW1fN2p3UlFKcHIyZVZtZDN0NHVIWnh6bmYxbHl0RTl2cUJ3LWZnOHVqeGlyUHFSNHE4eFNDdlBod3ByZw?oc=5",
+      "published": "2026-12-22T08:45:31Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
       "title": "– 50 års nedbetaling er feil svar på byggekrisen",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KR3NuTGpCUGRPLTAtUGdqazhDeHRBTnlRZzlCTzRGejZ0R3FRdVVweFh5Q1JPSjR1akdtSTBfWjF0ZC1VUWk1VWQyZWl6dE1qLWhCSUQyLXR2VThHWGFfdjlfQ2xjQQ?oc=5",
@@ -120,14 +128,6 @@
       "source": "Retailmagasinet",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1JPU1kxdTNISDJ2RU5za0kyN0dkR0pEaEFsRFhPanJsVGwxVTdGWGZQbFNTdTFlM29fWTU0UFh4UjNqM2N5NTAzd2xENmJzY09reVRBdExpQldzWVpYU18ydXlFM2R5THBwQWxGMkxUZGRwT3FYdndIV1E0eGNvam9VUnQ5S0ljNzBhRGZ2bzhMNGdCSXgxRF84aF96OEpZWG9MeEJkMll0NmxEbXFhcnl6MWo4S2FzT19YRUg2OG5zWndGRVBvenNhd2Q?oc=5",
       "published": "2026-12-21T12:12:43Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
-      "published": "2026-12-21T11:37:49Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
