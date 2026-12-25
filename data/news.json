@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:48:57Z",
+  "updated": "2026-12-25T06:56:58Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -56,14 +56,6 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGV6WlpOQ3VheGo4eURTNmw0WjRxS1BlZWN0WWtIeFBoT0REdXdRSWQ5NkJVaERzSmxiNTgyeHNhbG5xY204X05xbzFERXloUEdGOGxHTDBNRmxpZlU2WFBHTXAtcW9kc3MxWFFHNXZfNFBuVlVGV21mYXZfMWNDOVhGTHBTaUJVZ0dseWpYanpNX01DMTVjZXdYN1FwdTBudWVSSXRUTkwxV2NGU3c?oc=5",
       "published": "2026-12-23T06:13:00Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Afv-portföljen i maj: Bättre än index",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmVkOTNDVFc3ZjV2anpkbW5tV2w0dFBwQzNnUHExaUJBVkhhdDV1ZHBuc2YwbGtZbTV1OE1PNU5Jd3NmbE42ZFdzeUhEYWV1MXRnZGRSaDlnV3BQYkpVS1NOTk1UTFRkTFFLQUc4dVMtRUE1bFRtci0tXzkxSWQzbWdRbnQ2UHc?oc=5",
-      "published": "2026-12-22T19:12:18Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -258,14 +250,6 @@
       "published": "2026-12-18T08:51:21Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Nelly aktie 2026/2027: säljsignal – kurs och analys",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DaS04SVdQcUR1RWxCQVljWGljTmY5RFRnZnNoZ1YwMG12Rm5fM2ZtNlloMUVETFNSbnRpT3pON3ZmN1A5UTl1b2ppakhob2FK?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
@@ -362,12 +346,20 @@
       "published": "2026-12-16T07:00:01Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
+      "published": "2026-12-16T01:00:57Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "StrongPoint ASA - Mandatory notification of trade - Private Placement",
+      "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0gzN2haRGE3VE5DeHpraHZtYVozRzhvTU9KR3FsZ0ZfVmozMW8tcHZsOVNVaTAycUVwZ085dXBwYTJJcDlwVWxlX3F0Nmkwb09CMkdqdTg3N0VVYjJSeVVwU1NPT2l3YzVoT29Lc083dVp4bTRGQUdDM1Y2MjVIcE1YYnoxODZTSzVzRVpRV2lZaDJ1RmdIbWJnek5USnI3b0gtSWQtVzduWFNXbGJQaUZvUVhKbmxGU1JucVJsUGN0LWpKdC0yeDN3dEZvLUhiYzRnU2VXY3BBRk5Cd1M4djBxSTFNX0R2Tm1n?oc=5",
-      "published": "2026-12-15T22:42:59Z"
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
+      "published": "2026-12-15T22:42:42Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -399,6 +391,14 @@
       "title": "Egil Dahl inn i Kongsberg-aksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
+      "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
       "published": "2026-12-15T08:00:00Z"
     },
     {

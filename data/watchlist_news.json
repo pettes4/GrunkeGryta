@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:49:11Z",
+  "updated": "2026-12-25T06:57:11Z",
   "items": [
     {
       "ticker": "ASML",
@@ -138,6 +138,14 @@
       "published": "2026-12-23T06:13:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Japans regering presenterar rekordstor budget",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wZ0E3enNPaUpfWTBoRXNhTDBZTXFBb0Q2cUkwTkhDNWIxMEk1WjJlMUdrVnJ2M192QXZpUzNaVlJMRFBRYWc0OWJubW9Bbm9JRW96VGtvVXRCZ0owVUZUaHIyOFVMLVh5LWhLTw?oc=5",
+      "published": "2026-12-23T05:34:23Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ENDRA Life Sciences Inc. Market Cap – NASDAQ:NDRA",
@@ -152,14 +160,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2dDc2MzFOV3BGQWVfVkFKWS1TdTdjRzBUQnFPLWxSbEpOSjBQdG1LWWlCQ3FjSjVxbnhISWg4ZS0yOHN0RVFmWGVWcEs4YjlBMUd1VkwtUlZTbEF3bW1XUWdqX2MwcWpNdmkwZ1ZjbDdTRmNLdTk0?oc=5",
       "published": "2026-12-22T15:43:19Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Elpriset i Norden rasar",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ERW9HeFJVSUpCcTdmSWd5TldQdElpMmFPY1BYTlJyeEs4LWotYlM4YW52bkg2c0YyOG5lZ2R1UW9MdWtGMzV6QkNGRnJONDA?oc=5",
-      "published": "2026-12-22T13:40:34Z"
     },
     {
       "ticker": "BOL.ST",
@@ -440,6 +440,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
       "published": "2026-12-16T02:38:30Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDdGbjdwUlVVcldvb2VlcG52YmFYcWJqak5kN3dTX2VtUHg5NEs1NkZwMDZaT3NxOU5oRm1lOTZBVi1McDFaQVFoNkc5T0l5eFFLN1lZV3p2d0pqNlMzbks0Tl9mSnR2NHplNEY4Qk1mSXhPSDZWVjFMTlk3b3FPQkFNUkc3c3VzaEI3MjhyXy05WFhCRGFGVVJGM0dpRHBCeG4yTk04WWJvNjg?oc=5",
+      "published": "2026-12-16T01:00:57Z"
     },
     {
       "ticker": "AMBEA.ST",
