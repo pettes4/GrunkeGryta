@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:50:19Z",
+  "updated": "2026-12-25T14:42:14Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -42,6 +42,14 @@
       "published": "2026-12-23T06:57:15Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Analytiker spår Oslo Børs svakt opp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
+      "published": "2026-12-23T06:57:15Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Ryanair kutter alle Gardermoen-flyvninger fra slutten av mars neste år",
@@ -72,6 +80,14 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kay10bVdNaUpPckJqbC1aQTFCUFhJaGt5VWVISDZoSWQ4bTVQdzE5b1laOWV4SXVpc1Z5Ym9DNHlNUnVUc2pyZnpYYmtpSk1sQzlDUUViVVUtTXdiNzNLM1cwN2REUQ?oc=5",
       "published": "2026-12-22T06:20:37Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "– 50 års nedbetaling er feil svar på byggekrisen",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KR3NuTGpCUGRPLTAtUGdqazhDeHRBTnlRZzlCTzRGejZ0R3FRdVVweFh5Q1JPSjR1akdtSTBfWjF0ZC1VUWk1VWQyZWl6dE1qLWhCSUQyLXR2VThHWGFfdjlfQ2xjQQ?oc=5",
+      "published": "2026-12-22T05:42:30Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -160,14 +176,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T12:10:16Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T01:04:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -436,14 +444,6 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
-      "published": "2026-12-14T10:13:02Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
       "title": "Proposed acquisition of Nordic Leisure Travel Group (NLTG): European Commission filing and consideration shares",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
@@ -466,19 +466,19 @@
       "published": "2026-12-14T08:00:00Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Bred oppgang på Oslo Børs – Vend steg kraftig",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnJBcVY2eFF1NXZFQ3ROYjlxWXdrLWV2WnpJLXJOWXNLRjlNbTc1alhFVF9lR0hXeGhac0k1VDBaX2NxejlReUR5VUF6TTJScHhwcEhHd252aFh3Wjh5eFhQbVBIb3czNGNoWXFoZ1BHWmVMUGVwREtMMEszdWdWVUJ3UGNGSFJJMGxYckw3VjdPcDFLUUlFeQ?oc=5",
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
-      "title": "Julerally på Oslo Børs: Bjellesaufavoritt stiger etter oppdatering – tankaksjer mot strømmen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVRwcEtwMTlCeVk4NHFrVThYdUpULVpoLWtOZkV3Z2huY0xaX0w2WkVSb0tUbkN0alFTa09uYW1RaEdicGtZQnVsaTRDdjJURy10eElPQTIxWjQ4M1RPZjZ6cFk5b0t2dWF6ME16Y3ZLbkpOenVQU0JtMVkwQ2FuakdFVWROclRqX0hsVEhaZ3ZvVmVaZnYxUzJpRjV5djhIWU0wcm1lZnlaNlN0LVc1a3Nob0plSEtkbzBEYVVZRFMwUDBYYlMtY1ctMmhZS2t2MENxdGNMR2V1XzA?oc=5",
+      "title": "Bred oppgang på Oslo Børs – Vend steg kraftig",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnJBcVY2eFF1NXZFQ3ROYjlxWXdrLWV2WnpJLXJOWXNLRjlNbTc1alhFVF9lR0hXeGhac0k1VDBaX2NxejlReUR5VUF6TTJScHhwcEhHd252aFh3Wjh5eFhQbVBIb3czNGNoWXFoZ1BHWmVMUGVwREtMMEszdWdWVUJ3UGNGSFJJMGxYckw3VjdPcDFLUUlFeQ?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
