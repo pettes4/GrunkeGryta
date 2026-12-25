@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:39:36Z",
+  "updated": "2026-12-25T20:32:57Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -252,6 +252,14 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "Statsforvalteren: Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
       "source": "RA Stavanger",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
@@ -280,14 +288,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T16:48:05Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Kundene holder Aker BPs CCS-satsing tilbake",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tX2pxY0lKQU9Edkttc2xzMDE4dVRKejJwb2JBcURyQzJaQ09nWlA0NnE0dmlLVG1iaWU5TTBwUnNzRm92UFN0bEZuZFlMODExaGtCSGk4ejdqZ3YtU05zUW1zaEctTzQ2bTlqMQ?oc=5",
-      "published": "2026-12-17T12:55:02Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
