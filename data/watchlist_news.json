@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:02:36Z",
+  "updated": "2026-12-25T08:51:33Z",
   "items": [
     {
       "ticker": "ASML",
@@ -44,6 +44,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "What ASML (ENXTAM:ASML) Doubters Overlooked",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnh5UktTWXBVOHJFY1ZvaGNFZzdzaU1hYndnczhwOF9zWnlZcldUazVxWEFSanljWXVTaHo5N05jcXBoMG56aUZ4UFhBWkZBM21JQjRlNnRqOV9WQzJIVUoyX21XMWZmX3pkLUllRGRaZEZDSFdQLUJMX0swanNEWkpLUFpkU2h3ZlZwdk0tbFhGNy1NNDUzN2pvc1pmNWtKVXVtbUg5VS0wVERuXy1nVThzYWQ0Z3JHNFpPdWdn0gHDAUFVX3lxTE92Tm5GNldmNE5UMnUtTFBuZVpycDE0b3p2UWN2cFJlNzRBLUdiZXZ6ZnpwT1BFYVg2UUVfTUNvcDB5SXYyV2s0NzRpZ2pEQ0ZHVm5UbHNlbXVDUmZtOHpNdmhvRTJVMkFpb3AxUDFvdlVIX3hMdmYwX1FUQm5KMWVNcVBOeUZBUzJOYXhmcnl6UGtxcGZSVWgzdXg5YURWNlRNUTR1WmZaNVVCR3hCenhQczE0Y3dzTWVxeXRsbmVGcm54Yw?oc=5",
+      "published": "2026-12-24T10:11:09Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
@@ -80,14 +88,6 @@
       "source": "GuruFocus",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXlZaml6VndVRlBYbXF4MUk2WW90WmxSMWg1RDJPUVpqMG50blFzVUdDSkoweC14UU5NS0JzLWNuYWRBYUJ6NE91SldNMUxFWUp1eldCQkFuR2VsZ040clA4SXVfZVd6eXNPUUxuMDgzM0VlazZvTE45R1JxemptNW1Da2kxQ0JRbnJ3eGh0UTZmdw?oc=5",
       "published": "2026-12-24T01:31:44Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUJjNmRLZ05Xb0lYTkMwZ2NTeHAwTDU5SkJzTjR3aS11QUJVRTJnQ0RKdnZMWF91TXJCakxWV2ZFZHVLYlRsNzhueUJka0dpaGJZT2xhUGpJSGluR25uV19zdlFwZ3dnMUFIOS1NeDQ1MGlsZ25TQmdlQWtIeE5CbXNIbkN6VHFlN1BxVDBwLUhhZDdiaDkwSXFB?oc=5",
-      "published": "2026-12-23T23:32:01Z"
     },
     {
       "ticker": "KIT.OL",
@@ -180,6 +180,14 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Mest köpta och sålda aktier – vecka 51, 2026",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDlDdWQ2ZS05TlJlUDI3eEp0UER3alhyeHl6ek1FdkFCU0xNZzNkQ1BJRkZydnBMdml4WjNIZmNheXlKRUttMERKT2VSaUFIVG14ZGZTeWNRU1ZpUl8xUlphWWJ1YnhzcEhvTnFWTVMwa2ZKTjRTQ0J5NFRlZ1k2a1pROG1HU3pmdEJsc3UyWlk?oc=5",
+      "published": "2026-12-22T09:10:16Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "Veidekke går ned i Sveriges äldsta gruvområde",
       "source": "Branschaktuellt",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeW1YNUtVUVJkeFhRYXZya0p0UmxaYWY5N2NlTml1T2xpNjd6RnowZ1R6RlcxbmZaWm9oX0VhN08zUzBtX3dleDJnbTNHWldsTTM4WV9WVUlPWEtsRjlWemVaR1FFcTFBZGRGZlpnbWpXQmFxa2lfalhzd2JTZnJJYVpKWWRoV3BYZmNLZjA5bVcxa0todmhjNEhR?oc=5",
@@ -200,22 +208,6 @@
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamxlVFZWbkRFOGhsdXY1T0FycGVmRGVCeTF6MDZ2MlBUQUFidTJrTGpNZ1M2OTZBdDFsX3I1S21kdFVMa0pOV0FKUXNuSzdCU2V0Zml5OEN0UG15bnJTbFhwdGNtajlLSWxDWlFpRE5HOGtQLXA4ckctaFBOTHBzbkpCSmRSckh1SWd4Uk9yckhFcXdkRy1pY0NvNDI0WllmUlpaLWhzdkQ5VTVNN2ZoWg?oc=5",
       "published": "2026-12-22T06:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "– 50 års nedbetaling er feil svar på byggekrisen",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KR3NuTGpCUGRPLTAtUGdqazhDeHRBTnlRZzlCTzRGejZ0R3FRdVVweFh5Q1JPSjR1akdtSTBfWjF0ZC1VUWk1VWQyZWl6dE1qLWhCSUQyLXR2VThHWGFfdjlfQ2xjQQ?oc=5",
-      "published": "2026-12-22T05:42:30Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Viscaria tecknar långsiktigt leveransavtal med Boliden",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmhycnFOY284SUQwM25qZVNTWVRWX01xWW96QzN2VWtJMW5VYXEtZi1VTWYzYmUwcnVOQzNkVkQ0X19xMkJsMUxfMWdTd3UxbFVqZG1iS09oNTUxY1NPemxqVWpuZndrbTdkS1UzN3ZkWUdoOEFMVk9iZ1dOcXlvZEx5TFNLV2dVTTg1bmxNVC0?oc=5",
-      "published": "2026-12-22T05:06:00Z"
     },
     {
       "ticker": "NDRA",
@@ -312,6 +304,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T01:04:00Z"
     },
     {
       "ticker": "NDRA",
@@ -448,6 +448,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
       "published": "2026-12-16T13:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
+      "published": "2026-12-16T11:12:50Z"
     },
     {
       "ticker": "AMBEA.ST",

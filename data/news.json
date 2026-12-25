@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:02:22Z",
+  "updated": "2026-12-25T08:51:19Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -16,14 +16,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
       "published": "2026-12-23T16:39:20Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Scandinavian Enviros aktie handelsstoppas (FinWire Smallcap)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YbVFjc3lYaU1Ca3hlc0xKQWhqV21hQ0RRVnFCTjgyMV9pRXdxLXNnZy0ySWpseFVPMUZrRWthMDhwQTM5M18xVkxDX1VYWDVtWDdHcHdwakdJZGxlUjlj?oc=5",
-      "published": "2026-12-23T11:10:19Z"
     },
     {
       "ticker": "PROT.OL",
@@ -90,14 +82,6 @@
       "published": "2026-12-22T06:20:37Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "– 50 års nedbetaling er feil svar på byggekrisen",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KR3NuTGpCUGRPLTAtUGdqazhDeHRBTnlRZzlCTzRGejZ0R3FRdVVweFh5Q1JPSjR1akdtSTBfWjF0ZC1VUWk1VWQyZWl6dE1qLWhCSUQyLXR2VThHWGFfdjlfQ2xjQQ?oc=5",
-      "published": "2026-12-22T05:42:30Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -146,6 +130,14 @@
       "published": "2026-12-21T11:22:15Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Konsumentförtroendet i Turkiet 85,6 i december (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zeGdOa01xNzBFN2owcmQzYkVhcFhKZ2Z1ZGF3MDlxRTQwS3VueWpYS3lDUmN5eVV2LWxpeU12TERmMnpvTXdBdEtrc0ZNT0lNanVSYWFRRUVUVnl6RmJv?oc=5",
+      "published": "2026-12-21T08:56:41Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -176,6 +168,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T01:04:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -282,14 +282,6 @@
       "published": "2026-12-18T08:51:21Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Nelly aktie 2026/2027: säljsignal – kurs och analys",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DaS04SVdQcUR1RWxCQVljWGljTmY5RFRnZnNoZ1YwMG12Rm5fM2ZtNlloMUVETFNSbnRpT3pON3ZmN1A5UTl1b2ppakhob2FK?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
@@ -344,6 +336,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
       "published": "2026-12-16T11:22:32Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
+      "published": "2026-12-16T11:12:50Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -484,6 +484,14 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
+      "title": "Bred oppgang på Oslo Børs – Vend steg kraftig",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnJBcVY2eFF1NXZFQ3ROYjlxWXdrLWV2WnpJLXJOWXNLRjlNbTc1alhFVF9lR0hXeGhac0k1VDBaX2NxejlReUR5VUF6TTJScHhwcEhHd252aFh3Wjh5eFhQbVBIb3czNGNoWXFoZ1BHWmVMUGVwREtMMEszdWdWVUJ3UGNGSFJJMGxYckw3VjdPcDFLUUlFeQ?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
       "title": "Oslo Børs endte i grønt: Tank-smell på børsen",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnlqRFphOTYyZHZJd2NsYnR6cjNacWxvRDBwZ1k2eHhPcG1lRGxha1RMMjJmeWJrNHl5eDdQTzZpZTRTVFhrVDUwcWdZZUdxal9sNW9iY0IxZkRWRU9MUy1FQVlJeW9aMVBwMEV3bGVwdVBjYVBHMDNsclczemZsZFplQk4wWmItak5TdVRIZllpY0lKUW95UzRybHQ0eWM?oc=5",
@@ -520,14 +528,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUhtcXB2YUFJc196RXpldW5QTEtJVFEzN2ZZaTJFd2VRTVREMk5XX0FYeUllVW1XdWxsV2pPRk5fMjlnVlZZLUdaNG5PT2xncDhESlZWTUxMdmlOM0stcGRZazlkWDNHd3Bac05BbURDMG9VZnBjWm1LbUl6Snd1NWpCTjhONHNGeVp6Vk5vWEtHLTFyTU4xbjU2LVJJajgtT1VPZE04R2VwQQ?oc=5",
       "published": "2026-12-12T14:48:57Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec bygger nytt batteriprosjekt til 1,2 milliarder i Sør-Afrika",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2wwRGNEWkV2bnUySnpFa0NIVzNpSTl4dEF0Y3EwUGMteW9EU2xsbXpZS1pKeFNDbDJRRGRXcGg5ZGtVbThLTHlBaUpNRkIyeDNlTi1jdE9xS3JsNkRBZGdUQ0tkSkl2V0czWktKekxuVzNsNlZLMDFOeGxGdENsbzlfUFkzMkFRdmhoRXJ2eFQzNWJLWlFpTm9fNUQycDMzZTY5LUItY2F4SHJZMC1LenBENGpUSEExVFNGRA?oc=5",
-      "published": "2026-12-12T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
