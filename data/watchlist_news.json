@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:38:52Z",
+  "updated": "2026-12-26T09:32:17Z",
   "items": [
     {
       "ticker": "ASML",
@@ -24,6 +24,14 @@
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLWZtdUY0VTdZTVpXSVJodXAyek5EOXJ3Ym12ck5XcnVqTTdneTBEZHl1d0x3aHl4bTV6dTY1YV9JT0laMjlGZS1fckI1YXhnZGd6ODV2b0RvVXBleW0xNlk2Ynd4SE5ENEUxM1NjTVZ6aHNSOGNoRHJTc296Qy14SDhXblNHMWw5Q293VTRRYnBJcEJBRTJuMHBtb3pBM28yNWt3dmRlOWpyazVOYk1EUzBSR2FQNGd0YVRNWlVJOFUzRDB5?oc=5",
       "published": "2026-12-25T15:36:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+      "source": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
+      "published": "2026-12-25T10:20:34Z"
     },
     {
       "ticker": "ASML",
@@ -58,20 +66,20 @@
       "published": "2026-12-24T11:58:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
-      "published": "2026-12-24T10:09:48Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Nå skal skalldyrteknologien bli butikk",
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90V2lrWVNLLXJZSjdSREhjUVlyYzg0OGFxTFRTWFZWa3JrNUQ0MWg0MG5TQkhnMjhLMFRkREZYekJSYWFuQ1EwTGNPdklDU2RSVnhhMXBzbE83SUFCY1EwTnZuZUdGVFlaNjVJQ002cEJPUjcyLTdHRGRFaVljdw?oc=5",
       "published": "2026-12-24T08:58:01Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-24T08:32:21Z"
     },
     {
       "ticker": "SALME.OL",
@@ -226,14 +234,6 @@
       "published": "2026-12-22T05:06:00Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "MBody AI Ltd. (MBAI) Seasonal returns chart",
-      "source": "Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SNmZ5dEhPYlJ3cm1fNWdaYkgtWURfR25YbEd3TVhJMjFVa01mVTZOZzE3ZjY3MTNCZGc3V1gyellWS2p5c3REWkFsdEhCb1NFR2VsQ09OSW1pUlNkczRrTU1n?oc=5",
-      "published": "2026-12-21T21:39:45Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
@@ -248,6 +248,14 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnh0ZHl5Z2h6X1h3aVlMbVlhZEhONmhEMmZnX0pWcmVtbDNhbVVXVFNSSGcxSmE0X0U1SjVrdTl0VmVYNUdRczVNRHAtd0tpbE5HbmlHR2tFbnl0SU5IWG9QaTMzakhNT1J2M2RLSTNBa1Z6b0dPbkNGN001andzQVdfUWVFR0tITXlvYg?oc=5",
       "published": "2026-12-21T21:08:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -482,14 +490,6 @@
       "published": "2026-12-15T13:00:01Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Egil Dahl inn i Kongsberg-aksje",
@@ -511,14 +511,6 @@
       "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
