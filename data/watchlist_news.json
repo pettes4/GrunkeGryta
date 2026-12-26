@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:30:28Z",
+  "updated": "2026-12-26T00:47:53Z",
   "items": [
     {
       "ticker": "ASML",
@@ -68,10 +68,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
-      "published": "2026-12-24T10:09:48Z"
+      "title": "What ASML (ENXTAM:ASML) Doubters Overlooked",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnh5UktTWXBVOHJFY1ZvaGNFZzdzaU1hYndnczhwOF9zWnlZcldUazVxWEFSanljWXVTaHo5N05jcXBoMG56aUZ4UFhBWkZBM21JQjRlNnRqOV9WQzJIVUoyX21XMWZmX3pkLUllRGRaZEZDSFdQLUJMX0swanNEWkpLUFpkU2h3ZlZwdk0tbFhGNy1NNDUzN2pvc1pmNWtKVXVtbUg5VS0wVERuXy1nVThzYWQ0Z3JHNFpPdWdn0gHDAUFVX3lxTE92Tm5GNldmNE5UMnUtTFBuZVpycDE0b3p2UWN2cFJlNzRBLUdiZXZ6ZnpwT1BFYVg2UUVfTUNvcDB5SXYyV2s0NzRpZ2pEQ0ZHVm5UbHNlbXVDUmZtOHpNdmhvRTJVMkFpb3AxUDFvdlVIX3hMdmYwX1FUQm5KMWVNcVBOeUZBUzJOYXhmcnl6UGtxcGZSVWgzdXg5YURWNlRNUTR1WmZaNVVCR3hCenhQczE0Y3dzTWVxeXRsbmVGcm54Yw?oc=5",
+      "published": "2026-12-24T10:11:09Z"
     },
     {
       "ticker": "SALME.OL",
@@ -332,6 +332,14 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
+      "title": "DiaSorin S.p.A. (DSRLF) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U1VRRnFVT2lXVXhaS3M0UklteUFFdTJueEtnbVRJMkltcTNYZllvc252aUdoUnp1d3R0VTdId3prMzd1TzBGTjdYSmpyRk5rb0U0TTZGRlh3aEUyeEpNejY5dw?oc=5",
+      "published": "2026-12-18T21:15:02Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
       "title": "Verici Dx plc (VRCDF) Seasonal Returns Chart - Yahoo Finance",
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hTGpIQV8xejc1YVB3UUpKcUhOcG1RVGVkUzloRnh5TUV1U1VoWFhNRi1VR0JIbU5GUzdqOW9yMmNwYnFuTzdQQXRPSGh3UUZLUTdYYTROSjBET2E0RlVERFphbw?oc=5",
@@ -426,6 +434,14 @@
       "published": "2026-12-16T13:00:00Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Millionstøtte til nytt skytesenter",
+      "source": "agderposten.no",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWotN1FDU0J6SF96SVR4T3UtUUFLc1pmY3ZOQ0FkYjFESmVmVjVxa2dBc1Y4am5EcXRWbUhjLTRGYmpHUmw1VHVGV2hlYmMzV1doMnR6VThPR3lBTFMxYXBnRENsa2NzU0I1azk4V2lTNHZ5QUZsWUxOTlpSUU9IQWJuVE1Wdw?oc=5",
+      "published": "2026-12-16T12:52:14Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
@@ -488,14 +504,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Kuppforsøket (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVk1Ndm94aURqX1hhX3lNWS1UR09vR3dkeVVwU3FVUWRoakVxaHZIUzhpZTlldmhrSFlENmo1VXRVaVNYbU9tZnVCcFNpWmFQT0E2cnJZcHBfVXFFM1FDTWkydE1jdEdRVnRtN0Nvd3RUczFMR0VLWTZ5RDJBQnJKazBnWWpTNnluQzRuQWY4dFFwMDlQbGRMa2lTbmF0NDMzZ0s5T1BLU0FqWU0?oc=5",
-      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
