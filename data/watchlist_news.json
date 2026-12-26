@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:40:42Z",
+  "updated": "2026-12-26T13:40:50Z",
   "items": [
     {
       "ticker": "ASML",
@@ -72,6 +72,14 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90V2lrWVNLLXJZSjdSREhjUVlyYzg0OGFxTFRTWFZWa3JrNUQ0MWg0MG5TQkhnMjhLMFRkREZYekJSYWFuQ1EwTGNPdklDU2RSVnhhMXBzbE83SUFCY1EwTnZuZUdGVFlaNjVJQ002cEJPUjcyLTdHRGRFaVljdw?oc=5",
       "published": "2026-12-24T08:58:01Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-24T08:32:21Z"
     },
     {
       "ticker": "SALME.OL",
@@ -170,6 +178,14 @@
       "published": "2026-12-22T15:43:19Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "God julestemning på Oslo Børs:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
+      "published": "2026-12-22T15:30:16Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Boliden ska köpa hälften av produktionen från Viscariagruvan",
@@ -258,14 +274,6 @@
       "published": "2026-12-21T14:14:58Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Svenske Bank-ID utsatt for dataangrep",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taFFzV0VOS08teUZmYTkyS1V5QTl2WGZaZEljcEl0enJoU01yWE4xX0lURDJybnJoeVhZRHdKamUyQm82ek5aakJkOFlwRllzWU5aalg5LUI2R1QwYThtS2VOT3lYeW1BT2c?oc=5",
-      "published": "2026-12-21T14:03:15Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
@@ -280,6 +288,14 @@
       "source": "StockTitan",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEM1YWtUaFpGdElsZUxNRUd4MnVIMk00UDd4V0M0REVadndDaFJ2WVpsM2dRbVdzcllKLUtxb0pGRGg5dWZvQllsVWJ4U1hoYzRtaE9SSkxXdGYySy1rYlMzeTdIV2NteTBkX2JfNmJJSHF5elNUTS14VGNhY09CR0VGR0RZdXIySXNvc3pLUUh3OTlUeXNzUHhKUjRmZDJaRXpydlg2UzFMUkh4dzFYMnlJamp4aEpFMG9XYjRaSDM?oc=5",
       "published": "2026-12-21T13:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
+      "published": "2026-12-21T11:37:49Z"
     },
     {
       "ticker": "KIT.OL",
@@ -482,36 +498,12 @@
       "published": "2026-12-15T13:00:01Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Henter ny leder til selskapet",
-      "source": "LandbasedAQ.no",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmlkTDFBamc0Qkh0d2hLYU1tb04zSUxZZTIzYk9kbWFCSmctTy1LMUt0NUdLU05jZkMtbDFxQUsxenM5UzQ0NUZ3eUthWU5hd3VsSkcybW00anZkRTJVSFdiZHRJcGpqSG1vTnpXQkNoQXlxdlRkalVlWXpON2p1OTBwSHVjY2x2N2tta3REdWtpNC1ZcW01Y2xFOS0zd0Ft?oc=5",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Egil Dahl inn i Kongsberg-aksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
-      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
