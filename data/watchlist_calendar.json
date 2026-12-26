@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:29:28Z",
+  "updated": "2026-12-26T05:17:07Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -151,7 +151,7 @@
       "price_to_book": 5.2230287,
       "dividend_yield": 0.0073,
       "debt_to_equity": 35.525,
-      "target_price": 106.70132,
+      "target_price": 106.483734,
       "analysts": 6,
       "currency": "NOK",
       "financial_currency": "EUR"
@@ -179,7 +179,7 @@
       "price_to_book": 2.3286712,
       "dividend_yield": 0.0,
       "debt_to_equity": 125.937,
-      "target_price": 3.1038437,
+      "target_price": 3.10725,
       "analysts": 2,
       "currency": "NOK",
       "financial_currency": "USD"
@@ -200,7 +200,7 @@
     },
     "ASML": {
       "market_cap": 518209568768,
-      "pe": 33.454594,
+      "pe": 33.084156,
       "forward_pe": 20.987112,
       "ev_ebitda": 1767.846,
       "ebitda": 16181000192,
@@ -209,7 +209,7 @@
       "price_to_book": 1154.4879,
       "dividend_yield": 0.0069,
       "debt_to_equity": 8.897,
-      "target_price": 1969.9797,
+      "target_price": 1969.895,
       "analysts": 16,
       "currency": "USD",
       "financial_currency": "EUR"
@@ -240,7 +240,7 @@
       "price_to_book": 4.1487727,
       "dividend_yield": 0.0,
       "debt_to_equity": 11.309,
-      "target_price": 20.114695,
+      "target_price": 20.13677,
       "analysts": 11,
       "currency": "NOK",
       "financial_currency": "USD"

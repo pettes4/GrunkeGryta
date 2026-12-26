@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:29:21Z",
+  "updated": "2026-12-26T05:17:01Z",
   "events": [
     {
       "ticker": "DFENS.OL",
@@ -146,7 +146,7 @@
       "price_to_book": 19.340818,
       "dividend_yield": 0.0112,
       "debt_to_equity": 35.904,
-      "target_price": 208.35365,
+      "target_price": 208.49602,
       "analysts": 8,
       "currency": "SEK",
       "financial_currency": "EUR"
@@ -282,7 +282,7 @@
       "price_to_book": 21.227732,
       "dividend_yield": 0.0088,
       "debt_to_equity": 18.287,
-      "target_price": 73.48243,
+      "target_price": 73.56308,
       "analysts": 3,
       "currency": "NOK",
       "financial_currency": "USD"
@@ -313,7 +313,7 @@
       "price_to_book": 74.68326,
       "dividend_yield": 0.1242,
       "debt_to_equity": 422.607,
-      "target_price": 54.636387,
+      "target_price": 54.69635,
       "analysts": 16,
       "currency": "NOK",
       "financial_currency": "USD"
