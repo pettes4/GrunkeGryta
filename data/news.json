@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:42:18Z",
+  "updated": "2026-12-26T03:39:58Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -160,6 +160,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlSWUpWVTBpN3JoeUY2LVJMVVhfbHBrZktKS0NYbXI5Tm5La0thQjdKZ09wWWgwaW83ejNTUHFJZEFCVkZ0YXYwUlBtRm5jclJWWlFxNzRQb0xjTWo3djFpdmVRNE01U0djRjRfQXM2b1Y0clRuTFI4T3psdDgxelhhNXZWT3ZEMVRRTXVYbUV5SGZkRnlpWmdxa0F4X0FyWjR0ajlXb0QyMmc3NHVyTHVCMlB1R0ppLWRIOXo5NE5hNFk?oc=5",
       "published": "2026-12-20T13:03:50Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Live teknisk analys av Asmodee Group AB (publ)-aktien (ASMDEE-B/SEK)",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
+      "published": "2026-12-20T12:57:57Z"
     },
     {
       "ticker": "PARB.OL",
@@ -460,17 +468,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Børsopptur i Asia",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "title": "Børsopptur i Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {

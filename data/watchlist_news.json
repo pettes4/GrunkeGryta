@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:42:31Z",
+  "updated": "2026-12-26T03:40:11Z",
   "items": [
     {
       "ticker": "ASML",
@@ -426,14 +426,6 @@
       "published": "2026-12-16T13:00:00Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Millionstøtte til nytt skytesenter",
-      "source": "agderposten.no",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWotN1FDU0J6SF96SVR4T3UtUUFLc1pmY3ZOQ0FkYjFESmVmVjVxa2dBc1Y4am5EcXRWbUhjLTRGYmpHUmw1VHVGV2hlYmMzV1doMnR6VThPR3lBTFMxYXBnRENsa2NzU0I1azk4V2lTNHZ5QUZsWUxOTlpSUU9IQWJuVE1Wdw?oc=5",
-      "published": "2026-12-16T12:52:14Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
@@ -498,11 +490,11 @@
       "published": "2026-12-15T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Kuppforsøket (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVk1Ndm94aURqX1hhX3lNWS1UR09vR3dkeVVwU3FVUWRoakVxaHZIUzhpZTlldmhrSFlENmo1VXRVaVNYbU9tZnVCcFNpWmFQT0E2cnJZcHBfVXFFM1FDTWkydE1jdEdRVnRtN0Nvd3RUczFMR0VLWTZ5RDJBQnJKazBnWWpTNnluQzRuQWY4dFFwMDlQbGRMa2lTbmF0NDMzZ0s5T1BLU0FqWU0?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -511,6 +503,14 @@
       "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Børsopptur i Asia",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
