@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:32:55Z",
+  "updated": "2026-12-26T20:28:49Z",
   "items": [
     {
       "ticker": "ASML",
@@ -450,6 +450,14 @@
       "published": "2026-12-16T08:00:00Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
@@ -492,9 +500,9 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "title": "Børsopptur i Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
