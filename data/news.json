@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:36:46Z",
+  "updated": "2026-12-26T06:45:22Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -218,6 +218,14 @@
       "published": "2026-12-18T11:48:55Z"
     },
     {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
+      "published": "2026-12-18T11:21:14Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
@@ -284,18 +292,18 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Fredly er ute av Vår Energi",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
-      "published": "2026-12-17T16:48:05Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Kundene holder Aker BPs CCS-satsing tilbake",
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tX2pxY0lKQU9Edkttc2xzMDE4dVRKejJwb2JBcURyQzJaQ09nWlA0NnE0dmlLVG1iaWU5TTBwUnNzRm92UFN0bEZuZFlMODExaGtCSGk4ejdqZ3YtU05zUW1zaEctTzQ2bTlqMQ?oc=5",
       "published": "2026-12-17T12:55:02Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi ASA: Notification of trade by primary insider",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
+      "published": "2026-12-17T10:19:03Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -310,8 +318,8 @@
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
-      "published": "2026-12-16T15:50:17Z"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
+      "published": "2026-12-16T15:50:02Z"
     },
     {
       "ticker": "STRO.OL",
@@ -448,6 +456,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
       "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
+      "source": "Forsvarsmateriell",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnSDJ0ZTBrcG5IbVpxSk11ZUt6aF9TcjZ0ZDRVT2hIZ01DZWZiZHlqaHNFMU12SmdqRFZlSDZmLWVDTVdQd0hITGwwTVhnbS1ydTlpWHowUUIxSjVGaGRfamtuTDF1VVdldVE3ZjJFMmdLSXMtenhhbEhCcEdsdEVlSTQwcWFPQy1GeERoQnk5VmNZeE9pN25GWjdBSzBLMXhSQ3hXZmxpc1NOWXc?oc=5",
+      "published": "2026-12-14T17:26:52Z"
     },
     {
       "ticker": "NAS.OL",
