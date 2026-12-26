@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:34:10Z",
+  "updated": "2026-12-26T19:32:55Z",
   "items": [
     {
       "ticker": "ASML",
@@ -16,6 +16,14 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFp6dXNRSzdyOUdlUU04VGpLY1otazRHeDR2LTRwUFVmZFNIVHZ5U2FZNmNCNUJxLXUzMmFpMVIzYmhmVDRtY0lsSTNVME5sRnpNdEtOc2ZxYWZVUkFRcFVYR2Nzd0dCZjhuc0pyY3UyeU5tNmNzQ05rUlU2RmdTX0hiWVBORFRJejF3ZEVjenNlcjRJYTFOS2UyWU5ZSGY4RWUzOFdwc0VTQVk5a2RKS3NUemNMWE1iZUFkM292NXJaVXVMTml1MXh1NTNORHZTOGFkTkNtQXfSAd4BQVVfeXFMTTFHTW0zWHdLRnhsSjRPVWxuWUl5Wi16a0lMd1A0dksxVUhPcW8xZjAwaDNSSVVlOE9ycm1sblYxN29XTFp6cnNIRnZPaDJkOTVyZzRMXzAyT2x1MkkwcVRRbU5yeUZUT0NaM2JLN2hvVjhEb1J3bXVNNjU1YlduaHZCU2JKM18wb0MyWlpzTklzekFWOFFtbjNSd05Nc2ZvQmVJMHZOd3lZTlpHYjlFRkQ2VjhkRWJOczY2QnVaRkxvLWlQdXRGWVp0WnBocGNxM2JLblNyR3U2R191Znln?oc=5",
       "published": "2026-12-25T18:09:55Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
+      "published": "2026-12-25T17:09:10Z"
     },
     {
       "ticker": "ASML",
@@ -192,14 +200,6 @@
       "source": "METALLERochGRUVOR.se",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWU5zUW9mUXowWVMyc0drTkNTT0ZjdHNsWXFnMjJNTzZkVnQ3ZWR0MU4zemFCeWhzVXRtdy1VbnA5RkxKdjZSZFl2SGRqRkN3LW1kWFA2dW12RFdJdUhSSk1NejZVbEFkeHFKVU5mOWF6M0hwNlkwdWVHNjVMM21yLVhLUGhyeWJweGpNbUlCU2lPcGoyNms0alNqZlpKandPcF9WZGlkdFdCZ19F?oc=5",
       "published": "2026-12-22T10:59:46Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Mest köpta och sålda aktier – vecka 51, 2026",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUlMOWhNWWw1NnpzTE01YzJEdDhORlBCeUJ5VG9TMElqWGVTTFVHSkk4eHFIR2luUHMxMF9GT3g2N2RSdEFZMHI5QzZEY0MyTVBsMEhXeTNoMWVObXRydXNWMHVJZWFrLXJVcTlMbkhyT2RaXzgtUVVhZW5DSU9sVnRqZkIwb0dEN0EwdGJuRUFudi15bE9uVThrdw?oc=5",
-      "published": "2026-12-22T09:05:10Z"
     },
     {
       "ticker": "PARB.OL",
@@ -492,13 +492,11 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
-  "errors": [
-    "4ZT0.SG: <urlopen error _ssl.c:994: The handshake operation timed out> (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
