@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:42:09Z",
+  "updated": "2026-12-26T05:36:46Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -146,20 +146,20 @@
       "published": "2026-12-21T08:56:41Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Nelly: Upplagt för revansch",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaWRnRmt3UmZ3azNJSkR2cE95ZGdFSnRpUDBaNGM5WWZYbFRQT3dSU0lGN0pfMUt6Y1d2WWVTOWNlSUp3akR4YmRNUkJoMGMxTTc1ZC05TWpVSGVpTER2UHVHNHNwdUdUMTR5SlFvUU1GMEEwLVE?oc=5",
-      "published": "2026-12-21T08:13:47Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "JP Morgan shortkonge på Oslo Børs: Vedder hardt mot norske milliardærer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlSWUpWVTBpN3JoeUY2LVJMVVhfbHBrZktKS0NYbXI5Tm5La0thQjdKZ09wWWgwaW83ejNTUHFJZEFCVkZ0YXYwUlBtRm5jclJWWlFxNzRQb0xjTWo3djFpdmVRNE01U0djRjRfQXM2b1Y0clRuTFI4T3psdDgxelhhNXZWT3ZEMVRRTXVYbUV5SGZkRnlpWmdxa0F4X0FyWjR0ajlXb0QyMmc3NHVyTHVCMlB1R0ppLWRIOXo5NE5hNFk?oc=5",
       "published": "2026-12-20T13:03:50Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Live teknisk analys av Asmodee Group AB (publ)-aktien (ASMDEE-B/SEK)",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
+      "published": "2026-12-20T12:57:57Z"
     },
     {
       "ticker": "PARB.OL",
@@ -200,6 +200,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
       "published": "2026-12-18T12:37:26Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Nelly: Mjukt paket med hård rabatt",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MclVHaDNvSWFnRDFsQ0JxbjQ4T3RNYTdHY3ZFcWxfLUFkSjlJM1dIMklONkE5Y2JoLXFQdU1rZmMyandrRVNlNnJRRXpxcW02UzVzNWtLbV9US2V1U0xMb0lSeGQ3cm1nZm12UGh1cEt5dU1pU1E0aw?oc=5",
+      "published": "2026-12-18T12:01:50Z"
     },
     {
       "ticker": "VAR.OL",
@@ -302,8 +310,8 @@
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
-      "published": "2026-12-16T15:50:02Z"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
+      "published": "2026-12-16T15:50:17Z"
     },
     {
       "ticker": "STRO.OL",
@@ -370,6 +378,14 @@
       "published": "2026-12-16T07:17:59Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA: Ex. right to participate in the conditional subsequent repair offering today",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY01SNXBSVXd6YVBTZ2loX1pXRG9taGlDaXYyanpRVEJtZWlVaEYtb1FnX2FpQldGUUI3dDB5a0lQYl9BTXVTOHM0VVM2RnFTWll1OUdxS1VUdW1zWnZZNzY3a2hEZVM5ZlJKVW81dVczMGgyVWhPbTk1R0pNdWowaE1neHVucjNYS1pIQzhFUmJNam1TbmtOc0h0U0E3Qks2ZllUVWlIU1hzY1VBMXNOSTJMN3U4LUNTWkduYmppcDh3SWZDN2hZcFMxRXcyMkFrM2dtd01nRUZaa3h5bWtfdnlKSTBRcDUxMXhqaTFZSXpBSEg5U0lYRnBESG5Wemw3eTlzdzVkTnZxZXV0a19v?oc=5",
+      "published": "2026-12-16T07:00:01Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Fjord Defence Group ASA - Scanfiber Composites secures contracts worth NOK 54 million for advanced ballistic protection from major European OEM",
@@ -431,14 +447,6 @@
       "title": "Aksjen er nær tidoblet – har kjøpt for én milliard",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNfYzJMLUhmM2Riaklpb1RPT0xBRHlSVkpkOHk1c25nMWhzVW1FcU1UdzdmRHVGLTZBNThZMnlvVVc2VnBoT2pKSkY0UE9qQmhTZEVzOUFJLVdkMzRuZFRvbnVnYkY2Z3EwTXlRNHdHTTV1bVp6di1TYU8wSmNXR3FHYW9pcWpxbzg3TXVUOUpuY0lJMzFpWEZoYlRSSUNwcURRS193?oc=5",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Strongpoint vil hente 100 millioner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOXy1hXzc1dndKUEh5M3pyWkJReTVGNnpCX3MyOWxkMW5HSWhqbjVKU0g4ZmR6MUk0WXlqaDFYcGNzd2w0bXA5eEV3STg1R2lEMFMwOTNBbVR0Nm5kaS1pY1RWSWlIVHRZMXgwYjhaMWNSQlc0WW10NUpVUk9GOURLSnQ3c0VnOV9wS3o3WnRsM1hBc3FvU3h3?oc=5",
       "published": "2026-12-15T08:00:00Z"
     },
     {

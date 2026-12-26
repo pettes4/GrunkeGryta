@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:42:23Z",
+  "updated": "2026-12-26T05:36:59Z",
   "items": [
     {
       "ticker": "ASML",
@@ -68,10 +68,10 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
-      "published": "2026-12-24T10:09:48Z"
+      "title": "ASML's 23% China Exposure Rides on Trump's Chip Bill Call",
+      "source": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlZ4Q0syWUdtbmxuQ3d6d1FPX2VYUHI5cmJvcnJLV1lKVTR1aDJsY2xYakhPODhkLUlSN1p1WHJsSEVkZDk4eWZ4cGxiekhCUE9OOTZSZHBlQXo5YjRSNHFxZTJpUWZBdlJjSE0tVGlpUTlWUjNOOC1aQUZTMmthNlBjRnFwSm9yZ1d1MUZIcnd3ODlzSHd2RnZOaWpsRDdXUWRHaHMxU09WRTE0WHc?oc=5",
+      "published": "2026-12-24T11:15:00Z"
     },
     {
       "ticker": "SALME.OL",
@@ -154,14 +154,6 @@
       "published": "2026-12-23T06:13:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Japans regering presenterar rekordstor budget",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wZ0E3enNPaUpfWTBoRXNhTDBZTXFBb0Q2cUkwTkhDNWIxMEk1WjJlMUdrVnJ2M192QXZpUzNaVlJMRFBRYWc0OWJubW9Bbm9JRW96VGtvVXRCZ0owVUZUaHIyOFVMLVh5LWhLTw?oc=5",
-      "published": "2026-12-23T05:34:23Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ENDRA Life Sciences Inc. Market Cap – NASDAQ:NDRA",
@@ -184,6 +176,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
       "published": "2026-12-22T15:30:16Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oslo Børs stiger pent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
+      "published": "2026-12-22T12:27:58Z"
     },
     {
       "ticker": "BOL.ST",
@@ -248,6 +248,14 @@
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Viscaria tecknar avtal med Boliden",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnh0ZHl5Z2h6X1h3aVlMbVlhZEhONmhEMmZnX0pWcmVtbDNhbVVXVFNSSGcxSmE0X0U1SjVrdTl0VmVYNUdRczVNRHAtd0tpbE5HbmlHR2tFbnl0SU5IWG9QaTMzakhNT1J2M2RLSTNBa1Z6b0dPbkNGN001andzQVdfUWVFR0tITXlvYg?oc=5",
+      "published": "2026-12-21T21:08:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -328,6 +336,14 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "DiaSorin S.p.A. (DSRLF) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U1VRRnFVT2lXVXhaS3M0UklteUFFdTJueEtnbVRJMkltcTNYZllvc252aUdoUnp1d3R0VTdId3prMzd1TzBGTjdYSmpyRk5rb0U0TTZGRlh3aEUyeEpNejY5dw?oc=5",
+      "published": "2026-12-18T21:15:02Z"
     },
     {
       "ticker": "NDRA",
@@ -424,14 +440,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
       "published": "2026-12-16T13:00:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Millionstøtte til nytt skytesenter",
-      "source": "agderposten.no",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWotN1FDU0J6SF96SVR4T3UtUUFLc1pmY3ZOQ0FkYjFESmVmVjVxa2dBc1Y4am5EcXRWbUhjLTRGYmpHUmw1VHVGV2hlYmMzV1doMnR6VThPR3lBTFMxYXBnRENsa2NzU0I1azk4V2lTNHZ5QUZsWUxOTlpSUU9IQWJuVE1Wdw?oc=5",
-      "published": "2026-12-16T12:52:14Z"
     },
     {
       "ticker": "KMAR.OL",
