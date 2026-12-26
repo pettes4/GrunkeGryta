@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-26T10:29:30Z",
+  "updated": "2026-12-26T11:27:25Z",
   "items": [
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Har gitt 100 prosent avkastning: – Aksjen skal videre opp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFhaa0FFenVtSThkMEJaaU1zWWJORGVKempTNEhGUnB4Rm9IMElSalpDLU02TnJYVFlodlozN0Z4Wi04TFkza1pjeTZrbmFJT0tMVHM1aDVvbTZadDE5bHhnYlk3TVpvakxrQVN2OEhjQ3JwaUVDUGc1U2ozellxXzhWSlhVMlJ5Rl9CcXk2WHdybHR5Y2ZFbkxtTzRmLVVFZnM4SXdRVGs4blJ1?oc=5",
+      "published": "2026-12-26T10:57:37Z"
+    },
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
@@ -48,14 +56,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zYnJhaXlEc2NhQ2l4RmVOOGFkM3djdDRKTl9tMlFoYUpQM3hZRHZvMnBxM3JZZVVrdkRJcVB3MF90aDU1RmlqTGFqeVJrX1FuVGQ3YjJ0ck1VWUc0d0l6LUVLN3RtU1NvZ2dn?oc=5",
       "published": "2026-12-23T07:40:13Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Analytiker spår Oslo Børs svakt opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
-      "published": "2026-12-23T06:57:15Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -162,14 +162,6 @@
       "published": "2026-12-20T13:03:50Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Live teknisk analys av Asmodee Group AB (publ)-aktien (ASMDEE-B/SEK)",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NDVEbU81RGZpYjF3azlpUVNJRkpqOWVKUW9OQ0ZVZFByaUNrdlpjNERLME50SzJTb1dHSW12RGY3VmR4VTBnRi1KelJMVHBBVjJ2UDRqTlFTeW9ZUG4zQWxJZTNXRU1oTnMtd0U0QklfbkZmWWNyeA?oc=5",
-      "published": "2026-12-20T12:57:57Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed vil slå boligprosjekt konkurs",
@@ -216,14 +208,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
       "published": "2026-12-18T11:48:55Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
-      "published": "2026-12-18T11:21:14Z"
     },
     {
       "ticker": "VAR.OL",
@@ -322,6 +306,14 @@
       "published": "2026-12-17T08:00:00Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Flagging Fjord Defence Group - DNB AM",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
+      "published": "2026-12-17T07:19:41Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
@@ -346,14 +338,6 @@
       "published": "2026-12-16T11:12:50Z"
     },
     {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Sverre Bjerkeli med milliongevinst på få uker: – Vi kjøpte på latterlig lave priser",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGtjZm9YM25RUWZHMlRvZGJ4RHNQdU1jTVZhUGtrRWZHZlo0NHJGdVY4S0Fwczh4RHZCOGkydVEydkR3dnBMOXlpYUFlOEZxM0o2cWZ0N0E3NzRHN3Y3Wkx3elExUUxaa3l2QkNTLVNnVnFNWWtSUnd4VEpwVDFHYVc0alp1bnBtZlN4bEdhNVpsZ09LTm55eVV4Y3lud1dFLUtXVndxVmJsSFNXTWtxVjhzVEdZWDE2TDZlTzFtc2hucEFCVE91M25lM0dXeDQ?oc=5",
-      "published": "2026-12-16T10:17:39Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
@@ -367,6 +351,14 @@
       "title": "Investtech-analyse: Kjøp disse tre forsvarsaksjene",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFctU21XNkJ3UFVrWWlQYl9NQUNOZ0dxTkhITFFVeHRJeGNXaVVuMXdLdkJYTi1vd25YeVA1WVRSQ0VRZ3JnQllZNmJoTHBWZTZ3cGdDa21feV8xUUR3QWV2NjVmNnBwU1JoSEQ0eXp2aGl4ZVVwQzJRcWVZUkVWTWNtdV9QajdWY0tEUFZxUEhYSU5H?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Sverre Bjerkeli med milliongevinst på få uker: – Vi kjøpte på latterlig lave priser",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGtjZm9YM25RUWZHMlRvZGJ4RHNQdU1jTVZhUGtrRWZHZlo0NHJGdVY4S0Fwczh4RHZCOGkydVEydkR3dnBMOXlpYUFlOEZxM0o2cWZ0N0E3NzRHN3Y3Wkx3elExUUxaa3l2QkNTLVNnVnFNWWtSUnd4VEpwVDFHYVc0alp1bnBtZlN4bEdhNVpsZ09LTm55eVV4Y3lud1dFLUtXVndxVmJsSFNXTWtxVjhzVEdZWDE2TDZlTzFtc2hucEFCVE91M25lM0dXeDQ?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
@@ -484,17 +476,25 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
+      "title": "Børsopptur i Asia",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
       "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Børsopptur i Asia",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -503,14 +503,6 @@
       "title": "Bred oppgang på Oslo Børs – Vend steg kraftig",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnJBcVY2eFF1NXZFQ3ROYjlxWXdrLWV2WnpJLXJOWXNLRjlNbTc1alhFVF9lR0hXeGhac0k1VDBaX2NxejlReUR5VUF6TTJScHhwcEhHd252aFh3Wjh5eFhQbVBIb3czNGNoWXFoZ1BHWmVMUGVwREtMMEszdWdWVUJ3UGNGSFJJMGxYckw3VjdPcDFLUUlFeQ?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Julerally på Oslo Børs: Bjellesaufavoritt stiger etter oppdatering – tankaksjer mot strømmen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVRwcEtwMTlCeVk4NHFrVThYdUpULVpoLWtOZkV3Z2huY0xaX0w2WkVSb0tUbkN0alFTa09uYW1RaEdicGtZQnVsaTRDdjJURy10eElPQTIxWjQ4M1RPZjZ6cFk5b0t2dWF6ME16Y3ZLbkpOenVQU0JtMVkwQ2FuakdFVWROclRqX0hsVEhaZ3ZvVmVaZnYxUzJpRjV5djhIWU0wcm1lZnlaNlN0LVc1a3Nob0plSEtkbzBEYVVZRFMwUDBYYlMtY1ctMmhZS2t2MENxdGNMR2V1XzA?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
