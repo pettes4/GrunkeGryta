@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:52:22Z",
+  "updated": "2026-12-26T02:42:31Z",
   "items": [
     {
       "ticker": "ASML",
@@ -332,10 +332,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "DiaSorin S.p.A. (DSRLF) Seasonal returns chart",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U1VRRnFVT2lXVXhaS3M0UklteUFFdTJueEtnbVRJMkltcTNYZllvc252aUdoUnp1d3R0VTdId3prMzd1TzBGTjdYSmpyRk5rb0U0TTZGRlh3aEUyeEpNejY5dw?oc=5",
-      "published": "2026-12-18T21:15:02Z"
+      "title": "Verici Dx plc (VRCDF) Seasonal Returns Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hTGpIQV8xejc1YVB3UUpKcUhOcG1RVGVkUzloRnh5TUV1U1VoWFhNRi1VR0JIbU5GUzdqOW9yMmNwYnFuTzdQQXRPSGh3UUZLUTdYYTROSjBET2E0RlVERFphbw?oc=5",
+      "published": "2026-12-18T21:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -418,14 +418,6 @@
       "published": "2026-12-17T08:00:00Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T22:24:16Z"
-    },
-    {
       "ticker": "AUTO.OL",
       "name": "AutoStore Holdings Ltd.",
       "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
@@ -456,6 +448,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
       "published": "2026-12-16T09:33:34Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
+      "published": "2026-12-16T08:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -500,17 +500,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "title": "Børsopptur i Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
