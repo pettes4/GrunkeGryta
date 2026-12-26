@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:28:24Z",
+  "updated": "2026-12-26T22:28:36Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -32,14 +32,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
       "published": "2026-12-23T16:39:20Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
     },
     {
       "ticker": "PROT.OL",
@@ -104,14 +96,6 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbFlNaXhEZHVZaG1YWXNnTFU3bFE0S2VHUFJpdUN4YWctLW1fN2p3UlFKcHIyZVZtZDN0NHVIWnh6bmYxbHl0RTl2cUJ3LWZnOHVqeGlyUHFSNHE4eFNDdlBod3ByZw?oc=5",
       "published": "2026-12-22T08:45:31Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "– 50 års nedbetaling er feil svar på byggekrisen",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KR3NuTGpCUGRPLTAtUGdqazhDeHRBTnlRZzlCTzRGejZ0R3FRdVVweFh5Q1JPSjR1akdtSTBfWjF0ZC1VUWk1VWQyZWl6dE1qLWhCSUQyLXR2VThHWGFfdjlfQ2xjQQ?oc=5",
-      "published": "2026-12-22T05:42:30Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -306,6 +290,14 @@
       "published": "2026-12-17T12:55:02Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "PARB: Rentefastsettelse",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
+      "published": "2026-12-17T12:21:43Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Vår Energi ASA: Notification of trade by primary insider",
@@ -492,9 +484,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Børsopptur i Asia",
+      "title": "Kongsberg Maritime",
+      "source": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
