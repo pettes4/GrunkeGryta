@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-26T11:27:38Z",
+  "updated": "2026-12-26T12:40:42Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML)",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjNlTHBSc3pnb0ljNWNmMTN0akhnbUtmQVhPcnhqdG9lVjlLYjJHdHlBeUNsN25sVEVDYzZlRHBUSDFseENLUXB3b3Rsa3V6RlhQbXRoUDdDbUR6T3NERmE3S0Vqdm5JZFU4OGNrU3ZPNnBoNUNET2NXRkxZT1MwRzlNZGN0V3RpS19qcVd4T2RZdzhLYWFBYkVXREZSbV83UENxaFlDdw?oc=5",
+      "published": "2026-12-26T12:11:19Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -56,14 +64,6 @@
       "source": "Benzinga",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGJRaG14OTFWY0RpRi1qdl95eVhTREJFRmlpSU1NOWphcE12VDFGN3loZEdtTEVRQ093SkF2ckktYnhwVGEyaHozYkdSNHRGTkE1SzJxQkRfUm9vcXhUekdGdWk1SGVWSTFRMDVWWDJLa0FvYmVwUkF1MjM3ekRyMk1FMXhBTHNqNjRHLW10WkszTUY4WkNKMFliX04xVE84SV9takhjNHktM0EycTdxSy1QWXVabFFpUGdJ?oc=5",
       "published": "2026-12-24T15:45:17Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Warns U.S. Export Bill Could Spur Rival Chipmaking Technology",
-      "source": "Caixin Global",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOckdtbEVudHMyV2VFRkJDYWMzbWRJNHBZTl9yZDI3VUxUaktoUU9JaVRoNDFYcnZiZjVBOXdCRjBMZEZ1TUF2dU5IUmpuNC14QUU5bU5mRmV2Y0x5blh5eTBIRlJtWnpFTDJ0U3JNS1BsMkNkOVRnb2JHU1dpNEg3eTA0OThOUTAzc3Q1X2ZXanV5TWlCajk0UFFSM0FkbFMteHgxVjJ2WWd6SDBhOG1oczVXOEhCN09nUHdF?oc=5",
-      "published": "2026-12-24T11:58:00Z"
     },
     {
       "ticker": "SALME.OL",
@@ -168,22 +168,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2dDc2MzFOV3BGQWVfVkFKWS1TdTdjRzBUQnFPLWxSbEpOSjBQdG1LWWlCQ3FjSjVxbnhISWg4ZS0yOHN0RVFmWGVWcEs4YjlBMUd1VkwtUlZTbEF3bW1XUWdqX2MwcWpNdmkwZ1ZjbDdTRmNLdTk0?oc=5",
       "published": "2026-12-22T15:43:19Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "God julestemning på Oslo Børs:",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
-      "published": "2026-12-22T15:30:16Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oslo Børs stiger pent",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
-      "published": "2026-12-22T12:27:58Z"
     },
     {
       "ticker": "BOL.ST",
@@ -298,6 +282,14 @@
       "published": "2026-12-21T13:00:00Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Kongsberg-oppgang etter Pareto-rapport",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc093TU8tdjFpazRoQ3U0Z1hob2VDTmpRcFVhcVV3eEZ0bmQ2WXd0bjhKYWVfS2Rxd19va0syUHpyZUJhNXpGWjQtalNQQzFDbm1KeXA1T1dWWDdZMWEtdV8xWm1JTHlTcDliU1pFVmhoN0VuVTBXQ2ROWDZPWW9zZzJXT3VGY0txc29ROFFRaGs2cDhsbldz?oc=5",
+      "published": "2026-12-21T11:22:15Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Minister Sveçla: It's strange how a criminal with 136 criminal offenses is walking free",
@@ -328,6 +320,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
       "published": "2026-12-20T01:04:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ENDRA Life Sciences Inc. (NDRA) Earnings Date, Reports and Estimates",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DakNuNlc3SFFpcVVOUEtEWmx2ZlN5Vm1KdUVSVnByX1NSLXdkamY3V3RrY0VnVU5jVWZWLUswbFRDb2VUUGtyRlZTNXFPbUstR1pqUjA1bjY0a0dCTFdr?oc=5",
+      "published": "2026-12-19T16:38:12Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -480,6 +480,22 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFY4X0NaMjN0UXJQRzFVeDdENlItSVdqWjVBcUI3TDhqa0w1ZklOd2Z1c0xsTUY0Z3RxUUMwcEktMHVrM0JmZHliUmFlQ3Y4NXdIOE5jZzBLU09vMHBGanByZ25zWDdISmFPUkdOTnppYndhNmhDS2UyMmwyYzdVQ01RMEZnNVJqcHNFLXg2WmcwcERFVDMzUGJ6NzY1Ni1jSVdfQjFZWmd6SDFzM0hnSzNfNkk4V0dnLU14WUs3alVsdWc?oc=5",
       "published": "2026-12-15T13:00:01Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Henter ny leder til selskapet",
+      "source": "LandbasedAQ.no",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmlkTDFBamc0Qkh0d2hLYU1tb04zSUxZZTIzYk9kbWFCSmctTy1LMUt0NUdLU05jZkMtbDFxQUsxenM5UzQ0NUZ3eUthWU5hd3VsSkcybW00anZkRTJVSFdiZHRJcGpqSG1vTnpXQkNoQXlxdlRkalVlWXpON2p1OTBwSHVjY2x2N2tta3REdWtpNC1ZcW01Y2xFOS0zd0Ft?oc=5",
+      "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Egil Dahl inn i Kongsberg-aksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
+      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
