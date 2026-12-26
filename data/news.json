@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:50:14Z",
+  "updated": "2026-12-26T08:38:39Z",
   "items": [
     {
       "ticker": "PROT.OL",
@@ -476,17 +476,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Børsopptur i Asia",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "title": "Børsopptur i Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -503,6 +503,14 @@
       "title": "Bred oppgang på Oslo Børs – Vend steg kraftig",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnJBcVY2eFF1NXZFQ3ROYjlxWXdrLWV2WnpJLXJOWXNLRjlNbTc1alhFVF9lR0hXeGhac0k1VDBaX2NxejlReUR5VUF6TTJScHhwcEhHd252aFh3Wjh5eFhQbVBIb3czNGNoWXFoZ1BHWmVMUGVwREtMMEszdWdWVUJ3UGNGSFJJMGxYckw3VjdPcDFLUUlFeQ?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Julerally på Oslo Børs: Bjellesaufavoritt stiger etter oppdatering – tankaksjer mot strømmen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVRwcEtwMTlCeVk4NHFrVThYdUpULVpoLWtOZkV3Z2huY0xaX0w2WkVSb0tUbkN0alFTa09uYW1RaEdicGtZQnVsaTRDdjJURy10eElPQTIxWjQ4M1RPZjZ6cFk5b0t2dWF6ME16Y3ZLbkpOenVQU0JtMVkwQ2FuakdFVWROclRqX0hsVEhaZ3ZvVmVaZnYxUzJpRjV5djhIWU0wcm1lZnlaNlN0LVc1a3Nob0plSEtkbzBEYVVZRFMwUDBYYlMtY1ctMmhZS2t2MENxdGNMR2V1XzA?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -528,14 +536,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1k0cXlBcGowNzZiWjdUZGdBUTFCZHl2emVFVU0zZzEzaUZKeThlcURKOUFENk5ocU1oRVQ3ZEhYRmcyT2JFNGRfa3hkRGJPNW11VVdCaWM4cHJuNHNpMFZkeWhjODFHdmU1ZFlTZ1BkRGJ4NWVsVXhja3J3cnFYLXdBN2pXTE5XVFluWTRINlRjcTllcHFzbEZ1a3YtZ1ByNUo0U0N6M2s3Ujhxc05n?oc=5",
       "published": "2026-12-13T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Nytt milliardprosjekt for Scatec: – Et av de største i Afrika",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUhtcXB2YUFJc196RXpldW5QTEtJVFEzN2ZZaTJFd2VRTVREMk5XX0FYeUllVW1XdWxsV2pPRk5fMjlnVlZZLUdaNG5PT2xncDhESlZWTUxMdmlOM0stcGRZazlkWDNHd3Bac05BbURDMG9VZnBjWm1LbUl6Snd1NWpCTjhONHNGeVp6Vk5vWEtHLTFyTU4xbjU2LVJJajgtT1VPZE04R2VwQQ?oc=5",
-      "published": "2026-12-12T14:48:57Z"
     }
   ],
   "errors": []

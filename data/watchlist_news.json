@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:50:28Z",
+  "updated": "2026-12-26T08:38:52Z",
   "items": [
     {
       "ticker": "ASML",
@@ -32,14 +32,6 @@
       "source": "AlphaStreet",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzZPekJvOWdJV0lSME1nY2s1ei1CclJHTGVLUXZLZUoxT1JQcXVtOVhNSWhoOWZUUV9wT2V6TG5qUmNUdDZic0psS21RRFhpajhqYmxzUENRUlROa0dpTjlLdTFPUncyc29hRllWVlhyOV9adFRJeFBzSW9vOWJCZkptbE5NQjJualNlaFZuUEtHeHFlek5OaTR3cEdFTEh6V1HSAacBQVVfeXFMTVNnUEE4WElJb3FLdzN6aVNSMVlQNTdfdXBVS3V1Z3lWYW5iTkRWdl9XRE5OMDh2SzdfMHZyU1huQkRCT3otcmpKcEdueVpSOW1DdjI4M3NUODRaQ3kxTGdSTjBhMG5EMGZDd28zUU5YdmxZQUxBQVlKRVB4M0c0TUxkMVh6NWNPRVBuSWJRdFNiZ3ZpSXA1NVlGQmZIRkZBRlVubUJCRlE?oc=5",
       "published": "2026-12-24T19:47:58Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "MBody AI Ltd. (MBAI) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yOTJEaDhpcTUwd1JFYk9SZ2huZmNtTDJMTlBMUGh1MDk0RU8xb0JNd21GeFhGOGk5VTRMRTBCSnNicTNlUFFFV1VZQ195d0wwTklISjhsZGlnUHdYWDE1S2Zn?oc=5",
-      "published": "2026-12-24T17:48:38Z"
     },
     {
       "ticker": "ASML",
@@ -404,17 +396,17 @@
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
-      "title": "Demografisk trend talar för bolaget – vi säger köp",
-      "source": "Privata Affärer",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
+      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
+      "title": "Demografisk trend talar för bolaget – vi säger köp",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
@@ -474,6 +466,14 @@
       "published": "2026-12-16T02:38:30Z"
     },
     {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Alcur satsar på sport – tar in New Wave och Dormy",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHhiV0ZqR1ppNm9PWUgwaHkyWVFDVU5QVmRVbDB3SmRwa0l5RU4ybnpKY1RaMGNnNzZTaWhDckd0UDFlVFNYSGliY3pzT21IcUo1cmc5dzRyYk9ZcVN2bkkxSUJmQ21GU2NvR0lkYXJwc2c4QVk0THhiRzBjUkJabDh0dG01Wm16ZFUtNG5uMnVPOUVoVldfOG1tNk4?oc=5",
+      "published": "2026-12-15T14:27:50Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "KIT: Kitron expands group management",
@@ -508,17 +508,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "title": "Børsopptur i Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
