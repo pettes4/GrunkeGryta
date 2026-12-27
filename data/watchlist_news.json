@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T18:35:16Z",
+  "updated": "2026-12-27T19:33:33Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZ1dXRXN2d0hfcDlJdk1JdWIwdXl5bzlJWVZwbERTVVJ0dHkwdXNVQy0xRTBCRTFhY2RaWGNkMmdIczFJMkMyYUxZNE1PTERSZzZsemJ2XzZzVnlsaUVJSzBEQ1VJYTFDelgtZHRDNkdlYVZXOFpKenkzRXVqdXR6OFZlSk5Sb3g5UnktdEdPaGVCZUlOcUJJQ2RFRWVKSmJid21XZXJOaVVzblBjOG5qekZKNUVYb1Fnckl6SFludHdWSk96alMtTV9TN1oxVXpYaTI1czZ1Y3pXYl9zY3JoT0UyWFI4ZGV1Z2h6Vm1kYlg4NnRiQW9XS1RLUWZ0dENPeWFV?oc=5",
+      "published": "2026-12-27T17:50:49Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "AI Chip Stocks Facing Tariffs With ASML Stock In Focus",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFTVTlDSHJrZ3pzbk5qZGYwc09jWHJUVTBDR2tmVjNPLXVvUk12Uk1iUlVvQ2Zoal9mMW4zS3ozRTVsN003LVh1OUhmWEp4bDRiMkp3Y3JuR2wyY3lCOWpHQVVaazhHZGwyY290bGNiVldpYTdESWY1UlZuUHVqbmtTeU9DRTRlVlA0M20tb1dkRi16N0VyenJYMFNkNVp6WFhoNFliU0FhMnVtYmx6b05PUFV3S3p5bjZTaUFZZjJkRWc1djBxYk5OLWFpS1AzLW5sOFNB0gHbAUFVX3lxTE1HdGVITVZmMmpPLVBXZ0FVa2o1MGR1NGxEMkY0UXFOOEdoNmJYX2RqOC1JWXprSV90MzhUdXp3WXYyNGZ5dXRqNDhMY2JvWGltb1pONHFDMDRrR2NWNzFNYy1RSGVHQ3RiTlZJekxHYjllRkZrRTZPdG9YdngxTUJYN3FDLU9oNHhWQUdiOThudXJUQkNidEVfRmJSMGRwQ2ZucVI1OGlXQ1NlX3RaOWtZQTVGZEdiZ0t5LV9ObDZlUURidzFHUURCX2RfVFRCVGlraFRMcXRSVkNZdw?oc=5",
+      "published": "2026-12-27T15:11:22Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -26,14 +42,6 @@
       "published": "2026-12-26T23:09:39Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "BlackRock shorter norske folkeaksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZl9UYzdQVXRqRjhCcS1Zb1prNEwybHZzSlNraExIUkZJYnlTbHhhR1ktSlE5TjRxRGRjWXRNYUVnMU9JRU5uV2hxNjBCNlRqRVdvNWdxYTVEQ2xjSUFlcFBwSFBGMkhKSzNoZmdZVDlmVTR5R3pfZ2MtcEJ4MVZSMTF1RVF6N3EtTUxZS1hNSUtGeDZi?oc=5",
-      "published": "2026-12-26T15:52:45Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML)",
@@ -48,14 +56,6 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFp6dXNRSzdyOUdlUU04VGpLY1otazRHeDR2LTRwUFVmZFNIVHZ5U2FZNmNCNUJxLXUzMmFpMVIzYmhmVDRtY0lsSTNVME5sRnpNdEtOc2ZxYWZVUkFRcFVYR2Nzd0dCZjhuc0pyY3UyeU5tNmNzQ05rUlU2RmdTX0hiWVBORFRJejF3ZEVjenNlcjRJYTFOS2UyWU5ZSGY4RWUzOFdwc0VTQVk5a2RKS3NUemNMWE1iZUFkM292NXJaVXVMTml1MXh1NTNORHZTOGFkTkNtQXfSAd4BQVVfeXFMTTFHTW0zWHdLRnhsSjRPVWxuWUl5Wi16a0lMd1A0dksxVUhPcW8xZjAwaDNSSVVlOE9ycm1sblYxN29XTFp6cnNIRnZPaDJkOTVyZzRMXzAyT2x1MkkwcVRRbU5yeUZUT0NaM2JLN2hvVjhEb1J3bXVNNjU1YlduaHZCU2JKM18wb0MyWlpzTklzekFWOFFtbjNSd05Nc2ZvQmVJMHZOd3lZTlpHYjlFRkQ2VjhkRWJOczY2QnVaRkxvLWlQdXRGWVp0WnBocGNxM2JLblNyR3U2R191Znln?oc=5",
       "published": "2026-12-25T18:09:55Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
-      "published": "2026-12-25T17:09:10Z"
     },
     {
       "ticker": "ASML",
@@ -80,22 +80,6 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkhVUG1PYXI3Nm5ZMUJ0TnhZVEgxOVhVd1pWdWtuQmFoTVFhZl9mS0ZaTXFUMVdWdFo2bm1aV2lCVXgtOVFSU1gtWHNaNl8wQnVhQlhsZ0xGM1UwcHloM0ZLOUMtVi1PRkNGWFdHWUNqeTE0T1lwM1dTVmhfM1NKU2tsSi1KWkw3aURvM1dB?oc=5",
       "published": "2026-12-25T14:43:48Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV Tokenized Stock (Ondo) Price (ASMLon/USD) Today | Live Price, Market Cap & Chart",
-      "source": "Binance",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40WjJ6dndOTFNEYUt1UjhjU0l6REFmaDZPTHVtanY2SUQwSnFOcmxMWG40MnNjSzBzNVE5cGJDUk1QSERDN3BOaW03SlNvVnJrVE40Zi0yZHdHYzdzR0I4SG5UVmN1dWZWYzNUc0xfU19ZZ1A5WWtWWQ?oc=5",
-      "published": "2026-12-25T12:24:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-      "source": "Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
-      "published": "2026-12-25T10:20:34Z"
     },
     {
       "ticker": "NDRA",
@@ -296,6 +280,22 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnh0ZHl5Z2h6X1h3aVlMbVlhZEhONmhEMmZnX0pWcmVtbDNhbVVXVFNSSGcxSmE0X0U1SjVrdTl0VmVYNUdRczVNRHAtd0tpbE5HbmlHR2tFbnl0SU5IWG9QaTMzakhNT1J2M2RLSTNBa1Z6b0dPbkNGN001andzQVdfUWVFR0tITXlvYg?oc=5",
       "published": "2026-12-21T21:08:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden ska köpa koppar av Viscaria",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
+      "published": "2026-12-21T19:11:29Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
