@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:29:08Z",
+  "updated": "2026-12-27T16:30:47Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -24,6 +24,14 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR05BWFluaG5HeXhYbmh4cVgyYnl3LVdZa2RISkg4OXdwdUV3YzYtWDctbUYxU0dGZG5SNVNYbURQYUpPZHdvZ2JnTXVfb2JUZkxtUk8zVm9ib0t6N0NLcEVMN0F1Q1B2NVotc1ptUTRwb3p6X21kVGxlUG5yZXY3N1k1QV9yZTRaUEp5N3NYV2VFbGNlWDAtVHFWQldSU19kREZmNnkzOGZSd2VrbVB2WlY1R3U4ZndRdEp0VW12enFRTnd0cTFmZVVJMWVGRzJFV1lWYVRWMy3SAd4BQVVfeXFMTmFPZE9BRHQ3dERnVnJwUzJPZjAtUUhRZTlfTE1tbk5QQlBsdWd3MlZoNllZZXJGY19vOHFONnZOZ2xZckQtVXdibzFobWw5dWIzR295VENpZmd1bFA2OVplUGhPVWZ5NlYtTDdxQkZIbjRYSUpmbkZyWnRtekg1NDV1Rkxwa3hmbU1HZWtsT09vVGgzbk9qci1oZDdaU1AzeXpydEdJbnNuOFVtbmZ0ZkItREJwTHVxNENsbThjcDFWZzVDZUpHQ0U4ZHdmajRESmhtbEw3dnI5NDFUUlFn?oc=5",
       "published": "2026-12-26T23:09:39Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "BlackRock shorter norske folkeaksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZl9UYzdQVXRqRjhCcS1Zb1prNEwybHZzSlNraExIUkZJYnlTbHhhR1ktSlE5TjRxRGRjWXRNYUVnMU9JRU5uV2hxNjBCNlRqRVdvNWdxYTVEQ2xjSUFlcFBwSFBGMkhKSzNoZmdZVDlmVTR5R3pfZ2MtcEJ4MVZSMTF1RVF6N3EtTUxZS1hNSUtGeDZi?oc=5",
+      "published": "2026-12-26T15:52:45Z"
     },
     {
       "ticker": "ASML",
@@ -234,6 +242,14 @@
       "published": "2026-12-22T18:48:12Z"
     },
     {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ENDRA Life Sciences Inc. Market Cap – NASDAQ:NDRA",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yLVFud1dzWXBVOGlwdHhVWE1Jb3FUNXk1bkV0MkJxLVZxdEZUN2pDaWhQbTlBTjE5THZEVHl5YUtRWVBYZDFpQVJMOW1PZUw4OWEyLTdNMEJ2U19mNlA2bzluX2ZCd1pnYmNqNVp6NHZGT3lNMnZYdHBn?oc=5",
+      "published": "2026-12-22T18:03:07Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endur ASA Market Cap – OSL:ENDUR",
@@ -288,14 +304,6 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnh0ZHl5Z2h6X1h3aVlMbVlhZEhONmhEMmZnX0pWcmVtbDNhbVVXVFNSSGcxSmE0X0U1SjVrdTl0VmVYNUdRczVNRHAtd0tpbE5HbmlHR2tFbnl0SU5IWG9QaTMzakhNT1J2M2RLSTNBa1Z6b0dPbkNGN001andzQVdfUWVFR0tITXlvYg?oc=5",
       "published": "2026-12-21T21:08:00Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
-      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -426,12 +434,12 @@
       "published": "2026-12-17T08:00:00Z"
     },
     {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Endúr ASA (OB:ENDUR) agreed to acquire Backstrom Anlaggning Ab from Bäckström Anläggning Holding Ab for SEK 1 billion",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSkJfdUtRakZKbEk3TkdEYzVVUHRxRWZJV0llNjJ4UnBtUU1SUFJzU1VvcXoyY3I1SFQ2VVlBYkppR3BGOU9INERRRW54VmdEellFNmZHUzJlRnJiMWQzejR0Vm13ZF9lSkVEbnpxU2tXQVZia3NmZng3MFBkZFRuVFptSUs1YjMzcGt2RVhSRUxfRHVjN21TdDRyeWJXRDlpZEN1YmdXa01GVjVKM0tJd0RDQnNaNjlNTWtudnRxZzVNYUxBQ1VfVVhoRnAtZTJReFBJbzQ3ZWMwZzlQeE9MTnRpTHM?oc=5",
-      "published": "2026-12-17T08:00:00Z"
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "Hemnet och Truecaller åker ur Large Cap",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
+      "published": "2026-12-16T09:33:34Z"
     },
     {
       "ticker": "NDRA",
@@ -439,15 +447,7 @@
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T22:24:16Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Hemnet och Truecaller åker ur Large Cap",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
-      "published": "2026-12-16T09:33:34Z"
+      "published": "2026-12-16T08:00:00Z"
     },
     {
       "ticker": "NDRA",
