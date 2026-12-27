@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:35:18Z",
+  "updated": "2026-12-27T12:42:06Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -16,14 +16,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFhaa0FFenVtSThkMEJaaU1zWWJORGVKempTNEhGUnB4Rm9IMElSalpDLU02TnJYVFlodlozN0Z4Wi04TFkza1pjeTZrbmFJT0tMVHM1aDVvbTZadDE5bHhnYlk3TVpvakxrQVN2OEhjQ3JwaUVDUGc1U2ozellxXzhWSlhVMlJ5Rl9CcXk2WHdybHR5Y2ZFbkxtTzRmLVVFZnM4SXdRVGs4blJ1?oc=5",
       "published": "2026-12-26T10:57:37Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-24T08:32:21Z"
     },
     {
       "ticker": "PROT.OL",
@@ -386,6 +378,14 @@
       "published": "2026-12-16T07:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
+      "published": "2026-12-16T05:47:30Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
@@ -464,6 +464,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOXy1hXzc1dndKUEh5M3pyWkJReTVGNnpCX3MyOWxkMW5HSWhqbjVKU0g4ZmR6MUk0WXlqaDFYcGNzd2w0bXA5eEV3STg1R2lEMFMwOTNBbVR0Nm5kaS1pY1RWSWlIVHRZMXgwYjhaMWNSQlc0WW10NUpVUk9GOURLSnQ3c0VnOV9wS3o3WnRsM1hBc3FvU3h3?oc=5",
       "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "published": "2026-12-14T11:39:17Z"
     },
     {
       "ticker": "KMAR.OL",
