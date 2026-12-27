@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:42:20Z",
+  "updated": "2026-12-27T13:43:06Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -34,12 +34,12 @@
       "published": "2026-12-25T18:09:55Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
-      "published": "2026-12-25T17:09:10Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "The Chip Bill Means “a 10 to 20 Percent Revenue Impact” to ASML. Its 30% DUV Expansion Says Otherwise. Who’s Right?",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMmo5V1ZaRjMza3FRQllGOE4tWVRsNWVwUWJ0RmhFR0hkSTZCMk1JSXltd1FwZ2ZZUG84djVkYzRDYU1PaW1neEs4LVQ2U3cwd1RUaGViWUdMX3NlVXZRUS05b0lRY2lUWld1blcxcG1vaDlDREVzSWwza3Z0TkMwQVVFMEJjc0NFS3RnSTFoOUxQMTVONVpmZzJ0NDVBakQwY3pPZnd0LW1QdUNvQXBnQUtTVl9HTkg0QXZSV3hSMl9pRXJocjU4bWh4QlVjekk?oc=5",
+      "published": "2026-12-25T16:13:20Z"
     },
     {
       "ticker": "ASML",
@@ -82,14 +82,6 @@
       "published": "2026-12-24T21:57:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASML) Stock Price and Data",
-      "source": "Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qdlBoZENvd2JNanBvTC1KdXNjNXh1cTFjb0trQlk1WGJzeVM2UjViTzVmUGFiMFZ6ZWZvbUg5SVJXLWo5OVhuSlMzTjBRbzZ5aWFyb3d6YldNM3Yzc0s5N1RqWEhGeTVD?oc=5",
-      "published": "2026-12-24T21:00:01Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
@@ -112,6 +104,22 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90V2lrWVNLLXJZSjdSREhjUVlyYzg0OGFxTFRTWFZWa3JrNUQ0MWg0MG5TQkhnMjhLMFRkREZYekJSYWFuQ1EwTGNPdklDU2RSVnhhMXBzbE83SUFCY1EwTnZuZUdGVFlaNjVJQ002cEJPUjcyLTdHRGRFaVljdw?oc=5",
       "published": "2026-12-24T08:58:01Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Får ny stilling i Ålesund",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
+      "published": "2026-12-24T08:32:21Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-24T08:32:21Z"
     },
     {
       "ticker": "SALME.OL",
@@ -250,6 +258,14 @@
       "published": "2026-12-21T21:08:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Boliden ska köpa koppar av Viscaria",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
+      "published": "2026-12-21T19:11:29Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
@@ -282,12 +298,28 @@
       "published": "2026-12-21T13:00:00Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
+      "published": "2026-12-21T11:37:49Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Kongsberg-oppgang etter Pareto-rapport",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc093TU8tdjFpazRoQ3U0Z1hob2VDTmpRcFVhcVV3eEZ0bmQ2WXd0bjhKYWVfS2Rxd19va0syUHpyZUJhNXpGWjQtalNQQzFDbm1KeXA1T1dWWDdZMWEtdV8xWm1JTHlTcDliU1pFVmhoN0VuVTBXQ2ROWDZPWW9zZzJXT3VGY0txc29ROFFRaGs2cDhsbldz?oc=5",
       "published": "2026-12-21T11:22:15Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -314,28 +346,12 @@
       "published": "2026-12-20T12:10:16Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T01:04:00Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endúr Subsidiary Awarded Approximately NOK ~105 Million Bridge Framework Agreement for 2027-2028",
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Får ny stilling i Ålesund",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
-      "published": "2026-12-18T15:16:25Z"
     },
     {
       "ticker": "KIT.OL",
@@ -380,17 +396,17 @@
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
+      "title": "Demografisk trend talar för bolaget – vi säger köp",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
-      "title": "Demografisk trend talar för bolaget – vi säger köp",
-      "source": "Privata Affärer",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
+      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
@@ -442,14 +458,6 @@
       "published": "2026-12-16T06:03:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
-      "published": "2026-12-16T05:47:30Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Jakob Hatteland | Aksjebeholdning og transaksjoner",
@@ -484,25 +492,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg Maritime",
+      "source": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
       "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
-      "published": "2026-12-14T11:39:17Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Skolefartøy for Sjøforsvaret skal bygges i Finland",
-      "source": "Skipsrevyen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXJHd3VvNTBKT3ptRTRzb3JjUmkyTS13TkYybEppR0gzTXkybVdLakxwcTRqd1FGSGdST3VTby0tQ2dwYklwSUxvbi15Wl91YlZsY1ljb0tLclAzLXI0T05XQW90VW9qaXd4ZUlIMGdxeHBrNk5YQUd3WW84UVNWVDBRbHI0RDNZZGNyczJtbnhJQklKamh0RjljdThteXBfOWR5UjdOWmMyY2FLUU1j?oc=5",
-      "published": "2026-12-14T11:11:10Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
