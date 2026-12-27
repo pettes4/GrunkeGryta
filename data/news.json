@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:51:25Z",
+  "updated": "2026-12-27T02:43:39Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -466,14 +466,6 @@
       "published": "2026-12-15T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
-      "source": "Forsvarsmateriell",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnSDJ0ZTBrcG5IbVpxSk11ZUt6aF9TcjZ0ZDRVT2hIZ01DZWZiZHlqaHNFMU12SmdqRFZlSDZmLWVDTVdQd0hITGwwTVhnbS1ydTlpWHowUUIxSjVGaGRfamtuTDF1VVdldVE3ZjJFMmdLSXMtenhhbEhCcEdsdEVlSTQwcWFPQy1GeERoQnk5VmNZeE9pN25GWjdBSzBLMXhSQ3hXZmxpc1NOWXc?oc=5",
-      "published": "2026-12-14T17:26:52Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
@@ -488,6 +480,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
       "published": "2026-12-14T10:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg Maritime",
+      "source": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
+      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
