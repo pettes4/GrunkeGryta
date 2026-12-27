@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:30:54Z",
+  "updated": "2026-12-27T23:28:23Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -284,14 +284,6 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Kundene holder Aker BPs CCS-satsing tilbake",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tX2pxY0lKQU9Edkttc2xzMDE4dVRKejJwb2JBcURyQzJaQ09nWlA0NnE0dmlLVG1iaWU5TTBwUnNzRm92UFN0bEZuZFlMODExaGtCSGk4ejdqZ3YtU05zUW1zaEctTzQ2bTlqMQ?oc=5",
-      "published": "2026-12-17T12:55:02Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Vår Energi ASA: Notification of trade by primary insider",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
@@ -312,6 +304,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T08:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi forlenger riggavtale med COSLProspector",
+      "source": "Petro.no",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDV5Z29vWnZHQTBzdjg5czVPUzUzdmNvTzFTTklQbVhhR21VdTRBLXZja2dGOHhRVlhibDA0WFhNbTIxQm1peUJWUmNIb0FlMk1pZHpvWjhoNC16UDdfdlNNOTFoSG5aeUp4cnBLRVMxVnQ1NENHSDdOampJRkJfSlNB?oc=5",
+      "published": "2026-12-16T16:40:54Z"
     },
     {
       "ticker": "STRO.OL",
