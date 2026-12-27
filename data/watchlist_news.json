@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:33:24Z",
+  "updated": "2026-12-27T10:29:54Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -60,6 +60,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "UBS Puts ASML High-NA at €9B a Year by 2030",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkhVUG1PYXI3Nm5ZMUJ0TnhZVEgxOVhVd1pWdWtuQmFoTVFhZl9mS0ZaTXFUMVdWdFo2bm1aV2lCVXgtOVFSU1gtWHNaNl8wQnVhQlhsZ0xGM1UwcHloM0ZLOUMtVi1PRkNGWFdHWUNqeTE0T1lwM1dTVmhfM1NKU2tsSi1KWkw3aURvM1dB?oc=5",
+      "published": "2026-12-25T14:43:48Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
       "source": "Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
@@ -80,14 +88,6 @@
       "source": "Benzinga",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUnpBcXZ1S2UyV0VIbGc2UnJnVjg3RGx4TTV2dHFVSjUxTXJfcDEwTklNd1h6ZlQtT0tORFViLWVpdUZQb3l3RFN1RQ?oc=5",
       "published": "2026-12-24T21:57:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML’s China Exposure and Backlog Quality Under a Tighter Export Regime",
-      "source": "AlphaStreet",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzZPekJvOWdJV0lSME1nY2s1ei1CclJHTGVLUXZLZUoxT1JQcXVtOVhNSWhoOWZUUV9wT2V6TG5qUmNUdDZic0psS21RRFhpajhqYmxzUENRUlROa0dpTjlLdTFPUncyc29hRllWVlhyOV9adFRJeFBzSW9vOWJCZkptbE5NQjJualNlaFZuUEtHeHFlek5OaTR3cEdFTEh6V1HSAacBQVVfeXFMTVNnUEE4WElJb3FLdzN6aVNSMVlQNTdfdXBVS3V1Z3lWYW5iTkRWdl9XRE5OMDh2SzdfMHZyU1huQkRCT3otcmpKcEdueVpSOW1DdjI4M3NUODRaQ3kxTGdSTjBhMG5EMGZDd28zUU5YdmxZQUxBQVlKRVB4M0c0TUxkMVh6NWNPRVBuSWJRdFNiZ3ZpSXA1NVlGQmZIRkZBRlVubUJCRlE?oc=5",
-      "published": "2026-12-24T19:47:58Z"
     },
     {
       "ticker": "NDRA",
@@ -282,12 +282,12 @@
       "published": "2026-12-21T13:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
-      "published": "2026-12-21T11:37:49Z"
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Kongsberg-oppgang etter Pareto-rapport",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc093TU8tdjFpazRoQ3U0Z1hob2VDTmpRcFVhcVV3eEZ0bmQ2WXd0bjhKYWVfS2Rxd19va0syUHpyZUJhNXpGWjQtalNQQzFDbm1KeXA1T1dWWDdZMWEtdV8xWm1JTHlTcDliU1pFVmhoN0VuVTBXQ2ROWDZPWW9zZzJXT3VGY0txc29ROFFRaGs2cDhsbldz?oc=5",
+      "published": "2026-12-21T11:22:15Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -328,14 +328,6 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "First Omani woman rider competes in FEI Endurance World Championship 2026",
-      "source": "UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODFVNGhpOHIyRWtjbTNMZEFRajdQMDBaaWc1a2ZISG1TVDBYenpsWTBmYVZPb3NkS0s1aFFZV3BvQkdaOG9tb0cxYkk3RkpGNXlrU1pmbjFyQm4xbDhVZDFDVHVnS1F6dzh3R1R4OGdBVmxNQ3M4eWk0QVE1RWdvaDNHU21uU0Zzckk3WFk1d1ItUXFVUDBrWW5kYWtxSDdU?oc=5",
-      "published": "2026-12-18T19:45:11Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -388,17 +380,17 @@
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
-      "title": "Demografisk trend talar för bolaget – vi säger köp",
-      "source": "Privata Affärer",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
+      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
+      "title": "Demografisk trend talar för bolaget – vi säger köp",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh2NUpNSmplcGZRWW5BUy1OMmEyZHNGOFhISlpYZDVENm11dE5JYXBJMktjUjlMN0dhQjd0MExBSHZRcjg0dzg2cDB2VWJkdmdLdGF3bmIxazB0QmtYRi04UGo1Z0FaMnFQYWVUOFdBWERHMTRKQUhUMW1rOUx4YnRCUmRhWWtmWEhXRWdIRjVLT0FTcjJ4Z1BFRkEtNVpmZG1NVEpKbjc?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
@@ -408,14 +400,6 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzQ3SUhsWmUwXzEzT2V4SEdXZEgxeWJ4WV9NeXBnMUZjRkJHWUVVbVB4SF9QWjdXMWUycFJZWHdiak5EempBelQxamJaUTJpMHkwa1c0em9FR1FGVlVtN0VjWE5sbDdQdHRLVnM4NnlLOFItY0lCN1VaUndBMl96bXRhakpKaXZsNTNmTGVfWHdhdW5PUE8yZUNiQWRPX3hhUFJGdERuaUJJTVI5bzVlMGlUOVF3SVphTGZkUW11MzN2emUtQ2NvV091NA?oc=5",
       "published": "2026-12-17T08:00:00Z"
-    },
-    {
-      "ticker": "AUTO.OL",
-      "name": "AutoStore Holdings Ltd.",
-      "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
-      "published": "2026-12-16T13:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -456,6 +440,14 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1fMk5yYVFPWGJMalRXaFB3bFhPWHZWOGx0TjN2aHh2bjNjVzdZck9WbFU2aFllMjRWc21ZakhYWDhuTkJLTWpEM0xRbTI4V1ViakJPZXFLM1ozSWhhaG5EQlZoeEdiU1N1bUMwejUtZE96SFhWa241LVVndWVNaER6ZUdvekpJd0ljanFyZEJBcGJLZ2FIRDZFekxCcGtOOXIwblRMWnRWdTRuQ3RTT3RuRF9LZjFMOXRfMXJYUlE5YzhqWno4YzBn?oc=5",
       "published": "2026-12-16T06:03:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
+      "published": "2026-12-16T05:47:30Z"
     },
     {
       "ticker": "SALME.OL",
@@ -500,9 +492,9 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "title": "Børsopptur i Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],
