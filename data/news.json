@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:42:53Z",
+  "updated": "2026-12-27T14:29:17Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -74,6 +74,14 @@
       "published": "2026-12-23T07:40:13Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Analytiker spår Oslo Børs svakt opp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
+      "published": "2026-12-23T06:57:15Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Ryanair kutter alle Gardermoen-flyvninger fra slutten av mars neste år",
@@ -138,22 +146,6 @@
       "published": "2026-12-21T12:12:43Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
-      "published": "2026-12-21T11:37:49Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
-      "source": "EiendomsWatch",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
-      "published": "2026-12-21T07:28:35Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Utsiktene for Oslo Børs i 2027",
@@ -176,6 +168,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T01:04:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -306,14 +306,6 @@
       "published": "2026-12-17T08:00:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Flagging Fjord Defence Group - DNB AM",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ19uZzJZZkRRR3d2Wlpwc2hNQnp5WmxIb3JhcXVMQzdiNFUxWm03YVFhRXJDZG9SZUdway1LVjZIdUVMWENuX09aamVJTVgzTWg1T2I2a096U2hoU0FpXzJ3RVRIclRSWGZoTkQtTzRyaGhDTDVHdXMwS0JEU0ZxaEphaExHNVdGSWZjWWRqVDFieXluQ1ZmR2Q4MUpBcXZwWmZjWlhic0xBX1VmQjVWQlpKNFFLNDYybWJhNVcybVBqX0U?oc=5",
-      "published": "2026-12-17T07:19:41Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
@@ -394,6 +386,14 @@
       "published": "2026-12-16T07:00:00Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
+      "published": "2026-12-16T05:47:30Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
@@ -423,7 +423,7 @@
       "title": "Kjendisaksje sikrer millionavtale med PST",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2psSzdlTTE2MFRWYTJTS3BaRG5vZFRROWpqOEp0dldwSTNxUnpBd195cXVTSTk0Z2RKanNyLTlIMzFCNmRYZFQtX1RBcldXUWM1eV9EMVBXNWpMTlJtWnBYWTJndUpuM1VZOUQ5eDJlUTJPSVNOU2NCeC1DbXZ1R2dOOTlHdVI3bjY2NS1NdGtjWkgyUUNrZlRkSQ?oc=5",
-      "published": "2026-12-15T09:48:09Z"
+      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -492,9 +492,9 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
+      "title": "Børsopptur i Asia",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
