@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:49:56Z",
+  "updated": "2026-12-27T08:39:57Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -18,14 +18,6 @@
       "published": "2026-12-26T23:09:39Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "BlackRock shorter norske folkeaksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZl9UYzdQVXRqRjhCcS1Zb1prNEwybHZzSlNraExIUkZJYnlTbHhhR1ktSlE5TjRxRGRjWXRNYUVnMU9JRU5uV2hxNjBCNlRqRVdvNWdxYTVEQ2xjSUFlcFBwSFBGMkhKSzNoZmdZVDlmVTR5R3pfZ2MtcEJ4MVZSMTF1RVF6N3EtTUxZS1hNSUtGeDZi?oc=5",
-      "published": "2026-12-26T15:52:45Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML)",
@@ -40,6 +32,14 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFp6dXNRSzdyOUdlUU04VGpLY1otazRHeDR2LTRwUFVmZFNIVHZ5U2FZNmNCNUJxLXUzMmFpMVIzYmhmVDRtY0lsSTNVME5sRnpNdEtOc2ZxYWZVUkFRcFVYR2Nzd0dCZjhuc0pyY3UyeU5tNmNzQ05rUlU2RmdTX0hiWVBORFRJejF3ZEVjenNlcjRJYTFOS2UyWU5ZSGY4RWUzOFdwc0VTQVk5a2RKS3NUemNMWE1iZUFkM292NXJaVXVMTml1MXh1NTNORHZTOGFkTkNtQXfSAd4BQVVfeXFMTTFHTW0zWHdLRnhsSjRPVWxuWUl5Wi16a0lMd1A0dksxVUhPcW8xZjAwaDNSSVVlOE9ycm1sblYxN29XTFp6cnNIRnZPaDJkOTVyZzRMXzAyT2x1MkkwcVRRbU5yeUZUT0NaM2JLN2hvVjhEb1J3bXVNNjU1YlduaHZCU2JKM18wb0MyWlpzTklzekFWOFFtbjNSd05Nc2ZvQmVJMHZOd3lZTlpHYjlFRkQ2VjhkRWJOczY2QnVaRkxvLWlQdXRGWVp0WnBocGNxM2JLblNyR3U2R191Znln?oc=5",
       "published": "2026-12-25T18:09:55Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
+      "published": "2026-12-25T17:09:10Z"
     },
     {
       "ticker": "ASML",
@@ -250,12 +250,12 @@
       "published": "2026-12-21T21:08:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden ska köpa koppar av Viscaria",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
-      "published": "2026-12-21T19:11:29Z"
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -330,14 +330,6 @@
       "published": "2026-12-18T21:26:16Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Verici Dx plc (VRCDF) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hTGpIQV8xejc1YVB3UUpKcUhOcG1RVGVkUzloRnh5TUV1U1VoWFhNRi1VR0JIbU5GUzdqOW9yMmNwYnFuTzdQQXRPSGh3UUZLUTdYYTROSjBET2E0RlVERFphbw?oc=5",
-      "published": "2026-12-18T21:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Får ny stilling i Ålesund",
@@ -376,6 +368,14 @@
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
       "published": "2026-12-18T05:30:31Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Endúr ASA (OB:ENDUR) agreed to acquire Backstrom Anlaggning Ab from Bäckström Anläggning Holding Ab for SEK 1 billion",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSkJfdUtRakZKbEk3TkdEYzVVUHRxRWZJV0llNjJ4UnBtUU1SUFJzU1VvcXoyY3I1SFQ2VVlBYkppR3BGOU9INERRRW54VmdEellFNmZHUzJlRnJiMWQzejR0Vm13ZF9lSkVEbnpxU2tXQVZia3NmZng3MFBkZFRuVFptSUs1YjMzcGt2RVhSRUxfRHVjN21TdDRyeWJXRDlpZEN1YmdXa01GVjVKM0tJd0RDQnNaNjlNTWtudnRxZzVNYUxBQ1VfVVhoRnAtZTJReFBJbzQ3ZWMwZzlQeE9MTnRpTHM?oc=5",
+      "published": "2026-12-17T23:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -476,17 +476,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime",
-      "source": "NRK",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
-      "published": "2026-12-14T08:00:00Z"
+      "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
+      "source": "Forsvarsmateriell",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnSDJ0ZTBrcG5IbVpxSk11ZUt6aF9TcjZ0ZDRVT2hIZ01DZWZiZHlqaHNFMU12SmdqRFZlSDZmLWVDTVdQd0hITGwwTVhnbS1ydTlpWHowUUIxSjVGaGRfamtuTDF1VVdldVE3ZjJFMmdLSXMtenhhbEhCcEdsdEVlSTQwcWFPQy1GeERoQnk5VmNZeE9pN25GWjdBSzBLMXhSQ3hXZmxpc1NOWXc?oc=5",
+      "published": "2026-12-14T17:26:52Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Børsopptur i Asia",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     }
   ],

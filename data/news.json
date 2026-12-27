@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:49:42Z",
+  "updated": "2026-12-27T08:39:44Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -394,6 +394,14 @@
       "published": "2026-12-16T07:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
+      "published": "2026-12-16T05:47:30Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
@@ -466,6 +474,14 @@
       "published": "2026-12-15T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
+      "source": "Forsvarsmateriell",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnSDJ0ZTBrcG5IbVpxSk11ZUt6aF9TcjZ0ZDRVT2hIZ01DZWZiZHlqaHNFMU12SmdqRFZlSDZmLWVDTVdQd0hITGwwTVhnbS1ydTlpWHowUUIxSjVGaGRfamtuTDF1VVdldVE3ZjJFMmdLSXMtenhhbEhCcEdsdEVlSTQwcWFPQy1GeERoQnk5VmNZeE9pN25GWjdBSzBLMXhSQ3hXZmxpc1NOWXc?oc=5",
+      "published": "2026-12-14T17:26:52Z"
+    },
+    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
@@ -484,17 +500,9 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Kongsberg Maritime",
-      "source": "NRK",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Børsopptur i Asia",
+      "title": "Finsk verft bygger Sjøforsvarets nye skolefartøy",
       "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3JDYUpyYi1sZ19CMGZNSThJWXVmTWFNNWZaUFhEOVNSSlpqSGVZSjdPM3dPYnI2dGYycVFlVFplSU01dE1rZ0wwRElyS0FMUlg2Y20xdlJXNG9odl8yVHBZcE95MDcyLW9hRGs0cGd4Vy01UFlKbW96el9ORG1vTDZCTVhFbHhkSjByeDNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1jS2gzbEFMbGpmZWtUZWN4WXM4Vm5fM2lqMlFRTkJoQ3VoVl9NWlZxaXpoQUFhZkhZSEdxWmJUcUxHbE1LcFZrY3owd25RSTRrY1Y0NXpMZUFXeHJkeHUtRDJjMWw5Wk9xT0ZmRXN3QVF1MXVMdGdaaTNMSm1JRmhPcjFud1hZSFBqMm1JTk41Z0tfV1hORFFDV2VWZw?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
@@ -528,14 +536,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRrNHpUN3psRGN3RHBJRUMwbUp0S2szaWxBSFBVQWdxSmVCNGh3UEdrdEx0SGNBcTdkNDVtOW40YTRkby1ZVHRLZWFIc3FueHp4V0NpR1BfZHF2ZUNHVllKYXBnOFd3Q3JiSUtFdzBYSFBialNYSXpvMlJ5S1NTSF9LYXY3RUdldVE4MmdnOE80S0dUX002dGFkcUlJNjMwcl9hVEY2azVZbTJQYWRUZW5sNDRzeFJ1?oc=5",
       "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Søndagens aksjetips: Gyllent kryss i Protector Forsikring",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1k0cXlBcGowNzZiWjdUZGdBUTFCZHl2emVFVU0zZzEzaUZKeThlcURKOUFENk5ocU1oRVQ3ZEhYRmcyT2JFNGRfa3hkRGJPNW11VVdCaWM4cHJuNHNpMFZkeWhjODFHdmU1ZFlTZ1BkRGJ4NWVsVXhja3J3cnFYLXdBN2pXTE5XVFluWTRINlRjcTllcHFzbEZ1a3YtZ1ByNUo0U0N6M2s3Ujhxc05n?oc=5",
-      "published": "2026-12-13T08:00:00Z"
     }
   ],
   "errors": []
