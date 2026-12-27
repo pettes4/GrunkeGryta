@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:28:06Z",
+  "updated": "2026-12-27T18:35:16Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -50,6 +50,14 @@
       "published": "2026-12-25T18:09:55Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
+      "published": "2026-12-25T17:09:10Z"
+    },
+    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "The Chip Bill Means “a 10 to 20 Percent Revenue Impact” to ASML. Its 30% DUV Expansion Says Otherwise. Who’s Right?",
@@ -76,6 +84,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV Tokenized Stock (Ondo) Price (ASMLon/USD) Today | Live Price, Market Cap & Chart",
+      "source": "Binance",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40WjJ6dndOTFNEYUt1UjhjU0l6REFmaDZPTHVtanY2SUQwSnFOcmxMWG40MnNjSzBzNVE5cGJDUk1QSERDN3BOaW03SlNvVnJrVE40Zi0yZHdHYzdzR0I4SG5UVmN1dWZWYzNUc0xfU19ZZ1A5WWtWWQ?oc=5",
+      "published": "2026-12-25T12:24:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
       "source": "Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
@@ -88,14 +104,6 @@
       "source": "StockInvest.us",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrblBzclIwMDhldGhwVTZnQWdXN1NNQm9pUnpNX2hWU3NWSFF4MUYzLUVOMTkyTE40NkFZd3R1ZGY2cHh5SndmNA?oc=5",
       "published": "2026-12-24T22:31:48Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (ASML) Stock Price, Quote, News & History",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUnpBcXZ1S2UyV0VIbGc2UnJnVjg3RGx4TTV2dHFVSjUxTXJfcDEwTklNd1h6ZlQtT0tORFViLWVpdUZQb3l3RFN1RQ?oc=5",
-      "published": "2026-12-24T21:57:00Z"
     },
     {
       "ticker": "NDRA",
@@ -120,14 +128,6 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90V2lrWVNLLXJZSjdSREhjUVlyYzg0OGFxTFRTWFZWa3JrNUQ0MWg0MG5TQkhnMjhLMFRkREZYekJSYWFuQ1EwTGNPdklDU2RSVnhhMXBzbE83SUFCY1EwTnZuZUdGVFlaNjVJQ002cEJPUjcyLTdHRGRFaVljdw?oc=5",
       "published": "2026-12-24T08:58:01Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Får ny stilling i Ålesund",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
-      "published": "2026-12-24T08:32:21Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -298,14 +298,6 @@
       "published": "2026-12-21T21:08:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden ska köpa koppar av Viscaria",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbVd6bzRWQlJOWnV5NWx2U2ZrczF0UFZIR0VydDlEZVpQYjM3cGwwMjM1UkstR0pOeUZNY2hURzdsOUNQM2ZzOFBsNEFRNU5LRUhoZWJHcVNnN3I3b3l3cjlmUUt4SzJPOXlv?oc=5",
-      "published": "2026-12-21T19:11:29Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -378,6 +370,14 @@
       "published": "2026-12-18T21:26:16Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Får ny stilling i Ålesund",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
+      "published": "2026-12-18T15:16:25Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Peter Hermanrud",
@@ -408,14 +408,6 @@
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
       "published": "2026-12-18T05:30:31Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Endúr ASA (OB:ENDUR) agreed to acquire Backstrom Anlaggning Ab from Bäckström Anläggning Holding Ab for SEK 1 billion",
-      "source": "www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSkJfdUtRakZKbEk3TkdEYzVVUHRxRWZJV0llNjJ4UnBtUU1SUFJzU1VvcXoyY3I1SFQ2VVlBYkppR3BGOU9INERRRW54VmdEellFNmZHUzJlRnJiMWQzejR0Vm13ZF9lSkVEbnpxU2tXQVZia3NmZng3MFBkZFRuVFptSUs1YjMzcGt2RVhSRUxfRHVjN21TdDRyeWJXRDlpZEN1YmdXa01GVjVKM0tJd0RDQnNaNjlNTWtudnRxZzVNYUxBQ1VfVVhoRnAtZTJReFBJbzQ3ZWMwZzlQeE9MTnRpTHM?oc=5",
-      "published": "2026-12-17T23:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
