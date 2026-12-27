@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-27T06:46:29Z",
+  "updated": "2026-12-27T07:49:42Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Melder om prisfall på dyre boliger: – Mange som er under vann (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnFJYnQ2UXJwN0J1SXJmSW40ekpubEpyaExBTXVJNXlma1VGU016emNiS05XdUdPMEZRMTdlNkN3TmxmM0xrakNxNkVGajdnbnpUaUhUMGdzMUFkcWlsUS01dk1KV2xFb21MZlJzdEVDazA2UHJaempLNXFvWndvSTFGeHhHRkFwdlNCblFiYkJ6WVktUC1SU2R2Vm9Gd1M5czQ1Z1k1UHBEdjY2cmgxY1NpbU81bEJuM0p6REJzOTNFQQ?oc=5",
+      "published": "2026-12-27T06:15:00Z"
+    },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
@@ -78,8 +86,8 @@
       "name": "Scatec",
       "title": "Scatec starter bygging av nytt anlegg i Romania",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHLTZUeDNaalQ3RjA1c29PRUJQSmV1QnJyWFpPbjZKYXVEa29UTDctT3R1LXlPemdNdk5mTlkxbFZBRGdwWWZqaFZ5UGFRZw?oc=5",
-      "published": "2026-12-22T18:01:59Z"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0hEXzJ4eXBBcW5CZVJXR0ZQWHVfcEtJMEtic251MTNsMTNINTNpbVRuY0QyRVpJVjFNY2kzcnFFYUNvSUJlU3lqZTg4dmlRS2RJN0xiS1ZoeHV2UGE2U29fU0E1aHdVeFE4RlZNeG9NX1A0d3VPQ3Z5U2tqalBBMmk2VnNTWGJOamxyb3VjUzNhZDYzcktYWkRTT2RLSGluZWJn?oc=5",
+      "published": "2026-12-22T17:58:42Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -322,14 +330,6 @@
       "published": "2026-12-16T11:22:32Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
-      "published": "2026-12-16T11:12:50Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
@@ -343,6 +343,14 @@
       "title": "Investtech-analyse: Kjøp disse tre forsvarsaksjene",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFctU21XNkJ3UFVrWWlQYl9NQUNOZ0dxTkhITFFVeHRJeGNXaVVuMXdLdkJYTi1vd25YeVA1WVRSQ0VRZ3JnQllZNmJoTHBWZTZ3cGdDa21feV8xUUR3QWV2NjVmNnBwU1JoSEQ0eXp2aGl4ZVVwQzJRcWVZUkVWTWNtdV9QajdWY0tEUFZxUEhYSU5H?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
@@ -458,14 +466,6 @@
       "published": "2026-12-15T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
-      "source": "Forsvarsmateriell",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnSDJ0ZTBrcG5IbVpxSk11ZUt6aF9TcjZ0ZDRVT2hIZ01DZWZiZHlqaHNFMU12SmdqRFZlSDZmLWVDTVdQd0hITGwwTVhnbS1ydTlpWHowUUIxSjVGaGRfamtuTDF1VVdldVE3ZjJFMmdLSXMtenhhbEhCcEdsdEVlSTQwcWFPQy1GeERoQnk5VmNZeE9pN25GWjdBSzBLMXhSQ3hXZmxpc1NOWXc?oc=5",
-      "published": "2026-12-14T17:26:52Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Norwegian: Venter nå å fullføre nltg-oppkjøpet i 1.kv 2027",
@@ -480,6 +480,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
       "published": "2026-12-14T10:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg Maritime",
+      "source": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
+      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
