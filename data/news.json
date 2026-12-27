@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:26:43Z",
+  "updated": "2026-12-27T00:45:24Z",
   "items": [
     {
       "ticker": "SCATC.OL",
@@ -32,14 +32,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
       "published": "2026-12-23T16:39:20Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
     },
     {
       "ticker": "PROT.OL",
@@ -146,6 +138,14 @@
       "published": "2026-12-21T11:37:49Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
+      "published": "2026-12-21T07:28:35Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "JP Morgan shortkonge på Oslo Børs: Vedder hardt mot norske milliardærer",
@@ -244,6 +244,14 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T09:49:20Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "Statsforvalteren: Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
       "source": "RA Stavanger",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY083aHo3VzFzSG1KU0RpSTRxZTdmXzJ5LUZqN0hnSGVuZGtaMGdrUGxneHpGNG5UQklDeTBNSkRoRTg4NkVDVmJ2TUV5Vy1sN1lIWTBKSF9vb1FnUnI3dF9PTklaaER0TTZwalcxX09WZWtSNXFFaVJnTDZibGZ1UlFCLVFQZjhfOHJBR3pvV0ZYZkdhdy03M0FQamxod19UQ2hpVnNiVHVOdzBsYy1sZnpWT3R3WEpNNjAwYlRETVc?oc=5",
@@ -306,20 +314,12 @@
       "published": "2026-12-17T08:00:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Fredly er ute av Vår Energi",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
-      "published": "2026-12-17T08:00:00Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - New share capital registered",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhyY2VrYkUwcm05WXJLRlVvaGd2WG56SFVNSlYxSEIzZUlYekMxNV93bHFucFJ6U3g2aVc5ZWJwNVhvTndST1FmS3ZNM2hVWmlkNy1kUXJSOWZ4ZnJweGJxYS1tQVc5UncyaE43SzZ2YVNxRnI0VDJmb2JkaGRDdTIwd19hOHphTzRpNGwxeDZWV3pPZ3NNdnVDR0MxOC1aNHZMMXlrWW5ELXhnU0lFeF9qNndEcG9HczdyY0ZUaDFfckdVV1lDX2dod2JrQk0?oc=5",
-      "published": "2026-12-16T15:50:02Z"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
+      "published": "2026-12-16T15:50:17Z"
     },
     {
       "ticker": "STRO.OL",
@@ -480,6 +480,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
       "published": "2026-12-14T10:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg Maritime",
+      "source": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
+      "published": "2026-12-14T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
