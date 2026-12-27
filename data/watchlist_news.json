@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:44:45Z",
+  "updated": "2026-12-27T04:44:59Z",
   "items": [
     {
       "ticker": "ASML",
@@ -228,14 +228,6 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Veidekke får nytt uppdrag åt Boliden i Garpenbergsgruvan",
-      "source": "Cision News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamxlVFZWbkRFOGhsdXY1T0FycGVmRGVCeTF6MDZ2MlBUQUFidTJrTGpNZ1M2OTZBdDFsX3I1S21kdFVMa0pOV0FKUXNuSzdCU2V0Zml5OEN0UG15bnJTbFhwdGNtajlLSWxDWlFpRE5HOGtQLXA4ckctaFBOTHBzbkpCSmRSckh1SWd4Uk9yckhFcXdkRy1pY0NvNDI0WllmUlpaLWhzdkQ5VTVNN2ZoWg?oc=5",
-      "published": "2026-12-22T06:00:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Viscaria tecknar långsiktigt leveransavtal med Boliden",
       "source": "Börsvärlden",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmhycnFOY284SUQwM25qZVNTWVRWX01xWW96QzN2VWtJMW5VYXEtZi1VTWYzYmUwcnVOQzNkVkQ0X19xMkJsMUxfMWdTd3UxbFVqZG1iS09oNTUxY1NPemxqVWpuZndrbTdkS1UzN3ZkWUdoOEFMVk9iZ1dOcXlvZEx5TFNLV2dVTTg1bmxNVC0?oc=5",
@@ -248,6 +240,14 @@
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Viscaria tecknar avtal med Boliden",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnh0ZHl5Z2h6X1h3aVlMbVlhZEhONmhEMmZnX0pWcmVtbDNhbVVXVFNSSGcxSmE0X0U1SjVrdTl0VmVYNUdRczVNRHAtd0tpbE5HbmlHR2tFbnl0SU5IWG9QaTMzakhNT1J2M2RLSTNBa1Z6b0dPbkNGN001andzQVdfUWVFR0tITXlvYg?oc=5",
+      "published": "2026-12-21T21:08:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -370,14 +370,6 @@
       "published": "2026-12-17T23:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "PARB: Rentefastsettelse",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUN1WWYteXQtcWRVUmM2YVpxTUhYd21CekxFaU92RlZSRUh3TzBkWDlaNkpqZUJsc1ZyLWs0d2ZaWUp1TjRNbXFfQTBWMS1ya0RFNjB3UkwzMGZwQUd3QnJqQm9TQ2NIVks4SXZhUm9McjNxald5cl9WQ0RxZk9ETUswTmtZcjdiUEVrZHhtWXJyMVBLa0J0MW92M3E3MC1xVXdOSlYwZi1UaWVMaTdnbkp3?oc=5",
-      "published": "2026-12-17T12:21:43Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
@@ -476,10 +468,10 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime",
-      "source": "NRK",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
-      "published": "2026-12-14T08:00:00Z"
+      "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
+      "source": "Forsvarsmateriell",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnSDJ0ZTBrcG5IbVpxSk11ZUt6aF9TcjZ0ZDRVT2hIZ01DZWZiZHlqaHNFMU12SmdqRFZlSDZmLWVDTVdQd0hITGwwTVhnbS1ydTlpWHowUUIxSjVGaGRfamtuTDF1VVdldVE3ZjJFMmdLSXMtenhhbEhCcEdsdEVlSTQwcWFPQy1GeERoQnk5VmNZeE9pN25GWjdBSzBLMXhSQ3hXZmxpc1NOWXc?oc=5",
+      "published": "2026-12-14T17:26:52Z"
     },
     {
       "ticker": "KMAR.OL",
