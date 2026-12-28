@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-28T05:56:29Z",
+  "updated": "2026-12-28T07:14:18Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
-      "title": "Global handel +2,0 procent i månadstakt i oktober (Finwire News)",
+      "title": "Företagsförtroendet i Finland ökade i december (Finwire News)",
       "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qT3o3cnVFOVNETzZNcTNJM2NXUW9PZmJndmRJeTBWdzk1ZXMtelpodVJhc0liaEpmVEpsOXhtMzd3alFqdEhGcDdLUWtObHMyRG1TODVwQzBscmtrSE9z?oc=5",
-      "published": "2026-12-28T05:37:30Z"
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5cTJhR3BtNXlXa1ZWUi1URzNWX0pyd1VWelhPTG0tQkFmZjFEQmZkb19QOVNpZVFwQVZGVzdONWJYQmJzVVZhcUpoaXczRVR0WmVoUVM4dUI4UUV2MTVZ?oc=5",
+      "published": "2026-12-28T06:31:23Z"
     },
     {
       "ticker": "PARB.OL",
@@ -32,6 +32,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFhaa0FFenVtSThkMEJaaU1zWWJORGVKempTNEhGUnB4Rm9IMElSalpDLU02TnJYVFlodlozN0Z4Wi04TFkza1pjeTZrbmFJT0tMVHM1aDVvbTZadDE5bHhnYlk3TVpvakxrQVN2OEhjQ3JwaUVDUGc1U2ozellxXzhWSlhVMlJ5Rl9CcXk2WHdybHR5Y2ZFbkxtTzRmLVVFZnM4SXdRVGs4blJ1?oc=5",
       "published": "2026-12-26T10:57:37Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Var finns uppsidan?",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
+      "published": "2026-12-25T14:03:51Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -162,12 +170,28 @@
       "published": "2026-12-21T12:12:43Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Konsumentförtroendet i Turkiet 85,6 i december (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zeGdOa01xNzBFN2owcmQzYkVhcFhKZ2Z1ZGF3MDlxRTQwS3VueWpYS3lDUmN5eVV2LWxpeU12TERmMnpvTXdBdEtrc0ZNT0lNanVSYWFRRUVUVnl6RmJv?oc=5",
+      "published": "2026-12-21T08:56:41Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
       "published": "2026-12-21T07:28:35Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "OpenAI hävdar att AI löst ett av matematikens svåraste problem",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
+      "published": "2026-12-21T07:06:35Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -192,14 +216,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
       "published": "2026-12-18T13:40:38Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
-      "published": "2026-12-18T12:39:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -282,14 +298,6 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Nelly aktie 2026/2027: säljsignal – kurs och analys",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DaS04SVdQcUR1RWxCQVljWGljTmY5RFRnZnNoZ1YwMG12Rm5fM2ZtNlloMUVETFNSbnRpT3pON3ZmN1A5UTl1b2ppakhob2FK?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
@@ -306,12 +314,12 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T05:30:31Z"
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
+      "published": "2026-12-18T05:43:40Z"
     },
     {
       "ticker": "VAR.OL",
@@ -344,6 +352,14 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T08:00:00Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Anthropic söker 17 miljarder dollar för Nvidia-chip",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHNjdTRKQ2owWHROMzdGNUQ5TWFLOGlrR2Q4YVo0RUJPajlpRHpQckVEQjdXcjlKSFpNMFJVU2hxdzE3aV9pcE04eHgyTWVQcWtSSmtlam5YeE05TWNQUXZKTWluNEg4ZmxhY0NLc19RaFpWYTJPRDRPaDBaYXR3N05FLXpjWV9SelFlamtkWlRDUQ?oc=5",
+      "published": "2026-12-17T07:00:22Z"
     },
     {
       "ticker": "VAR.OL",
@@ -450,14 +466,6 @@
       "published": "2026-12-16T05:47:30Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZJUHdoR3dXU0lreU1NdUpIRlRxUUEwaURIdzJsWWlUeXhwTnB6bWlhVW9KYWtMQTR4cWJXNVY1QkxNZEw2OWQ4b2pXVlNYMmE2RWlOU0N3NGVVZndEUV8yS1FvQ2xlYTNUUWRSQ0l0TUUzWmJ5ZktzbWRjamc4NVBVUDJKa2U5LUF2ZUJ3UmN2NWppZXA5TVlrVQ?oc=5",
-      "published": "2026-12-16T00:02:55Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
@@ -474,14 +482,6 @@
       "published": "2026-12-15T22:42:42Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "NELLY stärker ledningen med ny roll som Chief Creative Officer",
-      "source": "Mynewsdesk",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3hXZnhFOUJRWW9fQ2JQQ0VUb25VWEFjWFBmdWloeEN4eHcxcngzZmgzR29aN2x2MXEyTTdGZWNPSFl6THhZU0tmeDdHdWJDc215eWFRcXZiM0pzVW5SbjlramFDS0xFZkE3NWdsVVJodG1za3ZPMVR5ak04azNnSURURmN6NS00NElKZUlIbmc2dnREMVh1NGRUcGZxLUU4aW0xTzg3Mm5NQ1JVazZVd3hvMTBhSWh5clJEeGxn?oc=5",
-      "published": "2026-12-15T14:55:29Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Kjendisaksje sikrer millionavtale med PST",
@@ -495,6 +495,14 @@
       "title": "Egil Dahl inn i Kongsberg-aksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
+      "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
       "published": "2026-12-15T08:00:00Z"
     },
     {
@@ -522,14 +530,6 @@
       "published": "2026-12-15T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Pareto-megler Øystein Steiro tror billigere olje kan løfte flyaksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmkxLW1vS0RkTHR0NEd4clZnNXJPVUNUYWJzOXBUb2NCd0hfbF9sVFpVQ2V3aHJnM1hoQ3pPQ1NyRmlWVVljaTF3bFJBOFdQYy13blZSYVpyQ2ZMYXphY0Nqdkpqa2VoeXlQV2MxSW85RXBOSENuRy1odDZONFhmaWllMXVvcmlRUG1Mc0RCZEE0Z0FQcWo1YjNrdXBFbk9MQzg5LXVGMS0zb2RfTDRNSWtHMDRIOU15TXVaaFN5WVNheGw1X0NlNGRR?oc=5",
-      "published": "2026-12-15T06:13:06Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
@@ -548,14 +548,6 @@
     {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
-      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
-      "published": "2026-12-14T10:13:02Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
       "title": "Proposed acquisition of Nordic Leisure Travel Group (NLTG): European Commission filing and consideration shares",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEcxUFdlWHl6VWtrTm43WWMyMWxsUER2MU1JNk16aFpKamE2a1Zsb3pDdUYzNm9BNEhGUTZXRzRVT1NuUHVQbGVQeGFKNG9MMV83bTZXNFRKSjRrYWJuMWNoZHZlZUMwVy1UQXkzbGRGUW9qcjZnS0IyVlF2TjhEN1dSbC0zeGoweHBLalFDc0VfTUFPWndLQUZlYmdKcEVBOTlxRzg1c1NnQ3p2ekJscU50Y0Y2MnpQN0Y5NW96S243cVZ3TndfUkhpeDlXdzA5b2RRYUFBZG5VQkFsU2ZzTC1JNUVCWG9zTjYyZ2JIdXNLVEtzMFYtZy10T3Nxd3NhTUVQNFl6YXpOeG5pYlNGY3BmaW1SeFJLTFRWd1hGZHhVeXFf?oc=5",
@@ -567,6 +559,14 @@
       "title": "Kongsberg Maritime",
       "source": "NRK",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
+      "published": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Stordalen går glipp av ekstra Norwegian-aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUpJR2RidFByYUlrV05JMEJXT0dzSENIU1ZPOFNXWlM2NFBxVzdrUEVMbG84REVYQlBPTmxUTmNkZk42WFV4TXRsaUlVaTdtclZucjlYdFI0aS1jZXVaUnpPWkNpQ0NxUm1kYjhGNTRKSDJjUENiWVNjMkw3YkpvMFdkY3M5R3VOc1dIQUExSjl2X2ZkTlY1dGtFcDQ2dlRoNkNiQU8tejlOX19UcWc?oc=5",
       "published": "2026-12-14T08:00:00Z"
     },
     {
