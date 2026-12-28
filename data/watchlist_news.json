@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:42:37Z",
+  "updated": "2026-12-28T18:43:36Z",
   "items": [
     {
       "ticker": "ASML",
@@ -8,14 +8,6 @@
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTWY3QUFlblpDX1F2NlFyWnRlRzF3dEVidVRnWmFhOXBNWGFBMEM2LXpSaENvVm5mUEN3WVlRbnhibEdRY1BUdDRJM3hjR0cyWFc3UElQcTluRzZEbFFsNlp0ZENwc0ltX0Z3SE55STQ0LUpDS05wVHRYaldvbGhNZEtGS09lMHpEQmZTc1BDQ3pXTEo4QWZpbTNjYzdyTTYxcDV3WnNCMFVTeUF0Nk01dTdPMjJGZ3lXRGFvRkMwa0tnZ0tJTkRlZFhfTzBPSmFPRGJFTm5B0gHbAUFVX3lxTE4yaG1hckJ2YmQ4M3k1UTBQVnJFbnR4Sm5JS1pmNWdZMU1uNGRXY3ZXVk1MalBOZS1tMGlWcjFYQmFwMF9BdkZZSk9aQTR6REdCS24yYU9pbXZsdXBIcnhBcVRoVTEyaE9HRDYwREFDMFI2V205c1hic0czZWtBMzNxbFhQcmtYN0h3WmVWMkhCcXp1V3dNQnZDOW5mdVdwSTNsN0w4V0owXzI3cTQ0ZVdDeV9jRTVXak10MWxINDRpdkF0V0ZNazdGQjlHeHBYUGRCVEFub2drQm94Yw?oc=5",
       "published": "2026-12-28T17:11:11Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
-      "published": "2026-12-28T16:25:41Z"
     },
     {
       "ticker": "ASML",
@@ -210,6 +202,14 @@
       "published": "2026-12-23T19:30:00Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
+      "published": "2026-12-23T17:09:19Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Fem attraktive aksjefavoritter utenfor olje og shipping inn mot 2027",
@@ -282,14 +282,6 @@
       "published": "2026-12-23T06:47:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Ryanair kutter alle Gardermoen-flyvninger fra slutten av mars neste år",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGV6WlpOQ3VheGo4eURTNmw0WjRxS1BlZWN0WWtIeFBoT0REdXdRSWQ5NkJVaERzSmxiNTgyeHNhbG5xY204X05xbzFERXloUEdGOGxHTDBNRmxpZlU2WFBHTXAtcW9kc3MxWFFHNXZfNFBuVlVGV21mYXZfMWNDOVhGTHBTaUJVZ0dseWpYanpNX01DMTVjZXdYN1FwdTBudWVSSXRUTkwxV2NGU3c?oc=5",
-      "published": "2026-12-23T06:13:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Ragnvald Risans mange lodd: – Da ser vi minst 50 prosent oppside",
@@ -320,6 +312,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
       "published": "2026-12-22T15:30:16Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oslo Børs stiger pent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
+      "published": "2026-12-22T12:27:58Z"
     },
     {
       "ticker": "PARB.OL",
@@ -372,6 +372,14 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
+      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
+      "published": "2026-12-21T11:37:49Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
@@ -414,8 +422,8 @@
       "name": "Kitron ASA",
       "title": "Peter Hermanrud",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
-      "published": "2026-12-18T11:21:14Z"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
+      "published": "2026-12-18T18:13:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -512,14 +520,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
       "published": "2026-12-16T02:38:30Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T08:00:00Z"
     }
   ],
   "errors": []
