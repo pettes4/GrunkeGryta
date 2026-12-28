@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:22:14Z",
+  "updated": "2026-12-28T05:38:08Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -42,6 +42,13 @@
       "type": "dividend_payment",
       "date": "2026-11-04",
       "estimated": false
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "type": "earnings",
+      "date": "2026-12-28",
+      "estimated": true
     },
     {
       "ticker": "ASML",
@@ -94,6 +101,17 @@
     }
   ],
   "figures": {
+    "AHTS.OL": {
+      "ev_ebitda": 1.459,
+      "ebitda": 221950000,
+      "revenue": 232800000,
+      "profit_margin": 0.89132005,
+      "price_to_book": 1.3396119,
+      "target_price": 147.90083,
+      "analysts": 1,
+      "currency": "NOK",
+      "financial_currency": "USD"
+    },
     "AMBEA.ST": {
       "market_cap": 18278920192,
       "pe": 20.857143,
@@ -151,7 +169,7 @@
       "price_to_book": 5.2230287,
       "dividend_yield": 0.0073,
       "debt_to_equity": 35.525,
-      "target_price": 106.483734,
+      "target_price": 106.5696,
       "analysts": 6,
       "currency": "NOK",
       "financial_currency": "EUR"
@@ -179,7 +197,7 @@
       "price_to_book": 2.3286712,
       "dividend_yield": 0.0,
       "debt_to_equity": 125.937,
-      "target_price": 3.10725,
+      "target_price": 3.1152687,
       "analysts": 2,
       "currency": "NOK",
       "financial_currency": "USD"
@@ -209,7 +227,7 @@
       "price_to_book": 1154.4879,
       "dividend_yield": 0.0069,
       "debt_to_equity": 8.897,
-      "target_price": 1969.895,
+      "target_price": 1966.1068,
       "analysts": 16,
       "currency": "USD",
       "financial_currency": "EUR"
@@ -240,7 +258,7 @@
       "price_to_book": 4.1487727,
       "dividend_yield": 0.0,
       "debt_to_equity": 11.309,
-      "target_price": 20.13677,
+      "target_price": 20.186853,
       "analysts": 11,
       "currency": "NOK",
       "financial_currency": "USD"
