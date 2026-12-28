@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:35:25Z",
+  "updated": "2026-12-28T23:35:56Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -34,14 +34,6 @@
       "published": "2026-12-27T20:00:01Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Melder om prisfall på dyre boliger: – Mange som er under vann (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnFJYnQ2UXJwN0J1SXJmSW40ekpubEpyaExBTXVJNXlma1VGU016emNiS05XdUdPMEZRMTdlNkN3TmxmM0xrakNxNkVGajdnbnpUaUhUMGdzMUFkcWlsUS01dk1KV2xFb21MZlJzdEVDazA2UHJaempLNXFvWndvSTFGeHhHRkFwdlNCblFiYkJ6WVktUC1SU2R2Vm9Gd1M5czQ1Z1k1UHBEdjY2cmgxY1NpbU81bEJuM0p6REJzOTNFQQ?oc=5",
-      "published": "2026-12-27T06:15:00Z"
-    },
-    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Har gitt 100 prosent avkastning: – Aksjen skal videre opp",
@@ -68,17 +60,17 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Får ny stilling i Ålesund",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
       "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
       "published": "2026-12-24T08:32:21Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
       "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
       "published": "2026-12-24T08:32:21Z"
     },
     {
@@ -88,6 +80,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUlOeWxGWFlqMEVTaER1aWhwWHY3ZUt0c1IyRXduRF90cmRtcnJMaTJKUFBHcUdFbmtXYVN3RXBDQndHbDFyOHZCcW1OdTBYdWQtZENHeVUwOFNnbTIzVEhMa2NGLVpWYU9nZjVQQXNJWmFmaDhPQjVXTW9rM19ISVJWQmk0NGN4RTZRcHdzT19pT0RUSk9EQzI2cjgtNHhxejl6TjRBRWs?oc=5",
       "published": "2026-12-23T17:34:21Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Oljetrio boret tørt i Nordsjøen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0UydEUydm1CUXRpZDFyNjEteldhYjZ1SFZrRTh3SURSdjZoaUVqb2p5cjItRnZBOFI0M1FqOWo1Z2VaaFRpb09PQTRkZDJCVnVva1RNOVhWNUxyNjFJd3RpaXVfdnNPS1RKWGoyaW9sQzJmemQxY2JkY3BKaGttVUJBUldFZw?oc=5",
+      "published": "2026-12-23T16:39:22Z"
     },
     {
       "ticker": "VAR.OL",
@@ -170,6 +170,14 @@
       "published": "2026-12-22T08:45:31Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
+      "published": "2026-12-22T05:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -224,14 +232,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
       "published": "2026-12-21T07:06:35Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Utsiktene for Oslo Børs i 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
-      "published": "2026-12-20T17:10:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -426,11 +426,11 @@
       "published": "2026-12-16T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Regjeringen: Foreslår ny lov om investeringskontroll",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "BDO granskes for revisjonen av Manchester Citys regnskaper",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCYkhTR09wcmE5OHcyN3ZqYzYwMEg4RUd3X0R2RGdYTkNSMkM5azg2UmwzMWFBYUc1VGhXXzNFbmZMNDAzMzBVdXlIRzR4YkplWjItbGJQTVhzOXlGZEhnYXo2VkcxQQ?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
