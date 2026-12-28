@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T15:45:28Z",
+  "updated": "2026-12-28T16:47:06Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
+      "published": "2026-12-28T16:25:41Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Why is ASML stock rallying today?",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2QtMEE4cmJ2VmMwX1k3RnpIWmZMcDdJQVluaGdhYW5DVkRHb3k0QUZPMGh6MjJtRVkzVmJTSk9PZjN6MnpXNENvWFVvd3BPUnE3XzZNelMyZDNSaGJSQkFoSDdNaTRMRVltSlpnazFkX3FlbGUzWXN1enBxeHdwMHhaMzgyYTUxXzdmRU1ySnh3R2xKYnJqMm1n?oc=5",
+      "published": "2026-12-28T15:41:52Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -120,22 +136,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOG96Z0NSU1VOM3FuSE5FSER3YWhiWTNzN1hhWXhtVnIwTzhDWm9sV3QzaUNPSXBnZ3MzcHhSTTV6MURiSDYtM041bVp1anBvOHpPalFRRzNjeHo3cVg3cFFYZVhRTFUwNUpIVFh4dnZ4Y3hTblROMkc1Zkp0c3lkYXpjN25fTHFRRVBjMUJBNEE1NEdzQTdQaWlYMml1N0xFanZseG5oZXhUWlIycXI1N0daRmlMNXZ1Z1hXYmhsRkJPanlkR2prNDNWODVSbWo1ZExRTkV6Wl9sY1RkQWthWEJvbEUwaEs4TnFkZ25kdFlrczkzV1k5dklRYzlCM3RQTU85QWtvUnFUY0FS?oc=5",
       "published": "2026-12-26T13:32:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjNlTHBSc3pnb0ljNWNmMTN0akhnbUtmQVhPcnhqdG9lVjlLYjJHdHlBeUNsN25sVEVDYzZlRHBUSDFseENLUXB3b3Rsa3V6RlhQbXRoUDdDbUR6T3NERmE3S0Vqdm5JZFU4OGNrU3ZPNnBoNUNET2NXRkxZT1MwRzlNZGN0V3RpS19qcVd4T2RZdzhLYWFBYkVXREZSbV83UENxaFlDdw?oc=5",
-      "published": "2026-12-26T12:11:19Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
-      "published": "2026-12-25T17:09:10Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -322,14 +322,6 @@
       "published": "2026-12-22T15:30:16Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oslo Børs stiger pent",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
-      "published": "2026-12-22T12:27:58Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Ny pengeinnsprøytning for Lunar",
@@ -344,6 +336,14 @@
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
