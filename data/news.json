@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:43:36Z",
+  "updated": "2026-12-28T12:51:37Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -23,7 +23,7 @@
       "title": "Företagsförtroendet i Finland ökade i december (Finwire News)",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5cTJhR3BtNXlXa1ZWUi1URzNWX0pyd1VWelhPTG0tQkFmZjFEQmZkb19QOVNpZVFwQVZGVzdONWJYQmJzVVZhcUpoaXczRVR0WmVoUVM4dUI4UUV2MTVZ?oc=5",
-      "published": "2026-12-28T06:31:23Z"
+      "published": "2026-12-28T06:35:10Z"
     },
     {
       "ticker": "PARB.OL",
@@ -52,25 +52,9 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Anders (44) er årets klarsynte",
-      "source": "Haramsnytt",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
-      "published": "2026-12-25T09:47:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
       "title": "Får ny stilling i Ålesund",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
-      "published": "2026-12-24T08:32:21Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
       "published": "2026-12-24T08:32:21Z"
     },
     {
@@ -194,6 +178,14 @@
       "published": "2026-12-21T21:18:12Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T16:37:21Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -210,6 +202,14 @@
       "published": "2026-12-21T12:12:43Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Konsumentförtroendet i Turkiet 85,6 i december (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zeGdOa01xNzBFN2owcmQzYkVhcFhKZ2Z1ZGF3MDlxRTQwS3VueWpYS3lDUmN5eVV2LWxpeU12TERmMnpvTXdBdEtrc0ZNT0lNanVSYWFRRUVUVnl6RmJv?oc=5",
+      "published": "2026-12-21T08:56:41Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -224,6 +224,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
       "published": "2026-12-21T07:06:35Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Utsiktene for Oslo Børs i 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
+      "published": "2026-12-20T17:10:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -250,12 +258,28 @@
       "published": "2026-12-20T01:04:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "FMV tegner avtale om 2 000 samband­ssystemer til marinen",
+      "source": "Nordic Defence Sector",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmkxZ0JrVFZ2WjdYOGpTYkpFOGRtWWR4VzNuYy1QcDFHTGczT2h4ZVkzNmQtcEVaOUNQd1licUVyQlpmQnBHeHc4RVdGWk0tT3I4UzRJbkZpakpxWHBIMW1ISE5UOXoweGFROHViaTFnQ0pSb2JZQzB1a0RSR0ZLXzRfQURDcnhZcXBXZ3hMRFdJdklzMllDWE9JMUs1Rm9mWXB2ZW5Xb2M?oc=5",
+      "published": "2026-12-19T00:04:50Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Dette er Paretos aksjefavoritter for 2027",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
       "published": "2026-12-18T13:40:38Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
+      "published": "2026-12-18T12:39:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -322,14 +346,6 @@
       "published": "2026-12-18T09:16:18Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
@@ -370,14 +386,6 @@
       "published": "2026-12-17T11:09:44Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi ASA: Notification of trade by primary insider",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
-      "published": "2026-12-17T10:19:03Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
@@ -391,14 +399,6 @@
       "title": "Aktiellts Quiz - vecka 51",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05elFoRWVlbWlPMTNOYjF6SFNib3RvMjJmaW9FZEwybUxmb2NCUmN6MmwtTHR2eWxKeElGczhMNVdfTk56SmJYMGhWN3E4UmlDdTJzNkVENnFyRkYwcHhGOVI5bkd4Q0N4TnZyWWsyUDBjc3ZyWEpnY0w1WVJ6XzA?oc=5",
-      "published": "2026-12-17T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Fredly er ute av Vår Energi",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
@@ -424,14 +424,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
       "published": "2026-12-16T11:22:32Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Hemnet och Truecaller åker ur Large Cap",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
-      "published": "2026-12-16T09:33:34Z"
     },
     {
       "ticker": "STRO.OL",
@@ -514,12 +506,12 @@
       "published": "2026-12-16T00:02:55Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Egil Dahl inn i Kongsberg-aksje",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
-      "published": "2026-12-15T22:42:42Z"
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
+      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
@@ -551,6 +543,14 @@
       "title": "Strongpoint vil hente 100 millioner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOXy1hXzc1dndKUEh5M3pyWkJReTVGNnpCX3MyOWxkMW5HSWhqbjVKU0g4ZmR6MUk0WXlqaDFYcGNzd2w0bXA5eEV3STg1R2lEMFMwOTNBbVR0Nm5kaS1pY1RWSWlIVHRZMXgwYjhaMWNSQlc0WW10NUpVUk9GOURLSnQ3c0VnOV9wS3o3WnRsM1hBc3FvU3h3?oc=5",
+      "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
       "published": "2026-12-15T08:00:00Z"
     }
   ],
