@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:49:34Z",
+  "updated": "2026-12-28T11:43:36Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -48,6 +48,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
       "published": "2026-12-25T14:03:51Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Anders (44) er årets klarsynte",
+      "source": "Haramsnytt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
+      "published": "2026-12-25T09:47:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -186,14 +194,6 @@
       "published": "2026-12-21T21:18:12Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
-      "published": "2026-12-21T16:37:21Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -210,14 +210,6 @@
       "published": "2026-12-21T12:12:43Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Konsumentförtroendet i Turkiet 85,6 i december (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zeGdOa01xNzBFN2owcmQzYkVhcFhKZ2Z1ZGF3MDlxRTQwS3VueWpYS3lDUmN5eVV2LWxpeU12TERmMnpvTXdBdEtrc0ZNT0lNanVSYWFRRUVUVnl6RmJv?oc=5",
-      "published": "2026-12-21T08:56:41Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -232,14 +224,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
       "published": "2026-12-21T07:06:35Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Utsiktene for Oslo Børs i 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
-      "published": "2026-12-20T17:10:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -338,6 +322,14 @@
       "published": "2026-12-18T09:16:18Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
@@ -370,20 +362,20 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
-      "published": "2026-12-18T05:43:40Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "NTNU i Ålesund setter kursen",
       "source": "NTNU",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xNFpKdnN1dUQ5cmIzWTFRYWk4M0NhOXdwUmZxVGQ0c2xHUlZmNnlvbzk4ZmtyemNoMTdpdmxGM0gwSFB6QVdnUGxuQ04wdU9MM3gtVjBwTlNCNHpyNGNTNWc0TF9DSDg?oc=5",
       "published": "2026-12-17T11:09:44Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi ASA: Notification of trade by primary insider",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
+      "published": "2026-12-17T10:19:03Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -399,6 +391,14 @@
       "title": "Aktiellts Quiz - vecka 51",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05elFoRWVlbWlPMTNOYjF6SFNib3RvMjJmaW9FZEwybUxmb2NCUmN6MmwtTHR2eWxKeElGczhMNVdfTk56SmJYMGhWN3E4UmlDdTJzNkVENnFyRkYwcHhGOVI5bkd4Q0N4TnZyWWsyUDBjc3ZyWEpnY0w1WVJ6XzA?oc=5",
+      "published": "2026-12-17T08:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Fredly er ute av Vår Energi",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
@@ -506,20 +506,20 @@
       "published": "2026-12-16T05:47:30Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZJUHdoR3dXU0lreU1NdUpIRlRxUUEwaURIdzJsWWlUeXhwTnB6bWlhVW9KYWtMQTR4cWJXNVY1QkxNZEw2OWQ4b2pXVlNYMmE2RWlOU0N3NGVVZndEUV8yS1FvQ2xlYTNUUWRSQ0l0TUUzWmJ5ZktzbWRjamc4NVBVUDJKa2U5LUF2ZUJ3UmN2NWppZXA5TVlrVQ?oc=5",
+      "published": "2026-12-16T00:02:55Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
       "published": "2026-12-15T22:42:42Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
