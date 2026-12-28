@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-28T08:56:41Z",
+  "updated": "2026-12-28T09:54:14Z",
   "items": [
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Disse aksjene dumpet investorene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXk4TGs1NVU4RHFDRWFrbElKWUFWcFVaZ2JwM1QtZkZnenlULWlfeXVLcjRoaUFRQ3pxY2RIa0FYajIwaEpZeVg3ZTgwTk5hQUdyY3pfX1FLUUJQUnhkLWVrSjVCNFQtUS11SmYxZUdtSWxHdzVIQ2h1UmZKd2VkU2JPaWpTYnk4Mk5aS0NyMEJBZ3Q0S3hIXw?oc=5",
+      "published": "2026-12-28T09:01:15Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -44,17 +52,25 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Får ny stilling i Ålesund",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
-      "published": "2026-12-24T08:32:21Z"
+      "title": "Anders (44) er årets klarsynte",
+      "source": "Haramsnytt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
+      "published": "2026-12-25T09:47:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
+      "published": "2026-12-25T09:41:50Z"
     },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "title": "Får ny stilling i Ålesund",
       "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmRJc1BPeHZVRUJ0QmtlWFRSMG16YUVoeXdWbFJESGNLYUJJMm1DSmtMQmFySTVrbmYyeTRvSG5wRWZBZFZ6SVNkbGY1Xy1uTkZ0VXpGSl9ITWUyY2RpZlRYN01zREIxVE5aOHdlRk80czBoMmlvVWxUVTF0SDAzM1VOR1h1ZjQ?oc=5",
       "published": "2026-12-24T08:32:21Z"
     },
     {
@@ -112,14 +128,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
       "published": "2026-12-23T06:57:15Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Ryanair kutter alle Gardermoen-flyvninger fra slutten av mars neste år",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGV6WlpOQ3VheGo4eURTNmw0WjRxS1BlZWN0WWtIeFBoT0REdXdRSWQ5NkJVaERzSmxiNTgyeHNhbG5xY204X05xbzFERXloUEdGOGxHTDBNRmxpZlU2WFBHTXAtcW9kc3MxWFFHNXZfNFBuVlVGV21mYXZfMWNDOVhGTHBTaUJVZ0dseWpYanpNX01DMTVjZXdYN1FwdTBudWVSSXRUTkwxV2NGU3c?oc=5",
-      "published": "2026-12-23T06:13:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -186,6 +194,14 @@
       "published": "2026-12-21T14:14:58Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Svenske Bank-ID utsatt for dataangrep",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taFFzV0VOS08teUZmYTkyS1V5QTl2WGZaZEljcEl0enJoU01yWE4xX0lURDJybnJoeVhZRHdKamUyQm82ek5aakJkOFlwRllzWU5aalg5LUI2R1QwYThtS2VOT3lYeW1BT2c?oc=5",
+      "published": "2026-12-21T14:03:15Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "(+) StrongPoint hentet 81 millioner til internasjonal vekst",
@@ -200,14 +216,6 @@
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zeGdOa01xNzBFN2owcmQzYkVhcFhKZ2Z1ZGF3MDlxRTQwS3VueWpYS3lDUmN5eVV2LWxpeU12TERmMnpvTXdBdEtrc0ZNT0lNanVSYWFRRUVUVnl6RmJv?oc=5",
       "published": "2026-12-21T08:56:41Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
-      "source": "EiendomsWatch",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
-      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -240,6 +248,22 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T12:10:16Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T01:04:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "FMV tegner avtale om 2 000 samband­ssystemer til marinen",
+      "source": "Nordic Defence Sector",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmkxZ0JrVFZ2WjdYOGpTYkpFOGRtWWR4VzNuYy1QcDFHTGczT2h4ZVkzNmQtcEVaOUNQd1licUVyQlpmQnBHeHc4RVdGWk0tT3I4UzRJbkZpakpxWHBIMW1ISE5UOXoweGFROHViaTFnQ0pSb2JZQzB1a0RSR0ZLXzRfQURDcnhZcXBXZ3hMRFdJdklzMllDWE9JMUs1Rm9mWXB2ZW5Xb2M?oc=5",
+      "published": "2026-12-19T00:04:50Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -346,14 +370,6 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
-      "published": "2026-12-18T05:43:40Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "NTNU i Ålesund setter kursen",
@@ -383,14 +399,6 @@
       "title": "Aktiellts Quiz - vecka 51",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05elFoRWVlbWlPMTNOYjF6SFNib3RvMjJmaW9FZEwybUxmb2NCUmN6MmwtTHR2eWxKeElGczhMNVdfTk56SmJYMGhWN3E4UmlDdTJzNkVENnFyRkYwcHhGOVI5bkd4Q0N4TnZyWWsyUDBjc3ZyWEpnY0w1WVJ6XzA?oc=5",
-      "published": "2026-12-17T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Fredly er ute av Vår Energi",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ma0QwVEczRkRSSng2cDNPay13Qzg2QVQxT2lITVhDTHlOcjB5WGdIYl90QTRpRUhOY3ZqZi1vLS1HYkRHWUEteXVMVHJlYnU3emxlY1VueExha0lnRm9zZFpfWjZBY1dXWm95NkxZRmNHZHdVMXQ4?oc=5",
       "published": "2026-12-17T08:00:00Z"
     },
     {
@@ -498,8 +506,8 @@
       "published": "2026-12-16T05:47:30Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
       "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZJUHdoR3dXU0lreU1NdUpIRlRxUUEwaURIdzJsWWlUeXhwTnB6bWlhVW9KYWtMQTR4cWJXNVY1QkxNZEw2OWQ4b2pXVlNYMmE2RWlOU0N3NGVVZndEUV8yS1FvQ2xlYTNUUWRSQ0l0TUUzWmJ5ZktzbWRjamc4NVBVUDJKa2U5LUF2ZUJ3UmN2NWppZXA5TVlrVQ?oc=5",
@@ -512,14 +520,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
       "published": "2026-12-15T22:42:42Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T08:00:00Z"
     },
     {
       "ticker": "NAS.OL",
