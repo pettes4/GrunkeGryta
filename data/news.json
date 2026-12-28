@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:51:37Z",
+  "updated": "2026-12-28T13:59:05Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -48,6 +48,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
       "published": "2026-12-25T14:03:51Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Anders (44) er årets klarsynte",
+      "source": "Haramsnytt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
+      "published": "2026-12-25T09:47:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -176,14 +184,6 @@
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
-      "published": "2026-12-21T16:37:21Z"
     },
     {
       "ticker": "PARB.OL",
@@ -386,6 +386,14 @@
       "published": "2026-12-17T11:09:44Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi ASA: Notification of trade by primary insider",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
+      "published": "2026-12-17T10:19:03Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
@@ -506,12 +514,12 @@
       "published": "2026-12-16T00:02:55Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T08:00:00Z"
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
+      "published": "2026-12-15T22:42:42Z"
     },
     {
       "ticker": "NAS.OL",
@@ -543,14 +551,6 @@
       "title": "Strongpoint vil hente 100 millioner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOXy1hXzc1dndKUEh5M3pyWkJReTVGNnpCX3MyOWxkMW5HSWhqbjVKU0g4ZmR6MUk0WXlqaDFYcGNzd2w0bXA5eEV3STg1R2lEMFMwOTNBbVR0Nm5kaS1pY1RWSWlIVHRZMXgwYjhaMWNSQlc0WW10NUpVUk9GOURLSnQ3c0VnOV9wS3o3WnRsM1hBc3FvU3h3?oc=5",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA - Mandatory notification of trade – Private Placement",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1KaWU5anJGNko0T2VOMUs2SFI1STF1Wk42TDlHSE1fekh0T1dsWGtZOVh1SkNscDJ2MWZETXhPbkZpaTRTaEItN24xZFp5T0w3aUtuX3N5eGJ1Q2d5dGVPRFRfT2NCYkNYeWRPakZLdWpET1FSSlBidXl6cHgtcFBzOXZqNTRqRWEzMVpBc1hCRjN0d2FvTmlWMmFLVzdDQ01NQzdrMF9UWVN1ZG84bjVxQkZpdXNTS0NiQTQ0VUVMcFc1VHEyaWI4MnRQamM2YTJNNG4tdS1jeEZPWkRiWk9KemcwS1FTaS1Z?oc=5",
       "published": "2026-12-15T08:00:00Z"
     }
   ],

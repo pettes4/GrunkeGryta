@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:51:52Z",
+  "updated": "2026-12-28T13:59:19Z",
   "items": [
     {
       "ticker": "ASML",
@@ -24,6 +24,14 @@
       "source": "grafa.com",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3I2cVNpMl9tc3FBLW44ZzR1RTZkY24xTm5jU3V3MnQ3WXFBYVJ3UlBUeWR0NmlMcHh6RGtxcXhBYlRoUnc4dWxEa3Jyc0Y0dU83SHFIZFpVWkp1dXpNYl9vd0E3OWxSZWZlLXJHQWJIOUZZSDhZTVFPSjV5b1F5Q2p2R0NGdlVl?oc=5",
       "published": "2026-12-28T08:23:36Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Avvaktande öppning på Stockholmsbörsen",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFdlk2UEd2ci1RWkJIT3BnVXRKQTIzRDM1ZkNJU1U0NHRUOVhtbzZ0RDNvU2M3c09DV2ZOM2p4aEZJZ29hYnlpN3EwU1lXRlcxV1pTeHNZS3htbUt5NnF6cnZpbWptNF9fbG5KN0RlWS1uRFNsVjZz?oc=5",
+      "published": "2026-12-28T08:06:09Z"
     },
     {
       "ticker": "ASML",
@@ -69,9 +77,9 @@
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
-      "source": "WEEX",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbUE5S25ESW9ENS14NEk4YXJ1M0dGbnJnWGQ1Qmd6eFR4b2xrUXFEOW5mNG5yOWc3ZGdJWGlaYm9vYnJOeGtyVC1hcm0yYkpWb1B1OXNJZDFyRTRMcTVsY1pqLWtjS1VZSFk2bWlRTEZ2SXRqS3JnTGxHNXFYRmtXb29MLTY2MDd5MUNpeEFJU2NYdk1DQU1fNTVUNTdqWHc2WVVVSnlHcDNoMVNzX0M3SnI1VzVsVHVfcFhIMW0wbUI3eVFCQmNsRUhnY2FVVEozdkQzUjhPU1EyelFreWNF?oc=5",
-      "published": "2026-12-27T18:42:16Z"
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZ1dXRXN2d0hfcDlJdk1JdWIwdXl5bzlJWVZwbERTVVJ0dHkwdXNVQy0xRTBCRTFhY2RaWGNkMmdIczFJMkMyYUxZNE1PTERSZzZsemJ2XzZzVnlsaUVJSzBEQ1VJYTFDelgtZHRDNkdlYVZXOFpKenkzRXVqdXR6OFZlSk5Sb3g5UnktdEdPaGVCZUlOcUJJQ2RFRWVKSmJid21XZXJOaVVzblBjOG5qekZKNUVYb1Fnckl6SFludHdWSk96alMtTV9TN1oxVXpYaTI1czZ1Y3pXYl9zY3JoT0UyWFI4ZGV1Z2h6Vm1kYlg4NnRiQW9XS1RLUWZ0dENPeWFV?oc=5",
+      "published": "2026-12-27T17:50:49Z"
     },
     {
       "ticker": "BOL.ST",
@@ -114,6 +122,22 @@
       "published": "2026-12-26T12:11:19Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
+      "published": "2026-12-25T17:09:10Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Anders (44) er årets klarsynte",
+      "source": "Haramsnytt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
+      "published": "2026-12-25T09:47:00Z"
+    },
+    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Endra Life Sciences Stock Price Forecast. Should You Buy NDRA?",
@@ -125,8 +149,8 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMzNMS1RHa2hxM01sTFZIX1pfTFdoXzluYnpkSmYwYTVUUTZ3dk8ydE1oLVFXNzRpRWh2V2FrQ1ZSWjdILUZMV1VoZklKTzM2ZVE?oc=5",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOdjVCV2sySlpnZm8tX09jS1VNcUYzdkttOVhDR3hNZU9qRXpfMWJDUkswcXh4RmcybGJrV1dWdDU1czRSSnpIeGY4Unl0VHB4V3c?oc=5",
       "published": "2026-12-24T18:00:01Z"
     },
     {
@@ -199,14 +223,6 @@
       "title": "Viscaria tecknar stort kopparkontrakt med Boliden",
       "source": "Bergsmannen",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZDRVXzRPM1VFQmY1N21HeG12N2hlaUYxTHFMZG9uRE1LMFBCZ0JSLTBLN0VfQ3Vua0Z6TUNmcHk2Z194QWItMUlHUldZTnN5cjJSRzV6YkdmcTZPMnQ4SzJmeWwtelBUeENPb0RzQm4tRlBNa0tEM3B6RlcwRGhYYUFMQmdKanZDQlB3WW9lRkJFSUlYZkVZ?oc=5",
-      "published": "2026-12-23T11:34:12Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Veidekke fortsätter ortdrivningen i Garpenberg",
-      "source": "Bergsmannen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObEdfcDVhRzZtQzVGN3lROXVJLURMOG9sZEtNV0ZYYkVnMng0MDZXNnZ0YkxqdjRDOXNfcDRfUGh1RVFPV2pRZ2lGRkMyMTN6V291bloyRjl0MGo3cmlpMHdrc0dhTU1saHFrZ3dOV25VRnpwZmktekFNWnNITnMwVW9BSDkxcm8wb0prYU5nSVBzMmM?oc=5",
       "published": "2026-12-23T11:34:12Z"
     },
     {
@@ -298,12 +314,12 @@
       "published": "2026-12-22T15:30:16Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Boliden ska köpa hälften av produktionen från Viscariagruvan",
-      "source": "METALLERochGRUVOR.se",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWU5zUW9mUXowWVMyc0drTkNTT0ZjdHNsWXFnMjJNTzZkVnQ3ZWR0MU4zemFCeWhzVXRtdy1VbnA5RkxKdjZSZFl2SGRqRkN3LW1kWFA2dW12RFdJdUhSSk1NejZVbEFkeHFKVU5mOWF6M0hwNlkwdWVHNjVMM21yLVhLUGhyeWJweGpNbUlCU2lPcGoyNms0alNqZlpKandPcF9WZGlkdFdCZ19F?oc=5",
-      "published": "2026-12-22T10:59:46Z"
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oslo Børs stiger pent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
+      "published": "2026-12-22T12:27:58Z"
     },
     {
       "ticker": "PARB.OL",
@@ -340,10 +356,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes: Tetra4 Completes Phase 1 Well Tie-Ins",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEM1YWtUaFpGdElsZUxNRUd4MnVIMk00UDd4V0M0REVadndDaFJ2WVpsM2dRbVdzcllKLUtxb0pGRGg5dWZvQllsVWJ4U1hoYzRtaE9SSkxXdGYySy1rYlMzeTdIV2NteTBkX2JfNmJJSHF5elNUTS14VGNhY09CR0VGR0RZdXIySXNvc3pLUUh3OTlUeXNzUHhKUjRmZDJaRXpydlg2UzFMUkh4dzFYMnlJamp4aEpFMG9XYjRaSDM?oc=5",
-      "published": "2026-12-21T13:00:00Z"
+      "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
+      "published": "2026-12-21T13:13:05Z"
     },
     {
       "ticker": "PARB.OL",
@@ -516,22 +532,6 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "KIT: Kitron expands group management",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFY4X0NaMjN0UXJQRzFVeDdENlItSVdqWjVBcUI3TDhqa0w1ZklOd2Z1c0xsTUY0Z3RxUUMwcEktMHVrM0JmZHliUmFlQ3Y4NXdIOE5jZzBLU09vMHBGanByZ25zWDdISmFPUkdOTnppYndhNmhDS2UyMmwyYzdVQ01RMEZnNVJqcHNFLXg2WmcwcERFVDMzUGJ6NzY1Ni1jSVdfQjFZWmd6SDFzM0hnSzNfNkk4V0dnLU14WUs3alVsdWc?oc=5",
-      "published": "2026-12-15T13:00:01Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Egil Dahl inn i Kongsberg-aksje",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
       "title": "Egil Dahl inn i Kongsberg-aksje",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
