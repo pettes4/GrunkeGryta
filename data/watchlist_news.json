@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-28T07:14:32Z",
+  "updated": "2026-12-28T08:56:57Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML shares fall 2.25% amid Trump AI chip export bill",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0xVMlNiZkwwZWk4YTRfa3phSDcyaTJCOHcwQllVa3RjRUlueVlyRkF0N2RVLUxIQWpfNjA0d0d1ZXctaUpZSFQ4R0ZmdVdLU05YdjMtUF8zS3Fsa3pabVNVQ0Z1eGpYc2QwSlN1cnh3LWRfNHRaZFpRSUtYcWQ2bTlpR2JQckw4Sm5kdUpfdTlZMklOa1E?oc=5",
+      "published": "2026-12-28T08:53:30Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Trump refuses to sign AI chip export control bill",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3I2cVNpMl9tc3FBLW44ZzR1RTZkY24xTm5jU3V3MnQ3WXFBYVJ3UlBUeWR0NmlMcHh6RGtxcXhBYlRoUnc4dWxEa3Jyc0Y0dU83SHFIZFpVWkp1dXpNYl9vd0E3OWxSZWZlLXJHQWJIOUZZSDhZTVFPSjV5b1F5Q2p2R0NGdlVl?oc=5",
+      "published": "2026-12-28T08:23:36Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "$ASML Holding (ASML.US)$",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNLWwwb29ndkhDaXpmQUZydU5RSGRfOVZIYXNuakZmeUlhZGQ5akYzMzRRQlZQZFByTy1Ib0lUWFJTdXJpNUwyNFdHdUQxSEVVa09lY1QwMjduZHJTWWhCam9VMWx5eHNkM1FreExOeEtGYUI5LThLanpEODZTMDhqcHRsV1JUSW42NFNRRndzREhMNjVFRVF4ODNMNmc1NFZMb0JJMGczdDNVSXp4cVBLQm83QjFfZTM5cHFBaGZ2NFY1U3RBbDRzS2lnLTdtR1dRaW9QYzZFVzBHVDIzWkZBX2pWT0lwUVFLMXduZzJoWHB3b0RZY1kxMnkxOWlaMzBNdnhHeHVMNU9paXp0ZnFaMEp2OTlNNTdqemxKbi1WSG9uaXV1YnRWRDMzWmNldlc3UHZNUDgxZnVJQnNiaUpDaVh2RnZNUTRfc0RlYjh2ZGY?oc=5",
+      "published": "2026-12-28T05:20:08Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -32,14 +56,6 @@
       "source": "WEEX",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbUE5S25ESW9ENS14NEk4YXJ1M0dGbnJnWGQ1Qmd6eFR4b2xrUXFEOW5mNG5yOWc3ZGdJWGlaYm9vYnJOeGtyVC1hcm0yYkpWb1B1OXNJZDFyRTRMcTVsY1pqLWtjS1VZSFk2bWlRTEZ2SXRqS3JnTGxHNXFYRmtXb29MLTY2MDd5MUNpeEFJU2NYdk1DQU1fNTVUNTdqWHc2WVVVSnlHcDNoMVNzX0M3SnI1VzVsVHVfcFhIMW0wbUI3eVFCQmNsRUhnY2FVVEozdkQzUjhPU1EyelFreWNF?oc=5",
       "published": "2026-12-27T18:42:16Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-      "source": "Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5",
-      "published": "2026-12-27T16:00:49Z"
     },
     {
       "ticker": "BOL.ST",
@@ -74,36 +90,20 @@
       "published": "2026-12-26T15:52:45Z"
     },
     {
+      "ticker": "DDRIL.OL",
+      "name": "Dolphin Drilling AS",
+      "title": "Borgland Dolphin commences contract with Repsol – both owned rigs now on long-term contracts",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOG96Z0NSU1VOM3FuSE5FSER3YWhiWTNzN1hhWXhtVnIwTzhDWm9sV3QzaUNPSXBnZ3MzcHhSTTV6MURiSDYtM041bVp1anBvOHpPalFRRzNjeHo3cVg3cFFYZVhRTFUwNUpIVFh4dnZ4Y3hTblROMkc1Zkp0c3lkYXpjN25fTHFRRVBjMUJBNEE1NEdzQTdQaWlYMml1N0xFanZseG5oZXhUWlIycXI1N0daRmlMNXZ1Z1hXYmhsRkJPanlkR2prNDNWODVSbWo1ZExRTkV6Wl9sY1RkQWthWEJvbEUwaEs4TnFkZ25kdFlrczkzV1k5dklRYzlCM3RQTU85QWtvUnFUY0FS?oc=5",
+      "published": "2026-12-26T13:32:00Z"
+    },
+    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML)",
       "source": "Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjNlTHBSc3pnb0ljNWNmMTN0akhnbUtmQVhPcnhqdG9lVjlLYjJHdHlBeUNsN25sVEVDYzZlRHBUSDFseENLUXB3b3Rsa3V6RlhQbXRoUDdDbUR6T3NERmE3S0Vqdm5JZFU4OGNrU3ZPNnBoNUNET2NXRkxZT1MwRzlNZGN0V3RpS19qcVd4T2RZdzhLYWFBYkVXREZSbV83UENxaFlDdw?oc=5",
       "published": "2026-12-26T12:11:19Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "What ASML Holding (ENXTAM:ASML)'s China Service Curbs Mean For Shareholders",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFp6dXNRSzdyOUdlUU04VGpLY1otazRHeDR2LTRwUFVmZFNIVHZ5U2FZNmNCNUJxLXUzMmFpMVIzYmhmVDRtY0lsSTNVME5sRnpNdEtOc2ZxYWZVUkFRcFVYR2Nzd0dCZjhuc0pyY3UyeU5tNmNzQ05rUlU2RmdTX0hiWVBORFRJejF3ZEVjenNlcjRJYTFOS2UyWU5ZSGY4RWUzOFdwc0VTQVk5a2RKS3NUemNMWE1iZUFkM292NXJaVXVMTml1MXh1NTNORHZTOGFkTkNtQXfSAd4BQVVfeXFMTTFHTW0zWHdLRnhsSjRPVWxuWUl5Wi16a0lMd1A0dksxVUhPcW8xZjAwaDNSSVVlOE9ycm1sblYxN29XTFp6cnNIRnZPaDJkOTVyZzRMXzAyT2x1MkkwcVRRbU5yeUZUT0NaM2JLN2hvVjhEb1J3bXVNNjU1YlduaHZCU2JKM18wb0MyWlpzTklzekFWOFFtbjNSd05Nc2ZvQmVJMHZOd3lZTlpHYjlFRkQ2VjhkRWJOczY2QnVaRkxvLWlQdXRGWVp0WnBocGNxM2JLblNyR3U2R191Znln?oc=5",
-      "published": "2026-12-25T18:09:55Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
-      "published": "2026-12-25T17:09:10Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Cramer Hates the Setup, Washington Wants Rules, and I’m Still Buying ASML on Red Days",
-      "source": "24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLWZtdUY0VTdZTVpXSVJodXAyek5EOXJ3Ym12ck5XcnVqTTdneTBEZHl1d0x3aHl4bTV6dTY1YV9JT0laMjlGZS1fckI1YXhnZGd6ODV2b0RvVXBleW0xNlk2Ynd4SE5ENEUxM1NjTVZ6aHNSOGNoRHJTc296Qy14SDhXblNHMWw5Q293VTRRYnBJcEJBRTJuMHBtb3pBM28yNWt3dmRlOWpyazVOYk1EUzBSR2FQNGd0YVRNWlVJOFUzRDB5?oc=5",
-      "published": "2026-12-25T15:36:00Z"
     },
     {
       "ticker": "NDRA",
@@ -202,6 +202,14 @@
       "published": "2026-12-23T11:34:12Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Veidekke fortsätter ortdrivningen i Garpenberg",
+      "source": "Bergsmannen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObEdfcDVhRzZtQzVGN3lROXVJLURMOG9sZEtNV0ZYYkVnMng0MDZXNnZ0YkxqdjRDOXNfcDRfUGh1RVFPV2pRZ2lGRkMyMTN6V291bloyRjl0MGo3cmlpMHdrc0dhTU1saHFrZ3dOV25VRnpwZmktekFNWnNITnMwVW9BSDkxcm8wb0prYU5nSVBzMmM?oc=5",
+      "published": "2026-12-23T11:34:12Z"
+    },
+    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
@@ -234,14 +242,6 @@
       "published": "2026-12-23T08:00:00Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Aksjedesk | Salmon Evolution Holding AS kursmål 2026/2027: 85% oppside – anbefa...",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYSkxuZ2FHblR4ZkdaOFU2LWtTcTVDY0NIbEUzTWN0bno3NjdCMUJyQ0NGcU1sOHA1cGVvRWxidUNLN3I3N2RPZU9ROVFBQXpw?oc=5",
-      "published": "2026-12-23T08:00:00Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Comeback-gruvan tecknar avtal med Boliden",
@@ -256,6 +256,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGV6WlpOQ3VheGo4eURTNmw0WjRxS1BlZWN0WWtIeFBoT0REdXdRSWQ5NkJVaERzSmxiNTgyeHNhbG5xY204X05xbzFERXloUEdGOGxHTDBNRmxpZlU2WFBHTXAtcW9kc3MxWFFHNXZfNFBuVlVGV21mYXZfMWNDOVhGTHBTaUJVZ0dseWpYanpNX01DMTVjZXdYN1FwdTBudWVSSXRUTkwxV2NGU3c?oc=5",
       "published": "2026-12-23T06:13:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Ragnvald Risans mange lodd: – Da ser vi minst 50 prosent oppside",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmRhVTZpVWRiaThXcEtvcnRRQ01lRllET1pYcTR0QW9xdGdEU1NyektKMEwzbjBDU3dfNE1CSDRQTDFxZmZBc0VFcnlPQWlWMWlkaWJsLWZBRzBEQW1rSnhlQVI5TWxyWGUzUnBEMTUyUmYyMG42eFR1UndRYWpSTWpEOHdMbzI5Vzd4T3IwZlg4Q2hkSi1pU1RwUEFMemdSYm1XSG5ldHV4WmN3S1VyT1BuRks5QQ?oc=5",
+      "published": "2026-12-23T06:12:09Z"
     },
     {
       "ticker": "AHTS.OL",
@@ -418,6 +426,14 @@
       "published": "2026-12-18T05:30:31Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "NTNU i Ålesund setter kursen",
+      "source": "NTNU",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xNFpKdnN1dUQ5cmIzWTFRYWk4M0NhOXdwUmZxVGQ0c2xHUlZmNnlvbzk4ZmtyemNoMTdpdmxGM0gwSFB6QVdnUGxuQ04wdU9MM3gtVjBwTlNCNHpyNGNTNWc0TF9DSDg?oc=5",
+      "published": "2026-12-17T11:09:44Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Demografisk trend talar för bolaget – vi säger köp",
@@ -504,46 +520,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzZPMldXaE8zUjhkMDJOWnRWUG4tOWRRbzFmSGFnSDBjcEZlRDVuZDFJVzUyUDloQXNnZFFKZFVic2poVmc1eUkzemxUMGZUNnNsRl9FaDBFQ2VlNl9zMmxnZHJiZFgtWXJ6bE1zWlo0S0luak5veGxsNms1RDdFUnZIUWw5RVJjRExtSFQwR2Q?oc=5",
       "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Forsvarsmateriell tildeler kontrakt om Sjøforsvarets nye skolefartøy",
-      "source": "Forsvarsmateriell",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnSDJ0ZTBrcG5IbVpxSk11ZUt6aF9TcjZ0ZDRVT2hIZ01DZWZiZHlqaHNFMU12SmdqRFZlSDZmLWVDTVdQd0hITGwwTVhnbS1ydTlpWHowUUIxSjVGaGRfamtuTDF1VVdldVE3ZjJFMmdLSXMtenhhbEhCcEdsdEVlSTQwcWFPQy1GeERoQnk5VmNZeE9pN25GWjdBSzBLMXhSQ3hXZmxpc1NOWXc?oc=5",
-      "published": "2026-12-14T17:26:52Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
-      "title": "Syv dager til aksjekollaps",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZE5uUEh0RnNTYVNCaWFJVjFGUUVGQmRTLWdzS3g0SFE2azcwMDhZMzU2OWM3VXNYMVFqMzh6WlRZN2FMUzVjcXlWUUdtUXI3QmdvUlo4ZnNTeUlDbTMyZkgtREtfVjg0NkZaREUtbnRXVVl0ek5jRE1VWFRmSnUzU3JFbS15NjY1YUE?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
-      "title": "Inntektssmell for Trøim og Blystads offshoresatsing",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2F2azFXbzhveHVNeTFjSTluN1FzSnlaLXhZWGR6bTFTVWN0NGpiNkkzWnEzbmhsT29VRkZWVEZEWHEtbjJEcHAzcjNDYURSZ2twQ3JnNFlqdDYzdjdoRG5uQ3ZObEZhbjdxQUJ1MTdXR2RtcWhXXzFSSGdMdzVpdkRSTmxPbktJd3NKODl4MnFXY09salp3UXFPZGZQYXM5VkNjeVRzdmRqaFE?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
-      "title": "Bråstopp i Nordsjøen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZTJVa05NeFBRNlRHUk5HQWhkc3VCek9OTktFeVBkVXpsYlh5UjJwd2FBLTNsTWdaUzRfTWx2VkFhRzQ2SFRxbll1ZnE1bUVsUlNlRGdxVnV2aGh0NTVjZmU5OHZBZW41bTZGMUhzVkRQdXZnbWhidEJySjdPMG8?oc=5",
-      "published": "2026-12-14T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Kongsberg Maritime",
-      "source": "NRK",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5udVBaRTBnaGN4bkF4WkhSS190ZUE0LWlCX0pvbGg3QjFzdEZLVk5lVXIteFhoeXRnQll1T2FEN1JWZFpKaFdhNkh2SjUyenpsZlI0bjRWc05lNUp1VXYtMA?oc=5",
-      "published": "2026-12-14T08:00:00Z"
     }
   ],
   "errors": []
