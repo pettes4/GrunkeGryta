@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-28T14:50:47Z",
+  "updated": "2026-12-28T15:45:28Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML shares fall 2.25% amid Trump AI chip export bill",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0xVMlNiZkwwZWk4YTRfa3phSDcyaTJCOHcwQllVa3RjRUlueVlyRkF0N2RVLUxIQWpfNjA0d0d1ZXctaUpZSFQ4R0ZmdVdLU05YdjMtUF8zS3Fsa3pabVNVQ0Z1eGpYc2QwSlN1cnh3LWRfNHRaZFpRSUtYcWQ2bTlpR2JQckw4Sm5kdUpfdTlZMklOa1E?oc=5",
+      "published": "2026-12-28T13:39:00Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -8,14 +16,6 @@
       "source": "grafa.com",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3I2cVNpMl9tc3FBLW44ZzR1RTZkY24xTm5jU3V3MnQ3WXFBYVJ3UlBUeWR0NmlMcHh6RGtxcXhBYlRoUnc4dWxEa3Jyc0Y0dU83SHFIZFpVWkp1dXpNYl9vd0E3OWxSZWZlLXJHQWJIOUZZSDhZTVFPSjV5b1F5Q2p2R0NGdlVl?oc=5",
       "published": "2026-12-28T13:10:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML shares fall 2.25% amid Trump AI chip export bill",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0xVMlNiZkwwZWk4YTRfa3phSDcyaTJCOHcwQllVa3RjRUlueVlyRkF0N2RVLUxIQWpfNjA0d0d1ZXctaUpZSFQ4R0ZmdVdLU05YdjMtUF8zS3Fsa3pabVNVQ0Z1eGpYc2QwSlN1cnh3LWRfNHRaZFpRSUtYcWQ2bTlpR2JQckw4Sm5kdUpfdTlZMklOa1E?oc=5",
-      "published": "2026-12-28T08:53:30Z"
     },
     {
       "ticker": "BOL.ST",
@@ -88,6 +88,14 @@
       "source": "Dagens PS",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDliMFFtWUtmTzhSaFdIenZ4UVA2WVR4WE5mM2xuNlJkM0FfRXpQaE5oSXNlVDd4ZjdWajM4YWNYNDNqblhPSEtDenZmdmFHWkt3M2RIWXlXWWM5OERIWi1YUG5adU4wd2cwcXdOM0dyM1VneEVOWU1YVW54OXh4Tl9xaFFoZ09Dczhtd0pzam4?oc=5",
       "published": "2026-12-27T14:25:34Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Melder om prisfall på dyre boliger: – Mange som er under vann (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnFJYnQ2UXJwN0J1SXJmSW40ekpubEpyaExBTXVJNXlma1VGU016emNiS05XdUdPMEZRMTdlNkN3TmxmM0xrakNxNkVGajdnbnpUaUhUMGdzMUFkcWlsUS01dk1KV2xFb21MZlJzdEVDazA2UHJaempLNXFvWndvSTFGeHhHRkFwdlNCblFiYkJ6WVktUC1SU2R2Vm9Gd1M5czQ1Z1k1UHBEdjY2cmgxY1NpbU81bEJuM0p6REJzOTNFQQ?oc=5",
+      "published": "2026-12-27T06:15:00Z"
     },
     {
       "ticker": "ASML",
@@ -178,12 +186,28 @@
       "published": "2026-12-24T08:32:21Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
+      "published": "2026-12-24T08:32:21Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY015ZGMwZzdqcGdPdklnVl80WWEtVi12MWh6UWk1Zi1VM1BvRExIcDJCSlJ6VTNrYVBtRGk4aElqNzVvSkU3Vk9jUXRCOWtZZDVNSFpjUFdtX3JQaE44UWI5X3FKR1o1UmU2cExrNnNYYWk2b1lkZ3ViM0RhTjZLYVg0dkFNamtoUXV4NTB3a1lVNUh4QWRUNWMtMGZuaEpDckhDaVNxQy1LMVZNNmgxRzFKUzNRMFZEaXd1OQ?oc=5",
       "published": "2026-12-24T06:43:57Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Poddåret: Åtta lärdomar från 2026",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGtjYnZDZTdGYjVPZnVkTDdHaXRGSGgwRXhaRnJONzJHMUh1OWF2MlFzZndiWlYzQzctSGF4TmZzdHltOFRvalpLZHk1bm1QaGRNV01zb19zbDBwS3Q3OXgzQ1o3UEl3MUlLZmxRR1J2dDJJQ1RHOHZhOG1hVjc2RThHdXFuV1hDejc2aVZ1cVBPVTZYdGlIcg?oc=5",
+      "published": "2026-12-23T19:30:00Z"
     },
     {
       "ticker": "KIT.OL",
@@ -256,14 +280,6 @@
       "source": "TradeDesk.dk",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tejJSSkxmZHJyVmRPTjVTdnNOcWJjcnhVQWpqYlVtQmRXTkZ2SV9sZlNjUng3QnY4OFZWV05GN3otQVdmRzJzZU5Tb2tpUQ?oc=5",
       "published": "2026-12-23T08:00:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Comeback-gruvan tecknar avtal med Boliden",
-      "source": "NSD",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkdENmt4OTRxZkFsQ0lmanJvajJ0TWpJT0tuaXdtNjkwcUZndnRZRlIxMFZVU0g0SDR4eXA3eTlGTkUzR2pXWmVWalJaazlxd1k4ZmxGcHcxTnVFREdNMXVHUHRUak40MXZ5eTJ0QVJISW12UWEtUWRjY3k1aVR0UVN3U2htUFhlY2ZaZkVjSzA3aEFjVUE?oc=5",
-      "published": "2026-12-23T06:47:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -346,14 +362,6 @@
       "published": "2026-12-21T13:15:01Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
-      "published": "2026-12-21T13:13:05Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -386,22 +394,6 @@
       "published": "2026-12-20T08:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T01:04:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "FMV tegner avtale om 2 000 samband­ssystemer til marinen",
-      "source": "Nordic Defence Sector",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmkxZ0JrVFZ2WjdYOGpTYkpFOGRtWWR4VzNuYy1QcDFHTGczT2h4ZVkzNmQtcEVaOUNQd1licUVyQlpmQnBHeHc4RVdGWk0tT3I4UzRJbkZpakpxWHBIMW1ISE5UOXoweGFROHViaTFnQ0pSb2JZQzB1a0RSR0ZLXzRfQURDcnhZcXBXZ3hMRFdJdklzMllDWE9JMUs1Rm9mWXB2ZW5Xb2M?oc=5",
-      "published": "2026-12-19T00:04:50Z"
-    },
-    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endúr Subsidiary Awarded Approximately NOK ~105 Million Bridge Framework Agreement for 2027-2028",
@@ -420,6 +412,14 @@
     {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
+      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
       "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
@@ -432,14 +432,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
       "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T05:30:31Z"
     },
     {
       "ticker": "KMAR.OL",
