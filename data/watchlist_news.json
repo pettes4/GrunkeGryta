@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T23:36:31Z",
+  "updated": "2026-12-29T01:15:51Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Why ASML Holding Stock Triumphed Today",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT05MVmpKMWtMVGNDcG92bUg0Y3V2SDV5SlZ5bHNSWVRpbXpuVFB4cS04bHA5NG9oRHZhWTkzVUJGenVOeFBLM1FJRUYxX3d6X3laSE9NUThHMXV1OEVhb2VHV1JQSnI3a2JoclBxVEN6WE81bW9oX3ZHX3hlSngzYkp0T3NCeUpnZ0x3QUdqdWtCVmFaSktPYjcyX3VHZw?oc=5",
+      "published": "2026-12-29T00:55:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXI1RS0wck84cXh2YktxRzBtUnRmb1JMbkpLbHd2V0RYaVBqaG1WWjRwZmkyRmhKV3llUWhDWVNhSldJNnBBVkhCd3ZWQjk5MkxEamppRjFnX3FJbldTRUpzc0hKT0FBMF9sRVNJQTF4V1ZKZXZIc2JLUHNpb1RGS05oTTZUdTFDYjNmSWJwYmhaWERVcDdiYlJPeXhYcWRxZlpPbWwxenBkRk5WandvNU05WDhFbThQU3VORTFsM2MyTXlhWGtSYndGV25jVk1zRGlPQ1ZEYlE2LU1QV09wc1g5dFZXU1k?oc=5",
+      "published": "2026-12-29T00:19:00Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -82,14 +98,6 @@
       "published": "2026-12-28T00:00:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdkxZUWRTMWdJamJjT1VMSHQwaUJPT2swRlo4R1FVX2VnQ0ZXellGX09EWEdCOGlhZVBNTDF1MGFselhPT09SbmNPVGRhbUxEV2dFcThNTktNVENFYjJNQmdvajRabXV3Z1hkeUhNN3hPZ095NmtiNzlxVTJ3OUdDQXl4ellOMDdrWDZBbXZXWG5XQ0UxcWt6TFRyLVVGWTM1T1E?oc=5",
-      "published": "2026-12-27T23:12:02Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Henrik B. Nørstrud: Multitalent er blitt søkkrik på aksjer",
@@ -98,20 +106,20 @@
       "published": "2026-12-27T20:00:01Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZ1dXRXN2d0hfcDlJdk1JdWIwdXl5bzlJWVZwbERTVVJ0dHkwdXNVQy0xRTBCRTFhY2RaWGNkMmdIczFJMkMyYUxZNE1PTERSZzZsemJ2XzZzVnlsaUVJSzBEQ1VJYTFDelgtZHRDNkdlYVZXOFpKenkzRXVqdXR6OFZlSk5Sb3g5UnktdEdPaGVCZUlOcUJJQ2RFRWVKSmJid21XZXJOaVVzblBjOG5qekZKNUVYb1Fnckl6SFludHdWSk96alMtTV9TN1oxVXpYaTI1czZ1Y3pXYl9zY3JoT0UyWFI4ZGV1Z2h6Vm1kYlg4NnRiQW9XS1RLUWZ0dENPeWFV?oc=5",
-      "published": "2026-12-27T17:50:49Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "BlackRock blankar Boliden för 1,28 miljarder kronor",
       "source": "Dagens PS",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDliMFFtWUtmTzhSaFdIenZ4UVA2WVR4WE5mM2xuNlJkM0FfRXpQaE5oSXNlVDd4ZjdWajM4YWNYNDNqblhPSEtDenZmdmFHWkt3M2RIWXlXWWM5OERIWi1YUG5adU4wd2cwcXdOM0dyM1VneEVOWU1YVW54OXh4Tl9xaFFoZ09Dczhtd0pzam4?oc=5",
       "published": "2026-12-27T14:25:34Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Melder om prisfall på dyre boliger: – Mange som er under vann (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnFJYnQ2UXJwN0J1SXJmSW40ekpubEpyaExBTXVJNXlma1VGU016emNiS05XdUdPMEZRMTdlNkN3TmxmM0xrakNxNkVGajdnbnpUaUhUMGdzMUFkcWlsUS01dk1KV2xFb21MZlJzdEVDazA2UHJaempLNXFvWndvSTFGeHhHRkFwdlNCblFiYkJ6WVktUC1SU2R2Vm9Gd1M5czQ1Z1k1UHBEdjY2cmgxY1NpbU81bEJuM0p6REJzOTNFQQ?oc=5",
+      "published": "2026-12-27T06:15:00Z"
     },
     {
       "ticker": "KIT.OL",
@@ -149,8 +157,8 @@
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMzNMS1RHa2hxM01sTFZIX1pfTFdoXzluYnpkSmYwYTVUUTZ3dk8ydE1oLVFXNzRpRWh2V2FrQ1ZSWjdILUZMV1VoZklKTzM2ZVE?oc=5",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOdjVCV2sySlpnZm8tX09jS1VNcUYzdkttOVhDR3hNZU9qRXpfMWJDUkswcXh4RmcybGJrV1dWdDU1czRSSnpIeGY4Unl0VHB4V3c?oc=5",
       "published": "2026-12-24T18:00:01Z"
     },
     {
@@ -258,14 +266,6 @@
       "published": "2026-12-23T11:03:25Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Aksjedesk | Salmon Evolution Holding AS kursmål 2026/2027: 85% oppside – anbefa...",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYSkxuZ2FHblR4ZkdaOFU2LWtTcTVDY0NIbEUzTWN0bno3NjdCMUJyQ0NGcU1sOHA1cGVvRWxidUNLN3I3N2RPZU9ROVFBQXpw?oc=5",
-      "published": "2026-12-23T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Ragnvald Risans mange lodd: – Da ser vi minst 50 prosent oppside",
@@ -364,6 +364,14 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
+      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
+      "published": "2026-12-21T11:37:49Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
@@ -391,14 +399,6 @@
       "title": "Börspanelen: Fem aktier att köpa nu",
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQllBbkJ5UFJFcjRPQnk1VXhNWk5ZZ0txREFaVlQtb3BDUjlXdXMtVjRVQnZVY19aN2tTd3FhWU8ta054OU1va3psYXNnWlB4al82N05iNTl2Y1k0andNOXMySVVnVVMzUTBKcTNkTENhM2lmRW9kQ28zN19QSm1IZkhyRm5saFQ4a0lYWU54UEZKTXdZRElJRnRvTQ?oc=5",
-      "published": "2026-12-20T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
       "published": "2026-12-20T08:00:00Z"
     },
     {
@@ -480,14 +480,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
       "published": "2026-12-16T09:33:34Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "BDO granskes for revisjonen av Manchester Citys regnskaper",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCYkhTR09wcmE5OHcyN3ZqYzYwMEg4RUd3X0R2RGdYTkNSMkM5azg2UmwzMWFBYUc1VGhXXzNFbmZMNDAzMzBVdXlIRzR4YkplWjItbGJQTVhzOXlGZEhnYXo2VkcxQQ?oc=5",
-      "published": "2026-12-16T08:00:00Z"
     },
     {
       "ticker": "NDRA",
