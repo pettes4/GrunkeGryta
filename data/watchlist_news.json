@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:41:37Z",
+  "updated": "2026-12-29T18:45:18Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -24,6 +24,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSVlvc1hfN3o3YUtsOEh6akJTQUxBY3lDU0kxNWVKSkR5QkxldlR2N0tvTUZ6ZGpIWGt0MTJibThHNlhobkloRDVBYXRiMzNKWEw4OWFpQjhhM1dfVzBzaGNnSUZaOElIRE9SeHpJb1Y1TldIeFNEOW95ZmhjV0EzSjZTQmFuVDlhYTZ4QTV2TVhTOVFGVmlRanpLald5UQ?oc=5",
       "published": "2026-12-29T16:08:15Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "China Is on Track for Record Chip-Tool Imports in 2026, per SemiAnalysis. That Could Make ASML’s 2027 Drop Steeper",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzSUpkUExSMmhCOFhPSGNuN3E5Z25sS1k0UnlnLUNkeHNKNkY2NktwOEQ4YnhJNWRjazNQZnh2TGhnLWRtUGxFYUR3ekZvQ3V6STZaaW5JZmIwYkdhR01VcHdrVGFtd3pxbzZBMzhEeUQ3UUhSd3JXSXRtN0Y?oc=5",
+      "published": "2026-12-29T15:11:15Z"
     },
     {
       "ticker": "BOL.ST",
@@ -104,14 +112,6 @@
       "source": "AktienCheck.de",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEdibHZuUTZSdEhoRTViUlhCcTF6NUlncjE2X09WdXVwNktUQ0JybzZXbG9BMG1SWHZaUi1OX1NFU3BpZGdGWTdMUGZ2bW1MVG1GZ0RnMDRsdGtzZFJZV2p2R2owR2pGVGVvZDhrV0FEb2pySmZwNU85OFM1ZkhQdE85dGhYMU16Vm0xRF9TTTh4akFvSzRzRGVhYWgzaFpwU3R1REh3?oc=5",
       "published": "2026-12-28T21:46:33Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML rises as investors appear to look past recent export-control shock",
-      "source": "Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ29FdkNhWlNSZHVKY3VsUnIxUjM1aXdvaEFwdkxvWGF0cnV3dmdLeHQ0a0F0cVFOanBOMEs2WXB4bENQeVpkZ0xhMk1vZjJwQ2g3dE9GVUxPdG5vLVduRm9XQnVYS1FKN2pMWUg5UjZTWkM4QmFZY0JvNFNoQnVXdVl0LUpHWVFyeGFNX3JIUkdPZlFFaDBuLXhuSjBLVTNGb2VJakNvMA?oc=5",
-      "published": "2026-12-28T21:20:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -240,6 +240,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
+      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
@@ -487,14 +495,6 @@
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
