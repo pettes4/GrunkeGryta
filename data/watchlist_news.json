@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:50:02Z",
+  "updated": "2026-12-29T13:56:04Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -82,6 +82,14 @@
       "published": "2026-12-28T17:11:11Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Varning för renar på väg 95",
+      "source": "Västerbottens Mellanbygd",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81WXc0YWVraGdpY2E4Nlc1UjlCZUNRX2puT1BLYXJFbVgzSHlFN3dpS3YzS2VobXItOFRybHpJT09yQWVLX2xTb1E1ZXExYWl1Wmd3bGE5QjRCSzN3OWc0RzRJS1Q0UVFfb0Z1MEs2c0JWNldpN29VMDJLek4?oc=5",
+      "published": "2026-12-28T15:42:43Z"
+    },
+    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "Why is ASML stock rallying today?",
@@ -140,6 +148,14 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Varnar för rådjur på väg 95",
+      "source": "Västerbottens Mellanbygd",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sUGMtNEJHc0FXaThIWHJiX0xlcWN1blVxTXk5MUlLdHFUZFgwbE9nOGxRcTlRcjFKOFVXQ2Q1OTBSeGNUcG9sWndBV0dnMHhjTk5KLWNRV0R1dUZqTnpzR3VXTGhSVkZaLXVLYjZnWE1ycE1MTmpPeVh6ZGk?oc=5",
+      "published": "2026-12-27T15:45:34Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "BlackRock blankar Boliden för 1,28 miljarder kronor",
       "source": "Dagens PS",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDliMFFtWUtmTzhSaFdIenZ4UVA2WVR4WE5mM2xuNlJkM0FfRXpQaE5oSXNlVDd4ZjdWajM4YWNYNDNqblhPSEtDenZmdmFHWkt3M2RIWXlXWWM5OERIWi1YUG5adU4wd2cwcXdOM0dyM1VneEVOWU1YVW54OXh4Tl9xaFFoZ09Dczhtd0pzam4?oc=5",
@@ -168,14 +184,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOG96Z0NSU1VOM3FuSE5FSER3YWhiWTNzN1hhWXhtVnIwTzhDWm9sV3QzaUNPSXBnZ3MzcHhSTTV6MURiSDYtM041bVp1anBvOHpPalFRRzNjeHo3cVg3cFFYZVhRTFUwNUpIVFh4dnZ4Y3hTblROMkc1Zkp0c3lkYXpjN25fTHFRRVBjMUJBNEE1NEdzQTdQaWlYMml1N0xFanZseG5oZXhUWlIycXI1N0daRmlMNXZ1Z1hXYmhsRkJPanlkR2prNDNWODVSbWo1ZExRTkV6Wl9sY1RkQWthWEJvbEUwaEs4TnFkZ25kdFlrczkzV1k5dklRYzlCM3RQTU85QWtvUnFUY0FS?oc=5",
       "published": "2026-12-26T13:32:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "KARTA: Här vill bolagen leta efter metaller",
-      "source": "Södra Dalarnes Tidning",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vRExYWW5wcTdjU09PYVlhcWpmOGtqOTFLSDJrc21DNG56MUN6ZmtiaUFJejFBbXFNNWM3WGhFNUpSemVPWjJaVGpGdERJOUtiTlZmNk5rQ3djV3UxNFgwUGFDalplLUkwSDIyTHZ2SFpKT0M5R1gxb1A3RQ?oc=5",
-      "published": "2026-12-25T03:30:00Z"
     },
     {
       "ticker": "NDRA",
@@ -224,14 +232,6 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY015ZGMwZzdqcGdPdklnVl80WWEtVi12MWh6UWk1Zi1VM1BvRExIcDJCSlJ6VTNrYVBtRGk4aElqNzVvSkU3Vk9jUXRCOWtZZDVNSFpjUFdtX3JQaE44UWI5X3FKR1o1UmU2cExrNnNYYWk2b1lkZ3ViM0RhTjZLYVg0dkFNamtoUXV4NTB3a1lVNUh4QWRUNWMtMGZuaEpDckhDaVNxQy1LMVZNNmgxRzFKUzNRMFZEaXd1OQ?oc=5",
       "published": "2026-12-24T06:43:57Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Poddåret: Åtta lärdomar från 2026",
-      "source": "Privata Affärer",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGtjYnZDZTdGYjVPZnVkTDdHaXRGSGgwRXhaRnJONzJHMUh1OWF2MlFzZndiWlYzQzctSGF4TmZzdHltOFRvalpLZHk1bm1QaGRNV01zb19zbDBwS3Q3OXgzQ1o3UEl3MUlLZmxRR1J2dDJJQ1RHOHZhOG1hVjc2RThHdXFuV1hDejc2aVZ1cVBPVTZYdGlIcg?oc=5",
-      "published": "2026-12-23T19:30:00Z"
     },
     {
       "ticker": "KIT.OL",
@@ -290,14 +290,6 @@
       "published": "2026-12-22T18:48:12Z"
     },
     {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Endur ASA Market Cap – OSL:ENDUR",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2dDc2MzFOV3BGQWVfVkFKWS1TdTdjRzBUQnFPLWxSbEpOSjBQdG1LWWlCQ3FjSjVxbnhISWg4ZS0yOHN0RVFmWGVWcEs4YjlBMUd1VkwtUlZTbEF3bW1XUWdqX2MwcWpNdmkwZ1ZjbDdTRmNLdTk0?oc=5",
-      "published": "2026-12-22T15:43:19Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "God julestemning på Oslo Børs:",
@@ -330,6 +322,14 @@
       "published": "2026-12-21T21:18:12Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
+      "published": "2026-12-21T15:32:28Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -360,14 +360,6 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
       "published": "2026-12-21T11:37:49Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
-      "published": "2026-12-21T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -474,6 +466,14 @@
       "published": "2026-12-17T07:18:43Z"
     },
     {
+      "ticker": "AUTO.OL",
+      "name": "AutoStore Holdings Ltd.",
+      "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
+      "published": "2026-12-16T13:00:00Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Hemnet och Truecaller åker ur Large Cap",
@@ -487,6 +487,14 @@
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
