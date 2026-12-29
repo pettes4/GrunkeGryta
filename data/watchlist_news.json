@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T13:56:04Z",
+  "updated": "2026-12-29T14:45:15Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "350 000 för 70-talshus i Boliden",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMW8xOVpVYUxNQVdKelpMN0FYemVYRk1PZHJiNjVDYWtMUFlZSEZZU3FVQy10UmZCOVZpZDUyQTlnTUFweGhTXzlaYmk3WUxJcVhLOU9FRlRPVTdRLUItWEVQLTZVelY3djRxWEFrNmZqRTZjbXIxQTRXQmV4TE1Mc1lOWHQ0QzhLOTZSWEtBN3phSkxEZ3o1bk5nMA?oc=5",
+      "published": "2026-12-29T14:20:41Z"
+    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
@@ -68,6 +76,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Stock: From Morning Low to Gain – how much China is still priced in?",
+      "source": "AktienCheck.de",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEdibHZuUTZSdEhoRTViUlhCcTF6NUlncjE2X09WdXVwNktUQ0JybzZXbG9BMG1SWHZaUi1OX1NFU3BpZGdGWTdMUGZ2bW1MVG1GZ0RnMDRsdGtzZFJZV2p2R2owR2pGVGVvZDhrV0FEb2pySmZwNU85OFM1ZkhQdE85dGhYMU16Vm0xRF9TTTh4akFvSzRzRGVhYWgzaFpwU3R1REh3?oc=5",
+      "published": "2026-12-28T21:46:33Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML rises as investors appear to look past recent export-control shock",
       "source": "Quiver Quantitative",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ29FdkNhWlNSZHVKY3VsUnIxUjM1aXdvaEFwdkxvWGF0cnV3dmdLeHQ0a0F0cVFOanBOMEs2WXB4bENQeVpkZ0xhMk1vZjJwQ2g3dE9GVUxPdG5vLVduRm9XQnVYS1FKN2pMWUg5UjZTWkM4QmFZY0JvNFNoQnVXdVl0LUpHWVFyeGFNX3JIUkdPZlFFaDBuLXhuSjBLVTNGb2VJakNvMA?oc=5",
@@ -96,14 +112,6 @@
       "source": "Investing.com",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2QtMEE4cmJ2VmMwX1k3RnpIWmZMcDdJQVluaGdhYW5DVkRHb3k0QUZPMGh6MjJtRVkzVmJTSk9PZjN6MnpXNENvWFVvd3BPUnE3XzZNelMyZDNSaGJSQkFoSDdNaTRMRVltSlpnazFkX3FlbGUzWXN1enBxeHdwMHhaMzgyYTUxXzdmRU1ySnh3R2xKYnJqMm1n?oc=5",
       "published": "2026-12-28T15:41:52Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML shares fall 2.25% amid Trump AI chip export bill",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0xVMlNiZkwwZWk4YTRfa3phSDcyaTJCOHcwQllVa3RjRUlueVlyRkF0N2RVLUxIQWpfNjA0d0d1ZXctaUpZSFQ4R0ZmdVdLU05YdjMtUF8zS3Fsa3pabVNVQ0Z1eGpYc2QwSlN1cnh3LWRfNHRaZFpRSUtYcWQ2bTlpR2JQckw4Sm5kdUpfdTlZMklOa1E?oc=5",
-      "published": "2026-12-28T13:39:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -152,14 +160,6 @@
       "source": "Västerbottens Mellanbygd",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sUGMtNEJHc0FXaThIWHJiX0xlcWN1blVxTXk5MUlLdHFUZFgwbE9nOGxRcTlRcjFKOFVXQ2Q1OTBSeGNUcG9sWndBV0dnMHhjTk5KLWNRV0R1dUZqTnpzR3VXTGhSVkZaLXVLYjZnWE1ycE1MTmpPeVh6ZGk?oc=5",
       "published": "2026-12-27T15:45:34Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "BlackRock blankar Boliden för 1,28 miljarder kronor",
-      "source": "Dagens PS",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDliMFFtWUtmTzhSaFdIenZ4UVA2WVR4WE5mM2xuNlJkM0FfRXpQaE5oSXNlVDd4ZjdWajM4YWNYNDNqblhPSEtDenZmdmFHWkt3M2RIWXlXWWM5OERIWi1YUG5adU4wd2cwcXdOM0dyM1VneEVOWU1YVW54OXh4Tl9xaFFoZ09Dczhtd0pzam4?oc=5",
-      "published": "2026-12-27T14:25:34Z"
     },
     {
       "ticker": "PARB.OL",
@@ -240,6 +240,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
+      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
@@ -348,10 +356,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes: Tetra4 Completes Phase 1 Well Tie-Ins",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEM1YWtUaFpGdElsZUxNRUd4MnVIMk00UDd4V0M0REVadndDaFJ2WVpsM2dRbVdzcllKLUtxb0pGRGg5dWZvQllsVWJ4U1hoYzRtaE9SSkxXdGYySy1rYlMzeTdIV2NteTBkX2JfNmJJSHF5elNUTS14VGNhY09CR0VGR0RZdXIySXNvc3pLUUh3OTlUeXNzUHhKUjRmZDJaRXpydlg2UzFMUkh4dzFYMnlJamp4aEpFMG9XYjRaSDM?oc=5",
-      "published": "2026-12-21T13:00:00Z"
+      "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
+      "published": "2026-12-21T13:13:05Z"
     },
     {
       "ticker": "PARB.OL",
@@ -360,6 +368,14 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
       "published": "2026-12-21T11:37:49Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -400,14 +416,6 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
-      "published": "2026-12-18T18:13:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -464,14 +472,6 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
       "published": "2026-12-17T07:18:43Z"
-    },
-    {
-      "ticker": "AUTO.OL",
-      "name": "AutoStore Holdings Ltd.",
-      "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
-      "published": "2026-12-16T13:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",

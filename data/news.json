@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:55:49Z",
+  "updated": "2026-12-29T14:45:00Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -34,6 +34,14 @@
       "published": "2026-12-29T08:41:29Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Hushållslånen i Sverige ökade i årstakt i november (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51SDdHS3RBUVNPS2c3UzBCd2dkT2NBVXh1dXFIbmF2ZVNnb3RIQW01WkdqODItcDM1RjNLZG02cXVBTjc5eExuQ3pnQXdEUVc2aHdnRkJyeFdrV2JBSGRn?oc=5",
+      "published": "2026-12-29T07:16:19Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Næringsliv, Ledere | Inger Eriksen fra Alta gir seg som Goliat-sjef: – Ingen dramatikk",
@@ -44,18 +52,18 @@
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
+      "title": "Oslo Børs på vei mot enda en rekord: Desert Control stiger tosifret på aksjonæropprør",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONTQ4SHNqOFBDNEhUYkRsTm11VDBEeFBLOHl4STlKSFVrT0oyb2JqeU5vSm5sYTJIYndNWGwwT1BsMFNTYkxHdFlZQmVqMXF0cTZ0VFJha1pOLVY0NUE0cEJHQm16SkdGeWM4Y3UwQWJDXzEyTnN4cVd5TFdTeHozYjJPVjNNZkw5UTJDb2x0OFVMeFdxUkdaaHlaZFlvUXF3cV9YNmdiV1dZN2hoM2ItckNLcG9NNGhZckJTUUxLSzY0dlJTUGhSVXdta0wxNjI4OXFZR0J3?oc=5",
+      "published": "2026-12-28T11:56:38Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
       "title": "Disse aksjene dumpet investorene i 2026",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXk4TGs1NVU4RHFDRWFrbElKWUFWcFVaZ2JwM1QtZkZnenlULWlfeXVLcjRoaUFRQ3pxY2RIa0FYajIwaEpZeVg3ZTgwTk5hQUdyY3pfX1FLUUJQUnhkLWVrSjVCNFQtUS11SmYxZUdtSWxHdzVIQ2h1UmZKd2VkU2JPaWpTYnk4Mk5aS0NyMEJBZ3Q0S3hIXw?oc=5",
       "published": "2026-12-28T09:01:15Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Konsumentförtroendet i Finland -8,4 i december (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kc1hyTEUyWWVfLUtQNEJkU2d3WDhXUmtRX2pKVXNsOEdfNjZWM1J6WlVjcHQtMGpfSFNjRGxabjluRWJrRGxteVdmclRyZTBYWmRNMHNXckZtQThkZmtZ?oc=5",
-      "published": "2026-12-28T06:31:13Z"
     },
     {
       "ticker": "PARB.OL",
@@ -298,14 +306,6 @@
       "published": "2026-12-21T07:06:35Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Utsiktene for Oslo Børs i 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
-      "published": "2026-12-20T17:10:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
@@ -370,6 +370,14 @@
       "published": "2026-12-18T09:16:18Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
@@ -426,6 +434,14 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energi ASA: Notification of trade by primary insider",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
+      "published": "2026-12-17T10:19:03Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
@@ -466,14 +482,6 @@
       "published": "2026-12-16T08:00:00Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjFVcjZmS1QzV1FtNHBZOExGMTlzbHJLU0RUa3QzSTA3S256VWhlU0FxZjFpV0tYNVkxUzF0S2Raakx2cXpjVThScEl3M2gtTHV2WjRuNHNUU3EyZnhRdjRXa3IzODZJak44eml5TlR4b2pZM1NBenkxTW9Ra1QzZDAwaUJ1S0JuM2U2S0tVSks3cUk4NXozcWsyMlRvNTlXUjdNcGhiM1RVcGI3eE5nSm9STEFmOElHZUoyWC1Yb0Q4S3drWmFRaFZ3?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "Hamstrer i børsmygg – 85 aksjer under flaggegrensen",
@@ -496,14 +504,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
       "published": "2026-12-16T05:47:30Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZJUHdoR3dXU0lreU1NdUpIRlRxUUEwaURIdzJsWWlUeXhwTnB6bWlhVW9KYWtMQTR4cWJXNVY1QkxNZEw2OWQ4b2pXVlNYMmE2RWlOU0N3NGVVZndEUV8yS1FvQ2xlYTNUUWRSQ0l0TUUzWmJ5ZktzbWRjamc4NVBVUDJKa2U5LUF2ZUJ3UmN2NWppZXA5TVlrVQ?oc=5",
-      "published": "2026-12-16T00:02:55Z"
     }
   ],
   "errors": []
