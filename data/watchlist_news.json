@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T07:10:50Z",
+  "updated": "2026-12-29T08:51:44Z",
   "items": [
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Fra Mowi til Pelagia",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KOXU5cXJOc2hYV2Zha29pN0hwbi1HV3ZwTmduNlFIMmotT1lWSWFmLW1vTkVMcjZmbjFmY1RKVXk4MzJULTFkbGVsVlJwZFRSU0lud2s1YjNqTDU3UnFRSGpvY1lEcHBoVFV1Y0hncS1HV2ZmWUtJ?oc=5",
+      "published": "2026-12-29T08:17:35Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -36,6 +44,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML rises as investors appear to look past recent export-control shock",
+      "source": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ29FdkNhWlNSZHVKY3VsUnIxUjM1aXdvaEFwdkxvWGF0cnV3dmdLeHQ0a0F0cVFOanBOMEs2WXB4bENQeVpkZ0xhMk1vZjJwQ2g3dE9GVUxPdG5vLVduRm9XQnVYS1FKN2pMWUg5UjZTWkM4QmFZY0JvNFNoQnVXdVl0LUpHWVFyeGFNX3JIUkdPZlFFaDBuLXhuSjBLVTNGb2VJakNvMA?oc=5",
+      "published": "2026-12-28T21:20:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "ASML Holding (ENXTAM:ASML), What Is Behind The Fresh Attention?",
       "source": "Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTWY3QUFlblpDX1F2NlFyWnRlRzF3dEVidVRnWmFhOXBNWGFBMEM2LXpSaENvVm5mUEN3WVlRbnhibEdRY1BUdDRJM3hjR0cyWFc3UElQcTluRzZEbFFsNlp0ZENwc0ltX0Z3SE55STQ0LUpDS05wVHRYaldvbGhNZEtGS09lMHpEQmZTc1BDQ3pXTEo4QWZpbTNjYzdyTTYxcDV3WnNCMFVTeUF0Nk01dTdPMjJGZ3lXRGFvRkMwa0tnZ0tJTkRlZFhfTzBPSmFPRGJFTm5B0gHbAUFVX3lxTE4yaG1hckJ2YmQ4M3k1UTBQVnJFbnR4Sm5JS1pmNWdZMU1uNGRXY3ZXVk1MalBOZS1tMGlWcjFYQmFwMF9BdkZZSk9aQTR6REdCS24yYU9pbXZsdXBIcnhBcVRoVTEyaE9HRDYwREFDMFI2V205c1hic0czZWtBMzNxbFhQcmtYN0h3WmVWMkhCcXp1V3dNQnZDOW5mdVdwSTNsN0w4V0owXzI3cTQ0ZVdDeV9jRTVXak10MWxINDRpdkF0V0ZNazdGQjlHeHBYUGRCVEFub2drQm94Yw?oc=5",
@@ -58,6 +74,14 @@
       "published": "2026-12-28T13:39:00Z"
     },
     {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Trump refuses to sign AI chip export control bill",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3I2cVNpMl9tc3FBLW44ZzR1RTZkY24xTm5jU3V3MnQ3WXFBYVJ3UlBUeWR0NmlMcHh6RGtxcXhBYlRoUnc4dWxEa3Jyc0Y0dU83SHFIZFpVWkp1dXpNYl9vd0E3OWxSZWZlLXJHQWJIOUZZSDhZTVFPSjV5b1F5Q2p2R0NGdlVl?oc=5",
+      "published": "2026-12-28T13:10:00Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "OMXS30 stiger 0,30 % till 3 374,94 – Boliden i topp medan guldet backar",
@@ -72,22 +96,6 @@
       "source": "DI",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFdlk2UEd2ci1RWkJIT3BnVXRKQTIzRDM1ZkNJU1U0NHRUOVhtbzZ0RDNvU2M3c09DV2ZOM2p4aEZJZ29hYnlpN3EwU1lXRlcxV1pTeHNZS3htbUt5NnF6cnZpbWptNF9fbG5KN0RlWS1uRFNsVjZz?oc=5",
       "published": "2026-12-28T08:06:09Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "$ASML Holding (ASML.US)$",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNLWwwb29ndkhDaXpmQUZydU5RSGRfOVZIYXNuakZmeUlhZGQ5akYzMzRRQlZQZFByTy1Ib0lUWFJTdXJpNUwyNFdHdUQxSEVVa09lY1QwMjduZHJTWWhCam9VMWx5eHNkM1FreExOeEtGYUI5LThLanpEODZTMDhqcHRsV1JUSW42NFNRRndzREhMNjVFRVF4ODNMNmc1NFZMb0JJMGczdDNVSXp4cVBLQm83QjFfZTM5cHFBaGZ2NFY1U3RBbDRzS2lnLTdtR1dRaW9QYzZFVzBHVDIzWkZBX2pWT0lwUVFLMXduZzJoWHB3b0RZY1kxMnkxOWlaMzBNdnhHeHVMNU9paXp0ZnFaMEp2OTlNNTdqemxKbi1WSG9uaXV1YnRWRDMzWmNldlc3UHZNUDgxZnVJQnNiaUpDaVh2RnZNUTRfc0RlYjh2ZGY?oc=5",
-      "published": "2026-12-28T05:20:08Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Weekly Recap: ASML's China service and IP may face risk and Trump backs tighter export rules",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM0s3dHluTUlzTC1zTzkxRVJibEg1MGc2R1FTWnF3QnlxZVdMRGdlMl9UOFY1ZzZvY052bVRsWG10LXBlSXAyeUxmanVQLW95ZkdvT3p0NTh5eDJQWGtrNl9HbTJWVm9vMzZMcEE3LUV4VDlOYWp5SVZwaENFbTZSclNjZnE1ZjFQYUg5ejk2cEpNOTNZQ0lmM1NrMmNyU0dhUEJ4M0FMZzRNeFB0RUxpdGU3dXI3Y3VSb0JZd0tVcmNhdzZHQ0NxMmNpbmlyODRzTk5yVnhoSzkwNzNvSTlJX191cmFPVjlr?oc=5",
-      "published": "2026-12-28T05:00:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -282,14 +290,6 @@
       "published": "2026-12-22T18:48:12Z"
     },
     {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Endur ASA Market Cap – OSL:ENDUR",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2dDc2MzFOV3BGQWVfVkFKWS1TdTdjRzBUQnFPLWxSbEpOSjBQdG1LWWlCQ3FjSjVxbnhISWg4ZS0yOHN0RVFmWGVWcEs4YjlBMUd1VkwtUlZTbEF3bW1XUWdqX2MwcWpNdmkwZ1ZjbDdTRmNLdTk0?oc=5",
-      "published": "2026-12-22T15:43:19Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "God julestemning på Oslo Børs:",
@@ -312,6 +312,14 @@
       "source": "NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2xkUTBMeWJBRk1odVk2Z2NuUnU3emloOG8tUUdOMDVmLXVMOUFhZ2RlcjAyNUNJTVZPMjFYaVI3U3VmYmlvYzBZX2JCNzhySlROcjRKSXdPc1p6S2pwdldNbWFPVFBjX25ZNzd2RWFQS0xTM2N0Y0tfQVZLYXFyWGpRV2xpSnZZaHJOcncxcm0yTnZLZTYtS1lQRUpBVGxxZ3RMTWVmNWZ1STFpTGY3LU9vbzlwU21KdWRaQnJJQ2pBNGVLV0ZvWGI4dTlWZldT?oc=5",
       "published": "2026-12-22T07:59:38Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
+      "published": "2026-12-22T05:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -436,14 +444,6 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
@@ -452,10 +452,10 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "NTNU i Ålesund setter kursen",
-      "source": "NTNU",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xNFpKdnN1dUQ5cmIzWTFRYWk4M0NhOXdwUmZxVGQ0c2xHUlZmNnlvbzk4ZmtyemNoMTdpdmxGM0gwSFB6QVdnUGxuQ04wdU9MM3gtVjBwTlNCNHpyNGNTNWc0TF9DSDg?oc=5",
-      "published": "2026-12-17T11:09:44Z"
+      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
+      "published": "2026-12-18T08:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
