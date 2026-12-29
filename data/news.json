@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:44:43Z",
+  "updated": "2026-12-29T19:46:55Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -26,6 +26,14 @@
       "published": "2026-12-29T11:02:27Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "China Vanke överväger skuldomstrukturering på 13 miljarder yuan (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pYkc3eFdkRXhJZ3o0R3dod3JzOEM5Yi00RVlsUW9pWEM4TUw4UmdkTF93ZWZkbjdHVUlsSzE4SzdCNDlhZFEtUU1VOGdTX3dXUlZ4Y0RQczJlb01ZZ2Vn?oc=5",
+      "published": "2026-12-29T10:41:19Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Arctic-forvalter Sindre Sørbye jakter skjulte verdier i nordiske aksjer",
@@ -48,14 +56,6 @@
       "source": "Kronstadposten",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzFKRmpaaEstQmhEU2ZnNmxXWHVkai1jS2wwR0thTlVabVZKY0gwWHAtcTlHSHhWMS1mOFdpeDRnRzBKanQ1ZzB5RUpIU1JJRHVXdG15XzZpUnBPRXNFLXZmbHJ2c1pnZnplS0VjTjVzV1BIVThNdF9Fb09WekRZeVFkcENSU19lWEtFLW02LXJBOG05S2thMUNTQQ?oc=5",
       "published": "2026-12-28T16:58:07Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Oslo Børs på vei mot enda en rekord: Desert Control stiger tosifret på aksjonæropprør",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONTQ4SHNqOFBDNEhUYkRsTm11VDBEeFBLOHl4STlKSFVrT0oyb2JqeU5vSm5sYTJIYndNWGwwT1BsMFNTYkxHdFlZQmVqMXF0cTZ0VFJha1pOLVY0NUE0cEJHQm16SkdGeWM4Y3UwQWJDXzEyTnN4cVd5TFdTeHozYjJPVjNNZkw5UTJDb2x0OFVMeFdxUkdaaHlaZFlvUXF3cV9YNmdiV1dZN2hoM2ItckNLcG9NNGhZckJTUUxLSzY0dlJTUGhSVXdta0wxNjI4OXFZR0J3?oc=5",
-      "published": "2026-12-28T11:56:38Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -224,6 +224,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWlIX3FTd0VUaU9KSnRETEd2dFdxRnBqTjJpX2ZzMXRkeFVYY193dmhVWTZ3VTdLZUk1emYwcEJtVUdvbllyWFRZMkdETEY3QVUwQk9fT0JZY3AzeWk1cFdiOEwyeHcyYXMtdWVaRHVTcDVHUzNhUzR5bVNpNTdhQUtaTzgzWWd4ckNmeFJETGNoR1U5YlNtaVRfNm9qc1B6?oc=5",
       "published": "2026-12-22T12:14:28Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Milliardkjøp kan halvere Okeas utbyttekapasitet",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
+      "published": "2026-12-22T08:53:17Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -434,14 +442,6 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi ASA: Notification of trade by primary insider",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
-      "published": "2026-12-17T10:19:03Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
@@ -479,6 +479,14 @@
       "title": "Sverre Bjerkeli med milliongevinst på få uker: – Vi kjøpte på latterlig lave priser",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGtjZm9YM25RUWZHMlRvZGJ4RHNQdU1jTVZhUGtrRWZHZlo0NHJGdVY4S0Fwczh4RHZCOGkydVEydkR3dnBMOXlpYUFlOEZxM0o2cWZ0N0E3NzRHN3Y3Wkx3elExUUxaa3l2QkNTLVNnVnFNWWtSUnd4VEpwVDFHYVc0alp1bnBtZlN4bEdhNVpsZ09LTm55eVV4Y3lud1dFLUtXVndxVmJsSFNXTWtxVjhzVEdZWDE2TDZlTzFtc2hucEFCVE91M25lM0dXeDQ?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjFVcjZmS1QzV1FtNHBZOExGMTlzbHJLU0RUa3QzSTA3S256VWhlU0FxZjFpV0tYNVkxUzF0S2Raakx2cXpjVThScEl3M2gtTHV2WjRuNHNUU3EyZnhRdjRXa3IzODZJak44eml5TlR4b2pZM1NBenkxTW9Ra1QzZDAwaUJ1S0JuM2U2S0tVSks3cUk4NXozcWsyMlRvNTlXUjdNcGhiM1RVcGI3eE5nSm9STEFmOElHZUoyWC1Yb0Q4S3drWmFRaFZ3?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
