@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T10:46:39Z",
+  "updated": "2026-12-29T11:41:33Z",
   "items": [
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Kursfesten fortsetter på Oslo Børs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUU52SUgtcG8tS3BGR3NzQXktTGlRMEUxM3Q2bzc5UnZ5UzBjc0tEbGN3OXpMVlZKODFCTHQ1cXRqRTlnVW1kTktOQldQdG4xemxMbkNSOUpGNUFOb01ROXVqMURJUmVJRTNFZVBkNXhFcElXbDVieEtqMW55M0MwamxpUGswV2ctSkUyUmpjLWVXUQ?oc=5",
+      "published": "2026-12-29T11:02:27Z"
+    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
@@ -226,6 +234,14 @@
       "published": "2026-12-22T12:14:28Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Milliardkjøp kan halvere Okeas utbyttekapasitet",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
+      "published": "2026-12-22T08:53:17Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -426,14 +442,6 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Dette er oljetoppenes forventninger til petroleumsmeldingen",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZTJfNmo0VmFUSW1xSXRkSGhvRmZGdEo0LVdPRGRSZVhYRk1YYkNwalhnQ1VBNUZHZnZVWTBpcXJjcVlzUHJMLWNtcF9QcDNyZmJzclhlbklSbWpvMUhSQkk0ZlpyOGpsNkRXWA?oc=5",
-      "published": "2026-12-18T06:53:42Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
@@ -460,6 +468,22 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
+      "title": "StrongPoint ASA - New share capital registered",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
+      "published": "2026-12-16T15:50:17Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "StrongPoint ASA - Disclosure of shareholding by Tohatt AS",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
+      "published": "2026-12-16T11:22:32Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
       "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGxHeW03TXFMaHEzQkZqVUw3amo5alhSdTRHNWxMT3g5aURKNGxuQXZ6TDF6RmhTT2tPUlhlaEVwdGV0VUtQUmZ5V0RmUER3QnRwLWZjSlN3ODlVcHNwTWVLd3pTdy14TUNVYThoQlowc0Nnc1VIMEhZQTRjZVpwLWVNVDZSV05VMExwRDlaQ1BWUHMtTkd0MnN4STAyQQ?oc=5",
@@ -482,28 +506,12 @@
       "published": "2026-12-16T08:00:00Z"
     },
     {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Strongpoint vinner ny britisk kontrakt",
-      "source": "TechWatch",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
-      "published": "2026-12-16T07:17:59Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
       "published": "2026-12-16T05:47:30Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZJUHdoR3dXU0lreU1NdUpIRlRxUUEwaURIdzJsWWlUeXhwTnB6bWlhVW9KYWtMQTR4cWJXNVY1QkxNZEw2OWQ4b2pXVlNYMmE2RWlOU0N3NGVVZndEUV8yS1FvQ2xlYTNUUWRSQ0l0TUUzWmJ5ZktzbWRjamc4NVBVUDJKa2U5LUF2ZUJ3UmN2NWppZXA5TVlrVQ?oc=5",
-      "published": "2026-12-16T00:02:55Z"
     }
   ],
   "errors": []

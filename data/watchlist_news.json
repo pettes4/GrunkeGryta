@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T10:46:54Z",
+  "updated": "2026-12-29T11:41:48Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNd1VCOVRxNWF4eHpWdnFvUFlUQ3BlQVYyeDJMNExZTmQzY3dkMmg3dTRDb2tHMkVDQ2d0YXBUWFBVdEFselJNRnoybnRVcUpTakR5ZDVlbEFFMktmRFNqQ2NfRVBvT1V4V19mMVVudW1MTkR1enRwVk9iQmwtVzdrWnZNMXd6MUk3dnFwYjVEWDBDLWF2VUVUOEU5R05UQTZrdktRNE9BZ3RRQlBiSWtqRGl5UzZXMU8waXp0LXFYUnBybkVsdHdHMUdTa0FndG5lQ3B6ZGtYR3hoNTVwRXdQdHVTMGZZMUdsaEF3Q282VDZjUmdGMV9aYU96d05OeVNKRWdVamdMWDBXYUppSjBxVkhGaUtCbnJCeGl5ZmMxdjlFSlVpUkFZ?oc=5",
+      "published": "2026-12-29T09:59:13Z"
+    },
     {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
@@ -16,14 +24,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZQaUF1SGVLRW0wSERpY091SmRQeVlHNzYxVjZxUUVkQzZfT25qVnBnYzNwVHprZUYyQks3NjI4ek50X05oemlnVGZ2UWFmVTVmR1o5VnNhdUhSLVBVbElIQ2JOMWRMdmV0c3d5YUl3UkF6ZE4tNHFXaDB6aVd1ODA0bGppTWNzTWhXdk5fZko1YnU5a1p3anAyZl84bGxYZHk3Y3dRMHJWNzhWRTV5RnVLSjA5WmszbUlKVFN3dHZpM0c4ZGc?oc=5",
       "published": "2026-12-29T09:17:50Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Fra Mowi til Pelagia",
-      "source": "Intrafish",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KOXU5cXJOc2hYV2Zha29pN0hwbi1HV3ZwTmduNlFIMmotT1lWSWFmLW1vTkVMcjZmbjFmY1RKVXk4MzJULTFkbGVsVlJwZFRSU0lud2s1YjNqTDU3UnFRSGpvY1lEcHBoVFV1Y0hncS1HV2ZmWUtJ?oc=5",
-      "published": "2026-12-29T08:17:35Z"
     },
     {
       "ticker": "ASML",
@@ -90,14 +90,6 @@
       "published": "2026-12-28T13:39:00Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Trump refuses to sign AI chip export control bill",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3I2cVNpMl9tc3FBLW44ZzR1RTZkY24xTm5jU3V3MnQ3WXFBYVJ3UlBUeWR0NmlMcHh6RGtxcXhBYlRoUnc4dWxEa3Jyc0Y0dU83SHFIZFpVWkp1dXpNYl9vd0E3OWxSZWZlLXJHQWJIOUZZSDhZTVFPSjV5b1F5Q2p2R0NGdlVl?oc=5",
-      "published": "2026-12-28T13:10:00Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "OMXS30 stiger 0,30 % till 3 374,94 – Boliden i topp medan guldet backar",
@@ -120,6 +112,14 @@
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0R2WkxpVDVfYWxDZjkwaEM1bnZoR2syRC1GYnpSXy1za0tRT2FWMk12WGI1MVduaEE3YTBUYlp3bUxuSUg5d2NFdnVCSnFWdmJVWVpmaUpnZHYyai0xeHNYb0MydmlnWFVZQWVTdFZXWjNMbTlGVndvb2dVb0RDbDFYbEtUVncwaGpCdFh6YzJNdzZ4UWt0WWFn?oc=5",
       "published": "2026-12-28T00:00:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Förlorade mot Boliden – Måste betala 36 miljoner",
+      "source": "TV4 Nyheterna",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkNxTnNzUjJDbzRUTU9CbUppQjJSWWJmR3FLeDhRNHBOR2dtMEpaVE45bER6STR1Y3FyMncwQ2JmQ0VCNjlDQS0yZmFsanVsZHpkdURJYTEtRmZKYW1waUE5M3N0UEJoTE05enM2bm9hNmQ3ZTBKYmFhb1dWMUs2Z3NFVm1BNGRETnRQSXNDbkN3WENGaGtjMjNpWQ?oc=5",
+      "published": "2026-12-27T21:07:57Z"
     },
     {
       "ticker": "PARB.OL",
@@ -168,6 +168,14 @@
       "source": "Haramsnytt",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
       "published": "2026-12-25T09:47:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "KARTA: Här vill bolagen leta efter metaller",
+      "source": "Södra Dalarnes Tidning",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vRExYWW5wcTdjU09PYVlhcWpmOGtqOTFLSDJrc21DNG56MUN6ZmtiaUFJejFBbXFNNWM3WGhFNUpSemVPWjJaVGpGdERJOUtiTlZmNk5rQ3djV3UxNFgwUGFDalplLUkwSDIyTHZ2SFpKT0M5R1gxb1A3RQ?oc=5",
+      "published": "2026-12-25T03:30:00Z"
     },
     {
       "ticker": "NDRA",
@@ -226,14 +234,6 @@
       "published": "2026-12-23T19:30:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Efter attackerna – nu cyberrustar svenska bjässarna: ”Försök till intrång ökar”",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrRzYwMkxiVnVMVWU0MV94SHdLLWFkWEVXOUhPSW5YUllsdnRpSVR5c2dOYW5kR19MZDNyZndFa2J0ZDlEVmRnRmRqeVR0TVJXVl9ER0FfcTdtWHl5ZWR6OUNGeTIyWS1NX3g0NEN0VmpQSXE0b2cxVkVDcGpsdTFCSEpBY2ttd0VIYmd1ZlZpVzA?oc=5",
-      "published": "2026-12-23T17:09:19Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Fem attraktive aksjefavoritter utenfor olje og shipping inn mot 2027",
@@ -264,14 +264,6 @@
       "source": "DI",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWWhacTZCeGdOSGRiMTRZRkl6UWJSQlA5RXc1Z3g2N2d3U1NxZzhHWGVkdEtQQ2VhZjhiVDEzRzlGaWxiekdEdEVmWF9MTEpIdmctRmNuZ2RreGk2dVJOV251THIxcl9ONnItdA?oc=5",
       "published": "2026-12-23T13:00:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Viscaria tecknar stort kopparkontrakt med Boliden",
-      "source": "Bergsmannen",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZDRVXzRPM1VFQmY1N21HeG12N2hlaUYxTHFMZG9uRE1LMFBCZ0JSLTBLN0VfQ3Vua0Z6TUNmcHk2Z194QWItMUlHUldZTnN5cjJSRzV6YkdmcTZPMnQ4SzJmeWwtelBUeENPb0RzQm4tRlBNa0tEM3B6RlcwRGhYYUFMQmdKanZDQlB3WW9lRkJFSUlYZkVZ?oc=5",
-      "published": "2026-12-23T11:34:12Z"
     },
     {
       "ticker": "KIT.OL",
@@ -356,10 +348,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes: Tetra4 Completes Phase 1 Well Tie-Ins",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEM1YWtUaFpGdElsZUxNRUd4MnVIMk00UDd4V0M0REVadndDaFJ2WVpsM2dRbVdzcllKLUtxb0pGRGg5dWZvQllsVWJ4U1hoYzRtaE9SSkxXdGYySy1rYlMzeTdIV2NteTBkX2JfNmJJSHF5elNUTS14VGNhY09CR0VGR0RZdXIySXNvc3pLUUh3OTlUeXNzUHhKUjRmZDJaRXpydlg2UzFMUkh4dzFYMnlJamp4aEpFMG9XYjRaSDM?oc=5",
-      "published": "2026-12-21T13:00:00Z"
+      "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
+      "published": "2026-12-21T13:13:05Z"
     },
     {
       "ticker": "PARB.OL",
@@ -466,20 +458,28 @@
       "published": "2026-12-17T08:00:00Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
-      "published": "2026-12-17T08:00:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Små metallfragmenter: En oversett utfordring for fiskehelsen i oppdrett?",
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzQ3SUhsWmUwXzEzT2V4SEdXZEgxeWJ4WV9NeXBnMUZjRkJHWUVVbVB4SF9QWjdXMWUycFJZWHdiak5EempBelQxamJaUTJpMHkwa1c0em9FR1FGVlVtN0VjWE5sbDdQdHRLVnM4NnlLOFItY0lCN1VaUndBMl96bXRhakpKaXZsNTNmTGVfWHdhdW5PUE8yZUNiQWRPX3hhUFJGdERuaUJJTVI5bzVlMGlUOVF3SVphTGZkUW11MzN2emUtQ2NvV091NA?oc=5",
       "published": "2026-12-17T08:00:00Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "SEB höjer riktkursen för Ambea – tror på marginalåterhämtning",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Z2tCRndjS0E4QWh6X1U1V1JubVJfRHNua1c2WFFzYnBCV1NxdHRMaE92dmJkNGNVQlp6NUdOOWNNMWdmTFpucGxwOUprRnhvNlhCQ1BpOVZmT3M0Qzdnd1JrcEdYOFdCYWFGcE5pZ1EtcDYycDBmNDdnT1UxNjg?oc=5",
+      "published": "2026-12-17T07:18:43Z"
+    },
+    {
+      "ticker": "AUTO.OL",
+      "name": "AutoStore Holdings Ltd.",
+      "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
+      "published": "2026-12-16T13:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
