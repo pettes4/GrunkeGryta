@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T03:57:19Z",
+  "updated": "2026-12-29T05:46:46Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Næringsliv, Ledere | Inger Eriksen fra Alta gir seg som Goliat-sjef: – Ingen dramatikk",
+      "source": "Kronstadposten",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzFKRmpaaEstQmhEU2ZnNmxXWHVkai1jS2wwR0thTlVabVZKY0gwWHAtcTlHSHhWMS1mOFdpeDRnRzBKanQ1ZzB5RUpIU1JJRHVXdG15XzZpUnBPRXNFLXZmbHJ2c1pnZnplS0VjTjVzV1BIVThNdF9Fb09WekRZeVFkcENSU19lWEtFLW02LXJBOG05S2thMUNTQQ?oc=5",
+      "published": "2026-12-28T16:58:07Z"
+    },
     {
       "ticker": "SCATC.OL",
       "name": "Scatec",
@@ -82,6 +90,22 @@
       "published": "2026-12-23T17:34:21Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Oljetrio boret tørt i Nordsjøen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0UydEUydm1CUXRpZDFyNjEteldhYjZ1SFZrRTh3SURSdjZoaUVqb2p5cjItRnZBOFI0M1FqOWo1Z2VaaFRpb09PQTRkZDJCVnVva1RNOVhWNUxyNjFJd3RpaXVfdnNPS1RKWGoyaW9sQzJmemQxY2JkY3BKaGttVUJBUldFZw?oc=5",
+      "published": "2026-12-23T16:39:22Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Tørr brønn for Equinor, Aker BP og Vår Energi",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
+      "published": "2026-12-23T16:39:20Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
@@ -154,14 +178,6 @@
       "published": "2026-12-22T08:45:31Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
-      "source": "vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
-      "published": "2026-12-22T05:00:00Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -218,6 +234,14 @@
       "published": "2026-12-21T07:06:35Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Utsiktene for Oslo Børs i 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
+      "published": "2026-12-20T17:10:00Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "JP Morgan shortkonge på Oslo Børs: Vedder hardt mot norske milliardærer",
@@ -266,6 +290,30 @@
       "published": "2026-12-18T12:33:22Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
+      "published": "2026-12-18T11:48:55Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
+      "published": "2026-12-18T11:21:14Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
+      "source": "Statsforvalteren.no",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlWTTZveGpkZGItaTB0TU5TMkRIRjRlQndKYmJwY1VhM3U3NlVpUXlPOHlkOG8zN0hRdklhbE9yS1QtMWYybFdXdlZFYzhnV0ZUTGlQb3NLbDlLd3lwS3psVGZKc3hEZFh4clhpa19KRmJNaW5vUkNVTER6NFNwM1p3dTZyeDJSbTQ1NGQ5ZzRoV0pUZHFyM204NkNLUS1PUWhoeFFZcTlvcERDOTdjSkY3OV82cFllRTlwbnRxb002LXc?oc=5",
+      "published": "2026-12-18T10:28:08Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
@@ -300,6 +348,14 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
+      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
       "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
@@ -320,6 +376,22 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
       "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Dette er oljetoppenes forventninger til petroleumsmeldingen",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZTJfNmo0VmFUSW1xSXRkSGhvRmZGdEo0LVdPRGRSZVhYRk1YYkNwalhnQ1VBNUZHZnZVWTBpcXJjcVlzUHJMLWNtcF9QcDNyZmJzclhlbklSbWpvMUhSQkk0ZlpyOGpsNkRXWA?oc=5",
+      "published": "2026-12-18T06:53:42Z"
     },
     {
       "ticker": "KMAR.OL",
