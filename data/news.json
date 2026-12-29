@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T11:41:33Z",
+  "updated": "2026-12-29T12:49:48Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Niklas Hallgren spådde kjempevekst for Light Structures, leverte flopp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUU1GT2JqQWVTR0tRQS1aSkY0cE1kdS1LMVFIVjM4V243Mzd3emxRUFRxME81Z3pxekhWeHVhR2RjbVdwUC1Kb2JFVFkwUmZERWtVWnVSSHFfUkJINVFFeXBqZEhlSlVaWE5IS2wyMnYwSUVZTHd2UTFWdml3d09ZbzBSN3RoZzBKa2RDblFQUkx3Z2Z0bldmNnVIQlFTUEVsZ1phZ1FWRlVyLW1oRHJUNE80aDlLZFBWWU1PbkM1VEhyMWJ1?oc=5",
+      "published": "2026-12-29T11:54:03Z"
+    },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
@@ -32,14 +40,6 @@
       "source": "Kronstadposten",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzFKRmpaaEstQmhEU2ZnNmxXWHVkai1jS2wwR0thTlVabVZKY0gwWHAtcTlHSHhWMS1mOFdpeDRnRzBKanQ1ZzB5RUpIU1JJRHVXdG15XzZpUnBPRXNFLXZmbHJ2c1pnZnplS0VjTjVzV1BIVThNdF9Fb09WekRZeVFkcENSU19lWEtFLW02LXJBOG05S2thMUNTQQ?oc=5",
       "published": "2026-12-28T16:58:07Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Oslo Børs på vei mot enda en rekord: Desert Control stiger tosifret på aksjonæropprør",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONTQ4SHNqOFBDNEhUYkRsTm11VDBEeFBLOHl4STlKSFVrT0oyb2JqeU5vSm5sYTJIYndNWGwwT1BsMFNTYkxHdFlZQmVqMXF0cTZ0VFJha1pOLVY0NUE0cEJHQm16SkdGeWM4Y3UwQWJDXzEyTnN4cVd5TFdTeHozYjJPVjNNZkw5UTJDb2x0OFVMeFdxUkdaaHlaZFlvUXF3cV9YNmdiV1dZN2hoM2ItckNLcG9NNGhZckJTUUxLSzY0dlJTUGhSVXdta0wxNjI4OXFZR0J3?oc=5",
-      "published": "2026-12-28T11:56:38Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -88,14 +88,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
       "published": "2026-12-25T14:03:51Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Anders (44) er årets klarsynte",
-      "source": "Haramsnytt",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
-      "published": "2026-12-25T09:47:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -232,14 +224,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWlIX3FTd0VUaU9KSnRETEd2dFdxRnBqTjJpX2ZzMXRkeFVYY193dmhVWTZ3VTdLZUk1emYwcEJtVUdvbllyWFRZMkdETEY3QVUwQk9fT0JZY3AzeWk1cFdiOEwyeHcyYXMtdWVaRHVTcDVHUzNhUzR5bVNpNTdhQUtaTzgzWWd4ckNmeFJETGNoR1U5YlNtaVRfNm9qc1B6?oc=5",
       "published": "2026-12-22T12:14:28Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Milliardkjøp kan halvere Okeas utbyttekapasitet",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
-      "published": "2026-12-22T08:53:17Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -442,6 +426,14 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Dette er oljetoppenes forventninger til petroleumsmeldingen",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZTJfNmo0VmFUSW1xSXRkSGhvRmZGdEo0LVdPRGRSZVhYRk1YYkNwalhnQ1VBNUZHZnZVWTBpcXJjcVlzUHJMLWNtcF9QcDNyZmJzclhlbklSbWpvMUhSQkk0ZlpyOGpsNkRXWA?oc=5",
+      "published": "2026-12-18T06:53:42Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
@@ -476,14 +468,6 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "StrongPoint ASA - Disclosure of shareholding by Tohatt AS",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
-      "published": "2026-12-16T11:22:32Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
       "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGxHeW03TXFMaHEzQkZqVUw3amo5alhSdTRHNWxMT3g5aURKNGxuQXZ6TDF6RmhTT2tPUlhlaEVwdGV0VUtQUmZ5V0RmUER3QnRwLWZjSlN3ODlVcHNwTWVLd3pTdy14TUNVYThoQlowc0Nnc1VIMEhZQTRjZVpwLWVNVDZSV05VMExwRDlaQ1BWUHMtTkd0MnN4STAyQQ?oc=5",
@@ -498,12 +482,28 @@
       "published": "2026-12-16T08:00:00Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjFVcjZmS1QzV1FtNHBZOExGMTlzbHJLU0RUa3QzSTA3S256VWhlU0FxZjFpV0tYNVkxUzF0S2Raakx2cXpjVThScEl3M2gtTHV2WjRuNHNUU3EyZnhRdjRXa3IzODZJak44eml5TlR4b2pZM1NBenkxTW9Ra1QzZDAwaUJ1S0JuM2U2S0tVSks3cUk4NXozcWsyMlRvNTlXUjdNcGhiM1RVcGI3eE5nSm9STEFmOElHZUoyWC1Yb0Q4S3drWmFRaFZ3?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "Hamstrer i børsmygg – 85 aksjer under flaggegrensen",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUduU0xaeTY1U2xfWm55ME9sTkI4bGI3NElVUDl0QjRvcVNSd1p2LUtWM0JiNHZUb3p0SWdIdEVkeGNKTi1hQ3lsTkZYdWx0OXdmSXQ2RU4wdDZudVFsQmVnTG5lMjVPYkwyd29KXzI5MGtoWVBmYVBFdW0zRk1rSU5oeUoxQ0g1Q29aOW1pU2VoUTU0N0RtRmMzNFpqX1ZTQUp6dVZxakRXQQ?oc=5",
       "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Strongpoint vinner ny britisk kontrakt",
+      "source": "TechWatch",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
+      "published": "2026-12-16T07:17:59Z"
     },
     {
       "ticker": "NAS.OL",

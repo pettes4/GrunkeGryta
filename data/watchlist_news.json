@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T11:41:48Z",
+  "updated": "2026-12-29T12:50:02Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Niklas Hallgren spådde kjempevekst for Light Structures, leverte flopp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUU1GT2JqQWVTR0tRQS1aSkY0cE1kdS1LMVFIVjM4V243Mzd3emxRUFRxME81Z3pxekhWeHVhR2RjbVdwUC1Kb2JFVFkwUmZERWtVWnVSSHFfUkJINVFFeXBqZEhlSlVaWE5IS2wyMnYwSUVZTHd2UTFWdml3d09ZbzBSN3RoZzBKa2RDblFQUkx3Z2Z0bldmNnVIQlFTUEVsZ1phZ1FWRlVyLW1oRHJUNE80aDlLZFBWWU1PbkM1VEhyMWJ1?oc=5",
+      "published": "2026-12-29T11:54:03Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -162,14 +170,6 @@
       "published": "2026-12-26T13:32:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Anders (44) er årets klarsynte",
-      "source": "Haramsnytt",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
-      "published": "2026-12-25T09:47:00Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "KARTA: Här vill bolagen leta efter metaller",
@@ -244,14 +244,6 @@
     {
       "ticker": "AHTS.OL",
       "name": "AHTS Group Ltd.",
-      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
-      "published": "2026-12-23T15:45:00Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
       "title": "Robert Næss varslet kollaps og fikk rett: – Noen kan ha tjent flere hundre millioner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZnRtazlqUC1lQldNNURhaWZINmUxOTh3RGpnSXdEdFVsb3Y5WFBFSkhPbFNBLTRhRDNFY2h1Y3BlNlBtTVdWX0tZMkxvbE00N0VoT3FLTWNsWVVfU3c1dzhyWU9DMDZqYkNsT2trS19FdV9hbjRGQUllRDNwQmpSdU92anN5R3RvNXNpYWxmaFNHMW9LSHVCcGpORDZxeVFNbDZvb09BdkNYTVUzdzk5R0l6Z2VkUy10Sjg1b25yUUh2UThWekdYOTh0NU5Tc1FjMkE?oc=5",
@@ -296,6 +288,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXJoRXotWFJib0VhTGxWWEJJM1poQkJhTi16eTFZQTAydm43RFdiN3Q3Ukt1Y29fdnZJVFdicWV2UkF6aGR6R2FMNzV4OEVHZzdoZFBTYmpYLUdWbDZJSkZGbHBIYnZmMExWU0d4ekVlN2J6ZmpFZzZHUEpvMmRxcEpvWlN2cWVlcElRel9qTDBmTHUtbzVoU19ZNkQ2LXhqZWh2RVVabm8xa1MzVGFqbG16cFd5OUF3bURJaXFn?oc=5",
       "published": "2026-12-22T18:48:12Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Endur ASA Market Cap – OSL:ENDUR",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2dDc2MzFOV3BGQWVfVkFKWS1TdTdjRzBUQnFPLWxSbEpOSjBQdG1LWWlCQ3FjSjVxbnhISWg4ZS0yOHN0RVFmWGVWcEs4YjlBMUd1VkwtUlZTbEF3bW1XUWdqX2MwcWpNdmkwZ1ZjbDdTRmNLdTk0?oc=5",
+      "published": "2026-12-22T15:43:19Z"
     },
     {
       "ticker": "KIT.OL",
@@ -348,10 +348,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "ASP Isotopes Inc. Announces that Renergen Limited Has Completed Phase 1 Well Tie-ins Required to Reach Nameplate Gas Flow",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQXpKdndsU3RDNVNVd0kxTFEwZV93SWU4MU1pcjF0WXVycVROemVwczlQWlVKVTNCMUFwNlZKWkQ0TVllc2JiREYxWkllRHkyNFRYazJwaGRXSTFVRW9Bc1Vic0lZVzQ0YXJUS2I4dkhLR1FGb08taWtGSzNPOFFDLUJPeVlPOXktUkhheWo2N2UwWXZVZVo4WGY1eWNaNU1HMmN1TXhtR2ZfMERvVEVXQW5LZ0tCMDAtdW1UUDRZSFdaM1h3SllmbEpaOW5GT2pBcjlUbTc4ek5DaVBsWHY5V2RDTnZBMkU5UlZmZGJQTkw0RXdyM0pQY0pJT3RzVWZBaGZXbjZBNlY2WjFtQUpaQUw1OGdfd1BsR0JYeWhmc9IBpAJBVV95cUxNVmQwYUpzcGtlWjlKOExVWC0waG05THpmSm1mTkRvdVlNdEx4Y1FkLWFzdDJXa0ZSODY5X0taVElKRGhMQlE5UDZEQjJhQnZfU2diV3dXMTM1YVpublpseWpoMlVWbU5zankwQkpKWkFBWHhVUDZJdU1vb0pyeXlRVjJLWDFKZnc5X1lGbmEtVTJRbUlIZ1BSazFJazFzYXVJOS00cWQ4Z3BfNVpDVDlweE1Cd2hwRG1seUFjTm00Vm5rRzBOdDhhcV9WcWI5QUhCM3R3SXRfM0dYSngzMWpYcHBpR3ZucHJEU0RyaWJVOFY5RXV5M2ZuR2FWSGQyeElPclFxaHhDdWtWd2EwUUg1VWlqZGo1UDFTdkN3YXprTEo2Y2Fi?oc=5",
-      "published": "2026-12-21T13:13:05Z"
+      "title": "ASP Isotopes: Tetra4 Completes Phase 1 Well Tie-Ins",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEM1YWtUaFpGdElsZUxNRUd4MnVIMk00UDd4V0M0REVadndDaFJ2WVpsM2dRbVdzcllKLUtxb0pGRGg5dWZvQllsVWJ4U1hoYzRtaE9SSkxXdGYySy1rYlMzeTdIV2NteTBkX2JfNmJJSHF5elNUTS14VGNhY09CR0VGR0RZdXIySXNvc3pLUUh3OTlUeXNzUHhKUjRmZDJaRXpydlg2UzFMUkh4dzFYMnlJamp4aEpFMG9XYjRaSDM?oc=5",
+      "published": "2026-12-21T13:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -474,14 +474,6 @@
       "published": "2026-12-17T07:18:43Z"
     },
     {
-      "ticker": "AUTO.OL",
-      "name": "AutoStore Holdings Ltd.",
-      "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5",
-      "published": "2026-12-16T13:00:00Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Hemnet och Truecaller åker ur Large Cap",
@@ -495,14 +487,6 @@
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
