@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:48:31Z",
+  "updated": "2026-12-29T10:46:39Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -24,6 +24,14 @@
       "source": "Kronstadposten",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzFKRmpaaEstQmhEU2ZnNmxXWHVkai1jS2wwR0thTlVabVZKY0gwWHAtcTlHSHhWMS1mOFdpeDRnRzBKanQ1ZzB5RUpIU1JJRHVXdG15XzZpUnBPRXNFLXZmbHJ2c1pnZnplS0VjTjVzV1BIVThNdF9Fb09WekRZeVFkcENSU19lWEtFLW02LXJBOG05S2thMUNTQQ?oc=5",
       "published": "2026-12-28T16:58:07Z"
+    },
+    {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Oslo Børs på vei mot enda en rekord: Desert Control stiger tosifret på aksjonæropprør",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONTQ4SHNqOFBDNEhUYkRsTm11VDBEeFBLOHl4STlKSFVrT0oyb2JqeU5vSm5sYTJIYndNWGwwT1BsMFNTYkxHdFlZQmVqMXF0cTZ0VFJha1pOLVY0NUE0cEJHQm16SkdGeWM4Y3UwQWJDXzEyTnN4cVd5TFdTeHozYjJPVjNNZkw5UTJDb2x0OFVMeFdxUkdaaHlaZFlvUXF3cV9YNmdiV1dZN2hoM2ItckNLcG9NNGhZckJTUUxLSzY0dlJTUGhSVXdta0wxNjI4OXFZR0J3?oc=5",
+      "published": "2026-12-28T11:56:38Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -258,6 +266,14 @@
       "published": "2026-12-21T11:37:49Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Okea får ny styreleder",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwd3ZKd0EtYjd2bGQ5SXVOR2hJNVVzX0JlT3pyN1d6dDM2NHI0Q2ZndTd5blQxa3Q5RHpsc1lfZHlHRkNzMnVhbDRKcmhwcl8wemw3eTAzVUM1cE5sUlhncHlkQmRwTVFIOXBzTGtwbFZtR0VlM01EM01B?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -272,6 +288,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
       "published": "2026-12-21T07:06:35Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Utsiktene for Oslo Børs i 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
+      "published": "2026-12-20T17:10:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -312,14 +336,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
       "published": "2026-12-18T11:48:55Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWl5Zl9waDF1bngweE1fQTdjMGdOY09UZFRDdkJ6VXYxcTlpWVRBLU50eWQ5TXI5c0theVRNS1FQcWVBeHNFcU11eE55ekJ4b0VlaGRzNE50N290UGVUc0Q3OVZ5cmVYR1hRQlM1QWlUZDRyS29QbXlodndLUWFQMUxsNkw1dzYwQVptM18tOA?oc=5",
-      "published": "2026-12-18T11:21:14Z"
     },
     {
       "ticker": "VAR.OL",
@@ -418,14 +434,6 @@
       "published": "2026-12-18T06:53:42Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energi ASA: Notification of trade by primary insider",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzU0aUE3d2J6SjFxY1cyaUkweUVBSHp5aVdhVm11YkNLdzBMVXRCQ214Q21qTndqd2ZaYTNfWldSUWNiN280UEZUXzNGTzRGQ3U3MVpJU2JkdUY5amJVX09CM0ZlWXVUTEZsYW1ITnRCVGtPdFdmM19rUzRsX2FhZjZEbGdEUVJLX3pNb3ZNM09wQ0JXeFRNMlZaOFNQa2pOY01jSkFYMWlEakIxX0tRWklzTG5ad1RTMDZhcld2Ti1ZYTlhM0FQMExWMGdXRG50a1ZMYnBMekx3RmYwM1E?oc=5",
-      "published": "2026-12-17T10:19:03Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
@@ -452,22 +460,6 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "StrongPoint ASA - New share capital registered",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWS1sUlE2dXRNaEpCZFhUNUF1MlBVZm56aGRXSGRkUUt0WGV0a3FIbXRJRmlmU25GbzZ0al81VmF3SlNKZzJXeGtyQ0lfQWRpaTJSdXFDbjhiejc2WkFMRFFfMEQ5THBJSkJKRlZnM0R1SGRwMVp3Z0txaXhldVR5LVNmdmJVOUN2R3JIem5KaVR6b0JrY3dyREpHbGpzbllfcy1JY1U1bndHTi1OQ2drdEJiSFJTSmNjWlVzQ2prcXRqcWlXRlhSRFAxVW1oZGc?oc=5",
-      "published": "2026-12-16T15:50:17Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "StrongPoint ASA - Disclosure of shareholding by Tohatt AS",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTdwQmszV3ItTi1iX1RXLVBHSzAtcjh5NXN1SjJSOHBxdmhEUzBDTjRoblVLMXpoYU1wa0c3WVlEZFVWYmxlNGJfb3ZPNXB5aVRtY3Q5S2Z4ZUdDYWJlZ3FEWEdGZDJTWnFZdUxNR0pJVXktYmswdExnRmd0V1dtQ2xmU19KWGUzV3owNmFraUZKMkR4VFRzZDJBUTdwWU1NNVRJbS1mY0owOWhlOHJvT3otYW1uY1RaazJvVWEyN2RDeml5WWkwajFKZzJTRHJFWmY1UXVKQ19sR1hEQWc?oc=5",
-      "published": "2026-12-16T11:22:32Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
       "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGxHeW03TXFMaHEzQkZqVUw3amo5alhSdTRHNWxMT3g5aURKNGxuQXZ6TDF6RmhTT2tPUlhlaEVwdGV0VUtQUmZ5V0RmUER3QnRwLWZjSlN3ODlVcHNwTWVLd3pTdy14TUNVYThoQlowc0Nnc1VIMEhZQTRjZVpwLWVNVDZSV05VMExwRDlaQ1BWUHMtTkd0MnN4STAyQQ?oc=5",
@@ -479,14 +471,6 @@
       "title": "Sverre Bjerkeli med milliongevinst på få uker: – Vi kjøpte på latterlig lave priser",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGtjZm9YM25RUWZHMlRvZGJ4RHNQdU1jTVZhUGtrRWZHZlo0NHJGdVY4S0Fwczh4RHZCOGkydVEydkR3dnBMOXlpYUFlOEZxM0o2cWZ0N0E3NzRHN3Y3Wkx3elExUUxaa3l2QkNTLVNnVnFNWWtSUnd4VEpwVDFHYVc0alp1bnBtZlN4bEdhNVpsZ09LTm55eVV4Y3lud1dFLUtXVndxVmJsSFNXTWtxVjhzVEdZWDE2TDZlTzFtc2hucEFCVE91M25lM0dXeDQ?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjFVcjZmS1QzV1FtNHBZOExGMTlzbHJLU0RUa3QzSTA3S256VWhlU0FxZjFpV0tYNVkxUzF0S2Raakx2cXpjVThScEl3M2gtTHV2WjRuNHNUU3EyZnhRdjRXa3IzODZJak44eml5TlR4b2pZM1NBenkxTW9Ra1QzZDAwaUJ1S0JuM2U2S0tVSks3cUk4NXozcWsyMlRvNTlXUjdNcGhiM1RVcGI3eE5nSm9STEFmOElHZUoyWC1Yb0Q4S3drWmFRaFZ3?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
@@ -512,6 +496,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDQ0Zi1pWXhTcUVpeE1uR1JiMzJ5dndyQ21paDItN1dIakJZcTJmNHBCb1VmLVJINmRSVTVxSzBEVDRObkxFbDVtSERqQWhUdWpFUkFvdHI0MUVFcVNkVWcyMUQwNExHdW8ydFl2MU5VQzcyOEhzZE9kWk9VQVJkY3o0Z09RR3VhLVVV?oc=5",
       "published": "2026-12-16T05:47:30Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Paal Hveem | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZJUHdoR3dXU0lreU1NdUpIRlRxUUEwaURIdzJsWWlUeXhwTnB6bWlhVW9KYWtMQTR4cWJXNVY1QkxNZEw2OWQ4b2pXVlNYMmE2RWlOU0N3NGVVZndEUV8yS1FvQ2xlYTNUUWRSQ0l0TUUzWmJ5ZktzbWRjamc4NVBVUDJKa2U5LUF2ZUJ3UmN2NWppZXA5TVlrVQ?oc=5",
+      "published": "2026-12-16T00:02:55Z"
     }
   ],
   "errors": []
