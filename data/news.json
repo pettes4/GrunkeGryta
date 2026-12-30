@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:47:45Z",
+  "updated": "2026-12-30T13:54:49Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -23,7 +23,7 @@
       "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
-      "published": "2026-12-30T11:31:46Z"
+      "published": "2026-12-30T11:32:40Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -42,20 +42,20 @@
       "published": "2026-12-30T10:07:04Z"
     },
     {
-      "ticker": "SMOP.OL",
-      "name": "Smartoptics Group",
-      "title": "Oslo Børs stiger på årets siste handelsdag",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb25hcFVQeGp6ckZVeWIyTjhjVTF4TWkyOWVGeU93SThrSk5mSEJWWGlJelBsRkJTby1MRENYamNodjhETm0xdFYzSWhUdDF2RUlKdkJ1UTBqMzR0S0M3b2RPY2k4bGlmQ1R4SHJaYXhFQTZmdHU5ckRhQlFfNWhESWpSTlM1ZE9SOWE1ZzhR?oc=5",
-      "published": "2026-12-29T23:02:00Z"
-    },
-    {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
       "title": "Børsfest for Haudemann, Rugseth og Nordbrekken",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2FzQTRpSlpqNEhWR2FYSVJCTVdsdGRhbHhoVFVDNTJoZ3BZMEp1RWNocUhyUkVnSlRuZW5IWURaazUzMWJPMkpxQnlfcVNlNk55T3lvbVY0dWF6Q2VONU1PdURZYVY5X0pGOFdrMURxTUpORDFmaW9jZ3hJTjV6QkwyYjAxY0J1T21TQ2NiakU0S1J5QUF1Ykh0WWpReVE3?oc=5",
       "published": "2026-12-29T15:29:50Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Thomas (32) knuste børsen – her er hans aksjetips for neste år",
+      "source": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYzJkU1FnVl9fZnphVmRrOXAxeTByVXZ0ZmVyNmR4U0p6S0NLTWJtRnJENnN5cDZRMUV6ZW80cGdVdUtMXzVaSGdZRF9MWjVYVk9XLUxtc01UdEpEajVzN1JYM09BeVZfT1FOdUhuekFoRkN4V3MyRHRZM3ZKWWNvOURkN1FBeGVKNml1eF9OenFKeFk1U1QzcWh5bE5tQ0doVURBREt2aWNta0FIdUJFRk5rVzlsQkktWkRoelFhaXhTT2tvczlzcV9VUURadHZud3NQWnoxVnBjX0xxMWFyaF9Iaw?oc=5",
+      "published": "2026-12-29T13:07:39Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -162,6 +162,14 @@
       "published": "2026-12-24T08:32:21Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
+      "source": "smp.no",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
+      "published": "2026-12-24T08:32:21Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
@@ -258,14 +266,6 @@
       "published": "2026-12-22T20:00:24Z"
     },
     {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Scatec starter bygging av nytt anlegg i Romania",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0hEXzJ4eXBBcW5CZVJXR0ZQWHVfcEtJMEtic251MTNsMTNINTNpbVRuY0QyRVpJVjFNY2kzcnFFYUNvSUJlU3lqZTg4dmlRS2RJN0xiS1ZoeHV2UGE2U29fU0E1aHdVeFE4RlZNeG9NX1A0d3VPQ3Z5U2tqalBBMmk2VnNTWGJOamxyb3VjUzNhZDYzcktYWkRTT2RLSGluZWJn?oc=5",
-      "published": "2026-12-22T17:58:42Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "God julestemning på Oslo Børs:",
@@ -298,12 +298,12 @@
       "published": "2026-12-22T08:53:17Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
-      "source": "vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
-      "published": "2026-12-22T05:00:00Z"
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Scatec starter bygging av nytt anlegg i Romania",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0hEXzJ4eXBBcW5CZVJXR0ZQWHVfcEtJMEtic251MTNsMTNINTNpbVRuY0QyRVpJVjFNY2kzcnFFYUNvSUJlU3lqZTg4dmlRS2RJN0xiS1ZoeHV2UGE2U29fU0E1aHdVeFE4RlZNeG9NX1A0d3VPQ3Z5U2tqalBBMmk2VnNTWGJOamxyb3VjUzNhZDYzcktYWkRTT2RLSGluZWJn?oc=5",
+      "published": "2026-12-22T08:00:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -338,12 +338,12 @@
       "published": "2026-12-21T12:12:43Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Børsen fester, men Norge bremser – sjefen på Oslo Børs er bekymret (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnQxcm1BTWVsN0l4TzJBTTJOWS11Nm9oSzJyak9CTHk5U2lOcm1QNmVhUHQzYjVDSTZiYUZvZzVnZ3JOUjFHOGZCSXVCcDQ5T2JiRzZzNUhpdlVSYW9ZWFVCQ2diRnMwb0haYzdrb1JRdnEzMXRLS0Z1WTBRWkoyMTJfRUkxZmVmQU43eWtNZElNNlFNdi1FQlRaczk3TUE?oc=5",
-      "published": "2026-12-21T08:00:00Z"
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
+      "published": "2026-12-21T11:37:49Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -360,14 +360,6 @@
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwd3ZKd0EtYjd2bGQ5SXVOR2hJNVVzX0JlT3pyN1d6dDM2NHI0Q2ZndTd5blQxa3Q5RHpsc1lfZHlHRkNzMnVhbDRKcmhwcl8wemw3eTAzVUM1cE5sUlhncHlkQmRwTVFIOXBzTGtwbFZtR0VlM01EM01B?oc=5",
       "published": "2026-12-21T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
-      "source": "EiendomsWatch",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
-      "published": "2026-12-21T07:28:35Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -455,6 +447,14 @@
       "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
