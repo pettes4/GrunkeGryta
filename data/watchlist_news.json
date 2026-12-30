@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T19:46:01Z",
+  "updated": "2026-12-30T20:39:16Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNV1N6LWFpYjRIcTY5bDlOMHczMnRLUE5QdGZDOTVwcEdfdXl0dDZJM09faVpCTWItekJEdFRJRGpkMGNWSEpLZmdLYXZ4RXl1QWl4a1NZUFRfbUtXVHNYd3cxUVhWWDlIUklibWNtMkRuWWcxV01hXzJVamxNZkVOQXN1RG5PYTBxbjBoQVZVc1lIcmdab1V3TFZ1LUQ3WDhjckNTZDBMQkRlU3RMRDd6OFNlcU9YMl9pQ3g0dEE3aHFJa1EtbkJuUHRVYm9KcTZ3Y3ZNN1dpbkJSNVpLVFJuR1lwMVR1bU83bmFZMG9tVHBSVnpxQWNoTkRtUE9VcElHdzZNeA?oc=5",
+      "published": "2026-12-30T20:01:23Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Kraftig brann rammer polsk sjømatforedler",
+      "source": "Intrafish",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEk4cWFmTVh6amRBRXJDLXlmRWJfc21IQlI2U2VDUmRRWHVJNWNydHVWaEg5X19WYTlfUS1FeHNybVNzdjNaVXpVNkIzbDZUY01zVWdnMmF5bXM1SkstckNGT2M3WmZoZm9EVlpfaEVSME8zbzVyd0h5LWdTeVV6Sm1tTmJuR3lwZjhBaGhR?oc=5",
+      "published": "2026-12-30T18:33:45Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -104,14 +120,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cEdsYUNDTTQ2eTRiTE11bTlLandla1B6dXo1S0EtQWhwRnVCaWlyT3hrRkYydTVMM3RNaXJ5OW55N0VROHRkSlFaSDNvQ21rUi1yUTd3VEhPMkVURUR1N1IxN0JNODJlTU1BYlA0bjRVdXRlNnAw?oc=5",
       "published": "2026-12-30T10:52:56Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix Plans To Spend $7 Billion On ASML Chipmaking Gear",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWJ4c29HZ2lCN1Zaa3dZTkFGQXRZR09OeWZuUzlaZFU3NTBNc0RGcTV5a2lER0dYVi03WDc2Y3pLUTg3QVNWdG1QQW1RS2FqaHdNekVzVVR1b3ZoamRxU1lvRzJXVGt4a08wZGlfTkF4ckpySEVqUmZTWkFHamM0TnI2VmFwTGhMbU0zSXZNaW1KSjlaX1RvQUtKZE1LVFNMT19tWtIBrAFBVV95cUxQREFNZkdZUHdNMTQ3V1k4OVRXTDVCU2x2RWRZMXE2QTFVUXZzc1htUG9iQzVVR0pOMVJPcmF0RzJMQUJMSEp5QklFamNaVHc0ZzhibElPY3hOaTRmVmp0amhsbENVeUdzWXRHZmw4Tnp0UkJKTVZvaHR5NF9CRjFOSVhzYm80TmxVd3NDZElPMWZvQTNuWmF1aEVxdl9YM3ktTTlGMmhQdmk2ZXNf?oc=5",
-      "published": "2026-12-30T10:19:43Z"
     },
     {
       "ticker": "BOL.ST",
@@ -239,14 +247,6 @@
       "title": "Han har fått sjefsjobb i Kongsberg Maritime",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-24T08:32:21Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
       "published": "2026-12-24T08:32:21Z"
     },
     {
@@ -399,6 +399,14 @@
       "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
       "source": "VG",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Børsen fester, men Norge bremser – sjefen på Oslo Børs er bekymret (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnQxcm1BTWVsN0l4TzJBTTJOWS11Nm9oSzJyak9CTHk5U2lOcm1QNmVhUHQzYjVDSTZiYUZvZzVnZ3JOUjFHOGZCSXVCcDQ5T2JiRzZzNUhpdlVSYW9ZWFVCQ2diRnMwb0haYzdrb1JRdnEzMXRLS0Z1WTBRWkoyMTJfRUkxZmVmQU43eWtNZElNNlFNdi1FQlRaczk3TUE?oc=5",
       "published": "2026-12-21T08:00:00Z"
     },
     {
