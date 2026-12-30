@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:45:43Z",
+  "updated": "2026-12-30T10:42:41Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -130,14 +130,6 @@
       "published": "2026-12-25T09:47:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
-      "published": "2026-12-25T09:41:50Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Han har fått sjefsjobb i Kongsberg Maritime",
@@ -184,6 +176,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
       "published": "2026-12-23T16:39:20Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
+      "published": "2026-12-23T11:03:25Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -282,6 +282,14 @@
       "published": "2026-12-22T08:53:17Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
+      "published": "2026-12-22T05:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -296,14 +304,6 @@
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
-      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -402,6 +402,14 @@
       "published": "2026-12-18T12:33:22Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
+      "source": "Statsforvalteren.no",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlWTTZveGpkZGItaTB0TU5TMkRIRjRlQndKYmJwY1VhM3U3NlVpUXlPOHlkOG8zN0hRdklhbE9yS1QtMWYybFdXdlZFYzhnV0ZUTGlQb3NLbDlLd3lwS3psVGZKc3hEZFh4clhpa19KRmJNaW5vUkNVTER6NFNwM1p3dTZyeDJSbTQ1NGQ5ZzRoV0pUZHFyM204NkNLUS1PUWhoeFFZcTlvcERDOTdjSkY3OV82cFllRTlwbnRxb002LXc?oc=5",
+      "published": "2026-12-18T10:28:08Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
@@ -431,14 +439,6 @@
       "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {

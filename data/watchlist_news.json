@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T09:45:58Z",
+  "updated": "2026-12-30T10:42:56Z",
   "items": [
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Så agerade privatspararna i december – Nvidia årets mest köpta aktie",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUJCXzN4dm84dlItMkxJMEQ0ZlhoYTE0d0Nmd3pXV2ozT284b1lyMlVoZ2RuNzlMcFREY1pyYWprb0dqa1FENEtCSGZBM1YxRExmRjUxemQxNFhoQTgxSDQyRE8xd09BbkFYRFRfakNtbWR4NTM0V2NEVWtOR2djLWhSWGtmWVky?oc=5",
-      "published": "2026-12-30T09:33:45Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK Hynix Plans To Spend $7 Billion On ASML Chipmaking Gear",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWJ4c29HZ2lCN1Zaa3dZTkFGQXRZR09OeWZuUzlaZFU3NTBNc0RGcTV5a2lER0dYVi03WDc2Y3pLUTg3QVNWdG1QQW1RS2FqaHdNekVzVVR1b3ZoamRxU1lvRzJXVGt4a08wZGlfTkF4ckpySEVqUmZTWkFHamM0TnI2VmFwTGhMbU0zSXZNaW1KSjlaX1RvQUtKZE1LVFNMT19tWg?oc=5",
+      "published": "2026-12-30T10:19:43Z"
     },
     {
       "ticker": "BOL.ST",
@@ -32,14 +32,6 @@
       "source": "Breakingthenews.net",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFhUNnR4a2RsM1dydU9qYzhCejNieDV2d1RrUVZmbTJaaFRCMk9UTV83Z1o2ckdKUkd2OGJfRzdhcy1WQXhpYjhpTVdrNURuX0tWMjQ4UEw3NVM0YmRmWlFvUUFvNEhlWHNFaGVYSEwwUXNoRmVUWm9mRkR6VVF6R0RzVmQ3NElrdzhIVjVpaWM1TXVPbzVFTmNXNXk?oc=5",
       "published": "2026-12-30T08:32:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEhuTVR2S0pHVjZqdF9TeWw2RGhNQzl1TmItZFhvRHpLeXR4QUYyRGFrRDdsUWJjSlZQdVFOVTdtZW8tYTVnVGhpTHlUdGJiNUZ5ZVNPWVRNNzlYYnVvUW92QThaYW9vRXdWZmJqOXZJcXNtel9HeE9XUXdsR0tSQUNabmxvS2RKQXNrb2xoT2VUYTFhcnlHamEtX1ZWWFdRdWRSXzJtQURfNmtq?oc=5",
-      "published": "2026-12-30T08:21:41Z"
     },
     {
       "ticker": "BOL.ST",
@@ -68,14 +60,6 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Avanzaspararna köper Nvidia – säljer Saab",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSG5MaVZEODhNRTZnamJOZGxRTk9iTkFZLURGcXhXbGwxN1I5ZzdHMGE0UlpTZ0ZDSEtkQnZ4d2NjTF9oY3d1V0E3eGNYUWdYT3VnN0ZYdVduZFBWTVI0WnlhTkJ1QWdPN3BYeUxJd1A4QjBTa3YxbGItNElLNnJpZUtB?oc=5",
-      "published": "2026-12-30T06:22:37Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Storbanker och gruvjättar bland Nordnets mest köpta aktier i december – Nvidia i topp",
       "source": "Börsvärlden",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXJBZ1lIYnE3bGZqUDBZUkdJZFVTMGpZOVNFcDBDTXFKUm56cUkxNjAwMUJSRGJwN3pJVlhIdWhaZVUtY0tTS211NzUwMDRkTFlSWTNPNy1DaWpDS1dTM05GVjhub1YtbEFiOU42UnlIdzFRSUp6WlNZQ3VScWFMRmdKbnptTVZUal8tQ1BKc08tYlFSNU5wbDgxZ3pyS0IwUEZXbTI3a3J0S1A2V2pUQ0xWWERIbFU?oc=5",
@@ -90,6 +74,14 @@
       "published": "2026-12-30T05:19:09Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Avanzas sparare köper techaktier och laddar upp inför vårens utdelningar",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXFTZkFtWW1mYmhSTndsUkNZUjNwcDdWYXdwUGJkblBSODdMWEpUQnVFekhBdzhXazBacjNkRV96WThGcHRTWlQ5V21vbjZlRnlaY1VrS3I4UkVSZ2J5eVBRX3ByeEc1Q0FBeHloWkFTNlk2eVNtMXItNmpWSjRnV0I0YkVVTXBGMnZJOTAzQk96U2xTb01mcFI0Wm52VXRtVFMtMUIzRS0?oc=5",
+      "published": "2026-12-30T05:11:00Z"
+    },
+    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Gives US Leverage Over China's AI Push, Says Daniel Newman - ASML Holding (NASDAQ:ASML)",
@@ -100,18 +92,18 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "Washington Mutual Investors Fund's ASML Holding NV(ASML) Holding History",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzFLVUJQeEVpNC00RzIxemJRQkFrLVhYV3ZHdnB5UUNkOTJVeE83UjNrV0JDRWVjVkNnb3dGTkVxQ2dWWWhmdjhNUFRVdFJVMFZVWU9pMU40TEIyel9RY0Y3YjczV2xrWklCYTItUkJITmJCR0w5VEZPN2toUWc0MXl3WURkTHhkS3RjdQ?oc=5",
-      "published": "2026-12-30T02:15:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
       "title": "Is ASML Holding (ASML) a Bargain After 1.9% Drop?",
       "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDFERldHa2YyQTNxcmNLM0U5bmZSWm5pT21KXzVZUk52dE5yUFQ1LXRUX25ZOWswcmVnX2JSRzZ6MVV1a0NTN1dTd2J2NDliZ2t6ZWJhYTlhdFR5eWkzQmpCMnVQWjE3Z3dJOWt0SF9NU1B2UDdWb2RSNFRmLWRhNGpJeXdXVHI1cUJV?oc=5",
-      "published": "2026-12-30T00:51:46Z"
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNd3JFWjE1QWhNRDFhRXl5RklvaVIycUEtWmZMb3JtU1RDQ1J1MkdMM3JGeXFwVXo0YWtfQ25yeG9QSkJiN1ZaeFQ4cEctRUQwUDNObkNJZzU1T3QxZWo4cVQ0UGdWbEtEaDRIdUFUVmh1bDJzRGJUbGJyektfT29Zd3JiVmpuNmIwRjRwZGVJZ095aFBTX05CVkFaZlFEaVJmTkNRdWtsYjY4VC1zREhKVzl3eHpNVkR0TS1VOHVQbXM2dGpyWnRLbEFVUHE1UmhPY0JZZVAxRnM3Tkc1dUlIWG45TENDd3ZMbmdZTUtzLTVPX3o1MWxkeWJuZG5RVUwxekVMcDM0SzN1NEoxTnRWVnRBajJ4ekM2d09hVFgybk55S205WTdLMkpta1VNR2JVNUdKWmlTY05JOTFxdjgwSg?oc=5",
+      "published": "2026-12-30T01:43:45Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Bank och tech – svenskarnas aktiefavoriter just nu",
+      "source": "Privata Affärer",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXNXbkNXTnMyODFWellrVGJpVnhabGU3bXdVMWVWbUEtajJnMTlqS0hzMHFWUGtpNHU5N2V3M3B0OUlfZlBCak8td1Nvcm4yUk9qaE1XOG9HcWF3SmFfWXFjYk1LTDhaV0ZUR0lCckJPRE5UR2N5bXpUWEhVRDZ1QXdaSVBnbVh4Rkt2cXI2dGdkaW5SZnRkemhXNXp2ZFk?oc=5",
+      "published": "2026-12-30T01:10:00Z"
     },
     {
       "ticker": "ASML",
@@ -128,6 +120,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHZ4ak5JeUZWWWtfTnJxUy0waXJQSC1Rd25wcmdlRkpCS0IzWDBfYzlpNDlHTTB2WG1NSE1GdjJnSndLSDdLbFRVZm40NnhyNUpLYWxkRmk2d0ZhSmF3U3Bod1BtNUpYUl9ObzBuRUloR1Jhc3FBVlAzbFp3Y29NX3hvWnkzSEtNaDJ5RzNJMHM0bkU?oc=5",
       "published": "2026-12-29T21:45:04Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950?",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcnNSLW80UU5FRkJ5cVVlZXQ3Y1Z2MVJoVV8xNVhiRjBiQzBoQjhEVFcxWkNCWWN2bzFHNWpsZjJyV1pIQl9oWVN3eHN1bndRQm4zLUZFTlRRRWhpVmVVVWJZd0VqZlVxc1NiWW92U2JXM2t5Z3BaS1dXWUZ4TG94ZXlLSVk5MXZPdkJEcGJFOG44bjdEc0FTVjdfYlh2eFk?oc=5",
+      "published": "2026-12-29T17:58:28Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -330,20 +330,20 @@
       "published": "2026-12-22T07:59:38Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
+      "published": "2026-12-22T05:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T21:18:12Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oppgang for Fredriksen-favoritt etter kjempekontrakt",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzBhQU5XUWNSWWllMVY1ckcxc3J5M3doVzRrTnNTdmp0R1JOaFk4S19aZWNYcnVUR3RVV29oalhEbUFkOWdzcWxIajlrV1NqbU5ONXlLeWd5WmNYd3RiU2hfNmJQbGh5TnRHWVByU2plSlJUaG1yM3E4YUx3TTVRZVpTMEJJbFFqaFRjMFF5WHd0WTlfNlFRcm11YnRsVHpUQU9pNTN4WFgyUQ?oc=5",
-      "published": "2026-12-21T15:32:28Z"
     },
     {
       "ticker": "PARB.OL",
@@ -426,6 +426,14 @@
       "published": "2026-12-18T21:26:16Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
+      "published": "2026-12-18T18:13:00Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
@@ -439,14 +447,6 @@
       "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
