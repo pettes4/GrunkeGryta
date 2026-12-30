@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-30T08:00:50Z",
+  "updated": "2026-12-30T08:50:54Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK Hynix to buy $7B of ASML's deep UV scanners",
+      "source": "Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFhUNnR4a2RsM1dydU9qYzhCejNieDV2d1RrUVZmbTJaaFRCMk9UTV83Z1o2ckdKUkd2OGJfRzdhcy1WQXhpYjhpTVdrNURuX0tWMjQ4UEw3NVM0YmRmWlFvUUFvNEhlWHNFaGVYSEwwUXNoRmVUWm9mRkR6VVF6R0RzVmQ3NElrdzhIVjVpaWM1TXVPbzVFTmNXNXk?oc=5",
+      "published": "2026-12-30T08:32:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEhuTVR2S0pHVjZqdF9TeWw2RGhNQzl1TmItZFhvRHpLeXR4QUYyRGFrRDdsUWJjSlZQdVFOVTdtZW8tYTVnVGhpTHlUdGJiNUZ5ZVNPWVRNNzlYYnVvUW92QThaYW9vRXdWZmJqOXZJcXNtel9HeE9XUXdsR0tSQUNabmxvS2RKQXNrb2xoT2VUYTFhcnlHamEtX1ZWWFdRdWRSXzJtQURfNmtq?oc=5",
+      "published": "2026-12-30T08:21:41Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Börsen inleder årets sista handelsdag uppåt",
+      "source": "Svenska Dagbladet",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORUhJNEZ2QzRMR1JWRk5TSG54TFNySklyMmMydXI1VmhKa1lIQ0s4VGFCN2tGcFNCUkJ4eGFKU1BLZDZNZ3JRTjFLWm10RUxIa20xMUMyOUhzVDkwTTM5UHVjOTVqUHlqX1VONURoLTJrVmY2UE9JOEZ0dkt5clNNUQ?oc=5",
+      "published": "2026-12-30T08:07:36Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck5Dd2ZFVHh1M2gyTnNaSms4a0pZcXhQeFVtU25ueW5kWDJ0ek5Xek5aZ01ZWUYzTzYyN2pIUDBIOURFaDNGQUxFZFp0SDBvUVYwWXVlUy11T1JXNXpFdlVsUzdiOVVwSENtYVVKenBWQ3NnY2RDZ3VFX0NPSmxOV3lGc3g3VllVdFdzNFE5YVozRTBuSC0yZw?oc=5",
+      "published": "2026-12-30T07:52:30Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -12,10 +44,10 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck5Dd2ZFVHh1M2gyTnNaSms4a0pZcXhQeFVtU25ueW5kWDJ0ek5Xek5aZ01ZWUYzTzYyN2pIUDBIOURFaDNGQUxFZFp0SDBvUVYwWXVlUy11T1JXNXpFdlVsUzdiOVVwSENtYVVKenBWQ3NnY2RDZ3VFX0NPSmxOV3lGc3g3VllVdFdzNFE5YVozRTBuSC0yZw?oc=5",
-      "published": "2026-12-30T07:22:47Z"
+      "title": "Avanzaspararna köper Nvidia – säljer Saab",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSG5MaVZEODhNRTZnamJOZGxRTk9iTkFZLURGcXhXbGwxN1I5ZzdHMGE0UlpTZ0ZDSEtkQnZ4d2NjTF9oY3d1V0E3eGNYUWdYT3VnN0ZYdVduZFBWTVI0WnlhTkJ1QWdPN3BYeUxJd1A4QjBTa3YxbGItNElLNnJpZUtB?oc=5",
+      "published": "2026-12-30T06:22:37Z"
     },
     {
       "ticker": "BOL.ST",
@@ -42,22 +74,6 @@
       "published": "2026-12-30T05:19:09Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Det var den mest köpta aktien på Avanza under året",
-      "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YOEE2bktiaGctek1yVUwtRDRoOHp0NHoxeDdYUTJZaE96NFN2SGcyMFZOakRuVEJmeW5TYmF4UzgyYjJqNWhiSDlXTHdYeWNmWFBCVGNURnM3emUyNTVfV3BDSEhHSEpQTlJZa18xVXUxUUFqSURRYV9VajNOSkk?oc=5",
-      "published": "2026-12-30T05:19:09Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Avanzas sparare köper techaktier och laddar upp inför vårens utdelningar",
-      "source": "Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXFTZkFtWW1mYmhSTndsUkNZUjNwcDdWYXdwUGJkblBSODdMWEpUQnVFekhBdzhXazBacjNkRV96WThGcHRTWlQ5V21vbjZlRnlaY1VrS3I4UkVSZ2J5eVBRX3ByeEc1Q0FBeHloWkFTNlk2eVNtMXItNmpWSjRnV0I0YkVVTXBGMnZJOTAzQk96U2xTb01mcFI0Wm52VXRtVFMtMUIzRS0?oc=5",
-      "published": "2026-12-30T05:11:00Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Gives US Leverage Over China's AI Push, Says Daniel Newman - ASML Holding (NASDAQ:ASML)",
@@ -68,10 +84,18 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "Washington Mutual Investors Fund's ASML Holding NV(ASML) Holding History",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzFLVUJQeEVpNC00RzIxemJRQkFrLVhYV3ZHdnB5UUNkOTJVeE83UjNrV0JDRWVjVkNnb3dGTkVxQ2dWWWhmdjhNUFRVdFJVMFZVWU9pMU40TEIyel9RY0Y3YjczV2xrWklCYTItUkJITmJCR0w5VEZPN2toUWc0MXl3WURkTHhkS3RjdQ?oc=5",
+      "published": "2026-12-30T02:15:00Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "Is ASML Holding (ASML) a Bargain After 1.9% Drop?",
       "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNd3JFWjE1QWhNRDFhRXl5RklvaVIycUEtWmZMb3JtU1RDQ1J1MkdMM3JGeXFwVXo0YWtfQ25yeG9QSkJiN1ZaeFQ4cEctRUQwUDNObkNJZzU1T3QxZWo4cVQ0UGdWbEtEaDRIdUFUVmh1bDJzRGJUbGJyektfT29Zd3JiVmpuNmIwRjRwZGVJZ095aFBTX05CVkFaZlFEaVJmTkNRdWtsYjY4VC1zREhKVzl3eHpNVkR0TS1VOHVQbXM2dGpyWnRLbEFVUHE1UmhPY0JZZVAxRnM3Tkc1dUlIWG45TENDd3ZMbmdZTUtzLTVPX3o1MWxkeWJuZG5RVUwxekVMcDM0SzN1NEoxTnRWVnRBajJ4ekM2d09hVFgybk55S205WTdLMkpta1VNR2JVNUdKWmlTY05JOTFxdjgwSg?oc=5",
-      "published": "2026-12-30T01:43:45Z"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDFERldHa2YyQTNxcmNLM0U5bmZSWm5pT21KXzVZUk52dE5yUFQ1LXRUX25ZOWswcmVnX2JSRzZ6MVV1a0NTN1dTd2J2NDliZ2t6ZWJhYTlhdFR5eWkzQmpCMnVQWjE3Z3dJOWt0SF9NU1B2UDdWb2RSNFRmLWRhNGpJeXdXVHI1cUJV?oc=5",
+      "published": "2026-12-30T00:51:46Z"
     },
     {
       "ticker": "ASML",
@@ -104,30 +128,6 @@
       "source": "Västerbotten | Folkbladet",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTkwWERVeDFBeWdLT1ZCdW1PSk5zZ0FoOXlTbnp0RzdyYTA5R29RWWJKdFc0WWFGVnhDdHg4anc1ZFRWeW8wcTFzR3dfRmNlcDU2UXdoREZXcjZ4dHhENlp5czB3U3ZVSzhxY0JoeXRDYS1lZ0NGVlVERExXUjVhVmxtR0VDakd1akJ2WVlva1lBQQ?oc=5",
       "published": "2026-12-29T17:54:53Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Samsung Stock and ASML Shares Facing the AI Cash Crunch",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSVlvc1hfN3o3YUtsOEh6akJTQUxBY3lDU0kxNWVKSkR5QkxldlR2N0tvTUZ6ZGpIWGt0MTJibThHNlhobkloRDVBYXRiMzNKWEw4OWFpQjhhM1dfVzBzaGNnSUZaOElIRE9SeHpJb1Y1TldIeFNEOW95ZmhjV0EzSjZTQmFuVDlhYTZ4QTV2TVhTOVFGVmlRanpLald5UQ?oc=5",
-      "published": "2026-12-29T16:08:15Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "China Is on Track for Record Chip-Tool Imports in 2026, per SemiAnalysis. That Could Make ASML’s 2027 Drop Steeper",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzSUpkUExSMmhCOFhPSGNuN3E5Z25sS1k0UnlnLUNkeHNKNkY2NktwOEQ4YnhJNWRjazNQZnh2TGhnLWRtUGxFYUR3ekZvQ3V6STZaaW5JZmIwYkdhR01VcHdrVGFtd3pxbzZBMzhEeUQ3UUhSd3JXSXRtN0Y?oc=5",
-      "published": "2026-12-29T15:11:15Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML.AS) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10WFI5TDJ2TjJ1elVoUkdFd0ZpMmpKQXpkVktEdEhwSkw2TVg4UlRkcEtSaFJpQnRVX01oY0Jfc0t2N2xoeW94dU5aV25GUlNvSlVmNV9B?oc=5",
-      "published": "2026-12-29T12:50:41Z"
     },
     {
       "ticker": "4ZT0.SG",

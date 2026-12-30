@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-30T08:00:34Z",
+  "updated": "2026-12-30T08:50:39Z",
   "items": [
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Oslo Børs stiger på årets siste handelsdag",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb25hcFVQeGp6ckZVeWIyTjhjVTF4TWkyOWVGeU93SThrSk5mSEJWWGlJelBsRkJTby1MRENYamNodjhETm0xdFYzSWhUdDF2RUlKdkJ1UTBqMzR0S0M3b2RPY2k4bGlmQ1R4SHJaYXhFQTZmdHU5ckRhQlFfNWhESWpSTlM1ZE9SOWE1ZzhR?oc=5",
+      "published": "2026-12-29T23:02:00Z"
+    },
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
@@ -120,14 +128,6 @@
       "source": "Haramsnytt",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
       "published": "2026-12-25T09:47:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
-      "published": "2026-12-25T09:41:50Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -392,6 +392,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWhPM2N0U1F0RFdzTVV6ak5GRXpqeTFwNUtWbV9qTE5XVUpEdkhmVU9LMU41emFjVjFRRkJ5VzhxRjBBU2VIbXltcHlPN1VwWll2dFlxYnVJOXlUSVhMN0ZMOEszWlIzQzdVYXppVHZMN3ItM292Sk1oV0hreUZZQ29KXzgyUQ?oc=5",
       "published": "2026-12-18T12:33:22Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
+      "source": "Statsforvalteren.no",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlWTTZveGpkZGItaTB0TU5TMkRIRjRlQndKYmJwY1VhM3U3NlVpUXlPOHlkOG8zN0hRdklhbE9yS1QtMWYybFdXdlZFYzhnV0ZUTGlQb3NLbDlLd3lwS3psVGZKc3hEZFh4clhpa19KRmJNaW5vUkNVTER6NFNwM1p3dTZyeDJSbTQ1NGQ5ZzRoV0pUZHFyM204NkNLUS1PUWhoeFFZcTlvcERDOTdjSkY3OV82cFllRTlwbnRxb002LXc?oc=5",
+      "published": "2026-12-18T10:28:08Z"
     },
     {
       "ticker": "DFENS.OL",
