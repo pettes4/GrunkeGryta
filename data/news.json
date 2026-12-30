@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-30T06:56:54Z",
+  "updated": "2026-12-30T08:00:34Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Advarer mot oljeveddemål: –⁠ En farlig trade",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLV9tNXU4cER1NXpGVE5yUHZ1MmdnRExGekx2TmpEWUx0WHVBV1U3ZGxUc2M0Z0FqR0lxLTEzOGc2VGFiNFU0OW8yUTk4OEg4UlZQS09WQmlJTjlRRHBHSGhoRDhPSTZ2bGlWU0I4U2pXYUFIWXF6SjR5dkxGT2lRdUlEeEpUWUNZ?oc=5",
+      "published": "2026-12-29T16:54:19Z"
+    },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
@@ -104,6 +112,22 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
       "published": "2026-12-25T14:03:51Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Anders (44) er årets klarsynte",
+      "source": "Haramsnytt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
+      "published": "2026-12-25T09:47:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
+      "published": "2026-12-25T09:41:50Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -220,6 +244,22 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "God julestemning på Oslo Børs:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
+      "published": "2026-12-22T15:30:16Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Oslo Børs stiger pent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
+      "published": "2026-12-22T12:27:58Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
       "title": "Kursfest i Fjord Defence – Blystad casher inn",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWlIX3FTd0VUaU9KSnRETEd2dFdxRnBqTjJpX2ZzMXRkeFVYY193dmhVWTZ3VTdLZUk1emYwcEJtVUdvbllyWFRZMkdETEY3QVUwQk9fT0JZY3AzeWk1cFdiOEwyeHcyYXMtdWVaRHVTcDVHUzNhUzR5bVNpNTdhQUtaTzgzWWd4ckNmeFJETGNoR1U5YlNtaVRfNm9qc1B6?oc=5",
@@ -298,6 +338,14 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -346,14 +394,6 @@
       "published": "2026-12-18T12:33:22Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
-      "source": "Statsforvalteren.no",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlWTTZveGpkZGItaTB0TU5TMkRIRjRlQndKYmJwY1VhM3U3NlVpUXlPOHlkOG8zN0hRdklhbE9yS1QtMWYybFdXdlZFYzhnV0ZUTGlQb3NLbDlLd3lwS3psVGZKc3hEZFh4clhpa19KRmJNaW5vUkNVTER6NFNwM1p3dTZyeDJSbTQ1NGQ5ZzRoV0pUZHFyM204NkNLUS1PUWhoeFFZcTlvcERDOTdjSkY3OV82cFllRTlwbnRxb002LXc?oc=5",
-      "published": "2026-12-18T10:28:08Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
@@ -378,27 +418,11 @@
       "published": "2026-12-18T09:16:18Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
@@ -415,22 +439,6 @@
       "title": "Dette er Paretos aksjefavoritter for 2027",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
@@ -464,46 +472,6 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGxHeW03TXFMaHEzQkZqVUw3amo5alhSdTRHNWxMT3g5aURKNGxuQXZ6TDF6RmhTT2tPUlhlaEVwdGV0VUtQUmZ5V0RmUER3QnRwLWZjSlN3ODlVcHNwTWVLd3pTdy14TUNVYThoQlowc0Nnc1VIMEhZQTRjZVpwLWVNVDZSV05VMExwRDlaQ1BWUHMtTkd0MnN4STAyQQ?oc=5",
       "published": "2026-12-16T08:53:15Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Investtech-analyse: Kjøp disse tre forsvarsaksjene",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFctU21XNkJ3UFVrWWlQYl9NQUNOZ0dxTkhITFFVeHRJeGNXaVVuMXdLdkJYTi1vd25YeVA1WVRSQ0VRZ3JnQllZNmJoTHBWZTZ3cGdDa21feV8xUUR3QWV2NjVmNnBwU1JoSEQ0eXp2aGl4ZVVwQzJRcWVZUkVWTWNtdV9QajdWY0tEUFZxUEhYSU5H?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Sverre Bjerkeli med milliongevinst på få uker: – Vi kjøpte på latterlig lave priser",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGtjZm9YM25RUWZHMlRvZGJ4RHNQdU1jTVZhUGtrRWZHZlo0NHJGdVY4S0Fwczh4RHZCOGkydVEydkR3dnBMOXlpYUFlOEZxM0o2cWZ0N0E3NzRHN3Y3Wkx3elExUUxaa3l2QkNTLVNnVnFNWWtSUnd4VEpwVDFHYVc0alp1bnBtZlN4bEdhNVpsZ09LTm55eVV4Y3lud1dFLUtXVndxVmJsSFNXTWtxVjhzVEdZWDE2TDZlTzFtc2hucEFCVE91M25lM0dXeDQ?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Nyttårsraketter 2027: Dette er analytikernes favoritter",
-      "source": "Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjFVcjZmS1QzV1FtNHBZOExGMTlzbHJLU0RUa3QzSTA3S256VWhlU0FxZjFpV0tYNVkxUzF0S2Raakx2cXpjVThScEl3M2gtTHV2WjRuNHNUU3EyZnhRdjRXa3IzODZJak44eml5TlR4b2pZM1NBenkxTW9Ra1QzZDAwaUJ1S0JuM2U2S0tVSks3cUk4NXozcWsyMlRvNTlXUjdNcGhiM1RVcGI3eE5nSm9STEFmOElHZUoyWC1Yb0Q4S3drWmFRaFZ3?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Hamstrer i børsmygg – 85 aksjer under flaggegrensen",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUduU0xaeTY1U2xfWm55ME9sTkI4bGI3NElVUDl0QjRvcVNSd1p2LUtWM0JiNHZUb3p0SWdIdEVkeGNKTi1hQ3lsTkZYdWx0OXdmSXQ2RU4wdDZudVFsQmVnTG5lMjVPYkwyd29KXzI5MGtoWVBmYVBFdW0zRk1rSU5oeUoxQ0g1Q29aOW1pU2VoUTU0N0RtRmMzNFpqX1ZTQUp6dVZxakRXQQ?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Strongpoint vinner ny britisk kontrakt",
-      "source": "TechWatch",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYXpDaEdHM2g3U2xTN0RxUkhhZlZmcXBHaVhKb3RvbVRzVnNwRmpxRGloNllpTmpudWRhLXhuSnNLSXBoeV9ETGRMa0pHc1VoeVJMVzQtLXdPR0ZLdk5FWjU4TWpHM2dZ?oc=5",
-      "published": "2026-12-16T07:17:59Z"
     }
   ],
   "errors": []

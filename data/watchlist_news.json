@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T06:57:09Z",
+  "updated": "2026-12-30T08:00:50Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Mest köpta och sålda aktier i december 2026 – båda listorna",
+      "source": "HurBra.se",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhcGJRM2RqbVloLU1qUGJaSk1PRlNXUTJ3dmlja0xMMnlnOUFQckNpRUwxTXY3ZFlWbndxTmg3R3VNMXd6SzNDYVlaM0FyRzlVZFE0UmdHZmE0bHBocTUwOFM1Z21pbWFCS3ZDVWZ2SUhiTW5fSm9tbjdROA?oc=5",
+      "published": "2026-12-30T07:26:50Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck5Dd2ZFVHh1M2gyTnNaSms4a0pZcXhQeFVtU25ueW5kWDJ0ek5Xek5aZ01ZWUYzTzYyN2pIUDBIOURFaDNGQUxFZFp0SDBvUVYwWXVlUy11T1JXNXpFdlVsUzdiOVVwSENtYVVKenBWQ3NnY2RDZ3VFX0NPSmxOV3lGc3g3VllVdFdzNFE5YVozRTBuSC0yZw?oc=5",
+      "published": "2026-12-30T07:22:47Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -28,6 +44,14 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Det var den mest köpta aktien på Avanza under året",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YOEE2bktiaGctek1yVUwtRDRoOHp0NHoxeDdYUTJZaE96NFN2SGcyMFZOakRuVEJmeW5TYmF4UzgyYjJqNWhiSDlXTHdYeWNmWFBCVGNURnM3emUyNTVfV3BDSEhHSEpQTlJZa18xVXUxUUFqSURRYV9VajNOSkk?oc=5",
+      "published": "2026-12-30T05:19:09Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "Avanzas sparare köper techaktier och laddar upp inför vårens utdelningar",
       "source": "Börsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXFTZkFtWW1mYmhSTndsUkNZUjNwcDdWYXdwUGJkblBSODdMWEpUQnVFekhBdzhXazBacjNkRV96WThGcHRTWlQ5V21vbjZlRnlaY1VrS3I4UkVSZ2J5eVBRX3ByeEc1Q0FBeHloWkFTNlk2eVNtMXItNmpWSjRnV0I0YkVVTXBGMnZJOTAzQk96U2xTb01mcFI0Wm52VXRtVFMtMUIzRS0?oc=5",
@@ -46,16 +70,8 @@
       "name": "ASML Holding N.V.",
       "title": "Is ASML Holding (ASML) a Bargain After 1.9% Drop?",
       "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDFERldHa2YyQTNxcmNLM0U5bmZSWm5pT21KXzVZUk52dE5yUFQ1LXRUX25ZOWswcmVnX2JSRzZ6MVV1a0NTN1dTd2J2NDliZ2t6ZWJhYTlhdFR5eWkzQmpCMnVQWjE3Z3dJOWt0SF9NU1B2UDdWb2RSNFRmLWRhNGpJeXdXVHI1cUJV?oc=5",
-      "published": "2026-12-30T00:51:46Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding NV (GEM) Statistics – EURONEXT:1ASML",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaE9wSjE0SnY4bmdwT2JKU1JNUWg0YmJ2enYxbExnNjNndnBzbWgwQkYwNmwwQlNJNl9obU1IN2MxWHVESGJTdkdPUUFRMmJnV3N5TGhrS01FbW1RdmFhQ0RrdFEyQjVXR0pqZUtPX2M0RTFfUndJdncwM2ZpVVM0TFJ4RWtTakFpRXF2Tg?oc=5",
-      "published": "2026-12-29T22:40:23Z"
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNd3JFWjE1QWhNRDFhRXl5RklvaVIycUEtWmZMb3JtU1RDQ1J1MkdMM3JGeXFwVXo0YWtfQ25yeG9QSkJiN1ZaeFQ4cEctRUQwUDNObkNJZzU1T3QxZWo4cVQ0UGdWbEtEaDRIdUFUVmh1bDJzRGJUbGJyektfT29Zd3JiVmpuNmIwRjRwZGVJZ095aFBTX05CVkFaZlFEaVJmTkNRdWtsYjY4VC1zREhKVzl3eHpNVkR0TS1VOHVQbXM2dGpyWnRLbEFVUHE1UmhPY0JZZVAxRnM3Tkc1dUlIWG45TENDd3ZMbmdZTUtzLTVPX3o1MWxkeWJuZG5RVUwxekVMcDM0SzN1NEoxTnRWVnRBajJ4ekM2d09hVFgybk55S205WTdLMkpta1VNR2JVNUdKWmlTY05JOTFxdjgwSg?oc=5",
+      "published": "2026-12-30T01:43:45Z"
     },
     {
       "ticker": "ASML",
@@ -106,12 +122,12 @@
       "published": "2026-12-29T15:11:15Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "350 000 för 70-talshus i Boliden",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMW8xOVpVYUxNQVdKelpMN0FYemVYRk1PZHJiNjVDYWtMUFlZSEZZU3FVQy10UmZCOVZpZDUyQTlnTUFweGhTXzlaYmk3WUxJcVhLOU9FRlRPVTdRLUItWEVQLTZVelY3djRxWEFrNmZqRTZjbXIxQTRXQmV4TE1Mc1lOWHQ0QzhLOTZSWEtBN3phSkxEZ3o1bk5nMA?oc=5",
-      "published": "2026-12-29T14:20:41Z"
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding N.V. (ASML.AS) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10WFI5TDJ2TjJ1elVoUkdFd0ZpMmpKQXpkVktEdEhwSkw2TVg4UlRkcEtSaFJpQnRVX01oY0Jfc0t2N2xoeW94dU5aV25GUlNvSlVmNV9B?oc=5",
+      "published": "2026-12-29T12:50:41Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -146,22 +162,6 @@
       "published": "2026-12-29T09:17:50Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Julklappar till Viscaria – klart med nya lån och kunder",
-      "source": "NSD",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQjBZdnY1SkhleEt3Qmt2QW9VREs5QUI4VGw5MUZKWUVLNXNNQW1USldnUE9OUk9hWVVtZFRuMENmUDlBLWFHSHNpUGMwN2dyM0xaQXljQUlKNmJnc0pKTDNxb1UyMVVmaVJSS1hkNkpDOWl3YjdTMVY5XzNsdEptTVpFN0pCaXFVaGJuYlp3Ym5aRjQ2bTFkMnNzT2MxZw?oc=5",
-      "published": "2026-12-28T23:01:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Varning för renar på väg 95",
-      "source": "Västerbottens Mellanbygd",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81WXc0YWVraGdpY2E4Nlc1UjlCZUNRX2puT1BLYXJFbVgzSHlFN3dpS3YzS2VobXItOFRybHpJT09yQWVLX2xTb1E1ZXExYWl1Wmd3bGE5QjRCSzN3OWc0RzRJS1Q0UVFfb0Z1MEs2c0JWNldpN29VMDJLek4?oc=5",
-      "published": "2026-12-28T15:42:43Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Henrik B. Nørstrud: Multitalent er blitt søkkrik på aksjer",
@@ -192,6 +192,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOG96Z0NSU1VOM3FuSE5FSER3YWhiWTNzN1hhWXhtVnIwTzhDWm9sV3QzaUNPSXBnZ3MzcHhSTTV6MURiSDYtM041bVp1anBvOHpPalFRRzNjeHo3cVg3cFFYZVhRTFUwNUpIVFh4dnZ4Y3hTblROMkc1Zkp0c3lkYXpjN25fTHFRRVBjMUJBNEE1NEdzQTdQaWlYMml1N0xFanZseG5oZXhUWlIycXI1N0daRmlMNXZ1Z1hXYmhsRkJPanlkR2prNDNWODVSbWo1ZExRTkV6Wl9sY1RkQWthWEJvbEUwaEs4TnFkZ25kdFlrczkzV1k5dklRYzlCM3RQTU85QWtvUnFUY0FS?oc=5",
       "published": "2026-12-26T13:32:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Anders (44) er årets klarsynte",
+      "source": "Haramsnytt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
+      "published": "2026-12-25T09:47:00Z"
     },
     {
       "ticker": "NDRA",
@@ -442,14 +450,6 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Demografisk trend talar för bolaget – vi säger köp",
@@ -488,14 +488,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
       "published": "2026-12-16T09:33:34Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T08:00:00Z"
     }
   ],
   "errors": []
