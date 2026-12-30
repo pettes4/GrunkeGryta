@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:55:42Z",
+  "updated": "2026-12-30T02:47:08Z",
   "items": [
     {
       "ticker": "ASML",
@@ -140,6 +140,14 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Börsen inleder uppåt – Kuba i fokus",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fU2ZKU3B4Zm43TWJGMTEyS0ZYd3MwTzVCRFZVSDF6bDZmRTRid3JpUkdlNHl4TlFRRldKMlZVT25rcE5IQ0MzOXRpUGhDVHlVWDBmY01fSEw5andwRGViQWJnTG1JdV9zYmpneF80Q3pCTjNheTJ1aklR?oc=5",
+      "published": "2026-12-28T08:38:35Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "Avvaktande öppning på Stockholmsbörsen",
       "source": "DI",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFdlk2UEd2ci1RWkJIT3BnVXRKQTIzRDM1ZkNJU1U0NHRUOVhtbzZ0RDNvU2M3c09DV2ZOM2p4aEZJZ29hYnlpN3EwU1lXRlcxV1pTeHNZS3htbUt5NnF6cnZpbWptNF9fbG5KN0RlWS1uRFNsVjZz?oc=5",
@@ -160,14 +168,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT0I5SFI4TnRiMU9YNHYtRG5Ed2lpVUdoSHpKVmZlWEJMSU9ZcTdjLThnRGhNVkNaa05RNU8xbndVaW5ueUdROUxqWmtUOTk2S0hLV2NvYnUxeFRNM2ZkY2h6VnU4VUlCem9LLWEtLTVSNTZITFAta1N0MUdkZU9MN19pNVZvWDRCaEVTNWxFSk1aSHNyNFFZT3laSXpBM083TTVLTTRQMkxRZVQ1cWcyeg?oc=5",
       "published": "2026-12-27T20:00:01Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Varnar för rådjur på väg 95",
-      "source": "Västerbottens Mellanbygd",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sUGMtNEJHc0FXaThIWHJiX0xlcWN1blVxTXk5MUlLdHFUZFgwbE9nOGxRcTlRcjFKOFVXQ2Q1OTBSeGNUcG9sWndBV0dnMHhjTk5KLWNRV0R1dUZqTnpzR3VXTGhSVkZaLXVLYjZnWE1ycE1MTmpPeVh6ZGk?oc=5",
-      "published": "2026-12-27T15:45:34Z"
     },
     {
       "ticker": "PARB.OL",
@@ -240,6 +240,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
+      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
@@ -370,6 +378,14 @@
       "published": "2026-12-21T11:37:49Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -408,14 +424,6 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
-      "published": "2026-12-18T18:13:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -512,14 +520,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1fMk5yYVFPWGJMalRXaFB3bFhPWHZWOGx0TjN2aHh2bjNjVzdZck9WbFU2aFllMjRWc21ZakhYWDhuTkJLTWpEM0xRbTI4V1ViakJPZXFLM1ozSWhhaG5EQlZoeEdiU1N1bUMwejUtZE96SFhWa241LVVndWVNaER6ZUdvekpJd0ljanFyZEJBcGJLZ2FIRDZFekxCcGtOOXIwblRMWnRWdTRuQ3RTT3RuRF9LZjFMOXRfMXJYUlE5YzhqWno4YzBn?oc=5",
       "published": "2026-12-16T06:03:00Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Jakob Hatteland | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0c5M3EtNWdqcEF0WEt0bjVVdEpIUTJTQnZnRWZOUWgtS1o5a25pS2hlckx6ajBadGEySmtKdW9DNlZwZW53dHRYMWd5RXVVSFU0U2VrYW1maFRHUVlpSC1MVHBoZzFtNDBlRDFJVmgwSXdENzR3YjhlU3FjNnVzRW4yT2NqUjBXWEl2NW96VW4zSmx0WkV6dlVIdU1TdnNBZXNr?oc=5",
-      "published": "2026-12-16T02:38:30Z"
     }
   ],
   "errors": []

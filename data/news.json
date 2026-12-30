@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:55:27Z",
+  "updated": "2026-12-30T02:46:53Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -298,6 +298,14 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -344,14 +352,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWhPM2N0U1F0RFdzTVV6ak5GRXpqeTFwNUtWbV9qTE5XVUpEdkhmVU9LMU41emFjVjFRRkJ5VzhxRjBBU2VIbXltcHlPN1VwWll2dFlxYnVJOXlUSVhMN0ZMOEszWlIzQzdVYXppVHZMN3ItM292Sk1oV0hreUZZQ29KXzgyUQ?oc=5",
       "published": "2026-12-18T12:33:22Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
-      "published": "2026-12-18T11:48:55Z"
     },
     {
       "ticker": "VAR.OL",
@@ -436,9 +436,9 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
