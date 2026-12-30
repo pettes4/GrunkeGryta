@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T10:42:41Z",
+  "updated": "2026-12-30T11:38:30Z",
   "items": [
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
+      "published": "2026-12-30T11:31:14Z"
+    },
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "(+) Tyngre dager for IT-konsulenter mest lest i året som gikk",
+      "source": "Computerworld",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMWZjaUVnMjlYSTZmUkZVMzk0SFUtenVfMUdnSU9HMWlsbXY1T1NQZzFXd2Vtam5uYzZkRGx3LXVJOHdob2xvRUliS2YwYW1MWXJzTEl4SmJ3TlVRdWhFY2V1c21ZYnltNUJLOVNyZU9OVEY0THBKZzhRR1o5bW10VGNCbGduclJ4djBSUzZmTjByT0FWUlZ6T3c4UG1za1gwUWlNT1BtQjBxb284aG56YWlBbmZTdWc5UFNXdFZUdFdNUHlGRk9v?oc=5",
+      "published": "2026-12-30T10:07:04Z"
+    },
     {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
@@ -8,14 +24,6 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb25hcFVQeGp6ckZVeWIyTjhjVTF4TWkyOWVGeU93SThrSk5mSEJWWGlJelBsRkJTby1MRENYamNodjhETm0xdFYzSWhUdDF2RUlKdkJ1UTBqMzR0S0M3b2RPY2k4bGlmQ1R4SHJaYXhFQTZmdHU5ckRhQlFfNWhESWpSTlM1ZE9SOWE1ZzhR?oc=5",
       "published": "2026-12-29T23:02:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Advarer mot oljeveddemål: –⁠ En farlig trade",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLV9tNXU4cER1NXpGVE5yUHZ1MmdnRExGekx2TmpEWUx0WHVBV1U3ZGxUc2M0Z0FqR0lxLTEzOGc2VGFiNFU0OW8yUTk4OEg4UlZQS09WQmlJTjlRRHBHSGhoRDhPSTZ2bGlWU0I4U2pXYUFIWXF6SjR5dkxGT2lRdUlEeEpUWUNZ?oc=5",
-      "published": "2026-12-29T16:54:19Z"
     },
     {
       "ticker": "STRO.OL",
@@ -282,14 +290,6 @@
       "published": "2026-12-22T08:53:17Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
-      "source": "vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
-      "published": "2026-12-22T05:00:00Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -442,6 +442,14 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Nelly: Mjukt paket med hård rabatt",
@@ -455,6 +463,14 @@
       "title": "Dette er Paretos aksjefavoritter for 2027",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
