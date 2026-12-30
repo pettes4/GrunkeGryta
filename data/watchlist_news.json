@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:47:08Z",
+  "updated": "2026-12-30T03:48:57Z",
   "items": [
     {
       "ticker": "ASML",
@@ -72,14 +72,6 @@
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10WFI5TDJ2TjJ1elVoUkdFd0ZpMmpKQXpkVktEdEhwSkw2TVg4UlRkcEtSaFJpQnRVX01oY0Jfc0t2N2xoeW94dU5aV25GUlNvSlVmNV9B?oc=5",
       "published": "2026-12-29T12:50:41Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Live Endúr ASA (ENDUR/NOK) Technical Analysis",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vR2ZoT1RCLXByNlhfQkJEZlhrN0pvUm5qYkczMmpWR0Y4Q1AtLUxOWWkxNDgwWEtNS2FjVi1xMFlMRkNEclFhMjJzZG9sT1BheHV1VUFCdnAzRVZNTnBOUzREZDJfVFh0dzdPcEtRVGE?oc=5",
-      "published": "2026-12-29T12:15:41Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -226,6 +218,14 @@
       "published": "2026-12-24T08:32:21Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
+      "source": "TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSzRQM2E1ZFItZWlGcFIzQ1dVMk11aFdrQllRR1NyNXF4QkNQandycmpNM25NRnE4SXNUS1FKWUtRSWJZQUVHRklVbHNnUQ?oc=5",
+      "published": "2026-12-24T08:00:00Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
@@ -240,14 +240,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
-      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
-      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
@@ -312,14 +304,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
       "published": "2026-12-22T12:27:58Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Ny pengeinnsprøytning for Lunar",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbFlNaXhEZHVZaG1YWXNnTFU3bFE0S2VHUFJpdUN4YWctLW1fN2p3UlFKcHIyZVZtZDN0NHVIWnh6bmYxbHl0RTl2cUJ3LWZnOHVqeGlyUHFSNHE4eFNDdlBod3ByZw?oc=5",
-      "published": "2026-12-22T08:45:31Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -503,14 +487,6 @@
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {

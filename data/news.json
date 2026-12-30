@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-30T02:46:53Z",
+  "updated": "2026-12-30T03:48:42Z",
   "items": [
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "Børsfest for Haudemann, Rugseth og Nordbrekken",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2FzQTRpSlpqNEhWR2FYSVJCTVdsdGRhbHhoVFVDNTJoZ3BZMEp1RWNocUhyUkVnSlRuZW5IWURaazUzMWJPMkpxQnlfcVNlNk55T3lvbVY0dWF6Q2VONU1PdURZYVY5X0pGOFdrMURxTUpORDFmaW9jZ3hJTjV6QkwyYjAxY0J1T21TQ2NiakU0S1J5QUF1Ykh0WWpReVE3?oc=5",
-      "published": "2026-12-29T15:29:50Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Xspray Pharma återinlämnar sin ansökan om marknadsgodkännande för Nilopki till FDA (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hMEV0V1d6RTkxdHpzVnBxbXE0WjdGX1V5ZDhWXzhxMWtZY2ZyTHg0VU43Q0tEa3hRT1M2Z1J2cXhzMXpOX1VkbE50WUx2YmtaMy1oYXFZQndfNHJ3MERB?oc=5",
-      "published": "2026-12-29T14:56:20Z"
-    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
@@ -74,6 +58,14 @@
       "published": "2026-12-28T09:01:15Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Konsumentförtroendet i Finland -8,4 i december (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kc1hyTEUyWWVfLUtQNEJkU2d3WDhXUmtRX2pKVXNsOEdfNjZWM1J6WlVjcHQtMGpfSFNjRGxabjluRWJrRGxteVdmclRyZTBYWmRNMHNXckZtQThkZmtZ?oc=5",
+      "published": "2026-12-28T06:31:13Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Henrik B. Nørstrud: Multitalent er blitt søkkrik på aksjer",
@@ -120,6 +112,14 @@
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
       "published": "2026-12-24T08:32:21Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
+      "source": "TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSzRQM2E1ZFItZWlGcFIzQ1dVMk11aFdrQllRR1NyNXF4QkNQandycmpNM25NRnE4SXNUS1FKWUtRSWJZQUVHRklVbHNnUQ?oc=5",
+      "published": "2026-12-24T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -224,14 +224,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
       "published": "2026-12-22T08:53:17Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Ny pengeinnsprøytning for Lunar",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbFlNaXhEZHVZaG1YWXNnTFU3bFE0S2VHUFJpdUN4YWctLW1fN2p3UlFKcHIyZVZtZDN0NHVIWnh6bmYxbHl0RTl2cUJ3LWZnOHVqeGlyUHFSNHE4eFNDdlBod3ByZw?oc=5",
-      "published": "2026-12-22T08:45:31Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -384,14 +376,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVVwMF9GZ1dldnRJaGprQXQ2UTE1bXNLdVhlTFpYallvd0lMNUt4dWJPa3E0SGhHcEFjdlI5M3RJRy01bEY2Q1F1b2NGTXVyWV9vY2l2Mzh2SkIyT042YmRYS3hwci03TU1VZXBiXzJEcTYxMHBKMWJfT3FyRlZLNHZOOFZFZHlUQ1g5UA?oc=5",
       "published": "2026-12-18T09:16:18Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T08:00:00Z"
     },
     {
       "ticker": "DFENS.OL",
