@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:49:15Z",
+  "updated": "2026-12-30T06:57:09Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -20,9 +20,9 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Det var den mest köpta aktien på Avanza under året",
+      "title": "Det var nätmäklarnas mest köpta aktier i december",
       "source": "DI",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YOEE2bktiaGctek1yVUwtRDRoOHp0NHoxeDdYUTJZaE96NFN2SGcyMFZOakRuVEJmeW5TYmF4UzgyYjJqNWhiSDlXTHdYeWNmWFBCVGNURnM3emUyNTVfV3BDSEhHSEpQTlJZa18xVXUxUUFqSURRYV9VajNOSkk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxN28wV2p5bExwTjJxcklWcFl3eEUyNlVVWUYzN3lLWHNGVkY3RkI1OTJETW8yUUUtRUR0S1MwdnZhaWJHUnUwZUliYlpkT2Zmb25rZ0tabE8xcGs0S3d6ODh4dGZtNUxnSmFTQmI5X1hnZDBtdTIyNlVIU1d2QQ?oc=5",
       "published": "2026-12-30T05:19:09Z"
     },
     {
@@ -46,8 +46,16 @@
       "name": "ASML Holding N.V.",
       "title": "Is ASML Holding (ASML) a Bargain After 1.9% Drop?",
       "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNd3JFWjE1QWhNRDFhRXl5RklvaVIycUEtWmZMb3JtU1RDQ1J1MkdMM3JGeXFwVXo0YWtfQ25yeG9QSkJiN1ZaeFQ4cEctRUQwUDNObkNJZzU1T3QxZWo4cVQ0UGdWbEtEaDRIdUFUVmh1bDJzRGJUbGJyektfT29Zd3JiVmpuNmIwRjRwZGVJZ095aFBTX05CVkFaZlFEaVJmTkNRdWtsYjY4VC1zREhKVzl3eHpNVkR0TS1VOHVQbXM2dGpyWnRLbEFVUHE1UmhPY0JZZVAxRnM3Tkc1dUlIWG45TENDd3ZMbmdZTUtzLTVPX3o1MWxkeWJuZG5RVUwxekVMcDM0SzN1NEoxTnRWVnRBajJ4ekM2d09hVFgybk55S205WTdLMkpta1VNR2JVNUdKWmlTY05JOTFxdjgwSg?oc=5",
-      "published": "2026-12-30T01:43:45Z"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDFERldHa2YyQTNxcmNLM0U5bmZSWm5pT21KXzVZUk52dE5yUFQ1LXRUX25ZOWswcmVnX2JSRzZ6MVV1a0NTN1dTd2J2NDliZ2t6ZWJhYTlhdFR5eWkzQmpCMnVQWjE3Z3dJOWt0SF9NU1B2UDdWb2RSNFRmLWRhNGpJeXdXVHI1cUJV?oc=5",
+      "published": "2026-12-30T00:51:46Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (GEM) Statistics – EURONEXT:1ASML",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaE9wSjE0SnY4bmdwT2JKU1JNUWg0YmJ2enYxbExnNjNndnBzbWgwQkYwNmwwQlNJNl9obU1IN2MxWHVESGJTdkdPUUFRMmJnV3N5TGhrS01FbW1RdmFhQ0RrdFEyQjVXR0pqZUtPX2M0RTFfUndJdncwM2ZpVVM0TFJ4RWtTakFpRXF2Tg?oc=5",
+      "published": "2026-12-29T22:40:23Z"
     },
     {
       "ticker": "ASML",
@@ -104,14 +112,6 @@
       "source": "Norran",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMW8xOVpVYUxNQVdKelpMN0FYemVYRk1PZHJiNjVDYWtMUFlZSEZZU3FVQy10UmZCOVZpZDUyQTlnTUFweGhTXzlaYmk3WUxJcVhLOU9FRlRPVTdRLUItWEVQLTZVelY3djRxWEFrNmZqRTZjbXIxQTRXQmV4TE1Mc1lOWHQ0QzhLOTZSWEtBN3phSkxEZ3o1bk5nMA?oc=5",
       "published": "2026-12-29T14:20:41Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML.AS) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10WFI5TDJ2TjJ1elVoUkdFd0ZpMmpKQXpkVktEdEhwSkw2TVg4UlRkcEtSaFJpQnRVX01oY0Jfc0t2N2xoeW94dU5aV25GUlNvSlVmNV9B?oc=5",
-      "published": "2026-12-29T12:50:41Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -194,14 +194,6 @@
       "published": "2026-12-26T13:32:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Anders (44) er årets klarsynte",
-      "source": "Haramsnytt",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
-      "published": "2026-12-25T09:47:00Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
@@ -256,14 +248,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
-      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
-      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
@@ -458,6 +442,14 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
       "ticker": "AMBEA.ST",
       "name": "Ambea AB (publ)",
       "title": "Demografisk trend talar för bolaget – vi säger köp",
@@ -504,22 +496,6 @@
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
       "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Endur Says Formal Ownership Of Marcon Transferred To Repstad",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1fMk5yYVFPWGJMalRXaFB3bFhPWHZWOGx0TjN2aHh2bjNjVzdZck9WbFU2aFllMjRWc21ZakhYWDhuTkJLTWpEM0xRbTI4V1ViakJPZXFLM1ozSWhhaG5EQlZoeEdiU1N1bUMwejUtZE96SFhWa241LVVndWVNaER6ZUdvekpJd0ljanFyZEJBcGJLZ2FIRDZFekxCcGtOOXIwblRMWnRWdTRuQ3RTT3RuRF9LZjFMOXRfMXJYUlE5YzhqWno4YzBn?oc=5",
-      "published": "2026-12-16T06:03:00Z"
     }
   ],
   "errors": []
