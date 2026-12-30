@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-30T00:47:27Z",
+  "updated": "2026-12-30T01:55:42Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Is ASML Holding (ASML) a Bargain After 1.9% Drop?",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDFERldHa2YyQTNxcmNLM0U5bmZSWm5pT21KXzVZUk52dE5yUFQ1LXRUX25ZOWswcmVnX2JSRzZ6MVV1a0NTN1dTd2J2NDliZ2t6ZWJhYTlhdFR5eWkzQmpCMnVQWjE3Z3dJOWt0SF9NU1B2UDdWb2RSNFRmLWRhNGpJeXdXVHI1cUJV?oc=5",
+      "published": "2026-12-30T00:51:46Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -8,6 +16,14 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40R3I2S2JwV1NBeUNQMFdlUGdVMU1sWWhGTjFNZjUwLWhKOWlpZUxZbzhUcjZYbVpjWHZjbDR4eGNzLVV3TnJsOXlaZmF1WUJDTzlrb0w4YUNxclF6bnhjVEJ6QzRnRi1ZZnB5Yk5QZ1dPUGlYRkdCTl9wdw?oc=5",
       "published": "2026-12-29T22:13:42Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "Here's Why ASML (ASML) Fell More Than Broader Market",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHZ4ak5JeUZWWWtfTnJxUy0waXJQSC1Rd25wcmdlRkpCS0IzWDBfYzlpNDlHTTB2WG1NSE1GdjJnSndLSDdLbFRVZm40NnhyNUpLYWxkRmk2d0ZhSmF3U3Bod1BtNUpYUl9ObzBuRUloR1Jhc3FBVlAzbFp3Y29NX3hvWnkzSEtNaDJ5RzNJMHM0bkU?oc=5",
+      "published": "2026-12-29T21:45:04Z"
     },
     {
       "ticker": "BOL.ST",
@@ -78,7 +94,7 @@
       "name": "ASML Holding N.V.",
       "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
       "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZENIWnpneUNlV2tLQTJUR0pOQ3poS2NqUnZLM3RuZlB0VEZYQkpmRlI4MVhtMFRFOENzWEpmam9NeElVR0llMFlXcmdjRUs5ejkxeXpqdDgxSVBUb1p1M2xDQ2dfQ1RwbDJuQjhxUGNPNjRwbGVKRmhiejBaQnlONGtUb0R6NzVWeGZnMnF2dm16ZW9MYkUtSmE2YkZDM0hpdmRSZWFQVWhZYzJSLUpYRnk2TlRESmhra1Jvc1BwaG9WOERSSlQ1RlRwZ3FvV09YeUhfRUFNdVBkS3ZPcG9zQWJpcTF5YUZMTzlyQVo5WnY5UHh5SThWZ1hnRVFXaUhzRnlESnZMdHRHQ0V0bGhuTEpzWDRRME5lYlNrSGF0bmk2SnV6R0dUbV9iOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNd1VCOVRxNWF4eHpWdnFvUFlUQ3BlQVYyeDJMNExZTmQzY3dkMmg3dTRDb2tHMkVDQ2d0YXBUWFBVdEFselJNRnoybnRVcUpTakR5ZDVlbEFFMktmRFNqQ2NfRVBvT1V4V19mMVVudW1MTkR1enRwVk9iQmwtVzdrWnZNMXd6MUk3dnFwYjVEWDBDLWF2VUVUOEU5R05UQTZrdktRNE9BZ3RRQlBiSWtqRGl5UzZXMU8waXp0LXFYUnBybkVsdHdHMUdTa0FndG5lQ3B6ZGtYR3hoNTVwRXdQdHVTMGZZMUdsaEF3Q282VDZjUmdGMV9aYU96d05OeVNKRWdVamdMWDBXYUppSjBxVkhGaUtCbnJCeGl5ZmMxdjlFSlVpUkFZ?oc=5",
       "published": "2026-12-29T09:59:13Z"
     },
     {
@@ -96,22 +112,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZQaUF1SGVLRW0wSERpY091SmRQeVlHNzYxVjZxUUVkQzZfT25qVnBnYzNwVHprZUYyQks3NjI4ek50X05oemlnVGZ2UWFmVTVmR1o5VnNhdUhSLVBVbElIQ2JOMWRMdmV0c3d5YUl3UkF6ZE4tNHFXaDB6aVd1ODA0bGppTWNzTWhXdk5fZko1YnU5a1p3anAyZl84bGxYZHk3Y3dRMHJWNzhWRTV5RnVLSjA5WmszbUlKVFN3dHZpM0c4ZGc?oc=5",
       "published": "2026-12-29T09:17:50Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "Why ASML Holding Stock Triumphed Today",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT05MVmpKMWtMVGNDcG92bUg0Y3V2SDV5SlZ5bHNSWVRpbXpuVFB4cS04bHA5NG9oRHZhWTkzVUJGenVOeFBLM1FJRUYxX3d6X3laSE9NUThHMXV1OEVhb2VHV1JQSnI3a2JoclBxVEN6WE81bW9oX3ZHX3hlSngzYkp0T3NCeUpnZ0x3QUdqdWtCVmFaSktPYjcyX3VHZw?oc=5",
-      "published": "2026-12-29T00:55:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXI1RS0wck84cXh2YktxRzBtUnRmb1JMbkpLbHd2V0RYaVBqaG1WWjRwZmkyRmhKV3llUWhDWVNhSldJNnBBVkhCd3ZWQjk5MkxEamppRjFnX3FJbldTRUpzc0hKT0FBMF9sRVNJQTF4V1ZKZXZIc2JLUHNpb1RGS05oTTZUdTFDYjNmSWJwYmhaWERVcDdiYlJPeXhYcWRxZlpPbWwxenBkRk5WandvNU05WDhFbThQU3VORTFsM2MyTXlhWGtSYndGV25jVk1zRGlPQ1ZEYlE2LU1QV09wc1g5dFZXU1k?oc=5",
-      "published": "2026-12-29T00:19:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -226,14 +226,6 @@
       "published": "2026-12-24T08:32:21Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSzRQM2E1ZFItZWlGcFIzQ1dVMk11aFdrQllRR1NyNXF4QkNQandycmpNM25NRnE4SXNUS1FKWUtRSWJZQUVHRklVbHNnUQ?oc=5",
-      "published": "2026-12-24T08:00:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
@@ -312,6 +304,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
       "published": "2026-12-22T12:27:58Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Ny pengeinnsprøytning for Lunar",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbFlNaXhEZHVZaG1YWXNnTFU3bFE0S2VHUFJpdUN4YWctLW1fN2p3UlFKcHIyZVZtZDN0NHVIWnh6bmYxbHl0RTl2cUJ3LWZnOHVqeGlyUHFSNHE4eFNDdlBod3ByZw?oc=5",
+      "published": "2026-12-22T08:45:31Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -495,6 +495,14 @@
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {

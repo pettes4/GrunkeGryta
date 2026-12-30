@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:47:12Z",
+  "updated": "2026-12-30T01:55:27Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -122,14 +122,6 @@
       "published": "2026-12-24T08:32:21Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSzRQM2E1ZFItZWlGcFIzQ1dVMk11aFdrQllRR1NyNXF4QkNQandycmpNM25NRnE4SXNUS1FKWUtRSWJZQUVHRklVbHNnUQ?oc=5",
-      "published": "2026-12-24T08:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kapital-porteføljen suser oppover på vei ut av 2026",
@@ -234,6 +226,14 @@
       "published": "2026-12-22T08:53:17Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Ny pengeinnsprøytning for Lunar",
+      "source": "FINANSWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbFlNaXhEZHVZaG1YWXNnTFU3bFE0S2VHUFJpdUN4YWctLW1fN2p3UlFKcHIyZVZtZDN0NHVIWnh6bmYxbHl0RTl2cUJ3LWZnOHVqeGlyUHFSNHE4eFNDdlBod3ByZw?oc=5",
+      "published": "2026-12-22T08:45:31Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -295,14 +295,6 @@
       "title": "Okea får ny styreleder",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwd3ZKd0EtYjd2bGQ5SXVOR2hJNVVzX0JlT3pyN1d6dDM2NHI0Q2ZndTd5blQxa3Q5RHpsc1lfZHlHRkNzMnVhbDRKcmhwcl8wemw3eTAzVUM1cE5sUlhncHlkQmRwTVFIOXBzTGtwbFZtR0VlM01EM01B?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
       "published": "2026-12-21T08:00:00Z"
     },
     {
@@ -439,6 +431,14 @@
       "title": "Dette er Paretos aksjefavoritter for 2027",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
