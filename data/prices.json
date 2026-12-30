@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:45:10Z",
+  "updated": "2026-12-30T08:00:10Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 160.0,
@@ -27,9 +27,9 @@
     },
     "NELLY.ST": {
       "price": 37.12,
-      "previous_close": 36.66,
+      "previous_close": 37.12,
       "currency": "SEK",
-      "market_time": 1798561781
+      "market_time": 1798617601
     },
     "NAS.OL": {
       "price": 14.58,
@@ -76,8 +76,8 @@
   },
   "fx": {
     "NOK": 1.0,
-    "SEK": 0.9463,
-    "USD": 10.0145
+    "SEK": 0.9465,
+    "USD": 10.01
   },
   "benchmarks": [
     {
