@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:43:11Z",
+  "updated": "2026-12-30T19:46:01Z",
   "items": [
     {
       "ticker": "ASML",
@@ -8,6 +8,14 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmMxNV8wa2ozalZSeVBfMVZZWmpVQ3ZnQWR5eUc5U3hwakpvdjFQQ1BDVldsbTd4YW94VWd4NTJPZmhINjV1R0x3MWk1cnVtR2U0cXNyUGdVOUMweDhzZjhOR0E2T1g5MHhqN2tDM3l4S3ptVERXSWhQSXpzbllveF9aT3ZEU3RvdGlpZEJzYUhsdw?oc=5",
       "published": "2026-12-30T18:07:55Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Nyårsquiz Börsåret 2026",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
+      "published": "2026-12-30T16:54:08Z"
     },
     {
       "ticker": "ASML",
@@ -95,14 +103,6 @@
       "title": "Så värderas OMXS30-bolagen",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cEdsYUNDTTQ2eTRiTE11bTlLandla1B6dXo1S0EtQWhwRnVCaWlyT3hrRkYydTVMM3RNaXJ5OW55N0VROHRkSlFaSDNvQ21rUi1yUTd3VEhPMkVURUR1N1IxN0JNODJlTU1BYlA0bjRVdXRlNnAw?oc=5",
-      "published": "2026-12-30T10:52:56Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Nyårsquiz Börsåret 2026",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
       "published": "2026-12-30T10:52:56Z"
     },
     {
