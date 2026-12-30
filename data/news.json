@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:54:49Z",
+  "updated": "2026-12-30T14:47:44Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -144,6 +144,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFhaa0FFenVtSThkMEJaaU1zWWJORGVKempTNEhGUnB4Rm9IMElSalpDLU02TnJYVFlodlozN0Z4Wi04TFkza1pjeTZrbmFJT0tMVHM1aDVvbTZadDE5bHhnYlk3TVpvakxrQVN2OEhjQ3JwaUVDUGc1U2ozellxXzhWSlhVMlJ5Rl9CcXk2WHdybHR5Y2ZFbkxtTzRmLVVFZnM4SXdRVGs4blJ1?oc=5",
       "published": "2026-12-26T10:57:37Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Var finns uppsidan?",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
+      "published": "2026-12-25T14:03:51Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -362,6 +370,14 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
+      "source": "VG",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "OpenAI hävdar att AI löst ett av matematikens svåraste problem",
@@ -408,14 +424,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWhPM2N0U1F0RFdzTVV6ak5GRXpqeTFwNUtWbV9qTE5XVUpEdkhmVU9LMU41emFjVjFRRkJ5VzhxRjBBU2VIbXltcHlPN1VwWll2dFlxYnVJOXlUSVhMN0ZMOEszWlIzQzdVYXppVHZMN3ItM292Sk1oV0hreUZZQ29KXzgyUQ?oc=5",
       "published": "2026-12-18T12:33:22Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
-      "source": "Statsforvalteren.no",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlWTTZveGpkZGItaTB0TU5TMkRIRjRlQndKYmJwY1VhM3U3NlVpUXlPOHlkOG8zN0hRdklhbE9yS1QtMWYybFdXdlZFYzhnV0ZUTGlQb3NLbDlLd3lwS3psVGZKc3hEZFh4clhpa19KRmJNaW5vUkNVTER6NFNwM1p3dTZyeDJSbTQ1NGQ5ZzRoV0pUZHFyM204NkNLUS1PUWhoeFFZcTlvcERDOTdjSkY3OV82cFllRTlwbnRxb002LXc?oc=5",
-      "published": "2026-12-18T10:28:08Z"
     },
     {
       "ticker": "DFENS.OL",

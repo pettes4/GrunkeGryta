@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T13:55:24Z",
+  "updated": "2026-12-30T14:47:59Z",
   "items": [
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Så agerade privatspararna i december – Nvidia årets mest köpta aktie",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUJCXzN4dm84dlItMkxJMEQ0ZlhoYTE0d0Nmd3pXV2ozT284b1lyMlVoZ2RuNzlMcFREY1pyYWprb0dqa1FENEtCSGZBM1YxRExmRjUxemQxNFhoQTgxSDQyRE8xd09BbkFYRFRfakNtbWR4NTM0V2NEVWtOR2djLWhSWGtmWVky?oc=5",
-      "published": "2026-12-30T12:33:45Z"
+      "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5",
+      "published": "2026-12-30T14:01:47Z"
     },
     {
       "ticker": "ASML",
@@ -26,14 +26,6 @@
       "published": "2026-12-30T12:07:00Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Stockholmsbörsen på grönt årets sista handelsdag",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mX3BjOVZsLXNzcUhCYWd3LUJYd3JmSDJXYTFCbjhRTTVZTF9EUmoyX2E4TGp4R243YWxPUjhDQUZ0RVF3S3hiZjZVRndZbENQZjNqallSb2JCODZSbk85VURja3NiYUNWeTA3UjE4VEM?oc=5",
-      "published": "2026-12-30T12:00:00Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Stock: A 29% Growth Forecast Meets New Export Rules on Chip Tools",
@@ -48,14 +40,6 @@
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPay1naVVxVFVYYVdTOTludnRzV2dWUGp2MUdzM1F2cmhHcUpVTTZmMFgzTnAyamJmcjFSaU1sLWVoMko2ZWQ3czg0REtuRXZmX2h3TFVUQ2NOMVYyRjM5VHNDa0ZpeEJfRTNzWGxlZ3RtNzBZdGxjX1dkX1NIRzBUNHl5cThOeUo4dUkzNGJEVzlSNkdCbDc1MFV4WkxZYVQ4ZjRvZ2M5YXJhTENVeVBmSTZ6WGpPSDFL?oc=5",
       "published": "2026-12-30T11:37:53Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5",
-      "published": "2026-12-30T10:54:36Z"
     },
     {
       "ticker": "BOL.ST",
@@ -82,6 +66,22 @@
       "published": "2026-12-30T09:31:00Z"
     },
     {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK Hynix Stock Rises Premarket After $7B ASML Order",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1RYUnFsRGd2TWVDR3dfdk5MQXQweTh5S042S0U3dGwzb0xoMEZGbThZZ2JZUWNOUHlxRjh3TlZUdmVCc01fNmlrd3g1d0l3OXFMNTRORWFlcEZDa1ZxcjNoZnJzZnhLUFMtYmtaVUVGYld4VjFmd21nbjBIT0pOX3VaVXJhUEVxcmZ4enUwMWxKOTR4b01yVExJUQ?oc=5",
+      "published": "2026-12-30T09:24:27Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK Hynix Plans to Buy USD7B of DUV Lithography Machines from ASML",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN0piRUxIR3Q1Y0FOamowNDhiNHRYUU9jckd3YldzR3Vwa2JkcWVxUHREWWVydjN3VnNSM2s3LTNCY0dMdVlRTVE1X0pKaWhSSk5ZUFA4bUF6SGpMRmtNOHNYeTA0ZDFUZHE2NmN1N3R3UWtmRWo4cTZxdFRHbll3ZDNYZUw1anp5cHNB?oc=5",
+      "published": "2026-12-30T09:06:00Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Investor åter mest köpt hos Handelsbankens sparare",
@@ -98,22 +98,6 @@
       "published": "2026-12-30T08:58:59Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix plans to spend US$7 bil on ASML chipmaking gear",
-      "source": "The Edge Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40SWdqcmhpNnpFMkoxb2tEYWtCU3ZsVE9tODRfR1dEQzBDLWE5VWhvb2YzS2tISGhPV1hxWGlheGNaQVdLRkNMVlVQTm5hd0xC?oc=5",
-      "published": "2026-12-30T08:53:22Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix to buy $7B of ASML's deep UV scanners",
-      "source": "Breakingthenews.net",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFhUNnR4a2RsM1dydU9qYzhCejNieDV2d1RrUVZmbTJaaFRCMk9UTV83Z1o2ckdKUkd2OGJfRzdhcy1WQXhpYjhpTVdrNURuX0tWMjQ4UEw3NVM0YmRmWlFvUUFvNEhlWHNFaGVYSEwwUXNoRmVUWm9mRkR6VVF6R0RzVmQ3NElrdzhIVjVpaWM1TXVPbzVFTmNXNXk?oc=5",
-      "published": "2026-12-30T08:32:00Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Börsen inleder årets sista handelsdag uppåt",
@@ -122,20 +106,28 @@
       "published": "2026-12-30T08:07:36Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Oljeprisen faller: Oslo Børs åpner opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlR2LWRPODB4ZVVEMGlwMkFUNWdMR1BHemE2Y0V3a3Z2Y05yOFdTb3ZqT2xBNml0YkJsMDlXbFViVnUyRGhPQUZKQUxzYTl5NnZJYWVaQk50TXI4cVlDYmNNczJvMElJNlM4MFdrRjVFZlh3Mmdud19XWkQtVG5STHZvc0FUYmRxa0VPc2Yxa3VPS2o2RkE?oc=5",
-      "published": "2026-12-30T08:04:24Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Mest köpta och sålda aktier i december 2026 – båda listorna",
       "source": "HurBra.se",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhcGJRM2RqbVloLU1qUGJaSk1PRlNXUTJ3dmlja0xMMnlnOUFQckNpRUwxTXY3ZFlWbndxTmg3R3VNMXd6SzNDYVlaM0FyRzlVZFE0UmdHZmE0bHBocTUwOFM1Z21pbWFCS3ZDVWZ2SUhiTW5fSm9tbjdROA?oc=5",
       "published": "2026-12-30T07:26:50Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Banker och gruvbolag lockar Nordnets sparare",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGVHdmhRMkxqNHc5enZKTGttX1BpSW91QWlRVDBIcVFSdUhfa2JwRy11T3ZRTnFzX01jMXV3YUw4N3I3M1JtQVUxWEVJN0JUSE03RmZ0SWFfTHRJaTZYNGpMWVFhdElNUWtRQ0l2aEFKS3dTMWtHU2NNNUlUSmJvMU51YVlUci1J?oc=5",
+      "published": "2026-12-30T07:11:46Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Det var nätmäklarnas mest köpta aktier i december",
+      "source": "DI",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxN28wV2p5bExwTjJxcklWcFl3eEUyNlVVWUYzN3lLWHNGVkY3RkI1OTJETW8yUUUtRUR0S1MwdnZhaWJHUnUwZUliYlpkT2Zmb25rZ0tabE8xcGs0S3d6ODh4dGZtNUxnSmFTQmI5X1hnZDBtdTIyNlVIU1d2QQ?oc=5",
+      "published": "2026-12-30T05:19:09Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -338,6 +330,14 @@
       "published": "2026-12-22T07:59:38Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
+      "published": "2026-12-22T05:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
@@ -447,14 +447,6 @@
       "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
       "source": "Privata Affärer",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
