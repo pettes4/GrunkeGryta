@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:41:59Z",
+  "updated": "2026-12-30T17:39:28Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -7,7 +7,7 @@
       "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
-      "published": "2026-12-30T14:59:06Z"
+      "published": "2026-12-30T17:26:15Z"
     },
     {
       "ticker": "NAS.OL",
@@ -44,10 +44,10 @@
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
-      "title": "Toppförvaltarens bästa case 2027: \"Väldigt stor uppsida\"",
+      "title": "Toppförvaltarens bästa case för 2027: \"Väldigt stor uppsida\"",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
-      "published": "2026-12-30T11:02:57Z"
+      "published": "2026-12-30T10:59:28Z"
     },
     {
       "ticker": "STRO.OL",
@@ -56,6 +56,14 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVMtWmRRYnpzbHFaeDNjN0tPaG4yVENMd1F4bUFPMm1ldTdGeTVzeXNRa0RRZjF0WV8xTkpHTUJHMGF3VUFfQkQ2dDQ2b2NPYTdZck9mOGxoSkwtSXRDZTVjeHd6VnltYVBxSEw5WTF2TTB4VG45d2tSaGhUdFJHb2NqenkzWkd1bXJYSlRjck9xRnVhZmJ5WXRFUTZWZE9ySGp0U0NIdmNrNnI0bmVUQUdnOEwtQTJ4UlBB?oc=5",
       "published": "2026-12-30T10:07:04Z"
+    },
+    {
+      "ticker": "SMOP.OL",
+      "name": "Smartoptics Group",
+      "title": "Oslo Børs stiger på årets siste handelsdag",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmV1STlKdkRMakFFWVVFRi1DMmdNMllTSGdvWmZkUnM1NndreVh3SXNlMEt2RG5Lam4tcUVWdnNWY2JsUGtXdWc2anhpSnFyNFB6U3VjQ1JHcHNoeVIybkcwcFN1akhxWk4wZFhEZjV2dDFDRjBIZHVDMUR5VFl2OHd6N2wzMHNxc3BOYWNZN2otWkdRZjZfdUQ5MWxHTXQ1X3JqRW00TDdEUWs4dlE5MnNSTWdCYkd4aEdJNDdLRFk?oc=5",
+      "published": "2026-12-29T23:02:00Z"
     },
     {
       "ticker": "STRO.OL",
@@ -106,14 +114,6 @@
       "published": "2026-12-29T08:41:29Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Hushållslånen i Sverige ökade i årstakt i november (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51SDdHS3RBUVNPS2c3UzBCd2dkT2NBVXh1dXFIbmF2ZVNnb3RIQW01WkdqODItcDM1RjNLZG02cXVBTjc5eExuQ3pnQXdEUVc2aHdnRkJyeFdrV2JBSGRn?oc=5",
-      "published": "2026-12-29T07:16:19Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Næringsliv, Ledere | Inger Eriksen fra Alta gir seg som Goliat-sjef: – Ingen dramatikk",
@@ -128,6 +128,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXk4TGs1NVU4RHFDRWFrbElKWUFWcFVaZ2JwM1QtZkZnenlULWlfeXVLcjRoaUFRQ3pxY2RIa0FYajIwaEpZeVg3ZTgwTk5hQUdyY3pfX1FLUUJQUnhkLWVrSjVCNFQtUS11SmYxZUdtSWxHdzVIQ2h1UmZKd2VkU2JPaWpTYnk4Mk5aS0NyMEJBZ3Q0S3hIXw?oc=5",
       "published": "2026-12-28T09:01:15Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Konsumentförtroendet i Finland -8,4 i december (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kc1hyTEUyWWVfLUtQNEJkU2d3WDhXUmtRX2pKVXNsOEdfNjZWM1J6WlVjcHQtMGpfSFNjRGxabjluRWJrRGxteVdmclRyZTBYWmRNMHNXckZtQThkZmtZ?oc=5",
+      "published": "2026-12-28T06:31:13Z"
     },
     {
       "ticker": "PARB.OL",
@@ -168,14 +176,6 @@
       "source": "Haramsnytt",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
       "published": "2026-12-25T09:47:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
-      "published": "2026-12-25T09:41:50Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -292,14 +292,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "God julestemning på Oslo Børs:",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
-      "published": "2026-12-22T15:30:16Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
       "title": "Oslo Børs stiger pent",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
@@ -320,6 +312,14 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
       "published": "2026-12-22T08:53:17Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "God julestemning på Oslo Børs:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
+      "published": "2026-12-22T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -410,6 +410,14 @@
       "published": "2026-12-21T07:06:35Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Utsiktene for Oslo Børs i 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
+      "published": "2026-12-20T17:10:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
@@ -458,14 +466,6 @@
       "published": "2026-12-18T09:16:18Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Nelly: Mjukt paket med hård rabatt",
@@ -496,14 +496,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHIzOUR1TExobXlPOG42ZEdZc0ZzS21Wakk4TXJ2dFN0a3VZc1JxckFGVE5hUktRWGpzN1BSU0Y0SVB5blJ0V1pydkRoSm1NLVBGbXFGWDNsaVdTU2FYUkV2eEtucElzb0F4WkpmWTFfanE4cUp4Qno2LV9YZjZDNWdsUThZNXY2VXc2SDNR?oc=5",
       "published": "2026-12-17T09:10:04Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Aktiellts Quiz - vecka 51",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05elFoRWVlbWlPMTNOYjF6SFNib3RvMjJmaW9FZEwybUxmb2NCUmN6MmwtTHR2eWxKeElGczhMNVdfTk56SmJYMGhWN3E4UmlDdTJzNkVENnFyRkYwcHhGOVI5bkd4Q0N4TnZyWWsyUDBjc3ZyWEpnY0w1WVJ6XzA?oc=5",
-      "published": "2026-12-17T08:00:00Z"
     },
     {
       "ticker": "NELLY.ST",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:42:34Z",
+  "updated": "2026-12-30T17:39:42Z",
   "items": [
     {
       "ticker": "ASML",
@@ -24,6 +24,22 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFdYNEVpRzhEaXFxRGNEZ2RaaUpIb0hxOGo1Q2pqeklqMzVBSmxQMmNXQldpTXJVYl9IM3ZVRmtYWXFxZzJ3WW9kYjUyX0x4aGk1VHhNajl5UjRieWx0UlR6QklBdGt4XzF4eDNUWXdHU29QYWhET2hWQXpPMlZaMnMxUkQxRVd2VUNjZUFsNkk?oc=5",
       "published": "2026-12-30T14:28:42Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5",
+      "published": "2026-12-30T14:01:47Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck5Dd2ZFVHh1M2gyTnNaSms4a0pZcXhQeFVtU25ueW5kWDJ0ek5Xek5aZ01ZWUYzTzYyN2pIUDBIOURFaDNGQUxFZFp0SDBvUVYwWXVlUy11T1JXNXpFdlVsUzdiOVVwSENtYVVKenBWQ3NnY2RDZ3VFX0NPSmxOV3lGc3g3VllVdFdzNFE5YVozRTBuSC0yZw?oc=5",
+      "published": "2026-12-30T14:01:47Z"
     },
     {
       "ticker": "PARB.OL",
@@ -76,17 +92,17 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Nyårsquiz Börsåret 2026",
+      "title": "Så värderas OMXS30-bolagen",
       "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
-      "published": "2026-12-30T10:57:33Z"
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cEdsYUNDTTQ2eTRiTE11bTlLandla1B6dXo1S0EtQWhwRnVCaWlyT3hrRkYydTVMM3RNaXJ5OW55N0VROHRkSlFaSDNvQ21rUi1yUTd3VEhPMkVURUR1N1IxN0JNODJlTU1BYlA0bjRVdXRlNnAw?oc=5",
+      "published": "2026-12-30T10:52:56Z"
     },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Så värderas OMXS30-bolagen",
+      "title": "Nyårsquiz Börsåret 2026",
       "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cEdsYUNDTTQ2eTRiTE11bTlLandla1B6dXo1S0EtQWhwRnVCaWlyT3hrRkYydTVMM3RNaXJ5OW55N0VROHRkSlFaSDNvQ21rUi1yUTd3VEhPMkVURUR1N1IxN0JNODJlTU1BYlA0bjRVdXRlNnAw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
       "published": "2026-12-30T10:52:56Z"
     },
     {
@@ -96,14 +112,6 @@
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWJ4c29HZ2lCN1Zaa3dZTkFGQXRZR09OeWZuUzlaZFU3NTBNc0RGcTV5a2lER0dYVi03WDc2Y3pLUTg3QVNWdG1QQW1RS2FqaHdNekVzVVR1b3ZoamRxU1lvRzJXVGt4a08wZGlfTkF4ckpySEVqUmZTWkFHamM0TnI2VmFwTGhMbU0zSXZNaW1KSjlaX1RvQUtKZE1LVFNMT19tWtIBrAFBVV95cUxQREFNZkdZUHdNMTQ3V1k4OVRXTDVCU2x2RWRZMXE2QTFVUXZzc1htUG9iQzVVR0pOMVJPcmF0RzJMQUJMSEp5QklFamNaVHc0ZzhibElPY3hOaTRmVmp0amhsbENVeUdzWXRHZmw4Tnp0UkJKTVZvaHR5NF9CRjFOSVhzYm80TmxVd3NDZElPMWZvQTNuWmF1aEVxdl9YM3ktTTlGMmhQdmk2ZXNf?oc=5",
       "published": "2026-12-30T10:19:43Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck5Dd2ZFVHh1M2gyTnNaSms4a0pZcXhQeFVtU25ueW5kWDJ0ek5Xek5aZ01ZWUYzTzYyN2pIUDBIOURFaDNGQUxFZFp0SDBvUVYwWXVlUy11T1JXNXpFdlVsUzdiOVVwSENtYVVKenBWQ3NnY2RDZ3VFX0NPSmxOV3lGc3g3VllVdFdzNFE5YVozRTBuSC0yZw?oc=5",
-      "published": "2026-12-30T10:12:57Z"
     },
     {
       "ticker": "ASML",
@@ -128,14 +136,6 @@
       "source": "HurBra.se",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhcGJRM2RqbVloLU1qUGJaSk1PRlNXUTJ3dmlja0xMMnlnOUFQckNpRUwxTXY3ZFlWbndxTmg3R3VNMXd6SzNDYVlaM0FyRzlVZFE0UmdHZmE0bHBocTUwOFM1Z21pbWFCS3ZDVWZ2SUhiTW5fSm9tbjdROA?oc=5",
       "published": "2026-12-30T07:26:50Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Banker och gruvbolag lockar Nordnets sparare",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGVHdmhRMkxqNHc5enZKTGttX1BpSW91QWlRVDBIcVFSdUhfa2JwRy11T3ZRTnFzX01jMXV3YUw4N3I3M1JtQVUxWEVJN0JUSE03RmZ0SWFfTHRJaTZYNGpMWVFhdElNUWtRQ0l2aEFKS3dTMWtHU2NNNUlUSmJvMU51YVlUci1J?oc=5",
-      "published": "2026-12-30T07:11:46Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -324,18 +324,18 @@
     {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
-      "title": "God julestemning på Oslo Børs:",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
-      "published": "2026-12-22T15:30:16Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
       "title": "Oslo Børs stiger pent",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
       "published": "2026-12-22T12:27:58Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "God julestemning på Oslo Børs:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
+      "published": "2026-12-22T08:00:00Z"
     },
     {
       "ticker": "4ZT0.SG",
