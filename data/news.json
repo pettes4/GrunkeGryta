@@ -1,20 +1,44 @@
 {
-  "updated": "2026-12-30T11:38:30Z",
+  "updated": "2026-12-30T12:47:45Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Venter fall i kontorledigheten i Stavanger",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDY2RPSVV2YXcwSDNwbUlad0htbkowQ0UxaDJMUmZIZTdMTXhWMHdUU2VWWDlZQ29BSGY2a2lydDc0ZWR4eVcwTnhsTG44TXpjcXB2ekFuSTZqZE0wZnB4QV85U3o5cGZJRk5Z?oc=5",
+      "published": "2026-12-30T12:08:20Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Dette er romjulens heteste aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3dDb1l0VS1hSWN3RHpBSWdBdWR1aDhEY0M4THVCSlhSV0dXV3l4RmxJMkFnb1dtTlBzYUpoMFdEWnh5b2Y2cDQ3MWlWTUtoU1IySG9PQklSak9ZSnozUkhMS29NZmRoZnRUTmNYQ3FRdFB2MWtvT2EyODEtcGFVX0ZpeEt6Mld2c2VOVWN2eTQ?oc=5",
+      "published": "2026-12-30T11:40:29Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
       "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
-      "published": "2026-12-30T11:31:14Z"
+      "published": "2026-12-30T11:31:46Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Toppförvaltarens bästa case för 2027: \"Då kommer marginalerna upp\"",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
+      "published": "2026-12-30T11:02:57Z"
     },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "(+) Tyngre dager for IT-konsulenter mest lest i året som gikk",
+      "title": "(+) Tyngre dager for IT-konsulenter mest lest i 2026",
       "source": "Computerworld",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMWZjaUVnMjlYSTZmUkZVMzk0SFUtenVfMUdnSU9HMWlsbXY1T1NQZzFXd2Vtam5uYzZkRGx3LXVJOHdob2xvRUliS2YwYW1MWXJzTEl4SmJ3TlVRdWhFY2V1c21ZYnltNUJLOVNyZU9OVEY0THBKZzhRR1o5bW10VGNCbGduclJ4djBSUzZmTjByT0FWUlZ6T3c4UG1za1gwUWlNT1BtQjBxb284aG56YWlBbmZTdWc5UFNXdFZUdFdNUHlGRk9v?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVMtWmRRYnpzbHFaeDNjN0tPaG4yVENMd1F4bUFPMm1ldTdGeTVzeXNRa0RRZjF0WV8xTkpHTUJHMGF3VUFfQkQ2dDQ2b2NPYTdZck9mOGxoSkwtSXRDZTVjeHd6VnltYVBxSEw5WTF2TTB4VG45d2tSaGhUdFJHb2NqenkzWkd1bXJYSlRjck9xRnVhZmJ5WXRFUTZWZE9ySGp0U0NIdmNrNnI0bmVUQUdnOEwtQTJ4UlBB?oc=5",
       "published": "2026-12-30T10:07:04Z"
     },
     {
@@ -122,14 +146,6 @@
       "published": "2026-12-26T10:57:37Z"
     },
     {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Var finns uppsidan?",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
-      "published": "2026-12-25T14:03:51Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Anders (44) er årets klarsynte",
@@ -143,14 +159,6 @@
       "title": "Han har fått sjefsjobb i Kongsberg Maritime",
       "source": "smp.no",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-24T08:32:21Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Ålesunder med lederstilling i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmJKNC1XeEpQMXFoRGxOcVVuX2Q3d19kUmJPUHozcV9pV1VmWVV2eVFMU2pUNlZlQm1OUXV1cjFrLS1vaU5FdkZWN0FxX29KTGREVVRKbnNzellNTXYyd21WeWxSSzNkaFZpTUtjUmhEUW84YUpBUkJ4eU8tOUxhQXRvR3pFUmRTYWVwYlF3?oc=5",
       "published": "2026-12-24T08:32:21Z"
     },
     {
@@ -290,6 +298,14 @@
       "published": "2026-12-22T08:53:17Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
+      "source": "vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
+      "published": "2026-12-22T05:00:00Z"
+    },
+    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Selger unna forsvarsaksje",
@@ -322,12 +338,12 @@
       "published": "2026-12-21T12:12:43Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
-      "published": "2026-12-21T11:37:49Z"
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Børsen fester, men Norge bremser – sjefen på Oslo Børs er bekymret (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnQxcm1BTWVsN0l4TzJBTTJOWS11Nm9oSzJyak9CTHk5U2lOcm1QNmVhUHQzYjVDSTZiYUZvZzVnZ3JOUjFHOGZCSXVCcDQ5T2JiRzZzNUhpdlVSYW9ZWFVCQ2diRnMwb0haYzdrb1JRdnEzMXRLS0Z1WTBRWkoyMTJfRUkxZmVmQU43eWtNZElNNlFNdi1FQlRaczk3TUE?oc=5",
+      "published": "2026-12-21T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -343,14 +359,6 @@
       "title": "Okea får ny styreleder",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwd3ZKd0EtYjd2bGQ5SXVOR2hJNVVzX0JlT3pyN1d6dDM2NHI0Q2ZndTd5blQxa3Q5RHpsc1lfZHlHRkNzMnVhbDRKcmhwcl8wemw3eTAzVUM1cE5sUlhncHlkQmRwTVFIOXBzTGtwbFZtR0VlM01EM01B?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
       "published": "2026-12-21T08:00:00Z"
     },
     {
@@ -383,6 +391,14 @@
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T08:00:00Z"
     },
     {
@@ -442,14 +458,6 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Dette kjøpte og solgte Nordnet-kundene mest av i 2026",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdWtQVlZ0N0RmZXltc3FVMjJGSElxclFRS1FCWTFoVW00dVdMbWFiZWd3QVNpZUJ3dmpQR2t0OEpDMEpmc2N1ck95bHRBOHRsdW5mYjV4MlJEOGc1RkRDZ1dEbW1GU1dTODNqZTN2d0ZRQ0I0MS10bw?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Nelly: Mjukt paket med hård rabatt",
@@ -463,14 +471,6 @@
       "title": "Dette er Paretos aksjefavoritter for 2027",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
