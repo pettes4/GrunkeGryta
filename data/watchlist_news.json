@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:36:18Z",
+  "updated": "2026-12-30T23:31:57Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -24,6 +24,14 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQ3ZsaVAyMkJ6bUdwZnRPWi1XTjVzNmFicmhWRktqd05nSDdwSmM3dVFCb0dNbGlFT2U5LTlyYkJXaXQtOUMwRFcySjUyRlhqT0wyY0hWS2d1Q2czWm95aGhZVUhhZjlNQU13dTk2c1lyeEIwV2ZvQmN1QVpzakxFdW5feGhIa0FDczhuVzhmNEp4Ny13bUJXU191ZTNPcXZGU2VWNmlTNVJXd29yTEhTdXBoRGthYUNZeGMyWHBDTkh1WHp2LWE2WlQwbmh3bHFReW1pcUVnQ0MtYmFwR1Fhc3YyME5GbXNnZWdqVVhObFFfbnB0ei1VbFRJeVM1anI4c0lF?oc=5",
       "published": "2026-12-30T20:03:46Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Nyårsquiz Börsåret 2026",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
+      "published": "2026-12-30T18:17:34Z"
     },
     {
       "ticker": "ASML",
@@ -116,17 +124,17 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Nyårsquiz Börsåret 2026",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
-      "published": "2026-12-30T10:52:56Z"
+      "title": "Just nu: Renar kan skapa fara på väg 95",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0dRcFRxel9WNWZCTHc5N1NiMENqM2kwcW13cG5OaHNhOWZ2bEUzQUxiT3Z6T3lNdVhGZ25hQ0dXa3hmdGpJQVh4RWdhZEEwd2ZGY2FVMk9mSThvTEc1TFlKRF8yMmQ4dkdfanJiZTJyVEhOVWhULS1hdkk3S2dzV2UtTHZjZjVwUVlrQjJsSm5wRHJXWk5nUGNjUlNGdVBkVk5lXw?oc=5",
+      "published": "2026-12-30T10:09:48Z"
     },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Börsen inleder årets sista handelsdag uppåt",
       "source": "Svenska Dagbladet",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPX01kZExwOThuTUo2QS1yWW96cWI2eTUwbmxnNElIdjNZS3FUeGh2ZERuTWczY1RRc0dfWURsZlRiMzAtOXRJdVZ4Q2NKQUl6REo5ZjR5Q2JWTGZpVjg0ZzBTRzFxLUYzaWg1Yw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORUhJNEZ2QzRMR1JWRk5TSG54TFNySklyMmMydXI1VmhKa1lIQ0s4VGFCN2tGcFNCUkJ4eGFKU1BLZDZNZ3JRTjFLWm10RUxIa20xMUMyOUhzVDkwTTM5UHVjOTVqUHlqX1VONURoLTJrVmY2UE9JOEZ0dkt5clNNUQ?oc=5",
       "published": "2026-12-30T08:07:36Z"
     },
     {
@@ -138,12 +146,12 @@
       "published": "2026-12-30T07:26:50Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Avanzaspararna köper Nvidia – säljer Saab",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSG5MaVZEODhNRTZnamJOZGxRTk9iTkFZLURGcXhXbGwxN1I5ZzdHMGE0UlpTZ0ZDSEtkQnZ4d2NjTF9oY3d1V0E3eGNYUWdYT3VnN0ZYdVduZFBWTVI0WnlhTkJ1QWdPN3BYeUxJd1A4QjBTa3YxbGItNElLNnJpZUtB?oc=5",
-      "published": "2026-12-30T06:19:25Z"
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Peter Hermanrud",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlBOSmpiUkhQd25ULUMyc0FqbjhoNWNUaXVlTWJ1THBveFBla1RFdWNLSVJZTlJoeEhmT3NtWEFmUFlIcXowT3BRN2Q1NHdwbnBSOFp5a3BKMTRxQ0Rmb2lMbnRMQ2pBUnh5NDI0Q1lPbGJURU9Jc3dFb3dCWU5fZlJQSWVFRjlCd2pla1ZVOFY1eWNobmU4Zm9iajhHYmpYaEN2cg?oc=5",
+      "published": "2026-12-30T01:49:55Z"
     },
     {
       "ticker": "4ZT0.SG",
@@ -240,14 +248,6 @@
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90V2lrWVNLLXJZSjdSREhjUVlyYzg0OGFxTFRTWFZWa3JrNUQ0MWg0MG5TQkhnMjhLMFRkREZYekJSYWFuQ1EwTGNPdklDU2RSVnhhMXBzbE83SUFCY1EwTnZuZUdGVFlaNjVJQ002cEJPUjcyLTdHRGRFaVljdw?oc=5",
       "published": "2026-12-24T08:58:01Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Han har fått sjefsjobb i Kongsberg Maritime",
-      "source": "smp.no",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxudWluR1N4S3RCRUpDME5ZREJkYTl4RDBRVXNsZzNNb0E4VHZUcXFOT2UxWHJhMW95T1VEVTFKU1oxODV0ZmNZNFJmZmlHR2J3bDRuNkZITzBSLVNXMXdSQmtKQVR1Q2JYNm85LU8zTjdnUnVyeWpNSXFSZmtsOVB2NU9OdUxhRGJhag?oc=5",
-      "published": "2026-12-24T08:32:21Z"
     },
     {
       "ticker": "PARB.OL",
@@ -386,19 +386,19 @@
       "published": "2026-12-21T13:00:00Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Gjensidige gjør aksjeprogram for ansatte permanent",
-      "source": "FINANSWATCH.no",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaTdmYWlMWEhYcVZSN2UydWFSWExsT0xJUkQ1Tkx2UlJONjdMb25fTV9hdnVZTnM4eDZKOXNxTDZhMHJUSVpNT1hUa0pROVlacXFlYXVCdElZMXhQeXM4ZjFqejZQUFRLbXdUZlF3?oc=5",
-      "published": "2026-12-21T11:37:49Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
       "source": "VG",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Børsen fester, men Norge bremser – sjefen på Oslo Børs er bekymret (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnQxcm1BTWVsN0l4TzJBTTJOWS11Nm9oSzJyak9CTHk5U2lOcm1QNmVhUHQzYjVDSTZiYUZvZzVnZ3JOUjFHOGZCSXVCcDQ5T2JiRzZzNUhpdlVSYW9ZWFVCQ2diRnMwb0haYzdrb1JRdnEzMXRLS0Z1WTBRWkoyMTJfRUkxZmVmQU43eWtNZElNNlFNdi1FQlRaczk3TUE?oc=5",
       "published": "2026-12-21T08:00:00Z"
     },
     {
@@ -426,20 +426,20 @@
       "published": "2026-12-20T08:00:00Z"
     },
     {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T08:00:00Z"
+    },
+    {
       "ticker": "4ZT0.SG",
       "name": "Endur ASA",
       "title": "Endúr Subsidiary Awarded Approximately NOK ~105 Million Bridge Framework Agreement for 2027-2028",
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Peter Hermanrud",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1BqZGtFeTdZTVBFb1Q0T1ZIQTd2LUhkNEIxZmRFOXdybjdBSFNkQUZoNF96X3VrQ0VwN2lSTU5qd2ZheG9XMzVPal9reDNnVWNiVmplWFZRUzc4SUVveDV6SWF4ZVM3dUR2QTFmVmpMbnhtYUxOczFUcTVIREIzR3N5d1p2TmRENXpHRW51QjR6b0NNdFhYalIxalFDR3dqNXQ3UA?oc=5",
-      "published": "2026-12-18T18:13:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -482,5 +482,7 @@
       "published": "2026-12-17T07:18:43Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "4ZT0.SG: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
+  ]
 }
