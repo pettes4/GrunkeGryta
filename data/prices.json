@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:30:10Z",
+  "updated": "2026-12-30T11:30:31Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 159.3,
@@ -20,10 +20,10 @@
       "market_time": 1798628977
     },
     "KMAR.OL": {
-      "price": 64.86,
+      "price": 64.84,
       "previous_close": 65.04,
       "currency": "NOK",
-      "market_time": 1798629300
+      "market_time": 1798629301
     },
     "NELLY.ST": {
       "price": 36.42,
@@ -32,10 +32,10 @@
       "market_time": 1798630162
     },
     "NAS.OL": {
-      "price": 14.645,
+      "price": 14.64,
       "previous_close": 14.58,
       "currency": "NOK",
-      "market_time": 1798628945
+      "market_time": 1798629317
     },
     "PARB.OL": {
       "price": 50.4,
@@ -77,16 +77,16 @@
   "fx": {
     "NOK": 1.0,
     "SEK": 0.9457,
-    "USD": 10.0063
+    "USD": 10.0068
   },
   "benchmarks": [
     {
       "symbol": "OSEBX.OL",
       "name": "OSEBX",
       "currency": "NOK",
-      "price": 2188.48,
+      "price": 2188.42,
       "previous_close": 2191.81,
-      "market_time": 1798629306
+      "market_time": 1798629327
     },
     {
       "symbol": "^GSPC",
