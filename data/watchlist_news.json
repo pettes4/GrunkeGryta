@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-30T17:39:42Z",
+  "updated": "2026-12-30T18:43:11Z",
   "items": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "How Much ASML Do You Really Get Through 3 ETFs?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmMxNV8wa2ozalZSeVBfMVZZWmpVQ3ZnQWR5eUc5U3hwakpvdjFQQ1BDVldsbTd4YW94VWd4NTJPZmhINjV1R0x3MWk1cnVtR2U0cXNyUGdVOUMweDhzZjhOR0E2T1g5MHhqN2tDM3l4S3ptVERXSWhQSXpzbllveF9aT3ZEU3RvdGlpZEJzYUhsdw?oc=5",
+      "published": "2026-12-30T18:07:55Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -28,14 +36,6 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5",
-      "published": "2026-12-30T14:01:47Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
       "source": "Placera.se",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck5Dd2ZFVHh1M2gyTnNaSms4a0pZcXhQeFVtU25ueW5kWDJ0ek5Xek5aZ01ZWUYzTzYyN2pIUDBIOURFaDNGQUxFZFp0SDBvUVYwWXVlUy11T1JXNXpFdlVsUzdiOVVwSENtYVVKenBWQ3NnY2RDZ3VFX0NPSmxOV3lGc3g3VllVdFdzNFE5YVozRTBuSC0yZw?oc=5",
@@ -52,10 +52,10 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Avanzaspararna köper Nvidia – säljer Saab",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSG5MaVZEODhNRTZnamJOZGxRTk9iTkFZLURGcXhXbGwxN1I5ZzdHMGE0UlpTZ0ZDSEtkQnZ4d2NjTF9oY3d1V0E3eGNYUWdYT3VnN0ZYdVduZFBWTVI0WnlhTkJ1QWdPN3BYeUxJd1A4QjBTa3YxbGItNElLNnJpZUtB?oc=5",
-      "published": "2026-12-30T12:18:12Z"
+      "title": "Så agerade privatspararna i december – Nvidia årets mest köpta aktie",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUJCXzN4dm84dlItMkxJMEQ0ZlhoYTE0d0Nmd3pXV2ozT284b1lyMlVoZ2RuNzlMcFREY1pyYWprb0dqa1FENEtCSGZBM1YxRExmRjUxemQxNFhoQTgxSDQyRE8xd09BbkFYRFRfakNtbWR4NTM0V2NEVWtOR2djLWhSWGtmWVky?oc=5",
+      "published": "2026-12-30T12:42:48Z"
     },
     {
       "ticker": "ASML",
@@ -114,14 +114,6 @@
       "published": "2026-12-30T10:19:43Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix to Acquire Deep Ultraviolet Scanner from ASML for $6.99 Billion",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlVJNkotOE1DQXZyU3IwQldoc0dUREZNQV9NY0V0WXpVU0pDTWNQeThqaDRaYktVdVY5dzZhRzRFS3VNT2lDalZxbEx6S0djNktsaVBkZEVGcG9qbm1lVTU3UFI0bVFKU2RXbmItYUt6VGlsdjFjVEFHUGVPbkNaRElUQWxtMVBxU0hOMm5HSlBaMDJsejN5VW1vZXNIcHM3Qkp1OE9VRzFhNHQtLVRhSUhRUnFxaTJZc1Q1aEV6SXFlQQ?oc=5",
-      "published": "2026-12-30T10:01:18Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Börsen inleder årets sista handelsdag uppåt",
@@ -136,6 +128,14 @@
       "source": "HurBra.se",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhcGJRM2RqbVloLU1qUGJaSk1PRlNXUTJ3dmlja0xMMnlnOUFQckNpRUwxTXY3ZFlWbndxTmg3R3VNMXd6SzNDYVlaM0FyRzlVZFE0UmdHZmE0bHBocTUwOFM1Z21pbWFCS3ZDVWZ2SUhiTW5fSm9tbjdROA?oc=5",
       "published": "2026-12-30T07:26:50Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Avanzaspararna köper Nvidia – säljer Saab",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSG5MaVZEODhNRTZnamJOZGxRTk9iTkFZLURGcXhXbGwxN1I5ZzdHMGE0UlpTZ0ZDSEtkQnZ4d2NjTF9oY3d1V0E3eGNYUWdYT3VnN0ZYdVduZFBWTVI0WnlhTkJ1QWdPN3BYeUxJd1A4QjBTa3YxbGItNElLNnJpZUtB?oc=5",
+      "published": "2026-12-30T06:19:25Z"
     },
     {
       "ticker": "4ZT0.SG",
