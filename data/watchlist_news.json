@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29T23:30:30Z",
+  "updated": "2026-12-30T00:47:27Z",
   "items": [
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "title": "ASML Holding (NASDAQ:ASML) Whipsaws As A Chip Equipment Law Becomes Reality",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWm1adDNNckIyYzNNc3UzQWpnMkdkT0ZKN2xDZ2RBbEFmUVJlSndULTYtRjFRMkhrczVnNEVsOFdNSDdTTkhDSFBzMzJyYzFFak14dkdvQ2taQkc2MXVfTFNsY25mbFFVdFp5R2NiZG5CbElaWVJ0dkFaWlRtQk83WmwtOExIRXFoNFlZRnNDb1JxZi1mQlJic0JiU0FTaXA3b0NYdGIweDVTVzBTZEZZWkhnUjVBbVd6aHc?oc=5",
-      "published": "2026-12-29T20:42:00Z"
+      "title": "ASML Holding NV (GEM) Revenue Breakdown – EURONEXT:1ASML",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40R3I2S2JwV1NBeUNQMFdlUGdVMU1sWWhGTjFNZjUwLWhKOWlpZUxZbzhUcjZYbVpjWHZjbDR4eGNzLVV3TnJsOXlaZmF1WUJDTzlrb0w4YUNxclF6bnhjVEJ6QzRnRi1ZZnB5Yk5QZ1dPUGlYRkdCTl9wdw?oc=5",
+      "published": "2026-12-29T22:13:42Z"
     },
     {
       "ticker": "BOL.ST",
@@ -78,7 +78,7 @@
       "name": "ASML Holding N.V.",
       "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
       "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNd1VCOVRxNWF4eHpWdnFvUFlUQ3BlQVYyeDJMNExZTmQzY3dkMmg3dTRDb2tHMkVDQ2d0YXBUWFBVdEFselJNRnoybnRVcUpTakR5ZDVlbEFFMktmRFNqQ2NfRVBvT1V4V19mMVVudW1MTkR1enRwVk9iQmwtVzdrWnZNMXd6MUk3dnFwYjVEWDBDLWF2VUVUOEU5R05UQTZrdktRNE9BZ3RRQlBiSWtqRGl5UzZXMU8waXp0LXFYUnBybkVsdHdHMUdTa0FndG5lQ3B6ZGtYR3hoNTVwRXdQdHVTMGZZMUdsaEF3Q282VDZjUmdGMV9aYU96d05OeVNKRWdVamdMWDBXYUppSjBxVkhGaUtCbnJCeGl5ZmMxdjlFSlVpUkFZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZENIWnpneUNlV2tLQTJUR0pOQ3poS2NqUnZLM3RuZlB0VEZYQkpmRlI4MVhtMFRFOENzWEpmam9NeElVR0llMFlXcmdjRUs5ejkxeXpqdDgxSVBUb1p1M2xDQ2dfQ1RwbDJuQjhxUGNPNjRwbGVKRmhiejBaQnlONGtUb0R6NzVWeGZnMnF2dm16ZW9MYkUtSmE2YkZDM0hpdmRSZWFQVWhZYzJSLUpYRnk2TlRESmhra1Jvc1BwaG9WOERSSlQ1RlRwZ3FvV09YeUhfRUFNdVBkS3ZPcG9zQWJpcTF5YUZMTzlyQVo5WnY5UHh5SThWZ1hnRVFXaUhzRnlESnZMdHRHQ0V0bGhuTEpzWDRRME5lYlNrSGF0bmk2SnV6R0dUbV9iOA?oc=5",
       "published": "2026-12-29T09:59:13Z"
     },
     {
@@ -495,14 +495,6 @@
       "title": "NDRA: Amendment: SEC Form S-4/A filed by ENDRA Life Sciences Inc.",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTctMEl6LTM3UTNfb2VBX2VFM29teC1DNUF2MFZCbjR0ZkNBOWxiVHJuaUtjQlpaRlFKSXJGUUpzNmpESkZHcFdpdlF6N01BYVdTMWl0dlJJckQzWVVRMkNma1F1RlhlMkFWNjZSWU40Wkg5OGowTDAza1BFWlNtYm9PZmY5VF9tM2lscGEtbmFSdU1Ya3JucGk2elRQZjRM?oc=5",
-      "published": "2026-12-16T08:00:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw?oc=5",
       "published": "2026-12-16T08:00:00Z"
     },
     {
