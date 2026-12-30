@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-30T03:48:42Z",
+  "updated": "2026-12-30T04:51:39Z",
   "items": [
+    {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "Børsfest for Haudemann, Rugseth og Nordbrekken",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2FzQTRpSlpqNEhWR2FYSVJCTVdsdGRhbHhoVFVDNTJoZ3BZMEp1RWNocUhyUkVnSlRuZW5IWURaazUzMWJPMkpxQnlfcVNlNk55T3lvbVY0dWF6Q2VONU1PdURZYVY5X0pGOFdrMURxTUpORDFmaW9jZ3hJTjV6QkwyYjAxY0J1T21TQ2NiakU0S1J5QUF1Ykh0WWpReVE3?oc=5",
+      "published": "2026-12-29T15:29:50Z"
+    },
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
@@ -96,6 +104,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vakVWUWdrN1VfVExwOExObWNqZ3R3VUZJc1UxN0ROREo3emtfVlpHZ1VMUDIwOW5Ba3VhRU8yUHVZRUZWSkZLT2p0ODdpNVdRbDg1aFZEUjhGRXN4ajNSWE1BdkpMd0N2b2Zkd3dBXzRYQmlpSkE?oc=5",
       "published": "2026-12-25T14:03:51Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Anders (44) er årets klarsynte",
+      "source": "Haramsnytt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
+      "published": "2026-12-25T09:47:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -348,6 +364,14 @@
     {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
+      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
+      "source": "Energiwatch.no",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
+      "published": "2026-12-18T11:48:55Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
       "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
       "source": "Statsforvalteren.no",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlWTTZveGpkZGItaTB0TU5TMkRIRjRlQndKYmJwY1VhM3U3NlVpUXlPOHlkOG8zN0hRdklhbE9yS1QtMWYybFdXdlZFYzhnV0ZUTGlQb3NLbDlLd3lwS3psVGZKc3hEZFh4clhpa19KRmJNaW5vUkNVTER6NFNwM1p3dTZyeDJSbTQ1NGQ5ZzRoV0pUZHFyM204NkNLUS1PUWhoeFFZcTlvcERDOTdjSkY3OV82cFllRTlwbnRxb002LXc?oc=5",
@@ -394,14 +418,6 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Nordnet-kundene har talt: Dette var de heteste aksjene i 2026",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NnNktJbzFPZjdKOWRpVU02Z1BRcHRyN083U1BaNWlGQWdsRzdQOUI2bHprdDFVeno2MnBrZjA2MkE5U25BUk9SOE5Na0NKSVk4N3dnQ0d5bmtNS0I0b1ZWQlVndDJfMEdpUXdvZkxzR2NWdHJVYnRFa29CRGMwR1I4bVZwNW1BcV85Rms1UWVfRTZXYXpNcTU1ZDJEMDFqTGJJUmhiS0FvbE9TMUszQ3hOUFU?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Nelly: Mjukt paket med hård rabatt",
@@ -415,14 +431,6 @@
       "title": "Dette er Paretos aksjefavoritter for 2027",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Statsforvalteren åpner for at Vår Energi kan forlate Forus tidligere",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVDNhWTVxMVBYZndOanFJbm5taHBqQ0FBSEtvc0lILVlvaUFkRzA0a1RCNkI3SmVUQU45UlRHR1NnRklMTFd0VER2dklQckxDTG10ZEFxNW9FS2JkMXBVcUdNMzdnMmpRdVd6aA?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
