@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:50:39Z",
+  "updated": "2026-12-30T09:45:43Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -66,6 +66,14 @@
       "published": "2026-12-29T08:41:29Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Hushållslånen i Sverige ökade i årstakt i november (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51SDdHS3RBUVNPS2c3UzBCd2dkT2NBVXh1dXFIbmF2ZVNnb3RIQW01WkdqODItcDM1RjNLZG02cXVBTjc5eExuQ3pnQXdEUVc2aHdnRkJyeFdrV2JBSGRn?oc=5",
+      "published": "2026-12-29T07:16:19Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Næringsliv, Ledere | Inger Eriksen fra Alta gir seg som Goliat-sjef: – Ingen dramatikk",
@@ -80,14 +88,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXk4TGs1NVU4RHFDRWFrbElKWUFWcFVaZ2JwM1QtZkZnenlULWlfeXVLcjRoaUFRQ3pxY2RIa0FYajIwaEpZeVg3ZTgwTk5hQUdyY3pfX1FLUUJQUnhkLWVrSjVCNFQtUS11SmYxZUdtSWxHdzVIQ2h1UmZKd2VkU2JPaWpTYnk4Mk5aS0NyMEJBZ3Q0S3hIXw?oc=5",
       "published": "2026-12-28T09:01:15Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Konsumentförtroendet i Finland -8,4 i december (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kc1hyTEUyWWVfLUtQNEJkU2d3WDhXUmtRX2pKVXNsOEdfNjZWM1J6WlVjcHQtMGpfSFNjRGxabjluRWJrRGxteVdmclRyZTBYWmRNMHNXckZtQThkZmtZ?oc=5",
-      "published": "2026-12-28T06:31:13Z"
     },
     {
       "ticker": "PARB.OL",
@@ -128,6 +128,14 @@
       "source": "Haramsnytt",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
       "published": "2026-12-25T09:47:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
+      "published": "2026-12-25T09:41:50Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -394,14 +402,6 @@
       "published": "2026-12-18T12:33:22Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Vår Energis nye hovedkontor kan bygges før Karusellen er ferdig",
-      "source": "Statsforvalteren.no",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlWTTZveGpkZGItaTB0TU5TMkRIRjRlQndKYmJwY1VhM3U3NlVpUXlPOHlkOG8zN0hRdklhbE9yS1QtMWYybFdXdlZFYzhnV0ZUTGlQb3NLbDlLd3lwS3psVGZKc3hEZFh4clhpa19KRmJNaW5vUkNVTER6NFNwM1p3dTZyeDJSbTQ1NGQ5ZzRoV0pUZHFyM204NkNLUS1PUWhoeFFZcTlvcERDOTdjSkY3OV82cFllRTlwbnRxb002LXc?oc=5",
-      "published": "2026-12-18T10:28:08Z"
-    },
-    {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
       "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
@@ -424,6 +424,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVVwMF9GZ1dldnRJaGprQXQ2UTE1bXNLdVhlTFpYallvd0lMNUt4dWJPa3E0SGhHcEFjdlI5M3RJRy01bEY2Q1F1b2NGTXVyWV9vY2l2Mzh2SkIyT042YmRYS3hwci03TU1VZXBiXzJEcTYxMHBKMWJfT3FyRlZLNHZOOFZFZHlUQ1g5UA?oc=5",
       "published": "2026-12-18T09:16:18Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -472,14 +480,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHNjdTRKQ2owWHROMzdGNUQ5TWFLOGlrR2Q4YVo0RUJPajlpRHpQckVEQjdXcjlKSFpNMFJVU2hxdzE3aV9pcE04eHgyTWVQcWtSSmtlam5YeE05TWNQUXZKTWluNEg4ZmxhY0NLc19RaFpWYTJPRDRPaDBaYXR3N05FLXpjWV9SelFlamtkWlRDUQ?oc=5",
       "published": "2026-12-17T07:00:22Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
-      "source": "Computerworld",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGxHeW03TXFMaHEzQkZqVUw3amo5alhSdTRHNWxMT3g5aURKNGxuQXZ6TDF6RmhTT2tPUlhlaEVwdGV0VUtQUmZ5V0RmUER3QnRwLWZjSlN3ODlVcHNwTWVLd3pTdy14TUNVYThoQlowc0Nnc1VIMEhZQTRjZVpwLWVNVDZSV05VMExwRDlaQ1BWUHMtTkd0MnN4STAyQQ?oc=5",
-      "published": "2026-12-16T08:53:15Z"
     }
   ],
   "errors": []
