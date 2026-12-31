@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:41:43Z",
+  "updated": "2026-12-31T18:40:36Z",
   "items": [
     {
       "ticker": "ASML",
@@ -16,14 +16,6 @@
       "source": "Laagendalsposten",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ncUEyaUZ1TV9PZU1CVUFaOE42SU9wRTBRYTRoLThuM0F6aGFFNUN2NExkMXRwRzh4SFlhcERNcHMzMDdRMWttUm9iZmVvOHVSSGlJMDRYRWd6XzFzUEZMY21COUMtdlBxTmcwWG1hRUhhQlU?oc=5",
       "published": "2026-12-31T15:05:52Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Nyårsquiz Börsåret 2026",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
-      "published": "2026-12-31T14:31:19Z"
     },
     {
       "ticker": "ASML",
@@ -56,6 +48,14 @@
       "source": "Sydnärkenytt",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1psNjJSaTdPajlnRnFfbDlIaEh3aU00OTN0d20zNXU2T3hLc3Qtb3NUUmdWUC11UUEwT21mZG03VnFYRVhSbkhtT3JfNmNDdVZhdS1RWDYtTGNGZGxpeVRoN0VaMzliQjc1Vzd4MWFjWkhlMlpHM2dka1Q1R0w2TjhyTFA4dUN6a3B5V294bTcxZUlVUzFF?oc=5",
       "published": "2026-12-31T11:45:54Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUdqYXk0YzhTNW5wMmw2NmlVaE5kUmkzQXZ0YlpFTE83Q0tNLV9uWGwyWFRIUk9NUlFLVG9rZXFHcm1uSmhsVUpmald1Wkx5TWZMZTlDVTlnc0pMZFRFWDhmU0FMMVl5TF9KQy1wUF9LNzNsU2xMeEx5ZVNqczVqaXg1MXpJNDU2SXc1RW9RSjNLZzZNTEROUDBHQVJhYUIwYzJYbDYxTG1Odw?oc=5",
+      "published": "2026-12-31T10:53:44Z"
     },
     {
       "ticker": "BOL.ST",
@@ -98,6 +98,14 @@
       "published": "2026-12-31T02:45:00Z"
     },
     {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Aviva Investors Global Eq Endur 2 £ Acc (0P0001BPW7.L) Stock Forum & Discussion - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvSE96QXZ3NW1vMGtHWnhIdzVud0hSdC1DZkFEdTJ2Z0hxdVlQamVmdW1VMlNOMkw0MVFGT3FteGZ0RzBGNEtqcUFzSU12UUpDWWN1R3dsRXIzM2xwdUs4RVFzck5TMFNFX1E?oc=5",
+      "published": "2026-12-30T23:57:37Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "(+) Fem eksperter: Dette blir vinneraksjene i 2027",
@@ -120,6 +128,22 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQ3ZsaVAyMkJ6bUdwZnRPWi1XTjVzNmFicmhWRktqd05nSDdwSmM3dVFCb0dNbGlFT2U5LTlyYkJXaXQtOUMwRFcySjUyRlhqT0wyY0hWS2d1Q2czWm95aGhZVUhhZjlNQU13dTk2c1lyeEIwV2ZvQmN1QVpzakxFdW5feGhIa0FDczhuVzhmNEp4Ny13bUJXU191ZTNPcXZGU2VWNmlTNVJXd29yTEhTdXBoRGthYUNZeGMyWHBDTkh1WHp2LWE2WlQwbmh3bHFReW1pcUVnQ0MtYmFwR1Fhc3YyME5GbXNnZWdqVVhObFFfbnB0ei1VbFRJeVM1anI4c0lF?oc=5",
       "published": "2026-12-30T20:03:46Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "NeoGenomics, Inc. (NEO) Options Chain - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlFkUmd0Q3oxZlp4cjFBNWtJUVJWVGljbVg5T0dJUjhyb1lsNGxnUzJYTjltTnlrdUNzbmdRaFdkOWxseGl2WU9QT0pWQUktUEJpeFFRQlpFdUNVMER5NS0yYlBmLWRqX1YtME9Sak8wU2Niem1BdUhTb1VBLUcxbTZKZXJ0bkJrME94NS1qUzA?oc=5",
+      "published": "2026-12-30T19:27:32Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Nyårsquiz Börsåret 2026",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
+      "published": "2026-12-30T18:17:34Z"
     },
     {
       "ticker": "ASML",
@@ -292,14 +316,6 @@
     {
       "ticker": "AHTS.OL",
       "name": "AHTS Group Ltd.",
-      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
-      "published": "2026-12-23T15:45:00Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
       "title": "Robert Næss varslet kollaps og fikk rett: – Noen kan ha tjent flere hundre millioner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZnRtazlqUC1lQldNNURhaWZINmUxOTh3RGpnSXdEdFVsb3Y5WFBFSkhPbFNBLTRhRDNFY2h1Y3BlNlBtTVdWX0tZMkxvbE00N0VoT3FLTWNsWVVfU3c1dzhyWU9DMDZqYkNsT2trS19FdV9hbjRGQUllRDNwQmpSdU92anN5R3RvNXNpYWxmaFNHMW9LSHVCcGpORDZxeVFNbDZvb09BdkNYTVUzdzk5R0l6Z2VkUy10Sjg1b25yUUh2UThWekdYOTh0NU5Tc1FjMkE?oc=5",
@@ -322,14 +338,6 @@
       "published": "2026-12-23T06:12:09Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Oslo Børs stiger pent",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
-      "published": "2026-12-22T12:27:58Z"
-    },
-    {
       "ticker": "AHTS.OL",
       "name": "AHTS Group Ltd.",
       "title": "AHTS Group selger aksjer for 16 millioner før varslet kurskollaps",
@@ -343,6 +351,14 @@
       "title": "God julestemning på Oslo Børs:",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
+      "published": "2026-12-22T08:00:00Z"
+    },
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Oslo Børs stiger pent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
       "published": "2026-12-22T08:00:00Z"
     },
     {
@@ -442,7 +458,5 @@
       "published": "2026-12-18T08:00:00Z"
     }
   ],
-  "errors": [
-    "KIT.OL: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
