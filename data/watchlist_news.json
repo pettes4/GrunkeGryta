@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:45:51Z",
+  "updated": "2026-12-31T11:41:11Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -48,14 +48,6 @@
       "source": "SiliconANGLE",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZWQS12OXNRUFlRcTFqT2RpT3RXeUdCQUNZQVZSZjBzdFZzcEFJaVZDRVFRajdZZlFGR3Z4Sk1BOW1qQjVINTZWQVlsYWZ6eUtJMnEwYkJHTkJZSW5pSW5pcHhBN3JhOUkzTGQzRVNES0wwVHIyTjBfQW5wSk84MVhjd1ZwRkZvMWt1amNSd2dHTGRoUFQtdjRncTdwZmM3cnVXMHZjRndWbGYwWTVTYmRBSEN2QQ?oc=5",
       "published": "2026-12-31T02:45:00Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "Aviva Investors Global Eq Endur 2 £ Acc (0P0001BPW7.L) Stock Forum & Discussion - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvSE96QXZ3NW1vMGtHWnhIdzVud0hSdC1DZkFEdTJ2Z0hxdVlQamVmdW1VMlNOMkw0MVFGT3FteGZ0RzBGNEtqcUFzSU12UUpDWWN1R3dsRXIzM2xwdUs4RVFzck5TMFNFX1E?oc=5",
-      "published": "2026-12-30T23:57:37Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -314,14 +306,6 @@
       "published": "2026-12-23T13:53:20Z"
     },
     {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "DEBATT: 71 kronor om dagen är inte värdigt",
-      "source": "Dagens industri",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWWhacTZCeGdOSGRiMTRZRkl6UWJSQlA5RXc1Z3g2N2d3U1NxZzhHWGVkdEtQQ2VhZjhiVDEzRzlGaWxiekdEdEVmWF9MTEpIdmctRmNuZ2RreGk2dVJOV251THIxcl9ONnItdA?oc=5",
-      "published": "2026-12-23T13:00:00Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
@@ -336,6 +320,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
       "published": "2026-12-23T11:03:25Z"
+    },
+    {
+      "ticker": "AMBEA.ST",
+      "name": "Ambea AB (publ)",
+      "title": "DEBATT: 71 kronor om dagen är inte värdigt",
+      "source": "Dagens industri",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWWhacTZCeGdOSGRiMTRZRkl6UWJSQlA5RXc1Z3g2N2d3U1NxZzhHWGVkdEtQQ2VhZjhiVDEzRzlGaWxiekdEdEVmWF9MTEpIdmctRmNuZ2RreGk2dVJOV251THIxcl9ONnItdA?oc=5",
+      "published": "2026-12-23T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -368,6 +360,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
       "published": "2026-12-22T08:00:00Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "👔 Detroit Executive & Management Roles with Multiple $120K+ Openings",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2xkUTBMeWJBRk1odVk2Z2NuUnU3emloOG8tUUdOMDVmLXVMOUFhZ2RlcjAyNUNJTVZPMjFYaVI3U3VmYmlvYzBZX2JCNzhySlROcjRKSXdPc1p6S2pwdldNbWFPVFBjX25ZNzd2RWFQS0xTM2N0Y0tfQVZLYXFyWGpRV2xpSnZZaHJOcncxcm0yTnZLZTYtS1lQRUpBVGxxZ3RMTWVmNWZ1STFpTGY3LU9vbzlwU21KdWRaQnJJQ2pBNGVLV0ZvWGI4dTlWZldT?oc=5",
+      "published": "2026-12-22T07:59:38Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -432,6 +432,14 @@
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
       "published": "2026-12-21T07:28:35Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Minister Sveçla: It's strange how a criminal with 136 criminal offenses is walking free",
+      "source": "Bota Sot",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzg1WHI3dC1qbEctc1lUSkhhdXltY0hNaHg2Z2dIcnZUeklkNUZGSUNMZFJmNDdIQ185N0kxM0VkQzFTS2RBUk5DUlBSV2dxTEtIUDRqT3VvSld1OTE5LTFRbHhPQzFyNEVrLTRlbU53ZW04VlBHTnc1MVEyVjl0T20wU3M2MElWc3htc3hzWDI2MGVfY2ptVGdaSXlzd0h3ZFBEd1Z1OFZCMkJrVlFhbWRJd2JpX2FEZU9JdjVJV1dpZlpyQ2VNTS1KX3VRUGwtMXc?oc=5",
+      "published": "2026-12-21T07:27:03Z"
     },
     {
       "ticker": "PARB.OL",

@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T10:45:37Z",
+  "updated": "2026-12-31T11:40:35Z",
   "items": [
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Ny storseier for Innsideporteføljen – steg 41,4 prosent i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ25NVnpaNHhwdHZUempxMFhnZERyZEMxd0RWZG1SNXNBWDZaZnJpczJrN1FDc1pCMUJzQ1cycW9vYmNjUTd6VmNHajNqdnJSNkVnRXMyMHZVdmRiTDBVb1E4c0NVeG92V2VxVjY5VHFVZXFfTXJpcWRCbGZLcEZQU0JmNTVqT05BSGxJcElBdEpuYmd5ajA5MVE0S082amZoZmNOV3JPNjVRU0E2bHV3aVZVXzI?oc=5",
+      "published": "2026-12-31T10:55:24Z"
+    },
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
@@ -76,10 +84,10 @@
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
-      "title": "Toppförvaltarens bästa case för 2027: \"Väldigt stor uppsida\"",
+      "title": "Toppförvaltarens bästa case 2027: \"Väldigt stor uppsida\"",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
-      "published": "2026-12-30T10:59:28Z"
+      "published": "2026-12-30T11:02:57Z"
     },
     {
       "ticker": "STRO.OL",
@@ -218,14 +226,6 @@
       "published": "2026-12-23T16:39:22Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
@@ -304,14 +304,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
       "published": "2026-12-22T08:53:17Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "God julestemning på Oslo Børs:",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
-      "published": "2026-12-22T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",
@@ -479,6 +471,22 @@
       "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
       "source": "Aktiellt",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Nelly: Mjukt paket med hård rabatt",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MclVHaDNvSWFnRDFsQ0JxbjQ4T3RNYTdHY3ZFcWxfLUFkSjlJM1dIMklONkE5Y2JoLXFQdU1rZmMyandrRVNlNnJRRXpxcW02UzVzNWtLbV9US2V1U0xMb0lSeGQ3cm1nZm12UGh1cEt5dU1pU1E0aw?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
