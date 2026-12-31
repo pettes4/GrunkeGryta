@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-31T20:33:59Z",
+  "updated": "2026-12-31T21:32:33Z",
   "items": [
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "NDRA: ENDRA Life Sciences Inc. filed SEC Form 8-K: Entry into a...",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQenRoUHMwcGZwdDI4YWhNZEdydkt0X3dqVnl4WnlmYlRsbmlJNjdES2xhNHpsQmpTWlNRcXBzRzFDVnhyNHd6MUF5X3RaREdmNjVzNTRjOXVGUmRhY1hJaUEzck53Xy10TWZqV2NOSVVkeEFaOXVOZzY5cXE5ZnBvVXRpUWhBQ1dXS3ktdWQwQ2tITjZTQnNZ?oc=5",
+      "published": "2026-12-31T21:25:47Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Kempster Receives 4,145 RSUs from Data Storage Corp",
+      "source": "kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1ZDQ1NrQ09USzIzZGM1dzc3QmdzYmtURVJxUThVVW0zVmFqcHNnUHExTHBFM0I1OXJ2cW1NdGlqNHpzYkk5RlhYdDlEYUljQXoyME9RM09meWRRbWU4ajRNZHBJTDB5RXNzN01DbWQtWlJna1BUd2FleUI0emxzdjgydWxTY0NfeFVZMV80ZlZuMkU?oc=5",
+      "published": "2026-12-31T21:24:27Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ENDRA Life Sciences amends merger agreement, extends deadline to March 2027",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWHdZVXBKMjVicm5TRHo3bE1VTUR6bG83NHlQdmRiNkJJMllHWWY0ZEVqSVhLRExZaVl6NlVnT1J4cnNjMTdqZUNnYTB2MnYwWi1wcTlxRzFlX2dHUmdZY1huRUZ2emRDcG9BMzhaUnE1VWJCdDdIVFl4UlUwQXo3MkRHVlFIWGMyYURzRVdoUE5NTVJRTkhvcHFOSjdSWHBwV0c1Rk56cmVINy1MSWtYX3g2b24tMDhhMTl1LWZOdUZnU0puSW9pN3J1ODlNY3FHbEE?oc=5",
+      "published": "2026-12-31T21:22:15Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "ENDRA Amends Merger Terms, Sets $2.45 Million Cash Minimum and Extends Outside Date",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOby1GNjFWQnBsaEdTeHdmSWQwdGNDYW9IcmRZOUIzZ05faGRhaDFSWnpka0dReW15b3hmcWtiaVJFNmdwR2tsTFVsUlctUk5YUnVNaEJGRnAxOGxDejBCU282NjQ1cS1aaHByMHBjNjBQWFhPT0p4SU1JX1F3SHZTOURSMWpTMUtLNVNKcUFQRExZbGNneHZsVEpXNUkyWmstTVIxY0FPeVhPdmNxYkdDcXVzUVI4cmQ2NXYxOHliSmlkMDAzbE01dXlseGZ4QUpfdnVMc1g1anlUTzQ?oc=5",
+      "published": "2026-12-31T21:17:39Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -118,7 +150,7 @@
       "name": "ASML Holding N.V.",
       "title": "ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXpuY0pob0wxN1VvR3A4S1VzUXVEUFRmeVd4RDdiVUhWeXkxTkw1Z3RZVlBsOE5hVDUtQ2FPbmdwSkRQQU5BeW9wVms0WVdMbUVSaGU5ZmQzcFNOdGxJdzQ5dkdUOVB1VnE2NlhtdDVGcnpqdlBPZFp1ZTRVaVlPYWRCOV9rSEZGZmJKU1poYlF2RWtWQW82aktqTXU0ajZkR3cyRERFamNFbWRXMldlLV9Yc05lVGFScmE0dERONWp0UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGZDWm5NWmtVZXNFT0xoSWVUNWFHTDJBV1E3azVDM25ibVg5aEozVnpWNG9NY3BvbWE0STM0YkVOeWswRV9NUzNpSzdIVDZqeFhIM2tad1NQbWNzRlkwQ3lzaTdZWjZUWEVUdnZpSE9FSlRPYUg2d1V6NzA3bDB0M0h5UG5VelJnczBQNFdDa09QOVFkZHBCbi01TTh1dXNKUEZSWjJGQk42b1JyV3lxVDY4MUx4bC0tN0s3blVwS0wxS2s?oc=5",
       "published": "2026-12-30T21:58:21Z"
     },
     {
@@ -130,12 +162,12 @@
       "published": "2026-12-30T20:03:46Z"
     },
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "NeoGenomics, Inc. (NEO) Options Chain - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlFkUmd0Q3oxZlp4cjFBNWtJUVJWVGljbVg5T0dJUjhyb1lsNGxnUzJYTjltTnlrdUNzbmdRaFdkOWxseGl2WU9QT0pWQUktUEJpeFFRQlpFdUNVMER5NS0yYlBmLWRqX1YtME9Sak8wU2Niem1BdUhTb1VBLUcxbTZKZXJ0bkJrME94NS1qUzA?oc=5",
-      "published": "2026-12-30T19:27:32Z"
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Stockholmsbörsen på grönt årets sista handelsdag",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mX3BjOVZsLXNzcUhCYWd3LUJYd3JmSDJXYTFCbjhRTTVZTF9EUmoyX2E4TGp4R243YWxPUjhDQUZ0RVF3S3hiZjZVRndZbENQZjNqallSb2JCODZSbk85VURja3NiYUNWeTA3UjE4VEM?oc=5",
+      "published": "2026-12-30T18:18:04Z"
     },
     {
       "ticker": "BOL.ST",
@@ -160,14 +192,6 @@
       "source": "CNN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qNThlRFUxU1lXM3hiUTdwc0M5T2t0cElFUkR1YTktNzFJMWRsNGhnMTNpYzJWZ19YS1J4aXJXUmkzNW5BSGRYTlhaVDZKY1o4?oc=5",
       "published": "2026-12-30T16:30:09Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5",
-      "published": "2026-12-30T14:01:47Z"
     },
     {
       "ticker": "PARB.OL",
@@ -256,14 +280,6 @@
       "source": "Haramsnytt",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
       "published": "2026-12-25T09:47:00Z"
-    },
-    {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Myriad Genetics, Inc. (MYGN) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMzNMS1RHa2hxM01sTFZIX1pfTFdoXzluYnpkSmYwYTVUUTZ3dk8ydE1oLVFXNzRpRWh2V2FrQ1ZSWjdILUZMV1VoZklKTzM2ZVE?oc=5",
-      "published": "2026-12-24T18:00:01Z"
     },
     {
       "ticker": "SALME.OL",
