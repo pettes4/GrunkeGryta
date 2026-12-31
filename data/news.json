@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T12:47:23Z",
+  "updated": "2026-12-31T13:55:44Z",
   "items": [
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Starter 2027 med Morten Astrup-favoritt i porteføljen",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTG1VUXpQdDVkNkF4bS1DTTdsYTFoZ3NkbFJVdGZZR3ItNUpsSnJPWTBUNGxseGNEcE94QTd4NnBRbTczYUhNd0pwZk1PUWF6LVdmSlI3TlVCVlJOU0R0UFlmZWhTMGIwbk12VDJTTU43dk1PY3RaUFhFcFJuZVRLN1pqem5oWHhWWklZWEU3Zi1xLVY3VlFkdGdhLW11SndwYmI2LXg0Q1prejg?oc=5",
+      "published": "2026-12-31T13:41:37Z"
+    },
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
@@ -314,14 +322,6 @@
       "published": "2026-12-22T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
-      "source": "vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
-      "published": "2026-12-22T05:00:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -354,6 +354,14 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
+      "source": "Vikebladet.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
@@ -375,14 +383,6 @@
       "title": "Okea får ny styreleder",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwd3ZKd0EtYjd2bGQ5SXVOR2hJNVVzX0JlT3pyN1d6dDM2NHI0Q2ZndTd5blQxa3Q5RHpsc1lfZHlHRkNzMnVhbDRKcmhwcl8wemw3eTAzVUM1cE5sUlhncHlkQmRwTVFIOXBzTGtwbFZtR0VlM01EM01B?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
-      "title": "(+) KI for dårlig i kundedialog – Ansetter flere selgere",
-      "source": "Computerworld",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTJLNkJVM3FIM1RTX1dfOWppVVpnTDRNb1paU01ncXhUcG1ySVpHN1dKekNLdmNocHpKTzlreEJicFVBSDdIV1hoaEpjQWUxNXAyU29Xbk5KWXc4bTdDSUl4TzBYWjh0YjZnY2ZIX0xiSXR2Q0tYYjJQVXNQUmdBMmpQaHB2NHNQUUdERlRTblZockprU00yOVYwR0U4V1l6NGo1QVBn?oc=5",
       "published": "2026-12-21T08:00:00Z"
     },
     {
