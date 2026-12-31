@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T18:40:36Z",
+  "updated": "2026-12-31T19:40:07Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Meganyheterna som väntar i näringslivet",
+      "source": "Svenska Dagbladet",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0ZQU3dQRE1vSFRQb3ZFREdmQzhHVnFZSzlfZzVVekZaaWxYSFpndzBPNTVaMzR0bFU2RXVvX1U3RHVqaEItcHAyLVRiUEJxYWpXRV9DbHljZ3NiWUJwZXBSMDJxLXh1NnM0aGFEeXhHTmppSWpnNmNMNEF5Y0VhUUdCNC1SazdZU09QUFpYOXBWdXA5V01LZE5qZk5GdTJpdlV5Z1QyaFVGTXZEWDJPTFhn?oc=5",
+      "published": "2026-12-31T18:55:32Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -48,14 +56,6 @@
       "source": "Sydnärkenytt",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1psNjJSaTdPajlnRnFfbDlIaEh3aU00OTN0d20zNXU2T3hLc3Qtb3NUUmdWUC11UUEwT21mZG03VnFYRVhSbkhtT3JfNmNDdVZhdS1RWDYtTGNGZGxpeVRoN0VaMzliQjc1Vzd4MWFjWkhlMlpHM2dka1Q1R0w2TjhyTFA4dUN6a3B5V294bTcxZUlVUzFF?oc=5",
       "published": "2026-12-31T11:45:54Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUdqYXk0YzhTNW5wMmw2NmlVaE5kUmkzQXZ0YlpFTE83Q0tNLV9uWGwyWFRIUk9NUlFLVG9rZXFHcm1uSmhsVUpmald1Wkx5TWZMZTlDVTlnc0pMZFRFWDhmU0FMMVl5TF9KQy1wUF9LNzNsU2xMeEx5ZVNqczVqaXg1MXpJNDU2SXc1RW9RSjNLZzZNTEROUDBHQVJhYUIwYzJYbDYxTG1Odw?oc=5",
-      "published": "2026-12-31T10:53:44Z"
     },
     {
       "ticker": "BOL.ST",
@@ -178,14 +178,6 @@
       "published": "2026-12-30T13:53:06Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Så agerade privatspararna i december – Nvidia årets mest köpta aktie",
-      "source": "EFN",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUJCXzN4dm84dlItMkxJMEQ0ZlhoYTE0d0Nmd3pXV2ozT284b1lyMlVoZ2RuNzlMcFREY1pyYWprb0dqa1FENEtCSGZBM1YxRExmRjUxemQxNFhoQTgxSDQyRE8xd09BbkFYRFRfakNtbWR4NTM0V2NEVWtOR2djLWhSWGtmWVky?oc=5",
-      "published": "2026-12-30T12:42:48Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Oljeprisen faller: Oslo Børs åpner opp",
@@ -258,14 +250,6 @@
       "published": "2026-12-26T15:52:45Z"
     },
     {
-      "ticker": "DDRIL.OL",
-      "name": "Dolphin Drilling AS",
-      "title": "Borgland Dolphin commences contract with Repsol – both owned rigs now on long-term contracts",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOG96Z0NSU1VOM3FuSE5FSER3YWhiWTNzN1hhWXhtVnIwTzhDWm9sV3QzaUNPSXBnZ3MzcHhSTTV6MURiSDYtM041bVp1anBvOHpPalFRRzNjeHo3cVg3cFFYZVhRTFUwNUpIVFh4dnZ4Y3hTblROMkc1Zkp0c3lkYXpjN25fTHFRRVBjMUJBNEE1NEdzQTdQaWlYMml1N0xFanZseG5oZXhUWlIycXI1N0daRmlMNXZ1Z1hXYmhsRkJPanlkR2prNDNWODVSbWo1ZExRTkV6Wl9sY1RkQWthWEJvbEUwaEs4TnFkZ25kdFlrczkzV1k5dklRYzlCM3RQTU85QWtvUnFUY0FS?oc=5",
-      "published": "2026-12-26T13:32:00Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Anders (44) er årets klarsynte",
@@ -290,14 +274,6 @@
       "published": "2026-12-24T08:58:01Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSzRQM2E1ZFItZWlGcFIzQ1dVMk11aFdrQllRR1NyNXF4QkNQandycmpNM25NRnE4SXNUS1FKWUtRSWJZQUVHRklVbHNnUQ?oc=5",
-      "published": "2026-12-24T08:00:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
@@ -312,6 +288,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
+      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
@@ -370,14 +354,6 @@
       "published": "2026-12-21T14:14:58Z"
     },
     {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "Dette er favorittaksjene: DNB Carnegie anbefaler ni aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNva0lNZ1BuNTRqYUJOaktOS3dwUWltSnRzTEFLY09ZNGFLTGlNZ25WNnVrQjVybng2SkVqWUpHMDlqdXpMT3pXVHdyREo1ZGw5SWpwZG5Qa3R0WjBlNUVweXpyMW41YWxZRzFSd1lRNkM2UThVYVdVbkx1RjF3cnpsbjJFOWdyMGc0V3B5N1hZRS0yZHBaQkNnYVAtM2ViOXFTOW5WYmF2LTRiUE9BUQ?oc=5",
-      "published": "2026-12-21T13:15:01Z"
-    },
-    {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes: Tetra4 Completes Phase 1 Well Tie-Ins",
@@ -431,6 +407,14 @@
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T08:00:00Z"
     },
     {
