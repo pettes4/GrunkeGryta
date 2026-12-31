@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:49:25Z",
+  "updated": "2026-12-31T06:59:05Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -124,10 +124,26 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
+      "title": "Just nu: Renar kan skapa fara på väg 95",
+      "source": "Norran",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0dRcFRxel9WNWZCTHc5N1NiMENqM2kwcW13cG5OaHNhOWZ2bEUzQUxiT3Z6T3lNdVhGZ25hQ0dXa3hmdGpJQVh4RWdhZEEwd2ZGY2FVMk9mSThvTEc1TFlKRF8yMmQ4dkdfanJiZTJyVEhOVWhULS1hdkk3S2dzV2UtTHZjZjVwUVlrQjJsSm5wRHJXWk5nUGNjUlNGdVBkVk5lXw?oc=5",
+      "published": "2026-12-30T10:09:48Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
       "title": "Börsen inleder årets sista handelsdag uppåt",
       "source": "Svenska Dagbladet",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORUhJNEZ2QzRMR1JWRk5TSG54TFNySklyMmMydXI1VmhKa1lIQ0s4VGFCN2tGcFNCUkJ4eGFKU1BLZDZNZ3JRTjFLWm10RUxIa20xMUMyOUhzVDkwTTM5UHVjOTVqUHlqX1VONURoLTJrVmY2UE9JOEZ0dkt5clNNUQ?oc=5",
       "published": "2026-12-30T08:07:36Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Oljeprisen faller: Oslo Børs åpner opp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlR2LWRPODB4ZVVEMGlwMkFUNWdMR1BHemE2Y0V3a3Z2Y05yOFdTb3ZqT2xBNml0YkJsMDlXbFViVnUyRGhPQUZKQUxzYTl5NnZJYWVaQk50TXI4cVlDYmNNczJvMElJNlM4MFdrRjVFZlh3Mmdud19XWkQtVG5STHZvc0FUYmRxa0VPc2Yxa3VPS2o2RkE?oc=5",
+      "published": "2026-12-30T08:04:24Z"
     },
     {
       "ticker": "BOL.ST",
@@ -136,14 +152,6 @@
       "source": "HurBra.se",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhcGJRM2RqbVloLU1qUGJaSk1PRlNXUTJ3dmlja0xMMnlnOUFQckNpRUwxTXY3ZFlWbndxTmg3R3VNMXd6SzNDYVlaM0FyRzlVZFE0UmdHZmE0bHBocTUwOFM1Z21pbWFCS3ZDVWZ2SUhiTW5fSm9tbjdROA?oc=5",
       "published": "2026-12-30T07:26:50Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Banker och gruvbolag lockar Nordnets sparare",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGVHdmhRMkxqNHc5enZKTGttX1BpSW91QWlRVDBIcVFSdUhfa2JwRy11T3ZRTnFzX01jMXV3YUw4N3I3M1JtQVUxWEVJN0JUSE03RmZ0SWFfTHRJaTZYNGpMWVFhdElNUWtRQ0l2aEFKS3dTMWtHU2NNNUlUSmJvMU51YVlUci1J?oc=5",
-      "published": "2026-12-30T07:11:46Z"
     },
     {
       "ticker": "KIT.OL",
@@ -272,6 +280,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
+      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
