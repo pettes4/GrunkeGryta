@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:46:50Z",
+  "updated": "2026-12-31T03:47:52Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -58,6 +58,14 @@
       "published": "2026-12-30T15:27:00Z"
     },
     {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmJDcnZ6SE9xVEtaSFZqOXNLLTV5Z0NSS0w0a2VkbTh4dXVGNGczdEJoMm5ZTDBHN2JiMW9IZ2MwRFI1S2I1WFNwbTlrWHZLSTB2UjR3YllzTXVxckxyOWlZYlp5SWFLSjBKc2pnMk5ZWXhpbW9NR2pKMm5XWHByNTU0aWIxMzhFSVJVa1Zud0VDY2Nra2hSdWI5VDh1ZkU0OEFOZUx0YkhWOHhMQU5pQ0JaT1pYempJVlFUVV9GNHhtbkVVVk1iblNHSkxQSFJlY2VCMkJ0bGl4QQ?oc=5",
+      "published": "2026-12-30T15:21:20Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Investor åter mest köpt hos Handelsbankens sparare",
@@ -104,14 +112,6 @@
       "source": "The Business Times",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmk0NHpUUVEzVm0yX1BydHRnMHlxUVRHd0Z0SGRrTzd3RGFzS09WX0RQS3JDM1FIMUl6REdFSjRnb0xDdC1tU0JibUtwNUtQNWtramkyaXlYN01KOUNfWmszQkNMV3B0blZiWW1GdktLYWVBVGlYcG43WTlHcjBuM1FYVkpzbWNIREd2d25mMEdMVjlETWNCU3JhXzY2TVRiWGhkY1pzdUMtTjVvd0kxV0NsSm5WMVVJVkNSM1ZDQQ?oc=5",
       "published": "2026-12-30T12:07:00Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock: A 29% Growth Forecast Meets New Export Rules on Chip Tools",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnpuXzZuTE12M1RKMld5N09Fdk5NdGVxZmxfR0xBWWtOdGhYcl9NRW81d1FsUnFmOHF4NkVycmNEdmdqT2hYQ2tsTDF5SmVKMlBNWm1ycTg3NU9odFFkajQ3bGU5MnRHWHR6Wkd0T1N4UDNhcERqQkxXX0RVTHo0VDRONHZmQWtTSnNFdFNERHY1cnozbFZYNVEzdDQ3UmIwQVVqUUVqZjdDdS1MSzR2R255RDhCQ29BZHdDWVh3UFpOTWdqTUlZ?oc=5",
-      "published": "2026-12-30T11:55:24Z"
     },
     {
       "ticker": "BOL.ST",
@@ -276,6 +276,14 @@
     {
       "ticker": "AHTS.OL",
       "name": "AHTS Group Ltd.",
+      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
+      "published": "2026-12-23T15:45:00Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
       "title": "Robert Næss varslet kollaps og fikk rett: – Noen kan ha tjent flere hundre millioner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZnRtazlqUC1lQldNNURhaWZINmUxOTh3RGpnSXdEdFVsb3Y5WFBFSkhPbFNBLTRhRDNFY2h1Y3BlNlBtTVdWX0tZMkxvbE00N0VoT3FLTWNsWVVfU3c1dzhyWU9DMDZqYkNsT2trS19FdV9hbjRGQUllRDNwQmpSdU92anN5R3RvNXNpYWxmaFNHMW9LSHVCcGpORDZxeVFNbDZvb09BdkNYTVUzdzk5R0l6Z2VkUy10Sjg1b25yUUh2UThWekdYOTh0NU5Tc1FjMkE?oc=5",
@@ -314,20 +322,20 @@
       "published": "2026-12-23T06:12:09Z"
     },
     {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
-      "title": "AHTS Group selger aksjer for 16 millioner før varslet kurskollaps",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXJoRXotWFJib0VhTGxWWEJJM1poQkJhTi16eTFZQTAydm43RFdiN3Q3Ukt1Y29fdnZJVFdicWV2UkF6aGR6R2FMNzV4OEVHZzdoZFBTYmpYLUdWbDZJSkZGbHBIYnZmMExWU0d4ekVlN2J6ZmpFZzZHUEpvMmRxcEpvWlN2cWVlcElRel9qTDBmTHUtbzVoU19ZNkQ2LXhqZWh2RVVabm8xa1MzVGFqbG16cFd5OUF3bURJaXFn?oc=5",
-      "published": "2026-12-22T18:48:12Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Oslo Børs stiger pent",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
       "published": "2026-12-22T12:27:58Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "title": "AHTS Group selger aksjer for 16 millioner før varslet kurskollaps",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXJoRXotWFJib0VhTGxWWEJJM1poQkJhTi16eTFZQTAydm43RFdiN3Q3Ukt1Y29fdnZJVFdicWV2UkF6aGR6R2FMNzV4OEVHZzdoZFBTYmpYLUdWbDZJSkZGbHBIYnZmMExWU0d4ekVlN2J6ZmpFZzZHUEpvMmRxcEpvWlN2cWVlcElRel9qTDBmTHUtbzVoU19ZNkQ2LXhqZWh2RVVabm8xa1MzVGFqbG16cFd5OUF3bURJaXFn?oc=5",
+      "published": "2026-12-22T08:00:00Z"
     },
     {
       "ticker": "KIT.OL",
