@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T14:48:27Z",
+  "updated": "2026-12-31T15:43:12Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Kongsberg, Numedal | 2026 gjennom bilder",
+      "source": "Laagendalsposten",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ncUEyaUZ1TV9PZU1CVUFaOE42SU9wRTBRYTRoLThuM0F6aGFFNUN2NExkMXRwRzh4SFlhcERNcHMzMDdRMWttUm9iZmVvOHVSSGlJMDRYRWd6XzFzUEZMY21COUMtdlBxTmcwWG1hRUhhQlU?oc=5",
+      "published": "2026-12-31T15:05:52Z"
+    },
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
@@ -234,30 +242,6 @@
       "published": "2026-12-23T16:39:22Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Aksjedesk | Fjord Defence Group kursmål 2026/2027: 5% oppside – anbefaling og a...",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JRHBvaFBEMmZpbnBOMzEwa2xhODA5WjZWTnVYcTVxMEVEVFdhdmU2Q21KWjdOYlpHWk5pM29QMnUwMExJczVjaV9jR1VGbFF5?oc=5",
-      "published": "2026-12-23T08:00:00Z"
-    },
-    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Tørr brønn for Equinor, Aker BP og Vår Energi",
@@ -312,6 +296,14 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
       "published": "2026-12-22T08:53:17Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "God julestemning på Oslo Børs:",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
+      "published": "2026-12-22T08:00:00Z"
     },
     {
       "ticker": "SCATC.OL",

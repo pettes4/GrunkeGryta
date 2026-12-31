@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T14:48:42Z",
+  "updated": "2026-12-31T15:43:27Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Kongsberg, Numedal | 2026 gjennom bilder",
+      "source": "Laagendalsposten",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ncUEyaUZ1TV9PZU1CVUFaOE42SU9wRTBRYTRoLThuM0F6aGFFNUN2NExkMXRwRzh4SFlhcERNcHMzMDdRMWttUm9iZmVvOHVSSGlJMDRYRWd6XzFzUEZMY21COUMtdlBxTmcwWG1hRUhhQlU?oc=5",
+      "published": "2026-12-31T15:05:52Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -39,7 +47,7 @@
       "title": "Vädret stoppar inte Zinkgruvans promenadgäng",
       "source": "Sydnärkenytt",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1psNjJSaTdPajlnRnFfbDlIaEh3aU00OTN0d20zNXU2T3hLc3Qtb3NUUmdWUC11UUEwT21mZG03VnFYRVhSbkhtT3JfNmNDdVZhdS1RWDYtTGNGZGxpeVRoN0VaMzliQjc1Vzd4MWFjWkhlMlpHM2dka1Q1R0w2TjhyTFA4dUN6a3B5V294bTcxZUlVUzFF?oc=5",
-      "published": "2026-12-31T11:43:45Z"
+      "published": "2026-12-31T11:45:54Z"
     },
     {
       "ticker": "BOL.ST",
@@ -72,14 +80,6 @@
       "source": "HurBra.se",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pV3dqczBnbmZoeGpkLTkwbnQ4MDdpMVZ6SmhEMWsxZG5NMGZ3YTV6NGF4TkZMUTFtdU1Xd215U29VMDN0enFwV3ZUYk91NWZsZUlvS0FjVGsyN0ZUaUU0Tg?oc=5",
       "published": "2026-12-31T07:48:58Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Så värderas OMXS30-bolagen",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cEdsYUNDTTQ2eTRiTE11bTlLandla1B6dXo1S0EtQWhwRnVCaWlyT3hrRkYydTVMM3RNaXJ5OW55N0VROHRkSlFaSDNvQ21rUi1yUTd3VEhPMkVURUR1N1IxN0JNODJlTU1BYlA0bjRVdXRlNnAw?oc=5",
-      "published": "2026-12-31T03:38:09Z"
     },
     {
       "ticker": "ASML",
@@ -162,6 +162,14 @@
       "published": "2026-12-30T13:53:06Z"
     },
     {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Så agerade privatspararna i december – Nvidia årets mest köpta aktie",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUJCXzN4dm84dlItMkxJMEQ0ZlhoYTE0d0Nmd3pXV2ozT284b1lyMlVoZ2RuNzlMcFREY1pyYWprb0dqa1FENEtCSGZBM1YxRExmRjUxemQxNFhoQTgxSDQyRE8xd09BbkFYRFRfakNtbWR4NTM0V2NEVWtOR2djLWhSWGtmWVky?oc=5",
+      "published": "2026-12-30T12:42:48Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Oljeprisen faller: Oslo Børs åpner opp",
@@ -242,6 +250,14 @@
       "published": "2026-12-26T15:52:45Z"
     },
     {
+      "ticker": "DDRIL.OL",
+      "name": "Dolphin Drilling AS",
+      "title": "Borgland Dolphin commences contract with Repsol – both owned rigs now on long-term contracts",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOG96Z0NSU1VOM3FuSE5FSER3YWhiWTNzN1hhWXhtVnIwTzhDWm9sV3QzaUNPSXBnZ3MzcHhSTTV6MURiSDYtM041bVp1anBvOHpPalFRRzNjeHo3cVg3cFFYZVhRTFUwNUpIVFh4dnZ4Y3hTblROMkc1Zkp0c3lkYXpjN25fTHFRRVBjMUJBNEE1NEdzQTdQaWlYMml1N0xFanZseG5oZXhUWlIycXI1N0daRmlMNXZ1Z1hXYmhsRkJPanlkR2prNDNWODVSbWo1ZExRTkV6Wl9sY1RkQWthWEJvbEUwaEs4TnFkZ25kdFlrczkzV1k5dklRYzlCM3RQTU85QWtvUnFUY0FS?oc=5",
+      "published": "2026-12-26T13:32:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Anders (44) er årets klarsynte",
@@ -304,14 +320,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZnRtazlqUC1lQldNNURhaWZINmUxOTh3RGpnSXdEdFVsb3Y5WFBFSkhPbFNBLTRhRDNFY2h1Y3BlNlBtTVdWX0tZMkxvbE00N0VoT3FLTWNsWVVfU3c1dzhyWU9DMDZqYkNsT2trS19FdV9hbjRGQUllRDNwQmpSdU92anN5R3RvNXNpYWxmaFNHMW9LSHVCcGpORDZxeVFNbDZvb09BdkNYTVUzdzk5R0l6Z2VkUy10Sjg1b25yUUh2UThWekdYOTh0NU5Tc1FjMkE?oc=5",
       "published": "2026-12-23T13:53:20Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -416,6 +424,14 @@
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
       "published": "2026-12-21T07:28:35Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Minister Sveçla: It's strange how a criminal with 136 criminal offenses is walking free",
+      "source": "Bota Sot",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzg1WHI3dC1qbEctc1lUSkhhdXltY0hNaHg2Z2dIcnZUeklkNUZGSUNMZFJmNDdIQ185N0kxM0VkQzFTS2RBUk5DUlBSV2dxTEtIUDRqT3VvSld1OTE5LTFRbHhPQzFyNEVrLTRlbU53ZW04VlBHTnc1MVEyVjl0T20wU3M2MElWc3htc3hzWDI2MGVfY2ptVGdaSXlzd0h3ZFBEd1Z1OFZCMkJrVlFhbWRJd2JpX2FEZU9JdjVJV1dpZlpyQ2VNTS1KX3VRUGwtMXc?oc=5",
+      "published": "2026-12-21T07:27:03Z"
     },
     {
       "ticker": "PARB.OL",
