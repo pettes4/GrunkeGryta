@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:39:52Z",
+  "updated": "2026-12-31T20:33:44Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -95,7 +95,7 @@
       "title": "Toppförvaltarens bästa case för 2027: \"Då kommer marginalerna upp väsentligt\"\"",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
-      "published": "2026-12-30T10:59:28Z"
+      "published": "2026-12-30T11:02:57Z"
     },
     {
       "ticker": "STRO.OL",
@@ -208,6 +208,14 @@
       "source": "Haramsnytt",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
       "published": "2026-12-25T09:47:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
+      "source": "TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSzRQM2E1ZFItZWlGcFIzQ1dVMk11aFdrQllRR1NyNXF4QkNQandycmpNM25NRnE4SXNUS1FKWUtRSWJZQUVHRklVbHNnUQ?oc=5",
+      "published": "2026-12-24T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -386,19 +394,19 @@
       "published": "2026-12-21T07:28:35Z"
     },
     {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "OpenAI hävdar att AI löst ett av matematikens svåraste problem",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
+      "published": "2026-12-21T07:06:35Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Låsesmed vil slå boligprosjekt konkurs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T08:00:00Z"
     },
     {
@@ -408,6 +416,30 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
       "published": "2026-12-20T08:00:00Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Affärsvärlden ger köpråd för Nelly, ser goda möjligheter till revansch 2027",
+      "source": "Börsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE11andKaDJvMmk5SlMyNG5nVEVzM1puZHVWcWlOQ2RjZ0lTd1lnRGszZmRQWHNKM000dG1fY2FYaGI4Y3UtcEd6YjNaRUpqN05zZENvOXZsUklEZklFcEZ1cXljQXZLdmpfSXZaNGRod0tTaWJELXFtb3dpSmRFckI2RVJpZjlvVEhIOUMyeEFKemJxVVZ2ei1qWUtfSjFrbUY4emhTWTU3NkE?oc=5",
+      "published": "2026-12-18T12:39:00Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Skanska får försvarsorder för 590 miljoner",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWhPM2N0U1F0RFdzTVV6ak5GRXpqeTFwNUtWbV9qTE5XVUpEdkhmVU9LMU41emFjVjFRRkJ5VzhxRjBBU2VIbXltcHlPN1VwWll2dFlxYnVJOXlUSVhMN0ZMOEszWlIzQzdVYXppVHZMN3ItM292Sk1oV0hreUZZQ29KXzgyUQ?oc=5",
+      "published": "2026-12-18T12:33:22Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Sleep Cycles nya VD köper aktier för 3 miljoner",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVVwMF9GZ1dldnRJaGprQXQ2UTE1bXNLdVhlTFpYallvd0lMNUt4dWJPa3E0SGhHcEFjdlI5M3RJRy01bEY2Q1F1b2NGTXVyWV9vY2l2Mzh2SkIyT042YmRYS3hwci03TU1VZXBiXzJEcTYxMHBKMWJfT3FyRlZLNHZOOFZFZHlUQ1g5UA?oc=5",
+      "published": "2026-12-18T09:16:18Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -431,6 +463,14 @@
       "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "NELLY.ST",
+      "name": "Nelly Group",
+      "title": "Nelly: Mjukt paket med hård rabatt",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MclVHaDNvSWFnRDFsQ0JxbjQ4T3RNYTdHY3ZFcWxfLUFkSjlJM1dIMklONkE5Y2JoLXFQdU1rZmMyandrRVNlNnJRRXpxcW02UzVzNWtLbV9US2V1U0xMb0lSeGQ3cm1nZm12UGh1cEt5dU1pU1E0aw?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
