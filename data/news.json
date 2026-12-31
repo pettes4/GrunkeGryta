@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:47:19Z",
+  "updated": "2026-12-31T10:45:37Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -24,6 +24,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1BPZVBPeG1KRWJnUnc0Z21SdkNmMllLRTViTVBZNHd0a0FsZXlnRXVhNHBLMXV2WUJpLW9YT2MxSUktLTFzMUkxODJZZU5GNTBwZVJrd2ZmOWVYcWs0aHctN0xYcUpOWDRwc0puc3Z6WllZQUVsZzhEY21OY25YLXVKd3N1X2tXWHppMGhTbE5qUlhlN2daUFBuQQ?oc=5",
       "published": "2026-12-30T18:18:09Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
+      "published": "2026-12-30T17:30:10Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -68,14 +76,6 @@
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
-      "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
-      "published": "2026-12-30T11:31:46Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
       "title": "Toppförvaltarens bästa case för 2027: \"Väldigt stor uppsida\"",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
@@ -96,14 +96,6 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmV1STlKdkRMakFFWVVFRi1DMmdNMllTSGdvWmZkUnM1NndreVh3SXNlMEt2RG5Lam4tcUVWdnNWY2JsUGtXdWc2anhpSnFyNFB6U3VjQ1JHcHNoeVIybkcwcFN1akhxWk4wZFhEZjV2dDFDRjBIZHVDMUR5VFl2OHd6N2wzMHNxc3BOYWNZN2otWkdRZjZfdUQ5MWxHTXQ1X3JqRW00TDdEUWs4dlE5MnNSTWdCYkd4aEdJNDdLRFk?oc=5",
       "published": "2026-12-29T23:02:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Advarer mot oljeveddemål: –⁠ En farlig trade",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLV9tNXU4cER1NXpGVE5yUHZ1MmdnRExGekx2TmpEWUx0WHVBV1U3ZGxUc2M0Z0FqR0lxLTEzOGc2VGFiNFU0OW8yUTk4OEg4UlZQS09WQmlJTjlRRHBHSGhoRDhPSTZ2bGlWU0I4U2pXYUFIWXF6SjR5dkxGT2lRdUlEeEpUWUNZ?oc=5",
-      "published": "2026-12-29T16:54:19Z"
     },
     {
       "ticker": "STRO.OL",
@@ -431,6 +423,14 @@
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T08:00:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Utsiktene for Oslo Børs i 2027",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
       "published": "2026-12-20T08:00:00Z"
     },
     {

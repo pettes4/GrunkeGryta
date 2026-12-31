@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T09:47:33Z",
+  "updated": "2026-12-31T10:45:51Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Satsade på kopparras – då kom Trumps bakhåll på nyårsafton",
+      "source": "Dagens PS",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdm50QWE3NS1uOThza0U2RGNVQzB5b3M0enRUd2xucV9NbEU3Wnl4cXY5cmxhOWpyQXY5ckxtcHFvaElOMnJmcmhuamRhZl9yU1ctckNuS2I4eHpZWHJMOE85bVNqRlpUcnpXUk5JeEEwSFB0UUxEMDR1c21XUmd6YnRhZDd2amtiNHUwd0FuSEVGc2RnVDMxYg?oc=5",
+      "published": "2026-12-31T10:41:18Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcVZGZVgyQ0NjSC00Vk5XNF8wT2w1ZzRCcHM5Yllfa3ZNZEc2eGxJQU5YTGxHaEJseFc0LXh0Z3lTMUZOVHM3UkZ3MmV3QmNOX2hiLV9MMURyNW1peWhUcnZ5clZHa1ZjT0tqcmV3RlVFSjJTVWZSNEIwTVFocXRob2daeFF4VjNXQzZmVzNQeVBXUmdrTVBYeVZkaUdFWXJZcWJRYWRnSm1qN3Z6M2lhYk1TY2xkVnU5SEkwSUZ0cHdtSDMyaVlPbnNzR3Z1MkRRNFE0R3JqVWFFSHhZUjJndElQUmRHLW5mVlAtQ2RiM0V5UQ?oc=5",
+      "published": "2026-12-31T09:41:17Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -146,20 +162,12 @@
       "published": "2026-12-30T12:42:48Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix To Spend $6.9 Billion on ASML Equipment as AI Chip Demand Surges",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbzRSa2xhN2J3dUhmLVNCcHRYV1NkU2ZYN3RWWTB5UzgzSEpqdmhyVVBrbTBZUjFLM296VFlFMHRRR2pQLXlnZ0ZQU2pRVEsxQUFRNjQwbUxjcDRUWFVjWkNEZFp0enY0SXN3R1FMbVBkdlB1UGVIOTNkNmhDWHBVcW5FbmhGUTVMRXQtd3RycVM0R0dGUUQ1eGY2dm9TQXVPMzRQS1NDZ2hKT2NUbTdKdW1DM3pVeWZzZjRzZkpMOFdZdUQ2dWF6Z19UQ2RUdw?oc=5",
-      "published": "2026-12-30T12:11:43Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Just nu: Renar kan skapa fara på väg 95",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0dRcFRxel9WNWZCTHc5N1NiMENqM2kwcW13cG5OaHNhOWZ2bEUzQUxiT3Z6T3lNdVhGZ25hQ0dXa3hmdGpJQVh4RWdhZEEwd2ZGY2FVMk9mSThvTEc1TFlKRF8yMmQ4dkdfanJiZTJyVEhOVWhULS1hdkk3S2dzV2UtTHZjZjVwUVlrQjJsSm5wRHJXWk5nUGNjUlNGdVBkVk5lXw?oc=5",
-      "published": "2026-12-30T10:09:48Z"
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Oljeprisen faller: Oslo Børs åpner opp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlR2LWRPODB4ZVVEMGlwMkFUNWdMR1BHemE2Y0V3a3Z2Y05yOFdTb3ZqT2xBNml0YkJsMDlXbFViVnUyRGhPQUZKQUxzYTl5NnZJYWVaQk50TXI4cVlDYmNNczJvMElJNlM4MFdrRjVFZlh3Mmdud19XWkQtVG5STHZvc0FUYmRxa0VPc2Yxa3VPS2o2RkE?oc=5",
+      "published": "2026-12-30T08:04:24Z"
     },
     {
       "ticker": "KIT.OL",
@@ -288,6 +296,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T16:02:35Z"
+    },
+    {
+      "ticker": "AHTS.OL",
+      "name": "AHTS Group Ltd.",
+      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
+      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "AHTS.OL",
