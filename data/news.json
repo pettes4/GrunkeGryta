@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:31:02Z",
+  "updated": "2026-12-31T00:45:50Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -16,14 +16,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1BPZVBPeG1KRWJnUnc0Z21SdkNmMllLRTViTVBZNHd0a0FsZXlnRXVhNHBLMXV2WUJpLW9YT2MxSUktLTFzMUkxODJZZU5GNTBwZVJrd2ZmOWVYcWs0aHctN0xYcUpOWDRwc0puc3Z6WllZQUVsZzhEY21OY25YLXVKd3N1X2tXWHppMGhTbE5qUlhlN2daUFBuQQ?oc=5",
       "published": "2026-12-30T18:18:09Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
-      "published": "2026-12-30T17:30:10Z"
     },
     {
       "ticker": "ASMDEE-B.ST",
@@ -68,10 +60,18 @@
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
-      "title": "Toppförvaltarens bästa case för 2027: \"Väldigt stor uppsida\"",
+      "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlhwNjZyRkdUUFdQWnJ6SnVldnJNdS1zaTlSNWNmRHYtUktnRzRnN09Za09tdkNKd3dTMnAtNnV5Z3dnM0lWMkt4Tl9wOGtNRFk5S1AyOXR1ZWUxYWlnOHR1dmN2a2tMWERSb1d1ZExjLUpPWC1hNHFxZUh4NE5kUGNVM182bDBLdHdoUjFIM3Y5UVVJZDQyQmJ0MTdSUUdBREdkZ0laZw?oc=5",
+      "published": "2026-12-30T11:31:46Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Toppförvaltarens bästa case 2027: \"Väldigt stor uppsida\"",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
-      "published": "2026-12-30T10:59:28Z"
+      "published": "2026-12-30T11:02:57Z"
     },
     {
       "ticker": "STRO.OL",
@@ -88,6 +88,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWk1ka05FMXB2cGF6djFIdk14MGxRUTZLMmt0bGw5RWJoMXQ1VTFzbUpUVjJHd3c5b0xaNFlPVGs3X0gzTDBGcmNudGlvT2tOQmV0NWdteTViMXhVSjhaU21mRmI3ZlZyWEZnd3RrN0pnbkNMOEluRWNxYXE2RzRnbm5tbURzazduOERQcnh3SXlRMnEtYmVLM2FvWQ?oc=5",
       "published": "2026-12-29T23:02:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Advarer mot oljeveddemål: –⁠ En farlig trade",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLV9tNXU4cER1NXpGVE5yUHZ1MmdnRExGekx2TmpEWUx0WHVBV1U3ZGxUc2M0Z0FqR0lxLTEzOGc2VGFiNFU0OW8yUTk4OEg4UlZQS09WQmlJTjlRRHBHSGhoRDhPSTZ2bGlWU0I4U2pXYUFIWXF6SjR5dkxGT2lRdUlEeEpUWUNZ?oc=5",
+      "published": "2026-12-29T16:54:19Z"
     },
     {
       "ticker": "STRO.OL",
@@ -176,6 +184,14 @@
       "source": "Haramsnytt",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aa3hsNmo5OVVkWFNIaVFJTmNqMnYyOW5PMXA0eS1yaHRoTHVITFM1ZjNUZEloV01qWWw5WEZmcVNxdTJZUVpUSE90a2tRdGdMbkVhaGJBWG9rQ2NJOXRvOUJwRUo2QjJPY3ZR?oc=5",
       "published": "2026-12-25T09:47:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
+      "published": "2026-12-25T09:41:50Z"
     },
     {
       "ticker": "PARB.OL",
@@ -322,14 +338,6 @@
       "published": "2026-12-22T05:00:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Selger unna forsvarsaksje",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZHV4ZnZfdUFqcHdEcEdhdEZTTTI3NXhNNElnMEVZc1RmUnBHZjRsM2ZCN3NuY0pmaWNHcWxlTmh2QW9LTEw1UnV4ZnpGbXUtZ1oyWlFlcFFwU0ZkRFYyMHI3TTdWYUlJNEltRDU5WVpUclk?oc=5",
-      "published": "2026-12-21T22:00:43Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
@@ -352,6 +360,14 @@
       "source": "Retailmagasinet",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1JPU1kxdTNISDJ2RU5za0kyN0dkR0pEaEFsRFhPanJsVGwxVTdGWGZQbFNTdTFlM29fWTU0UFh4UjNqM2N5NTAzd2xENmJzY09reVRBdExpQldzWVpYU18ydXlFM2R5THBwQWxGMkxUZGRwT3FYdndIV1E0eGNvam9VUnQ5S0ljNzBhRGZ2bzhMNGdCSXgxRF84aF96OEpZWG9MeEJkMll0NmxEbXFhcnl6MWo4S2FzT19YRUg2OG5zWndGRVBvenNhd2Q?oc=5",
       "published": "2026-12-21T12:12:43Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Selger unna forsvarsaksje",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZHV4ZnZfdUFqcHdEcEdhdEZTTTI3NXhNNElnMEVZc1RmUnBHZjRsM2ZCN3NuY0pmaWNHcWxlTmh2QW9LTEw1UnV4ZnpGbXUtZ1oyWlFlcFFwU0ZkRFYyMHI3TTdWYUlJNEltRDU5WVpUclk?oc=5",
+      "published": "2026-12-21T08:00:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -386,14 +402,6 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -408,14 +416,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
       "published": "2026-12-21T07:06:35Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Utsiktene for Oslo Børs i 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
-      "published": "2026-12-20T17:10:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -490,20 +490,20 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
+      "published": "2026-12-18T05:43:40Z"
+    },
+    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHIzOUR1TExobXlPOG42ZEdZc0ZzS21Wakk4TXJ2dFN0a3VZc1JxckFGVE5hUktRWGpzN1BSU0Y0SVB5blJ0V1pydkRoSm1NLVBGbXFGWDNsaVdTU2FYUkV2eEtucElzb0F4WkpmWTFfanE4cUp4Qno2LV9YZjZDNWdsUThZNXY2VXc2SDNR?oc=5",
       "published": "2026-12-17T09:10:04Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Aktiellts Quiz - vecka 51",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05elFoRWVlbWlPMTNOYjF6SFNib3RvMjJmaW9FZEwybUxmb2NCUmN6MmwtTHR2eWxKeElGczhMNVdfTk56SmJYMGhWN3E4UmlDdTJzNkVENnFyRkYwcHhGOVI5bkd4Q0N4TnZyWWsyUDBjc3ZyWEpnY0w1WVJ6XzA?oc=5",
-      "published": "2026-12-17T08:00:00Z"
     },
     {
       "ticker": "NELLY.ST",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:31:57Z",
+  "updated": "2026-12-31T00:46:04Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -124,14 +124,6 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Just nu: Renar kan skapa fara på väg 95",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0dRcFRxel9WNWZCTHc5N1NiMENqM2kwcW13cG5OaHNhOWZ2bEUzQUxiT3Z6T3lNdVhGZ25hQ0dXa3hmdGpJQVh4RWdhZEEwd2ZGY2FVMk9mSThvTEc1TFlKRF8yMmQ4dkdfanJiZTJyVEhOVWhULS1hdkk3S2dzV2UtTHZjZjVwUVlrQjJsSm5wRHJXWk5nUGNjUlNGdVBkVk5lXw?oc=5",
-      "published": "2026-12-30T10:09:48Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
       "title": "Börsen inleder årets sista handelsdag uppåt",
       "source": "Svenska Dagbladet",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORUhJNEZ2QzRMR1JWRk5TSG54TFNySklyMmMydXI1VmhKa1lIQ0s4VGFCN2tGcFNCUkJ4eGFKU1BLZDZNZ3JRTjFLWm10RUxIa20xMUMyOUhzVDkwTTM5UHVjOTVqUHlqX1VONURoLTJrVmY2UE9JOEZ0dkt5clNNUQ?oc=5",
@@ -144,6 +136,14 @@
       "source": "HurBra.se",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhcGJRM2RqbVloLU1qUGJaSk1PRlNXUTJ3dmlja0xMMnlnOUFQckNpRUwxTXY3ZFlWbndxTmg3R3VNMXd6SzNDYVlaM0FyRzlVZFE0UmdHZmE0bHBocTUwOFM1Z21pbWFCS3ZDVWZ2SUhiTW5fSm9tbjdROA?oc=5",
       "published": "2026-12-30T07:26:50Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Avanzaspararna köper Nvidia – säljer Saab",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSG5MaVZEODhNRTZnamJOZGxRTk9iTkFZLURGcXhXbGwxN1I5ZzdHMGE0UlpTZ0ZDSEtkQnZ4d2NjTF9oY3d1V0E3eGNYUWdYT3VnN0ZYdVduZFBWTVI0WnlhTkJ1QWdPN3BYeUxJd1A4QjBTa3YxbGItNElLNnJpZUtB?oc=5",
+      "published": "2026-12-30T06:19:25Z"
     },
     {
       "ticker": "KIT.OL",
@@ -338,14 +338,6 @@
       "published": "2026-12-22T08:00:00Z"
     },
     {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "👔 Detroit Executive & Management Roles with Multiple $120K+ Openings",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2xkUTBMeWJBRk1odVk2Z2NuUnU3emloOG8tUUdOMDVmLXVMOUFhZ2RlcjAyNUNJTVZPMjFYaVI3U3VmYmlvYzBZX2JCNzhySlROcjRKSXdPc1p6S2pwdldNbWFPVFBjX25ZNzd2RWFQS0xTM2N0Y0tfQVZLYXFyWGpRV2xpSnZZaHJOcncxcm0yTnZLZTYtS1lQRUpBVGxxZ3RMTWVmNWZ1STFpTGY3LU9vbzlwU21KdWRaQnJJQ2pBNGVLV0ZvWGI4dTlWZldT?oc=5",
-      "published": "2026-12-22T07:59:38Z"
-    },
-    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
       "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
@@ -482,7 +474,5 @@
       "published": "2026-12-17T07:18:43Z"
     }
   ],
-  "errors": [
-    "4ZT0.SG: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
