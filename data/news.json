@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:53:24Z",
+  "updated": "2026-12-31T09:47:19Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -96,6 +96,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmV1STlKdkRMakFFWVVFRi1DMmdNMllTSGdvWmZkUnM1NndreVh3SXNlMEt2RG5Lam4tcUVWdnNWY2JsUGtXdWc2anhpSnFyNFB6U3VjQ1JHcHNoeVIybkcwcFN1akhxWk4wZFhEZjV2dDFDRjBIZHVDMUR5VFl2OHd6N2wzMHNxc3BOYWNZN2otWkdRZjZfdUQ5MWxHTXQ1X3JqRW00TDdEUWs4dlE5MnNSTWdCYkd4aEdJNDdLRFk?oc=5",
       "published": "2026-12-29T23:02:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Advarer mot oljeveddemål: –⁠ En farlig trade",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLV9tNXU4cER1NXpGVE5yUHZ1MmdnRExGekx2TmpEWUx0WHVBV1U3ZGxUc2M0Z0FqR0lxLTEzOGc2VGFiNFU0OW8yUTk4OEg4UlZQS09WQmlJTjlRRHBHSGhoRDhPSTZ2bGlWU0I4U2pXYUFIWXF6SjR5dkxGT2lRdUlEeEpUWUNZ?oc=5",
+      "published": "2026-12-29T16:54:19Z"
     },
     {
       "ticker": "STRO.OL",
@@ -218,12 +226,12 @@
       "published": "2026-12-23T16:39:22Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Tørr brønn for Equinor, Aker BP og Vår Energi",
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
       "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
-      "published": "2026-12-23T16:39:20Z"
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
+      "published": "2026-12-23T11:03:25Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -250,28 +258,20 @@
       "published": "2026-12-23T08:00:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Tørr brønn for Equinor, Aker BP og Vår Energi",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazFxWFloS3hkYXdHdWh0OHEtUDd5VE9uZG9RQzhaTk9tSEtYU3dxWG9jYVl4Si16MTk4R3p4cjNlMjllVl80aW1sVlpxOTVKY1gxTnV3ZTRlNEFQNkg1X2cwdXM5S0JYWm9OSnZqR1hkd3VJTU1xZFhLVk8zMExPQjNGUHRBUEwySWNxbUFjNndMc2UxRmROV2g1ZUIxOUU?oc=5",
+      "published": "2026-12-23T08:00:00Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Scatec har finansieringen klar for rumensk batteriprosjekt",
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zYnJhaXlEc2NhQ2l4RmVOOGFkM3djdDRKTl9tMlFoYUpQM3hZRHZvMnBxM3JZZVVrdkRJcVB3MF90aDU1RmlqTGFqeVJrX1FuVGQ3YjJ0ck1VWUc0d0l6LUVLN3RtU1NvZ2dn?oc=5",
       "published": "2026-12-23T07:40:13Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Analytiker spår Oslo Børs svakt opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
-      "published": "2026-12-23T06:57:15Z"
-    },
-    {
-      "ticker": "SCATC.OL",
-      "name": "Scatec",
-      "title": "Analytiker spår Oslo Børs svakt opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
-      "published": "2026-12-23T06:57:15Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -394,6 +394,14 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
+      "ticker": "STRO.OL",
+      "name": "StrongPoint",
+      "title": "(+) KI for dårlig i kundedialog – Ansetter flere selgere",
+      "source": "Computerworld",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTJLNkJVM3FIM1RTX1dfOWppVVpnTDRNb1paU01ncXhUcG1ySVpHN1dKekNLdmNocHpKTzlreEJicFVBSDdIV1hoaEpjQWUxNXAyU29Xbk5KWXc4bTdDSUl4TzBYWjh0YjZnY2ZIX0xiSXR2Q0tYYjJQVXNQUmdBMmpQaHB2NHNQUUdERlRTblZockprU00yOVYwR0U4V1l6NGo1QVBn?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
@@ -416,14 +424,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
       "published": "2026-12-21T07:06:35Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Utsiktene for Oslo Børs i 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
-      "published": "2026-12-20T17:10:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -496,14 +496,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
       "published": "2026-12-18T05:43:40Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHIzOUR1TExobXlPOG42ZEdZc0ZzS21Wakk4TXJ2dFN0a3VZc1JxckFGVE5hUktRWGpzN1BSU0Y0SVB5blJ0V1pydkRoSm1NLVBGbXFGWDNsaVdTU2FYUkV2eEtucElzb0F4WkpmWTFfanE4cUp4Qno2LV9YZjZDNWdsUThZNXY2VXc2SDNR?oc=5",
-      "published": "2026-12-17T09:10:04Z"
     }
   ],
   "errors": []
