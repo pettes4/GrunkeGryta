@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:58:50Z",
+  "updated": "2026-12-31T08:05:25Z",
   "items": [
     {
       "ticker": "STRO.OL",
@@ -96,6 +96,14 @@
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmV1STlKdkRMakFFWVVFRi1DMmdNMllTSGdvWmZkUnM1NndreVh3SXNlMEt2RG5Lam4tcUVWdnNWY2JsUGtXdWc2anhpSnFyNFB6U3VjQ1JHcHNoeVIybkcwcFN1akhxWk4wZFhEZjV2dDFDRjBIZHVDMUR5VFl2OHd6N2wzMHNxc3BOYWNZN2otWkdRZjZfdUQ5MWxHTXQ1X3JqRW00TDdEUWs4dlE5MnNSTWdCYkd4aEdJNDdLRFk?oc=5",
       "published": "2026-12-29T23:02:00Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Advarer mot oljeveddemål: –⁠ En farlig trade",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLV9tNXU4cER1NXpGVE5yUHZ1MmdnRExGekx2TmpEWUx0WHVBV1U3ZGxUc2M0Z0FqR0lxLTEzOGc2VGFiNFU0OW8yUTk4OEg4UlZQS09WQmlJTjlRRHBHSGhoRDhPSTZ2bGlWU0I4U2pXYUFIWXF6SjR5dkxGT2lRdUlEeEpUWUNZ?oc=5",
+      "published": "2026-12-29T16:54:19Z"
     },
     {
       "ticker": "STRO.OL",
@@ -340,14 +348,6 @@
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
-      "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
-      "source": "mn24.no",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
-      "published": "2026-12-21T21:18:12Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yQ2VnWHBIQldMNXdpRl9GRGs5dFlWbzRwZ3UzQWRwR1BCS1JJNHlQVGI0czR2TnVFLWpZcS1VUWE5ZFlub2w1X0VyRUpEbEtiT0JSOHlSTkdvLWV2djFqWDhJNTRGQQ?oc=5",
@@ -375,6 +375,14 @@
       "title": "Børsen fester, men Norge bremser – sjefen på Oslo Børs er bekymret (+)",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnQxcm1BTWVsN0l4TzJBTTJOWS11Nm9oSzJyak9CTHk5U2lOcm1QNmVhUHQzYjVDSTZiYUZvZzVnZ3JOUjFHOGZCSXVCcDQ5T2JiRzZzNUhpdlVSYW9ZWFVCQ2diRnMwb0haYzdrb1JRdnEzMXRLS0Z1WTBRWkoyMTJfRUkxZmVmQU43eWtNZElNNlFNdi1FQlRaczk3TUE?oc=5",
+      "published": "2026-12-21T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
+      "source": "mn24.no",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
       "published": "2026-12-21T08:00:00Z"
     },
     {
@@ -424,14 +432,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldKWGtkNDRuOW9EMnYyQlBWcWFIYzI2LXY2LTQ2VjFiVDAxOWdVUUxKX0EwNXJ5Z0VxaEZENktEVklwY1JwQS1HM01ubGthV2pXRUstVmt4dWhoXzIwQzdOaXZPVk5WQVVqVlA4UXBna1RzNm5SdVl0bzk0cjBTQ193XzBaOVE1anc3c09qVEhINUF6M0lsZ042dUJCcjNP?oc=5",
       "published": "2026-12-21T07:06:35Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Utsiktene for Oslo Børs i 2027",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzV1QjlsZFl6RkhrbGhndmhEUDNXVGJPV3NjbXRzQVA1bDhXU2dBdGoweXNOZ2ZzY3RDSEVDd2VweThVU0VLMGxjTnVuOFV0enNDSTZsWWxXVEZoeVB4a3FzVzBpcnVhcFIyWEtNR1lFX0Y2S2FSWTd6VjZBaV91dnBEVFJVcW5rNU14Nw?oc=5",
-      "published": "2026-12-20T17:10:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -498,28 +498,12 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
-      "published": "2026-12-18T05:43:40Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "William Lundin köper IPC-aktier för 5,4 miljoner",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHIzOUR1TExobXlPOG42ZEdZc0ZzS21Wakk4TXJ2dFN0a3VZc1JxckFGVE5hUktRWGpzN1BSU0Y0SVB5blJ0V1pydkRoSm1NLVBGbXFGWDNsaVdTU2FYUkV2eEtucElzb0F4WkpmWTFfanE4cUp4Qno2LV9YZjZDNWdsUThZNXY2VXc2SDNR?oc=5",
       "published": "2026-12-17T09:10:04Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Anthropic söker 17 miljarder dollar för Nvidia-chip",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHNjdTRKQ2owWHROMzdGNUQ5TWFLOGlrR2Q4YVo0RUJPajlpRHpQckVEQjdXcjlKSFpNMFJVU2hxdzE3aV9pcE04eHgyTWVQcWtSSmtlam5YeE05TWNQUXZKTWluNEg4ZmxhY0NLc19RaFpWYTJPRDRPaDBaYXR3N05FLXpjWV9SelFlamtkWlRDUQ?oc=5",
-      "published": "2026-12-17T07:00:22Z"
     }
   ],
   "errors": []
