@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:43:23Z",
+  "updated": "2026-12-31T17:41:09Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -178,6 +178,14 @@
       "published": "2026-12-28T16:58:07Z"
     },
     {
+      "ticker": "SCATC.OL",
+      "name": "Scatec",
+      "title": "Disse aksjene dumpet investorene i 2026",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXk4TGs1NVU4RHFDRWFrbElKWUFWcFVaZ2JwM1QtZkZnenlULWlfeXVLcjRoaUFRQ3pxY2RIa0FYajIwaEpZeVg3ZTgwTk5hQUdyY3pfX1FLUUJQUnhkLWVrSjVCNFQtUS11SmYxZUdtSWxHdzVIQ2h1UmZKd2VkU2JPaWpTYnk4Mk5aS0NyMEJBZ3Q0S3hIXw?oc=5",
+      "published": "2026-12-28T09:01:15Z"
+    },
+    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Henrik B. Nørstrud: Multitalent er blitt søkkrik på aksjer",
@@ -268,14 +276,6 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
-      "title": "Oslo Børs stiger pent",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
-      "published": "2026-12-22T12:27:58Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
       "title": "Kursfest i Fjord Defence – Blystad casher inn",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZHlSZVJvTEV4ekhCNXNneXZ0RnNiazV5bTdYcUxtRFRNVlJ5OWVNV1lfVG9BRWZSLW1Mbm5vVWxTaDJXYThZMjM0dmJQVkVEQlJhdmtpZ1dmakowc0tKS2NaQ0NvUEo1ZlhMT1c1dzEtNHhXY19QRVlUNjQxNmNRbUZsQk5rZTFiT05WNnVQMzdsbV9ZTWc?oc=5",
@@ -288,6 +288,14 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
       "published": "2026-12-22T08:53:17Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Oslo Børs stiger pent",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNno2RkZRZE5qZ2tDV3dack1vRDJHdS1OVlVwcF9nUHBpSkQzX25nNnJmd1BYdXRmWllRMGZLei1zT0Z0aWFOLWduQTJmZHdfbDEtQmFNQVF5RElfWUNZbjZjV2dwQlpJdDRfcEVaeDBBRld5OTNtTWp4aTg3VHA2Mw?oc=5",
+      "published": "2026-12-22T08:00:00Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -364,14 +372,6 @@
     {
       "ticker": "STRO.OL",
       "name": "StrongPoint",
-      "title": "Okea får ny styreleder",
-      "source": "E24",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwd3ZKd0EtYjd2bGQ5SXVOR2hJNVVzX0JlT3pyN1d6dDM2NHI0Q2ZndTd5blQxa3Q5RHpsc1lfZHlHRkNzMnVhbDRKcmhwcl8wemw3eTAzVUM1cE5sUlhncHlkQmRwTVFIOXBzTGtwbFZtR0VlM01EM01B?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
-      "ticker": "STRO.OL",
-      "name": "StrongPoint",
       "title": "(+) KI for dårlig i kundedialog – Ansetter flere selgere",
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTJLNkJVM3FIM1RTX1dfOWppVVpnTDRNb1paU01ncXhUcG1ySVpHN1dKekNLdmNocHpKTzlreEJicFVBSDdIV1hoaEpjQWUxNXAyU29Xbk5KWXc4bTdDSUl4TzBYWjh0YjZnY2ZIX0xiSXR2Q0tYYjJQVXNQUmdBMmpQaHB2NHNQUUdERlRTblZockprU00yOVYwR0U4V1l6NGo1QVBn?oc=5",
@@ -434,22 +434,6 @@
       "published": "2026-12-18T12:33:22Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
-      "published": "2026-12-18T10:06:42Z"
-    },
-    {
-      "ticker": "PROT.OL",
-      "name": "Protector Forsikring",
-      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
-      "published": "2026-12-18T10:06:42Z"
-    },
-    {
       "ticker": "NELLY.ST",
       "name": "Nelly Group",
       "title": "Sleep Cycles nya VD köper aktier för 3 miljoner",
@@ -468,6 +452,14 @@
     {
       "ticker": "DFENS.OL",
       "name": "Fjord Defence Group",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
       "title": "Ukens heteste aksjer: Fikk hundrevis nye aksjonærer på få dager",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEZFOUlWaS1VVkZCQUhMZHB4a2czaU9DeERhR0hRZm5jQ3g4YWpjd1VfOEF2d2hrMDg2ejdDeFRrUkJkWTVPWDMyMnkyS1ltbVBTcjdhRU9hYjJqUlhfSXNFT0xnXzNIajFncG5NeTZ4Vkl3dnBkWnBoMkcxWGtrNUVfRVJWeW1hdHFQRmhwLWdkNmgtUHJRdmtPaGVjQlU5MnM0NGM0NXhPZ2J0NFdpYnVSc1JwN1Bn?oc=5",
@@ -479,6 +471,14 @@
       "title": "Nelly: Mjukt paket med hård rabatt",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MclVHaDNvSWFnRDFsQ0JxbjQ4T3RNYTdHY3ZFcWxfLUFkSjlJM1dIMklONkE5Y2JoLXFQdU1rZmMyandrRVNlNnJRRXpxcW02UzVzNWtLbV9US2V1U0xMb0lSeGQ3cm1nZm12UGh1cEt5dU1pU1E0aw?oc=5",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "ticker": "PROT.OL",
+      "name": "Protector Forsikring",
+      "title": "Innsideporteføljen utklasser Oslo Børs: Bytter inn «billig» industrigigant",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHd6WEpTZUI2ZGZHaWdZa2lJYS1NbDU1SWRqZWtTdU9YTUhUNTNVb1otSEZUdERVX3czUWZfaVE0dWllcVloTFFsVkxQbndpY0tpRUpoTmhyVVhyclFId0pOR0t6eC02cEZvSEVxdVBONHJkN1U0RlB1OEJoRUVRMDdsSmdsVDFEVTRHdWdUaVN0eVFBSVUtUnVmMkRNVlhqWC13QjVjdHhlMlE2enowR1IxaERablpnQ1k3VXdWZWM0Nzg?oc=5",
       "published": "2026-12-18T08:00:00Z"
     },
     {
