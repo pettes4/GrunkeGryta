@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T08:06:00Z",
+  "updated": "2026-12-31T08:53:39Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Trumps nyårschock får kopparn att rusa – börsen hinner inte reagera",
+      "source": "Realtid",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSm9FR2pwU01BS19EcTBHLThsUWlfX25DQXhHRVIzeDVReEJ2dUFGUWNUSzJhYWxLUl9xTjg4V1lOd1BXQ052OUdCMXhWZFNzNzQtX0pnWGdVVTlrREhMTXVDeFFtMXF4TE5jeE9ibnBYU01ndGlvWXVSbXlXYmpWclJZZUU4WWJVT0thTkxwb1ZGaHdpbmlnUzY2Y2lLX192c0Ew?oc=5",
+      "published": "2026-12-31T08:09:25Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -16,6 +24,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cEdsYUNDTTQ2eTRiTE11bTlLandla1B6dXo1S0EtQWhwRnVCaWlyT3hrRkYydTVMM3RNaXJ5OW55N0VROHRkSlFaSDNvQ21rUi1yUTd3VEhPMkVURUR1N1IxN0JNODJlTU1BYlA0bjRVdXRlNnAw?oc=5",
       "published": "2026-12-31T03:38:09Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+      "source": "SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZWQS12OXNRUFlRcTFqT2RpT3RXeUdCQUNZQVZSZjBzdFZzcEFJaVZDRVFRajdZZlFGR3Z4Sk1BOW1qQjVINTZWQVlsYWZ6eUtJMnEwYkJHTkJZSW5pSW5pcHhBN3JhOUkzTGQzRVNES0wwVHIyTjBfQW5wSk84MVhjd1ZwRkZvMWt1amNSd2dHTGRoUFQtdjRncTdwZmM3cnVXMHZjRndWbGYwWTVTYmRBSEN2QQ?oc=5",
+      "published": "2026-12-31T02:45:00Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -130,36 +146,20 @@
       "published": "2026-12-30T12:11:43Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix plans to spend US$7 billion on ASML chipmaking gear",
-      "source": "The Business Times",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmk0NHpUUVEzVm0yX1BydHRnMHlxUVRHd0Z0SGRrTzd3RGFzS09WX0RQS3JDM1FIMUl6REdFSjRnb0xDdC1tU0JibUtwNUtQNWtramkyaXlYN01KOUNfWmszQkNMV3B0blZiWW1GdktLYWVBVGlYcG43WTlHcjBuM1FYVkpzbWNIREd2d25mMEdMVjlETWNCU3JhXzY2TVRiWGhkY1pzdUMtTjVvd0kxV0NsSm5WMVVJVkNSM1ZDQQ?oc=5",
-      "published": "2026-12-30T12:07:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Just nu: Renar kan skapa fara på väg 95",
-      "source": "Norran",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0dRcFRxel9WNWZCTHc5N1NiMENqM2kwcW13cG5OaHNhOWZ2bEUzQUxiT3Z6T3lNdVhGZ25hQ0dXa3hmdGpJQVh4RWdhZEEwd2ZGY2FVMk9mSThvTEc1TFlKRF8yMmQ4dkdfanJiZTJyVEhOVWhULS1hdkk3S2dzV2UtTHZjZjVwUVlrQjJsSm5wRHJXWk5nUGNjUlNGdVBkVk5lXw?oc=5",
-      "published": "2026-12-30T10:09:48Z"
-    },
-    {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Oljeprisen faller: Oslo Børs åpner opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlR2LWRPODB4ZVVEMGlwMkFUNWdMR1BHemE2Y0V3a3Z2Y05yOFdTb3ZqT2xBNml0YkJsMDlXbFViVnUyRGhPQUZKQUxzYTl5NnZJYWVaQk50TXI4cVlDYmNNczJvMElJNlM4MFdrRjVFZlh3Mmdud19XWkQtVG5STHZvc0FUYmRxa0VPc2Yxa3VPS2o2RkE?oc=5",
-      "published": "2026-12-30T08:04:24Z"
-    },
-    {
       "ticker": "KIT.OL",
       "name": "Kitron ASA",
       "title": "Peter Hermanrud",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlBOSmpiUkhQd25ULUMyc0FqbjhoNWNUaXVlTWJ1THBveFBla1RFdWNLSVJZTlJoeEhmT3NtWEFmUFlIcXowT3BRN2Q1NHdwbnBSOFp5a3BKMTRxQ0Rmb2lMbnRMQ2pBUnh5NDI0Q1lPbGJURU9Jc3dFb3dCWU5fZlJQSWVFRjlCd2pla1ZVOFY1eWNobmU4Zm9iajhHYmpYaEN2cg?oc=5",
       "published": "2026-12-30T01:49:55Z"
+    },
+    {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Live Endúr ASA (ENDUR/NOK) Technical Analysis",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vR2ZoT1RCLXByNlhfQkJEZlhrN0pvUm5qYkczMmpWR0Y4Q1AtLUxOWWkxNDgwWEtNS2FjVi1xMFlMRkNEclFhMjJzZG9sT1BheHV1VUFCdnAzRVZNTnBOUzREZDJfVFh0dzdPcEtRVGE?oc=5",
+      "published": "2026-12-29T12:15:41Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -344,14 +344,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVAtSTBfcFdJQjBEdVhvYk1Kd3M5aFBRSE5wNmllTkhqbFlxaWxKN2N6LWxVbHVFM0FvZWNDcHkwZzA0c2Q2NFVyVk1faDNkWEplX0FDenpvdVRfT0c5SzZ5dXlJT0EyUUZvRF9ReVEtZlRmNm9NTmFtS1BLajVxblpVSDR2dlE5cW9J?oc=5",
       "published": "2026-12-22T08:00:00Z"
-    },
-    {
-      "ticker": "4ZT0.SG",
-      "name": "Endur ASA",
-      "title": "👔 Detroit Executive & Management Roles with Multiple $120K+ Openings",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2xkUTBMeWJBRk1odVk2Z2NuUnU3emloOG8tUUdOMDVmLXVMOUFhZ2RlcjAyNUNJTVZPMjFYaVI3U3VmYmlvYzBZX2JCNzhySlROcjRKSXdPc1p6S2pwdldNbWFPVFBjX25ZNzd2RWFQS0xTM2N0Y0tfQVZLYXFyWGpRV2xpSnZZaHJOcncxcm0yTnZLZTYtS1lQRUpBVGxxZ3RMTWVmNWZ1STFpTGY3LU9vbzlwU21KdWRaQnJJQ2pBNGVLV0ZvWGI4dTlWZldT?oc=5",
-      "published": "2026-12-22T07:59:38Z"
     },
     {
       "ticker": "KMAR.OL",
