@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T10:44:21Z",
+  "updated": "2027-01-01T11:39:30Z",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Trumps nyårschock får kopparn att rusa – börsen hinner inte reagera",
+      "source": "Realtid",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSm9FR2pwU01BS19EcTBHLThsUWlfX25DQXhHRVIzeDVReEJ2dUFGUWNUSzJhYWxLUl9xTjg4V1lOd1BXQ052OUdCMXhWZFNzNzQtX0pnWGdVVTlrREhMTXVDeFFtMXF4TE5jeE9ibnBYU01ndGlvWXVSbXlXYmpWclJZZUU4WWJVT0thTkxwb1ZGaHdpbmlnUzY2Y2lLX192c0Ew?oc=5",
+      "published": "2027-01-01T11:00:30Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -32,14 +40,6 @@
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RKRTRwcVZYUVoyUjJuNjY2ZVRmVHVfU2s2UGhQOFNpV1FkMEJDei1iZW9jUkVjSzdWRDl0RkJydkNyVlNJMWJwUUp3QTh1YVh1ZVd3bHI5bE5TUFktZFAxYndmVmZwOXB6dmhhSnZISTBiX2JvMHY3N2pRTjhsTVZLNlNqeDgwYk1aVExLbTZTTzUwWTJQOXpGVEVQR00zcTZid05lMU1DMnVwYi1USUJrelBHYTRhOE5mNDVkU2NZR3BIYUhaNGk5RnFLaU11UTQzSnhoNA?oc=5",
       "published": "2027-01-01T06:30:00Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Trumps nyårschock får kopparn att rusa – börsen hinner inte reagera",
-      "source": "Realtid",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSm9FR2pwU01BS19EcTBHLThsUWlfX25DQXhHRVIzeDVReEJ2dUFGUWNUSzJhYWxLUl9xTjg4V1lOd1BXQ052OUdCMXhWZFNzNzQtX0pnWGdVVTlrREhMTXVDeFFtMXF4TE5jeE9ibnBYU01ndGlvWXVSbXlXYmpWclJZZUU4WWJVT0thTkxwb1ZGaHdpbmlnUzY2Y2lLX192c0Ew?oc=5",
-      "published": "2027-01-01T01:40:36Z"
     },
     {
       "ticker": "BOL.ST",
