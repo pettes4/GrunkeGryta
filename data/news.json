@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T22:31:21Z",
+  "updated": "2027-01-01T23:29:21Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Kuppet toppjobb: – En usannsynlig kul oppgave",
+      "source": "Bergensavisen",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajQwQVVyeGZyQjV5UlIxQkJBcnB1a18wZ240SVZ6a0JYYmJtQTBLRm5fN0RmZXhhcFpabk1ZZjdHV1ZaOFpueENPX1dWUGNBZW0xUGxRTHRUVVRiUzUySXQwRmJfMUJLV1BKOXdVa01HZE1iNVVPeFRnZXlOLU45OVBhSQ?oc=5",
+      "published": "2027-01-01T22:48:14Z"
+    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
@@ -140,7 +148,7 @@
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
-      "title": "Toppförvaltarens bästa case för 2027: \"Väldigt stor uppsida\"",
+      "title": "Toppförvaltarens bästa case för 2027: \"Då kommer marginalerna upp väsentligt\"\"",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
       "published": "2026-12-30T10:59:28Z"
@@ -464,14 +472,6 @@
       "source": "EiendomsWatch",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RnpiVHJTUXFkbi1Cc2lRWlUySlJvaUFiM0NiUTFGMXo4THdreGtrdFBmQlNLd1k4WGlrZ0xSZXl4Y1VkQlBPTWZ4TF9oT0F4MU9uSGs3MXNCQy0xbnAyQ1FMcjhvWUktcmc?oc=5",
       "published": "2026-12-21T07:28:35Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T08:00:00Z"
     }
   ],
   "errors": []
