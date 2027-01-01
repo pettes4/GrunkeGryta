@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T05:53:32Z",
+  "updated": "2027-01-01T07:01:30Z",
   "items": [
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Nordnets kunder økte aksjeeksponeringen i desember - Nvidia mest kjøpt og Frontline mest solgt",
+      "source": "Cision News",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RKRTRwcVZYUVoyUjJuNjY2ZVRmVHVfU2s2UGhQOFNpV1FkMEJDei1iZW9jUkVjSzdWRDl0RkJydkNyVlNJMWJwUUp3QTh1YVh1ZVd3bHI5bE5TUFktZFAxYndmVmZwOXB6dmhhSnZISTBiX2JvMHY3N2pRTjhsTVZLNlNqeDgwYk1aVExLbTZTTzUwWTJQOXpGVEVQR00zcTZid05lMU1DMnVwYi1USUJrelBHYTRhOE5mNDVkU2NZR3BIYUhaNGk5RnFLaU11UTQzSnhoNA?oc=5",
+      "published": "2027-01-01T06:30:00Z"
+    },
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
@@ -120,6 +128,14 @@
       "source": "Sydnärkenytt",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1psNjJSaTdPajlnRnFfbDlIaEh3aU00OTN0d20zNXU2T3hLc3Qtb3NUUmdWUC11UUEwT21mZG03VnFYRVhSbkhtT3JfNmNDdVZhdS1RWDYtTGNGZGxpeVRoN0VaMzliQjc1Vzd4MWFjWkhlMlpHM2dka1Q1R0w2TjhyTFA4dUN6a3B5V294bTcxZUlVUzFF?oc=5",
       "published": "2026-12-31T11:45:54Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUdqYXk0YzhTNW5wMmw2NmlVaE5kUmkzQXZ0YlpFTE83Q0tNLV9uWGwyWFRIUk9NUlFLVG9rZXFHcm1uSmhsVUpmald1Wkx5TWZMZTlDVTlnc0pMZFRFWDhmU0FMMVl5TF9KQy1wUF9LNzNsU2xMeEx5ZVNqczVqaXg1MXpJNDU2SXc1RW9RSjNLZzZNTEROUDBHQVJhYUIwYzJYbDYxTG1Odw?oc=5",
+      "published": "2026-12-31T10:53:44Z"
     },
     {
       "ticker": "BOL.ST",
@@ -306,14 +322,6 @@
       "published": "2026-12-24T08:58:01Z"
     },
     {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank ASA",
-      "title": "Aksjedesk | Bank of America kursmål 2026/2027: 30% oppside – anbefaling og aksj...",
-      "source": "TradeDesk.dk",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSzRQM2E1ZFItZWlGcFIzQ1dVMk11aFdrQllRR1NyNXF4QkNQandycmpNM25NRnE4SXNUS1FKWUtRSWJZQUVHRklVbHNnUQ?oc=5",
-      "published": "2026-12-24T08:00:00Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
@@ -426,14 +434,6 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Ny start for Skaparhuset: – Vi håpar å få med oss den gode sjela",
-      "source": "Vikebladet.no",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWNhYlpKTUV4X2ZYTmdTQlU5OGpwR2JZYVhuMGs4cE1rVEVsWXYxcFcwQldWV1J5a3dBeU5ZZ0xMSEt5SGlFWWZkMEFMOG5XVUk3emdOdVpoUEpOa2ktNkZDaFY1MmgxUVhRa2J3OGZZT1RTSmluU2Jtb29jQVhDSTBjbWlRbXh4dldaV3VmcHBoNjVLdjhqZEdVZTRwZGZ1SXVkVnNta1RBd3c?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank ASA",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -447,6 +447,14 @@
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
+      "published": "2026-12-20T08:00:00Z"
+    },
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank ASA",
+      "title": "Låsesmed vil slå boligprosjekt konkurs",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T08:00:00Z"
     },
     {
@@ -474,5 +482,7 @@
       "published": "2026-12-18T08:00:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "ASML: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
+  ]
 }
