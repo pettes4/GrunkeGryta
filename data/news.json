@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:08:58Z",
+  "updated": "2027-01-01T09:45:24Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -242,6 +242,14 @@
       "published": "2026-12-25T09:47:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
+      "published": "2026-12-25T09:41:50Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kapital-porteføljen suser oppover på vei ut av 2026",
@@ -328,14 +336,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZHlSZVJvTEV4ekhCNXNneXZ0RnNiazV5bTdYcUxtRFRNVlJ5OWVNV1lfVG9BRWZSLW1Mbm5vVWxTaDJXYThZMjM0dmJQVkVEQlJhdmtpZ1dmakowc0tKS2NaQ0NvUEo1ZlhMT1c1dzEtNHhXY19QRVlUNjQxNmNRbUZsQk5rZTFiT05WNnVQMzdsbV9ZTWc?oc=5",
       "published": "2026-12-22T12:14:28Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Milliardkjøp kan halvere Okeas utbyttekapasitet",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
-      "published": "2026-12-22T08:53:17Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -448,14 +448,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWhPM2N0U1F0RFdzTVV6ak5GRXpqeTFwNUtWbV9qTE5XVUpEdkhmVU9LMU41emFjVjFRRkJ5VzhxRjBBU2VIbXltcHlPN1VwWll2dFlxYnVJOXlUSVhMN0ZMOEszWlIzQzdVYXppVHZMN3ItM292Sk1oV0hreUZZQ29KXzgyUQ?oc=5",
       "published": "2026-12-18T12:33:22Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Sleep Cycles nya VD köper aktier för 3 miljoner",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVVwMF9GZ1dldnRJaGprQXQ2UTE1bXNLdVhlTFpYallvd0lMNUt4dWJPa3E0SGhHcEFjdlI5M3RJRy01bEY2Q1F1b2NGTXVyWV9vY2l2Mzh2SkIyT042YmRYS3hwci03TU1VZXBiXzJEcTYxMHBKMWJfT3FyRlZLNHZOOFZFZHlUQ1g5UA?oc=5",
-      "published": "2026-12-18T09:16:18Z"
     }
   ],
   "errors": []
