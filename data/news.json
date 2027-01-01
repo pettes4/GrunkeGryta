@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:40:06Z",
+  "updated": "2027-01-01T19:40:17Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -82,14 +82,6 @@
       "published": "2026-12-30T18:18:09Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "HIKP-inflationen i Portugal +3,1 procent i årstakt i december (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9STEtPZW9rMjlCT05id3B0c19TWHczWkVfdFljS2ZnVjg4U0JxTjFCd2RfdnNkNGNQWEluVktJZ2dZVVJOQUFhYnBUUHNaeE1qVG9JRjh3WkVzVDgxTnJF?oc=5",
-      "published": "2026-12-30T16:39:18Z"
-    },
-    {
       "ticker": "NAS.OL",
       "name": "Norwegian Air Shuttle",
       "title": "Harald Espedal | Aksjebeholdning og transaksjoner",
@@ -104,6 +96,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRDd5Z0xlWmdRbzlaYzNkeFBORl9EdnBtSElLeHh2N2VpUkpQd1c1ZGx5d2d0UDZsdlZDSG1jNHV6RDUtaGxiSkZQTVc1YnFyRGE3MGNyeC0zNk5xcEMtXzl5MlVYSzVxUEluLUpQc2gxUTJOSDZLLUtUY01TeGladGtJeS1HeGRIeUZFWg?oc=5",
       "published": "2026-12-30T13:53:06Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Cybersäkerhetsaktier stiger i förhandeln i USA (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTWx0ekUySWE1UWNTVW5qNjFNUFdFZUZRZW0xNGZZN3dQVTQ0VDh1dzlOZ1g1cEdxSVBKUC02TXJpUDhRd1NBTkZzNUxZSDhRVE1IbGRuQ0wwODFqdFVZ?oc=5",
+      "published": "2026-12-30T12:56:31Z"
     },
     {
       "ticker": "VAR.OL",
@@ -210,6 +210,14 @@
       "published": "2026-12-29T08:41:29Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Meren inför automatiskt aktieåterköpsprogram (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OME53LVlqU1h4V2ZHUWlOTlBpS00xUlVneDB4OEpoSy04ZzhSU3h3RDF1aDhVN0NVdTF0OXZwYkc5VFJjUUlXTDJqRmp5SVJUMjVqdHp2YUdOcktPMjE0?oc=5",
+      "published": "2026-12-29T05:31:18Z"
+    },
+    {
       "ticker": "VAR.OL",
       "name": "Vår Energi",
       "title": "Næringsliv, Ledere | Inger Eriksen fra Alta gir seg som Goliat-sjef: – Ingen dramatikk",
@@ -224,6 +232,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXk4TGs1NVU4RHFDRWFrbElKWUFWcFVaZ2JwM1QtZkZnenlULWlfeXVLcjRoaUFRQ3pxY2RIa0FYajIwaEpZeVg3ZTgwTk5hQUdyY3pfX1FLUUJQUnhkLWVrSjVCNFQtUS11SmYxZUdtSWxHdzVIQ2h1UmZKd2VkU2JPaWpTYnk4Mk5aS0NyMEJBZ3Q0S3hIXw?oc=5",
       "published": "2026-12-28T09:01:15Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Globala handeln ökade i månadstakt i oktober (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95S3NfTGhxTlRZVnJWYXlFTW9XOTdKMHpDSndTOF9hSk9OemRBZFpKX3AyRzE2TWQ3dER4cDdxNEhrZ3djNTBEcC1iQ2pVbEF1THNnMnI3bnRkMFpYUkFF?oc=5",
+      "published": "2026-12-28T05:41:13Z"
     },
     {
       "ticker": "PARB.OL",

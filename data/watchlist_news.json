@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T18:40:21Z",
+  "updated": "2027-01-01T19:40:32Z",
   "items": [
+    {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Vil søke støtte - ett prosjekt står og faller på pengene",
+      "source": "agderposten.no",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVlaLTlXd1V6ZTZMQUNkQWl5NFlmXzdXa190Y0kxajc5ZnAzb0NXOEtsSWhZQUVaeF9hVHhobXNsT25Rd056Und0WkhoVks5cHJ0MnlHek16R2JXcnd5VXJTMWV0Unc3WWxudmQtM0ZyZ2dwZXM3TFF6MGpkbV9ZMkhtelFuZ0ZscjNueUtHMWN2VlpwZk5iUnZJSmF3TDhIbGpNd05vc2RQZw?oc=5",
+      "published": "2027-01-01T19:10:38Z"
+    },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
@@ -84,6 +92,14 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
+      "title": "ENDRA Life Sciences amends merger agreement, extends deadline to March 2027",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVG0zVy02NERCUUdqb2JEbmswVG1YUnpjbEhFcGhhYVBpVXRIZnNqZDBaSVl2Yjl2cjgzaUJtWVZNV3lFSkZ0S2ROQWdXd1F4SnVuVXlHUXlVWnpLaTc2Ny0zWjhid3lGQlRIb3dkaFJoMFcwMVVPRmlqblBsb1NCSDk0UlhNaVlOMFlBcGlDckpVMzBsV1lNYS1XWGVFbGN0QXc5R0FqTGJJWVBDOVpNcU11dmZDRTFBWmcxenhITVZ1aTFEUy1GR3NNTlZ2MkU?oc=5",
+      "published": "2026-12-31T23:11:41Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
       "title": "ASP Isotopes updates merger agreement with Endra Life Sciences, extends deadline",
       "source": "Investing.com",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3VJdzZyT1pGODdsR2ZCZU5fOFA1UkVheHc1TDVtdU5VM1pEMURfaTliVzBNcE50Mlc1cDdCWUtNd2pzTllSYVVyZHExRDF1R1lwczA3UURsYTlsVFlaVnhTdkM3YktDVFphZEtGNDNFeDBhVmJ3Qk92dEVBNktYYzJUQjFlQ19YdU5xSGg4X0FHX0lEOFAtaDNSOTU3V2Rsd0JCb19JWGxCYUg1NlBXMmJFMjJzcnhTQ3FqVWxYTC1ObnpsUnRNZWdXM1dMaTlN?oc=5",
@@ -136,6 +152,14 @@
       "source": "Svenska Dagbladet",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0ZQU3dQRE1vSFRQb3ZFREdmQzhHVnFZSzlfZzVVekZaaWxYSFpndzBPNTVaMzR0bFU2RXVvX1U3RHVqaEItcHAyLVRiUEJxYWpXRV9DbHljZ3NiWUJwZXBSMDJxLXh1NnM0aGFEeXhHTmppSWpnNmNMNEF5Y0VhUUdCNC1SazdZU09QUFpYOXBWdXA5V01LZE5qZk5GdTJpdlV5Z1QyaFVGTXZEWDJPTFhn?oc=5",
       "published": "2026-12-31T18:55:32Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASML) Stock Price Today, Chart & Market Cap 2026",
+      "source": "KuCoin",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LdFJ1UVVTaDRINnR0eU41WDdIUV94VWlsVXFBWWxIZkxLUlBHLVJ2QjBRV1VYUkJVeGxLcnJLc0xVM296aTlkd0hB?oc=5",
+      "published": "2026-12-31T17:51:54Z"
     },
     {
       "ticker": "ASML",
@@ -200,14 +224,6 @@
       "source": "Dagens PS",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdm50QWE3NS1uOThza0U2RGNVQzB5b3M0enRUd2xucV9NbEU3Wnl4cXY5cmxhOWpyQXY5ckxtcHFvaElOMnJmcmhuamRhZl9yU1ctckNuS2I4eHpZWHJMOE85bVNqRlpUcnpXUk5JeEEwSFB0UUxEMDR1c21XUmd6YnRhZDd2amtiNHUwd0FuSEVGc2RnVDMxYg?oc=5",
       "published": "2026-12-31T10:41:18Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcVZGZVgyQ0NjSC00Vk5XNF8wT2w1ZzRCcHM5Yllfa3ZNZEc2eGxJQU5YTGxHaEJseFc0LXh0Z3lTMUZOVHM3UkZ3MmV3QmNOX2hiLV9MMURyNW1peWhUcnZ5clZHa1ZjT0tqcmV3RlVFSjJTVWZSNEIwTVFocXRob2daeFF4VjNXQzZmVzNQeVBXUmdrTVBYeVZkaUdFWXJZcWJRYWRnSm1qN3Z6M2lhYk1TY2xkVnU5SEkwSUZ0cHdtSDMyaVlPbnNzR3Z1MkRRNFE0R3JqVWFFSHhZUjJndElQUmRHLW5mVlAtQ2RiM0V5UQ?oc=5",
-      "published": "2026-12-31T09:41:17Z"
     },
     {
       "ticker": "BOL.ST",
@@ -440,14 +456,6 @@
       "source": "FINANSWATCH.no",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yQ2VnWHBIQldMNXdpRl9GRGs5dFlWbzRwZ3UzQWRwR1BCS1JJNHlQVGI0czR2TnVFLWpZcS1VUWE5ZFlub2w1X0VyRUpEbEtiT0JSOHlSTkdvLWV2djFqWDhJNTRGQQ?oc=5",
       "published": "2026-12-21T14:14:58Z"
-    },
-    {
-      "ticker": "KIT.OL",
-      "name": "Kitron ASA",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
-      "published": "2026-12-21T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
