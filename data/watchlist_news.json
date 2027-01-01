@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T23:30:39Z",
+  "updated": "2027-01-01T00:50:17Z",
   "items": [
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX19KNDVISWtFNF85Qi1JcHlLc1BNV004QXhPbWR2TTA4UjJWNzFBejN2SHRKY2YtVEwyWlhOYTExeXBSUkdPRjJjMGtwbHZld1RKTWxaeEtNUUFKaTU1dU5keWt6RnRjc3VPTUoxU09PUEsybHcySjAtRXRZRjAxdmpTYlRlSFVjUnRpSVJyTWU2Wi13eXQxWWU0aTNGb01KZjRsenNYb0NLRVRNQ2tKT0pUNk93NHhKT1FkaDVDbE9EUQ?oc=5",
+      "published": "2027-01-01T00:18:09Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Nvidia och SpaceX blev småspararnas mest köpta aktier 2026",
+      "source": "Finanstid",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjZGR2UwVFFfZFotTnEtS2FaekQtOUpMNzU5LWhoaVNVdHJGZTZhZWZnc0pNdUQwdm1qNUlIQTltaEhNdGotYWtvZXBpVXJJajE1Y2k4N254RWo4cnFrTThEWEN1VjA2R3ZteGJyUUJTeHRTNXB2eUYtTm1wbl85bFZ5R1FKZw?oc=5",
+      "published": "2027-01-01T00:11:15Z"
+    },
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
@@ -74,14 +90,6 @@
       "published": "2026-12-31T13:00:05Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Nvidia och SpaceX blev småspararnas mest köpta aktier 2026",
-      "source": "Finanstid",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjZGR2UwVFFfZFotTnEtS2FaekQtOUpMNzU5LWhoaVNVdHJGZTZhZWZnc0pNdUQwdm1qNUlIQTltaEhNdGotYWtvZXBpVXJJajE1Y2k4N254RWo4cnFrTThEWEN1VjA2R3ZteGJyUUJTeHRTNXB2eUYtTm1wbl85bFZ5R1FKZw?oc=5",
-      "published": "2026-12-31T12:17:37Z"
-    },
-    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "Årets verste aksjer: Smell for Fredriksen, Stordalen, Blystad og Lorentsen",
@@ -90,12 +98,28 @@
       "published": "2026-12-31T11:57:49Z"
     },
     {
+      "ticker": "4ZT0.SG",
+      "name": "Endur ASA",
+      "title": "Onwards and Sideways: ‘I love that hinterland between the serious and the mocking’",
+      "source": "Yorkshire Post",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQdDFkcVVKZDhqSmJxUVFGQnVQeTdTRV9tY1NTYWZ6S01hYmhudmw0YTBJNEtwUXB5SGwyME95SVpmN3c5RFppTmZNY0hOZ0lnSDFzX3FPS05QQU1tczV0M1hTY1d5bFc4VENVYVVJVU5KSFZDOUxGVDZxRE1XYktkaEw0azIwbmVjZzl2bjROTEJvNm1MdGNqLThjTHVjTDhpdjlpRTFUNTR0blFKWE5vYjNBNGFBNmtQREhJX3BiQXhfOHBOZ2FpT0hmMmlDblJ6ck83U1g0LW5sdjVjZ2ZTakgxUGNCTENYS3NVeUk1VV9Lc2dWLTlLLXE5d3B5cFBVdnRyYUplWnFQMFppYWVZUG9aRDhsSWpLM1VDZnZuMmxHbmhvWlpwNGI1MGF6OThOWFA2RzlIUmctQmc5VjM2LV9fcGVYV3BY?oc=5",
+      "published": "2026-12-31T11:50:00Z"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Vädret stoppar inte Zinkgruvans promenadgäng",
       "source": "Sydnärkenytt",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1psNjJSaTdPajlnRnFfbDlIaEh3aU00OTN0d20zNXU2T3hLc3Qtb3NUUmdWUC11UUEwT21mZG03VnFYRVhSbkhtT3JfNmNDdVZhdS1RWDYtTGNGZGxpeVRoN0VaMzliQjc1Vzd4MWFjWkhlMlpHM2dka1Q1R0w2TjhyTFA4dUN6a3B5V294bTcxZUlVUzFF?oc=5",
       "published": "2026-12-31T11:45:54Z"
+    },
+    {
+      "ticker": "SALME.OL",
+      "name": "Salmon Evolution ASA",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUdqYXk0YzhTNW5wMmw2NmlVaE5kUmkzQXZ0YlpFTE83Q0tNLV9uWGwyWFRIUk9NUlFLVG9rZXFHcm1uSmhsVUpmald1Wkx5TWZMZTlDVTlnc0pMZFRFWDhmU0FMMVl5TF9KQy1wUF9LNzNsU2xMeEx5ZVNqczVqaXg1MXpJNDU2SXc1RW9RSjNLZzZNTEROUDBHQVJhYUIwYzJYbDYxTG1Odw?oc=5",
+      "published": "2026-12-31T10:53:44Z"
     },
     {
       "ticker": "BOL.ST",
@@ -280,14 +304,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZl9UYzdQVXRqRjhCcS1Zb1prNEwybHZzSlNraExIUkZJYnlTbHhhR1ktSlE5TjRxRGRjWXRNYUVnMU9JRU5uV2hxNjBCNlRqRVdvNWdxYTVEQ2xjSUFlcFBwSFBGMkhKSzNoZmdZVDlmVTR5R3pfZ2MtcEJ4MVZSMTF1RVF6N3EtTUxZS1hNSUtGeDZi?oc=5",
       "published": "2026-12-26T15:52:45Z"
-    },
-    {
-      "ticker": "DDRIL.OL",
-      "name": "Dolphin Drilling AS",
-      "title": "Borgland Dolphin commences contract with Repsol – both owned rigs now on long-term contracts",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOG96Z0NSU1VOM3FuSE5FSER3YWhiWTNzN1hhWXhtVnIwTzhDWm9sV3QzaUNPSXBnZ3MzcHhSTTV6MURiSDYtM041bVp1anBvOHpPalFRRzNjeHo3cVg3cFFYZVhRTFUwNUpIVFh4dnZ4Y3hTblROMkc1Zkp0c3lkYXpjN25fTHFRRVBjMUJBNEE1NEdzQTdQaWlYMml1N0xFanZseG5oZXhUWlIycXI1N0daRmlMNXZ1Z1hXYmhsRkJPanlkR2prNDNWODVSbWo1ZExRTkV6Wl9sY1RkQWthWEJvbEUwaEs4TnFkZ25kdFlrczkzV1k5dklRYzlCM3RQTU85QWtvUnFUY0FS?oc=5",
-      "published": "2026-12-26T13:32:00Z"
     },
     {
       "ticker": "KMAR.OL",
