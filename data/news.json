@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:47:08Z",
+  "updated": "2027-01-01T13:52:58Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -143,7 +143,7 @@
       "title": "Advarer mot oljeveddemål: –⁠ En farlig trade",
       "source": "E24",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLV9tNXU4cER1NXpGVE5yUHZ1MmdnRExGekx2TmpEWUx0WHVBV1U3ZGxUc2M0Z0FqR0lxLTEzOGc2VGFiNFU0OW8yUTk4OEg4UlZQS09WQmlJTjlRRHBHSGhoRDhPSTZ2bGlWU0I4U2pXYUFIWXF6SjR5dkxGT2lRdUlEeEpUWUNZ?oc=5",
-      "published": "2026-12-29T16:54:19Z"
+      "published": "2026-12-29T17:06:32Z"
     },
     {
       "ticker": "STRO.OL",
@@ -448,17 +448,7 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T08:00:00Z"
-    },
-    {
-      "ticker": "NELLY.ST",
-      "name": "Nelly Group",
-      "title": "Skanska får försvarsorder för 590 miljoner",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWhPM2N0U1F0RFdzTVV6ak5GRXpqeTFwNUtWbV9qTE5XVUpEdkhmVU9LMU41emFjVjFRRkJ5VzhxRjBBU2VIbXltcHlPN1VwWll2dFlxYnVJOXlUSVhMN0ZMOEszWlIzQzdVYXppVHZMN3ItM292Sk1oV0hreUZZQ29KXzgyUQ?oc=5",
-      "published": "2026-12-18T12:33:22Z"
     }
   ],
-  "errors": [
-    "NELLY.ST: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
