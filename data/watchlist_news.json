@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01T00:50:17Z",
+  "updated": "2027-01-01T01:59:44Z",
   "items": [
     {
-      "ticker": "NDRA",
-      "name": "ENDRA Life Sciences Inc.",
-      "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX19KNDVISWtFNF85Qi1JcHlLc1BNV004QXhPbWR2TTA4UjJWNzFBejN2SHRKY2YtVEwyWlhOYTExeXBSUkdPRjJjMGtwbHZld1RKTWxaeEtNUUFKaTU1dU5keWt6RnRjc3VPTUoxU09PUEsybHcySjAtRXRZRjAxdmpTYlRlSFVjUnRpSVJyTWU2Wi13eXQxWWU0aTNGb01KZjRsenNYb0NLRVRNQ2tKT0pUNk93NHhKT1FkaDVDbE9EUQ?oc=5",
-      "published": "2027-01-01T00:18:09Z"
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Trumps nyårschock får kopparn att rusa – börsen hinner inte reagera",
+      "source": "Realtid",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSm9FR2pwU01BS19EcTBHLThsUWlfX25DQXhHRVIzeDVReEJ2dUFGUWNUSzJhYWxLUl9xTjg4V1lOd1BXQ052OUdCMXhWZFNzNzQtX0pnWGdVVTlrREhMTXVDeFFtMXF4TE5jeE9ibnBYU01ndGlvWXVSbXlXYmpWclJZZUU4WWJVT0thTkxwb1ZGaHdpbmlnUzY2Y2lLX192c0Ew?oc=5",
+      "published": "2027-01-01T01:40:36Z"
     },
     {
       "ticker": "BOL.ST",
@@ -15,7 +15,15 @@
       "title": "Nvidia och SpaceX blev småspararnas mest köpta aktier 2026",
       "source": "Finanstid",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjZGR2UwVFFfZFotTnEtS2FaekQtOUpMNzU5LWhoaVNVdHJGZTZhZWZnc0pNdUQwdm1qNUlIQTltaEhNdGotYWtvZXBpVXJJajE1Y2k4N254RWo4cnFrTThEWEN1VjA2R3ZteGJyUUJTeHRTNXB2eUYtTm1wbl85bFZ5R1FKZw?oc=5",
-      "published": "2027-01-01T00:11:15Z"
+      "published": "2027-01-01T00:56:15Z"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX19KNDVISWtFNF85Qi1JcHlLc1BNV004QXhPbWR2TTA4UjJWNzFBejN2SHRKY2YtVEwyWlhOYTExeXBSUkdPRjJjMGtwbHZld1RKTWxaeEtNUUFKaTU1dU5keWt6RnRjc3VPTUoxU09PUEsybHcySjAtRXRZRjAxdmpTYlRlSFVjUnRpSVJyTWU2Wi13eXQxWWU0aTNGb01KZjRsenNYb0NLRVRNQ2tKT0pUNk93NHhKT1FkaDVDbE9EUQ?oc=5",
+      "published": "2027-01-01T00:18:09Z"
     },
     {
       "ticker": "NDRA",
@@ -114,14 +122,6 @@
       "published": "2026-12-31T11:45:54Z"
     },
     {
-      "ticker": "SALME.OL",
-      "name": "Salmon Evolution ASA",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUdqYXk0YzhTNW5wMmw2NmlVaE5kUmkzQXZ0YlpFTE83Q0tNLV9uWGwyWFRIUk9NUlFLVG9rZXFHcm1uSmhsVUpmald1Wkx5TWZMZTlDVTlnc0pMZFRFWDhmU0FMMVl5TF9KQy1wUF9LNzNsU2xMeEx5ZVNqczVqaXg1MXpJNDU2SXc1RW9RSjNLZzZNTEROUDBHQVJhYUIwYzJYbDYxTG1Odw?oc=5",
-      "published": "2026-12-31T10:53:44Z"
-    },
-    {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
       "title": "Satsade på kopparras – då kom Trumps bakhåll på nyårsafton",
@@ -136,14 +136,6 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcVZGZVgyQ0NjSC00Vk5XNF8wT2w1ZzRCcHM5Yllfa3ZNZEc2eGxJQU5YTGxHaEJseFc0LXh0Z3lTMUZOVHM3UkZ3MmV3QmNOX2hiLV9MMURyNW1peWhUcnZ5clZHa1ZjT0tqcmV3RlVFSjJTVWZSNEIwTVFocXRob2daeFF4VjNXQzZmVzNQeVBXUmdrTVBYeVZkaUdFWXJZcWJRYWRnSm1qN3Z6M2lhYk1TY2xkVnU5SEkwSUZ0cHdtSDMyaVlPbnNzR3Z1MkRRNFE0R3JqVWFFSHhZUjJndElQUmRHLW5mVlAtQ2RiM0V5UQ?oc=5",
       "published": "2026-12-31T09:41:17Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Trumps nyårschock får kopparn att rusa – börsen hinner inte reagera",
-      "source": "Realtid",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSm9FR2pwU01BS19EcTBHLThsUWlfX25DQXhHRVIzeDVReEJ2dUFGUWNUSzJhYWxLUl9xTjg4V1lOd1BXQ052OUdCMXhWZFNzNzQtX0pnWGdVVTlrREhMTXVDeFFtMXF4TE5jeE9ibnBYU01ndGlvWXVSbXlXYmpWclJZZUU4WWJVT0thTkxwb1ZGaHdpbmlnUzY2Y2lLX192c0Ew?oc=5",
-      "published": "2026-12-31T08:09:25Z"
     },
     {
       "ticker": "BOL.ST",
@@ -188,6 +180,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Breaks Below $1379.04 Support",
+      "source": "Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLXVNTEF1RkN3ZzkzendVRnR6WEQ3Z0xORi1PXzRCTWN6WHRCZ3JBeFRXdEhUejl1eEFEQkRtTDhKQU1YV3dLS2Z4VmlnZF9LNFJTQ3h2ZnNITkxYT2lzVTFRT2h5dXREUlpIbDJFRXNORGd2UFNjcFBoLW1UbmN6aWc3Y29NajZJaFV0ZXB4Tzk2dXQ5MkpFNDM2djhWU1RSdXhBVkxaa2Rza2ZhMlQ0MlVSUlNpM0E4YnRvNEktYXk3R2ZuQV84?oc=5",
+      "published": "2026-12-30T20:54:02Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQ3ZsaVAyMkJ6bUdwZnRPWi1XTjVzNmFicmhWRktqd05nSDdwSmM3dVFCb0dNbGlFT2U5LTlyYkJXaXQtOUMwRFcySjUyRlhqT0wyY0hWS2d1Q2czWm95aGhZVUhhZjlNQU13dTk2c1lyeEIwV2ZvQmN1QVpzakxFdW5feGhIa0FDczhuVzhmNEp4Ny13bUJXU191ZTNPcXZGU2VWNmlTNVJXd29yTEhTdXBoRGthYUNZeGMyWHBDTkh1WHp2LWE2WlQwbmh3bHFReW1pcUVnQ0MtYmFwR1Fhc3YyME5GbXNnZWdqVVhObFFfbnB0ei1VbFRJeVM1anI4c0lF?oc=5",
@@ -208,14 +208,6 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmMxNV8wa2ozalZSeVBfMVZZWmpVQ3ZnQWR5eUc5U3hwakpvdjFQQ1BDVldsbTd4YW94VWd4NTJPZmhINjV1R0x3MWk1cnVtR2U0cXNyUGdVOUMweDhzZjhOR0E2T1g5MHhqN2tDM3l4S3ptVERXSWhQSXpzbllveF9aT3ZEU3RvdGlpZEJzYUhsdw?oc=5",
       "published": "2026-12-30T18:07:55Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Stock Quote Price and Forecast",
-      "source": "CNN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qNThlRFUxU1lXM3hiUTdwc0M5T2t0cElFUkR1YTktNzFJMWRsNGhnMTNpYzJWZ19YS1J4aXJXUmkzNW5BSGRYTlhaVDZKY1o4?oc=5",
-      "published": "2026-12-30T16:30:09Z"
     },
     {
       "ticker": "BOL.ST",
@@ -354,12 +346,28 @@
       "published": "2026-12-23T15:45:00Z"
     },
     {
+      "ticker": "KIT.OL",
+      "name": "Kitron ASA",
+      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
+      "published": "2026-12-23T11:03:25Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
+      "published": "2026-12-23T11:03:25Z"
+    },
+    {
       "ticker": "AHTS.OL",
       "name": "AHTS Group Ltd.",
       "title": "Robert Næss varslet kollaps og fikk rett: – Noen kan ha tjent flere hundre millioner",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZnRtazlqUC1lQldNNURhaWZINmUxOTh3RGpnSXdEdFVsb3Y5WFBFSkhPbFNBLTRhRDNFY2h1Y3BlNlBtTVdWX0tZMkxvbE00N0VoT3FLTWNsWVVfU3c1dzhyWU9DMDZqYkNsT2trS19FdV9hbjRGQUllRDNwQmpSdU92anN5R3RvNXNpYWxmaFNHMW9LSHVCcGpORDZxeVFNbDZvb09BdkNYTVUzdzk5R0l6Z2VkUy10Sjg1b25yUUh2UThWekdYOTh0NU5Tc1FjMkE?oc=5",
-      "published": "2026-12-23T13:53:20Z"
+      "published": "2026-12-23T08:00:00Z"
     },
     {
       "ticker": "AMBEA.ST",
@@ -423,14 +431,6 @@
       "title": "Den nye eieren har akkurat signert papirene. Se hva boligen kostet.",
       "source": "mn24.no",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkxkNExtTG9hblJZZHhBZUgxRl9xYVFQUVNpSXdqcndNcFVyUFotc2UzdWcwb2dLdmx5Z01ILU9fSVFKZHpObFJOeE4tV21ZRXRPTnUxOGFfM3VDRWtmWHRkWE1mRXRvc0R5LTdOM1UzVERVc3FTbWRtaFBRSmZ2Vm11Zi13MzdoLWVnb2o5N1NzYVViQThoRXZ2cDg5el9NQXhMc0dmRXVZR28?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Børsen fester, men Norge bremser – sjefen på Oslo Børs er bekymret (+)",
-      "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnQxcm1BTWVsN0l4TzJBTTJOWS11Nm9oSzJyak9CTHk5U2lOcm1QNmVhUHQzYjVDSTZiYUZvZzVnZ3JOUjFHOGZCSXVCcDQ5T2JiRzZzNUhpdlVSYW9ZWFVCQ2diRnMwb0haYzdrb1JRdnEzMXRLS0Z1WTBRWkoyMTJfRUkxZmVmQU43eWtNZElNNlFNdi1FQlRaczk3TUE?oc=5",
       "published": "2026-12-21T08:00:00Z"
     },
     {
