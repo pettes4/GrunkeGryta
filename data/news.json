@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T19:40:17Z",
+  "updated": "2027-01-01T20:32:31Z",
   "items": [
+    {
+      "ticker": "PARB.OL",
+      "name": "Pareto Bank",
+      "title": "Øystein Moan flyttet Visma-milliardene til livrente i Liechtenstein: Nå sparer han over 2 mrd. i skatt",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWVZPSUMxMm04eS1RZ3E4LUlINnFiZnpucy1QeS1DemxBTm5BeWVVRHd5eXhnRHI5eVhUOWZwR1BUNWJjN19aR2hPVG45VkFTZUZIQWQ3eEFES1ZwRGpVbC1rckEzWllLSjFDVlFnSjJvWmNQbEpPZ2RGYWY0bWw5UXU3Q1ZuUHlJdmE2SzFpX241aUR0NmNfZ3g1cTZXWlBVZlgwVW10WFYtQ2tWQl84WHZSUmozUXQ3SWJQRUVnN09NNmV5YWk2X1cyYW55OXZnZDRmYlp2a3pJbVlxaDJadEQ5ekI4djJrRzB1NlNNRQ?oc=5",
+      "published": "2027-01-01T20:00:04Z"
+    },
     {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
@@ -32,14 +40,6 @@
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RKRTRwcVZYUVoyUjJuNjY2ZVRmVHVfU2s2UGhQOFNpV1FkMEJDei1iZW9jUkVjSzdWRDl0RkJydkNyVlNJMWJwUUp3QTh1YVh1ZVd3bHI5bE5TUFktZFAxYndmVmZwOXB6dmhhSnZISTBiX2JvMHY3N2pRTjhsTVZLNlNqeDgwYk1aVExLbTZTTzUwWTJQOXpGVEVQR00zcTZid05lMU1DMnVwYi1USUJrelBHYTRhOE5mNDVkU2NZR3BIYUhaNGk5RnFLaU11UTQzSnhoNA?oc=5",
       "published": "2027-01-01T06:30:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWJEREN2enRQeXdrNHZOV29BX0lLclotUWh6aVlhbHo5STNPdU5TaFRRUUI5TkNMWXNhMDJhbWE0ZTV0U0h2bFBKYWlGc2wtR3p1dU5nZV8yei1pQnBNbVVYTDk4UmRxLWJMS0lpSGlGMFRXaWo0Z1VEQzVXMHBqTmZUemxxQmcwanZrQVVmOE1xS1djNVRza1lMSmFjS3FFcG8yZVV5cVNRSlk?oc=5",
-      "published": "2027-01-01T03:19:39Z"
     },
     {
       "ticker": "KMAR.OL",
@@ -132,7 +132,7 @@
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
-      "title": "Toppförvaltarens bästa case 2027: \"Väldigt stor uppsida\"",
+      "title": "Toppförvaltarens bästa case för 2027: \"Väldigt stor uppsida\"",
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXJRSkdaQm84NDJuMHh1YjVHTmk3eHVCc0xhY2lYU19KX0owTjRqWlQ5Nm9GbERIRjJDWU1wVGNpdENSZm1xNFB4TWh4T0FIb0p4bWVGR1dfTmFQbFVQTC0wTzdONDVjenpTTG81blRycXEtNWE1UG1wRG9MNzBybGlSMk00VHR0UnBzZ0IyWWN1RzN0Z0tveG1TbjZGQjJLZm1KRHpwWEpEVmxBUG1kYQ?oc=5",
       "published": "2026-12-30T10:59:28Z"
@@ -226,20 +226,20 @@
       "published": "2026-12-28T16:58:07Z"
     },
     {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Micropos Medicals vd köper aktier för nära 100 000 kronor (FinWire Smallcap)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42ZjRWencwdmRoWWNjbmZQcVdLdGlhMzYwSFRfSFFraVgwTFNxbkVmSkM5eG1fYTRmYVM2VU1ydzlXVGdSMmVzZWhfMDlQMk1EMGg5NW5paEZTc3doZXJF?oc=5",
+      "published": "2026-12-28T10:56:13Z"
+    },
+    {
       "ticker": "SCATC.OL",
       "name": "Scatec",
       "title": "Disse aksjene dumpet investorene i 2026",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXk4TGs1NVU4RHFDRWFrbElKWUFWcFVaZ2JwM1QtZkZnenlULWlfeXVLcjRoaUFRQ3pxY2RIa0FYajIwaEpZeVg3ZTgwTk5hQUdyY3pfX1FLUUJQUnhkLWVrSjVCNFQtUS11SmYxZUdtSWxHdzVIQ2h1UmZKd2VkU2JPaWpTYnk4Mk5aS0NyMEJBZ3Q0S3hIXw?oc=5",
       "published": "2026-12-28T09:01:15Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Globala handeln ökade i månadstakt i oktober (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95S3NfTGhxTlRZVnJWYXlFTW9XOTdKMHpDSndTOF9hSk9OemRBZFpKX3AyRzE2TWQ3dER4cDdxNEhrZ3djNTBEcC1iQ2pVbEF1THNnMnI3bnRkMFpYUkFF?oc=5",
-      "published": "2026-12-28T05:41:13Z"
     },
     {
       "ticker": "PARB.OL",
@@ -402,14 +402,6 @@
       "published": "2026-12-22T08:00:00Z"
     },
     {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Dette vil påvirke Oslo Børs tirsdag",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkx0RjkySGRNQktxdGR6MDJ1U21GLWRPZ3VfdmRQcFV0ZVFQNVZZTG1MeWlGNHNoTzZiaHQ1anpWbTdBZ00xSkpQcFZzQWVrNjRIbmJqZHdaenRjTEI1bTZIc0lNbXY5MVhKaDFjbktWcVBzYnBhYVRCQkFqbFNlTF9nXzZVVXV3T0hpRjl0M2hpY1E?oc=5",
-      "published": "2026-12-22T07:24:55Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Pareto Bank har pant på 300 millioner i konkursbegjært boligprosjekt",
@@ -426,12 +418,12 @@
       "published": "2026-12-21T12:12:43Z"
     },
     {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Konsumentförtroendet i Turkiet 85,6 i december (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zeGdOa01xNzBFN2owcmQzYkVhcFhKZ2Z1ZGF3MDlxRTQwS3VueWpYS3lDUmN5eVV2LWxpeU12TERmMnpvTXdBdEtrc0ZNT0lNanVSYWFRRUVUVnl6RmJv?oc=5",
-      "published": "2026-12-21T08:56:41Z"
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Selger unna forsvarsaksje",
+      "source": "E24",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZHV4ZnZfdUFqcHdEcEdhdEZTTTI3NXhNNElnMEVZc1RmUnBHZjRsM2ZCN3NuY0pmaWNHcWxlTmh2QW9LTEw1UnV4ZnpGbXUtZ1oyWlFlcFFwU0ZkRFYyMHI3TTdWYUlJNEltRDU5WVpUclk?oc=5",
+      "published": "2026-12-21T08:00:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -471,14 +463,6 @@
       "title": "Leilighetsprosjekt truet av konkurs – Pareto Bank har pant på 300 millioner",
       "source": "Dagens Næringsliv | DN",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3pFMTd3WGxGU1F1cFFGQUJ0Y2UxaVFaTUIwQWhkenN2amhnTHl2dHp2TEJUTW9JY2UtR2dKSVFRQTMyT3FqT09kQW8xS2k0ajBQeV85RmRBT180dS15YWtkc1BaZ200bjlwSkc1WFdjTlV6dWZuZnBBNzNiaXptRkkxV1YtM0c1eUJkeHc1QWN0RmtxQ3VtZTRSdU9sT1QzSkx4OTIwZWtHUHBDUUttVjFnck9teEJLbWthbGozcnVlUQ?oc=5",
-      "published": "2026-12-20T08:00:00Z"
-    },
-    {
-      "ticker": "PARB.OL",
-      "name": "Pareto Bank",
-      "title": "Låsesmed vil slå boligprosjekt konkurs",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlpQlVQc0VjY085UHRuc1lsaUp2QlVvYk5UZTZTRVluR04xNUtaLWc2R3QxYkRPbDcyWXpMSEh1b0pqTmRxYzJjZkNTeGlQRF9DdFRUU0IxcEVCMF9CSFR6aF9Lb1pjUmQtcXdxcnMxQWNOMi1YV0RtVGxnRi1RSkNfOWZkT3VkRV8wcTdFalhkUXlKTHc?oc=5",
       "published": "2026-12-20T08:00:00Z"
     }
   ],
