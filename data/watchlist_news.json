@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:53:12Z",
+  "updated": "2027-01-01T14:46:10Z",
   "items": [
     {
       "ticker": "BOL.ST",
@@ -178,14 +178,6 @@
       "published": "2026-12-31T10:41:18Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Superinvesterarna mot stora massan – så skiljer sig årets mest köpta och sålda aktier hos Avanza",
-      "source": "Börskollen",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNURJR2dHVnJlcVBkbGY4V2pvaExHNmgwNmZDOERXWldFbWRxdnpKbUJiVWVnMzMybFA0Vnl6a3BzdHFGYlNLMGFPeVhIWldtMno2WnpkeHp1YmtyS1pEdXViRDNqTVdVYTZKN2o3ZmE2dzU1cWVpcERrS1ZBc2NjNnhIbW94VG5KNWtTZVRHbWp2Mk42RUw2R3g0UmhFUGxrT25idkN2Vk5peG5sTEZsaG1zWklicjRVM2hrNURwWGZmMnItVUJMdkt0RQ?oc=5",
-      "published": "2026-12-31T10:00:00Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
@@ -240,6 +232,14 @@
       "source": "EFN",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mX3BjOVZsLXNzcUhCYWd3LUJYd3JmSDJXYTFCbjhRTTVZTF9EUmoyX2E4TGp4R243YWxPUjhDQUZ0RVF3S3hiZjZVRndZbENQZjNqallSb2JCODZSbk85VURja3NiYUNWeTA3UjE4VEM?oc=5",
       "published": "2026-12-30T18:18:04Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Nyårsquiz Börsåret 2026",
+      "source": "Affärsvärlden",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
+      "published": "2026-12-30T18:17:34Z"
     },
     {
       "ticker": "PARB.OL",
