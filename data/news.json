@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:39:16Z",
+  "updated": "2027-01-01T12:47:08Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -242,6 +242,14 @@
       "published": "2026-12-25T09:47:00Z"
     },
     {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Trøblete Hunter-motpart henter tidligere BP-sjef",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFRM1JHb2FuMm1wdnRyb0ZBV256M0MtZ1ZLQmtpeldiZjl6UnhQaGdpWGpnTjdMbkZSMGhwR0d4Zm8wWjNjalVWMkRnTTRyMDB0Zk9jVjgxbDhBSk92Mm1VcUEwTUNsTUN3dHpldm9MV1dXcVhib0xoQzFqOWVzMVNSa1lyaEpndV9IeEJxdUFORmFUamFTRmV5NEI0RGp0WUdqVQ?oc=5",
+      "published": "2026-12-25T09:41:50Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kapital-porteføljen suser oppover på vei ut av 2026",
@@ -336,14 +344,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZHlSZVJvTEV4ekhCNXNneXZ0RnNiazV5bTdYcUxtRFRNVlJ5OWVNV1lfVG9BRWZSLW1Mbm5vVWxTaDJXYThZMjM0dmJQVkVEQlJhdmtpZ1dmakowc0tKS2NaQ0NvUEo1ZlhMT1c1dzEtNHhXY19QRVlUNjQxNmNRbUZsQk5rZTFiT05WNnVQMzdsbV9ZTWc?oc=5",
       "published": "2026-12-22T12:14:28Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "Milliardkjøp kan halvere Okeas utbyttekapasitet",
-      "source": "Energiwatch.no",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYkRkOXo5b2tUZzZhRnZhbUNsOXkzaGRqRnRiczZOZ2I5MDdCSi1iYjEyRXBIa2ZlX0RfRGU1S01CZEZfMWhWS3BrODVxZUpyMGU1WUJ2YnhBd0tuYTMxMTdvajFJVGN0SG9qVA?oc=5",
-      "published": "2026-12-22T08:53:17Z"
     },
     {
       "ticker": "DFENS.OL",
@@ -458,5 +458,7 @@
       "published": "2026-12-18T12:33:22Z"
     }
   ],
-  "errors": []
+  "errors": [
+    "NELLY.ST: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
+  ]
 }
