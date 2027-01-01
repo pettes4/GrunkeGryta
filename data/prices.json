@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:45:09Z",
+  "updated": "2027-01-01T09:00:09Z",
   "quotes": {
     "ASMDEE-B.ST": {
       "price": 158.9,
@@ -100,9 +100,9 @@
       "symbol": "^DJI",
       "name": "Dow Jones",
       "currency": "USD",
-      "price": 49520.8,
+      "price": 49520.78,
       "previous_close": 49962.5,
-      "market_time": 1798750800
+      "market_time": 1798752641
     }
   ],
   "errors": []
