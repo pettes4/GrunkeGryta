@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:33:09Z",
+  "updated": "2027-01-01T18:40:06Z",
   "items": [
     {
       "ticker": "SMOP.OL",
@@ -32,6 +32,14 @@
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RKRTRwcVZYUVoyUjJuNjY2ZVRmVHVfU2s2UGhQOFNpV1FkMEJDei1iZW9jUkVjSzdWRDl0RkJydkNyVlNJMWJwUUp3QTh1YVh1ZVd3bHI5bE5TUFktZFAxYndmVmZwOXB6dmhhSnZISTBiX2JvMHY3N2pRTjhsTVZLNlNqeDgwYk1aVExLbTZTTzUwWTJQOXpGVEVQR00zcTZid05lMU1DMnVwYi1USUJrelBHYTRhOE5mNDVkU2NZR3BIYUhaNGk5RnFLaU11UTQzSnhoNA?oc=5",
       "published": "2027-01-01T06:30:00Z"
+    },
+    {
+      "ticker": "NAS.OL",
+      "name": "Norwegian Air Shuttle",
+      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWJEREN2enRQeXdrNHZOV29BX0lLclotUWh6aVlhbHo5STNPdU5TaFRRUUI5TkNMWXNhMDJhbWE0ZTV0U0h2bFBKYWlGc2wtR3p1dU5nZV8yei1pQnBNbVVYTDk4UmRxLWJMS0lpSGlGMFRXaWo0Z1VEQzVXMHBqTmZUemxxQmcwanZrQVVmOE1xS1djNVRza1lMSmFjS3FFcG8yZVV5cVNRSlk?oc=5",
+      "published": "2027-01-01T03:19:39Z"
     },
     {
       "ticker": "KMAR.OL",
