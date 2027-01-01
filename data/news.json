@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:54:56Z",
+  "updated": "2027-01-01T05:52:57Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -378,14 +378,6 @@
       "published": "2026-12-21T08:00:00Z"
     },
     {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
-      "title": "(+) Aksjetips fra Dine Penger – Oppdaterte aksjeråd nå",
-      "source": "VG",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZ3d5TVI3UkVOekdBSmZDbXRDdG1BTEdQSmZLRW9rQUhBZEhRdzFMaUFnd0hsczFfZlhVd3pYa09hLUw5Z3dYVlAybmcwMnhVb2VPOUk4bTU1MzRjR2RSQ3hjQW5nenUtYjFseWZ0Zw?oc=5",
-      "published": "2026-12-21T08:00:00Z"
-    },
-    {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
       "title": "Låsesmed begjærer leilighetsprosjekt på Kongsberg konkurs",
@@ -416,6 +408,14 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWhPM2N0U1F0RFdzTVV6ak5GRXpqeTFwNUtWbV9qTE5XVUpEdkhmVU9LMU41emFjVjFRRkJ5VzhxRjBBU2VIbXltcHlPN1VwWll2dFlxYnVJOXlUSVhMN0ZMOEszWlIzQzdVYXppVHZMN3ItM292Sk1oV0hreUZZQ29KXzgyUQ?oc=5",
       "published": "2026-12-18T12:33:22Z"
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Naboene tapte klagen mot Vår Energis hovedkontor",
+      "source": "EiendomsWatch",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SR01NcllndS0xTkpVVTBycXVQaThENG5PbXF2RDM4N2t5YkFHR1NGZ2xxMzEtNXFkSnFER2ZEaElaTENkUHRQTG9DUzBsRGZ2T1M0dDlIU2JGYldPX2RtMlBidi1NVFV6MjRySGpQOHA?oc=5",
+      "published": "2026-12-18T11:43:21Z"
     },
     {
       "ticker": "NELLY.ST",
@@ -480,14 +480,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGNMalRBWGRicENOTnI0VHFPcUNzV3NJekVveEREckZnVllFdU9lN3pWck0xb0NJdzNBeUN3cEpsa0JHdmRjb20zcnAwUWZURXh0bzNaZjZZcWUxUGFXcks2ajI3UTVTM3dNaFdfMHlOVFp5TURKWmdkVDA0STJYQzNHdDc3d1FzaVdPaUtvWEhWT2Q0Wnc5WGs0VQ?oc=5",
       "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "NAS.OL",
-      "name": "Norwegian Air Shuttle",
-      "title": "Olav Kristian Falnes | Aksjebeholdning og transaksjoner",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRVVUpITzV1UDdUSTRTdnlxREp3VXlDTG5GMUxRR09sVmtKMHNTMmRkMEl0Y2RidnEza2U5Q0UwQzNIY01jSlE2dnBLOXZ0VGJJci1uTV9NMFlJbTVTbFlzMjJoX291OElDcW1VYzdHaHR0dEJTcU9TTUI2MWRWOWZLZXRmeV9aNlRKaHlKYmQ4SF9hVHc?oc=5",
-      "published": "2026-12-18T05:43:40Z"
     }
   ],
   "errors": []
