@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:29:40Z",
+  "updated": "2027-01-01T05:31:41Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -107,14 +107,14 @@
       "revenue": 232800000,
       "profit_margin": 0.89132005,
       "price_to_book": 1.4216124,
-      "target_price": 148.08777,
+      "target_price": 148.91339,
       "analysts": 1,
       "currency": "NOK",
       "financial_currency": "USD"
     },
     "AMBEA.ST": {
       "market_cap": 18312306688,
-      "pe": 20.639698,
+      "pe": 20.895237,
       "forward_pe": 25.995262,
       "ev_ebitda": 17.278,
       "ebitda": 1750000000,
@@ -130,7 +130,7 @@
     },
     "BOL.ST": {
       "market_cap": 129032544256,
-      "pe": 9.088,
+      "pe": 9.042786,
       "forward_pe": 14.91303,
       "ev_ebitda": 5.107,
       "ebitda": 28746999808,
@@ -170,7 +170,7 @@
       "price_to_book": 5.2394705,
       "dividend_yield": 0.0073,
       "debt_to_equity": 35.525,
-      "target_price": 105.81808,
+      "target_price": 105.93818,
       "analysts": 6,
       "currency": "NOK",
       "financial_currency": "EUR"
@@ -198,18 +198,18 @@
       "price_to_book": 2.4679275,
       "dividend_yield": 0.0,
       "debt_to_equity": 125.937,
-      "target_price": 3.1192658,
+      "target_price": 3.1366563,
       "analysts": 2,
       "currency": "NOK",
       "financial_currency": "USD"
     },
     "NDRA": {
-      "market_cap": 6089642,
-      "forward_pe": -1.3355263,
-      "ev_ebitda": -0.714,
+      "market_cap": 5969650,
+      "forward_pe": -1.3092105,
+      "ev_ebitda": -0.697,
       "ebitda": -6958493,
       "profit_margin": 0.0,
-      "price_to_book": 1.1707035,
+      "price_to_book": 1.1476356,
       "dividend_yield": 0.0,
       "debt_to_equity": 7.623,
       "target_price": 25.0,
@@ -218,23 +218,23 @@
       "financial_currency": "USD"
     },
     "ASML": {
-      "market_cap": 527124267008,
-      "pe": 33.653297,
-      "forward_pe": 21.348152,
-      "ev_ebitda": 1798.27,
+      "market_cap": 521967403008,
+      "pe": 33.324066,
+      "forward_pe": 21.139301,
+      "ev_ebitda": 1780.671,
       "ebitda": 16181000192,
       "revenue": 39473500160,
       "profit_margin": 0.34135,
-      "price_to_book": 1174.3485,
-      "dividend_yield": 0.0068,
+      "price_to_book": 1162.8597,
+      "dividend_yield": 0.0069,
       "debt_to_equity": 8.897,
-      "target_price": 1947.1416,
+      "target_price": 1939.3341,
       "analysts": 17,
       "currency": "USD",
       "financial_currency": "EUR"
     },
     "KMAR.OL": {
-      "pe": 22.608395,
+      "pe": 22.767607,
       "forward_pe": 18.626545,
       "ev_ebitda": 16.114,
       "ebitda": 3422000128,
@@ -259,7 +259,7 @@
       "price_to_book": 4.1604795,
       "dividend_yield": 0.0,
       "debt_to_equity": 11.309,
-      "target_price": 20.217676,
+      "target_price": 20.327341,
       "analysts": 11,
       "currency": "NOK",
       "financial_currency": "USD"
