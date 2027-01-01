@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:01:30Z",
+  "updated": "2027-01-01T08:09:12Z",
   "items": [
     {
       "ticker": "KMAR.OL",
@@ -84,6 +84,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASML) Stock Price Today, Chart & Market Cap 2026",
+      "source": "KuCoin",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LdFJ1UVVTaDRINnR0eU41WDdIUV94VWlsVXFBWWxIZkxLUlBHLVJ2QjBRV1VYUkJVeGxLcnJLc0xVM296aTlkd0hB?oc=5",
+      "published": "2026-12-31T17:51:54Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkNyVjZnV1MtUlhkc0lDV3ItU1YzcTVXS3AyNHhKN3VMNGlJbC12VFd6VFM5eVd4REtheVNZSkcxWWRLQVVzRXVVZWlXa3ptTnVLY1dacXJHbUpfX0pmSnlEYm10OWFfRVk3Y2JXa2xacl93YU9xcEZ0MmFOdUp4LVo3ek9ZZHhWM0plVGVXa3Jhb3BoSkxBdHpEMzVJa2lmRXNaX3lfUVdmaTF5NXJHZTJRMzdaeUFaUDk4YUJfZW9fM3E4RlBwdjFURQ?oc=5",
@@ -144,6 +152,14 @@
       "source": "Dagens PS",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdm50QWE3NS1uOThza0U2RGNVQzB5b3M0enRUd2xucV9NbEU3Wnl4cXY5cmxhOWpyQXY5ckxtcHFvaElOMnJmcmhuamRhZl9yU1ctckNuS2I4eHpZWHJMOE85bVNqRlpUcnpXUk5JeEEwSFB0UUxEMDR1c21XUmd6YnRhZDd2amtiNHUwd0FuSEVGc2RnVDMxYg?oc=5",
       "published": "2026-12-31T10:41:18Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Superinvesterarna mot stora massan – så skiljer sig årets mest köpta och sålda aktier hos Avanza",
+      "source": "Börskollen",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNURJR2dHVnJlcVBkbGY4V2pvaExHNmgwNmZDOERXWldFbWRxdnpKbUJiVWVnMzMybFA0Vnl6a3BzdHFGYlNLMGFPeVhIWldtMno2WnpkeHp1YmtyS1pEdXViRDNqTVdVYTZKN2o3ZmE2dzU1cWVpcERrS1ZBc2NjNnhIbW94VG5KNWtTZVRHbWp2Mk42RUw2R3g0UmhFUGxrT25idkN2Vk5peG5sTEZsaG1zWklicjRVM2hrNURwWGZmMnItVUJMdkt0RQ?oc=5",
+      "published": "2026-12-31T10:00:00Z"
     },
     {
       "ticker": "ASML",
@@ -210,28 +226,12 @@
       "published": "2026-12-30T18:18:04Z"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Nyårsquiz Börsåret 2026",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
-      "published": "2026-12-30T18:17:34Z"
-    },
-    {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
       "title": "How Much ASML Do You Really Get Through 3 ETFs?",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmMxNV8wa2ozalZSeVBfMVZZWmpVQ3ZnQWR5eUc5U3hwakpvdjFQQ1BDVldsbTd4YW94VWd4NTJPZmhINjV1R0x3MWk1cnVtR2U0cXNyUGdVOUMweDhzZjhOR0E2T1g5MHhqN2tDM3l4S3ptVERXSWhQSXpzbllveF9aT3ZEU3RvdGlpZEJzYUhsdw?oc=5",
       "published": "2026-12-30T18:07:55Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "SK Hynix to Buy $7B ASML DUV Tools",
-      "source": "Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzZGOUxZTzBGOXBNZlNvaUlGdEdFc2tJSUprZXk0c0JWdk9tSDd5U1FWMno1UkUwcVBuOHFXRkp4NUcyeHhvZ21KWWNiSUNEZHoxUVRlWFZQMUFkRTVkdzFxOTBoRzN5X1Q0c3BhUXZpRFRpbzNnbzN0Tkt6YUZlckM4bw?oc=5",
-      "published": "2026-12-30T16:07:00Z"
     },
     {
       "ticker": "PARB.OL",
@@ -464,25 +464,7 @@
       "source": "The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYkMtMC1OSUNOTVR0Q2UzanZPeWZvbVFwTGZiR0FpZEJJal9sQkNLZjRnV09KTGVBQXNFbzdTMkt0eTZ4TDhXWE1qbndFMmNCWmZyYXI5WlM1eVBVN0wzRDhEQU00cFJfd0dUNEhrZFkyMjRack5JTVhSRlhnczE0NmJJc1ZQaE1aZFREZm9YaXFRZzQ1WGJwTEhCX1dFT0s3MzlBTGxyR0FucVd0akFkcHhSQnZwQTRrNUZ0dTE0eEpock40TVljVzhOM0tZc2R0ZHdGWlN1cDRnY0RTRnA3TjR4bjBJbXZLZ3R6LS1QeVB3czhtZ0h0ZHFnamE5YUU4RmZLUW1SMA?oc=5",
       "published": "2026-12-18T21:26:16Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "SEB höjer riktkursen för Ambea till 250 kronor (233), upprepar köp (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMDRiUENMamRQUFBVeDBLd00xMUhSM3ZNcjRScUZfNUZtSWtHWFJHcHNxakQzN21FdmpmUUxSVXAzWWRyOTFDLTBvb3FNYmxWMjN1UVUyNmpFOWk5ZmZj?oc=5",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "ticker": "AMBEA.ST",
-      "name": "Ambea AB (publ)",
-      "title": "Vi skördar vinster bland aktieråden – plockar in ett gruvbolag",
-      "source": "Privata Affärer",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0JBckQzWDVBNWxkTWNCNGRtVFNEaGlNdHdLNUJHU2hsem14WV9GZ3J3QWZYTnlYWFQyMUczc2l2bzBPbXdCQ2k5U3pueFhubmxnc3ZOd1NJOXN3cjk2YkNxVnJFM2trRzdvNldXQVBVYXh4U1htUnA2ZGJxa202T1ZWTnBxV0VnV205dDhySGNhQ2JYdFIxVXhRS2dJWXp6UzR3dW9WME1kUy11ZkFpLWw0d1NnRV9R?oc=5",
-      "published": "2026-12-18T08:00:00Z"
     }
   ],
-  "errors": [
-    "ASML: HTTP Error 429: Too Many Requests (beholder forrige nyheter)"
-  ]
+  "errors": []
 }
