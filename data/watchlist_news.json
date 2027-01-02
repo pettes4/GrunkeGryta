@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:33:08Z",
+  "updated": "2027-01-02T10:30:41Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -88,6 +88,14 @@
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RKRTRwcVZYUVoyUjJuNjY2ZVRmVHVfU2s2UGhQOFNpV1FkMEJDei1iZW9jUkVjSzdWRDl0RkJydkNyVlNJMWJwUUp3QTh1YVh1ZVd3bHI5bE5TUFktZFAxYndmVmZwOXB6dmhhSnZISTBiX2JvMHY3N2pRTjhsTVZLNlNqeDgwYk1aVExLbTZTTzUwWTJQOXpGVEVQR00zcTZid05lMU1DMnVwYi1USUJrelBHYTRhOE5mNDVkU2NZR3BIYUhaNGk5RnFLaU11UTQzSnhoNA?oc=5",
       "published": "2027-01-01T06:30:00Z"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Nvidia och SpaceX blev småspararnas mest köpta aktier 2026",
+      "source": "Finanstid",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjZGR2UwVFFfZFotTnEtS2FaekQtOUpMNzU5LWhoaVNVdHJGZTZhZWZnc0pNdUQwdm1qNUlIQTltaEhNdGotYWtvZXBpVXJJajE1Y2k4N254RWo4cnFrTThEWEN1VjA2R3ZteGJyUUJTeHRTNXB2eUYtTm1wbl85bFZ5R1FKZw?oc=5",
+      "published": "2027-01-01T01:02:42Z"
     },
     {
       "ticker": "NDRA",
@@ -268,9 +276,9 @@
     {
       "ticker": "BOL.ST",
       "name": "Boliden AB (publ)",
-      "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
+      "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
       "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck5Dd2ZFVHh1M2gyTnNaSms4a0pZcXhQeFVtU25ueW5kWDJ0ek5Xek5aZ01ZWUYzTzYyN2pIUDBIOURFaDNGQUxFZFp0SDBvUVYwWXVlUy11T1JXNXpFdlVsUzdiOVVwSENtYVVKenBWQ3NnY2RDZ3VFX0NPSmxOV3lGc3g3VllVdFdzNFE5YVozRTBuSC0yZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5",
       "published": "2026-12-30T14:01:47Z"
     },
     {
@@ -288,14 +296,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cEdsYUNDTTQ2eTRiTE11bTlLandla1B6dXo1S0EtQWhwRnVCaWlyT3hrRkYydTVMM3RNaXJ5OW55N0VROHRkSlFaSDNvQ21rUi1yUTd3VEhPMkVURUR1N1IxN0JNODJlTU1BYlA0bjRVdXRlNnAw?oc=5",
       "published": "2026-12-30T10:52:56Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Nyårsquiz Börsåret 2026",
-      "source": "Affärsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
-      "published": "2026-12-30T10:52:43Z"
     },
     {
       "ticker": "SALME.OL",
