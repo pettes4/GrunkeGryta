@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-02T06:46:31Z",
+  "updated": "2027-01-02T07:48:57Z",
   "items": [
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Macéus: Fonder för den riskvillige",
+      "source": "Placera.se",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHBQTDZCZXpwQW5uY2NWb3prLVc4TUlZcTZieHQyUGNmdm13X0FPb2J2dU04TXpqYkE3Z3JTd0VxVVMxRU41bUJJM2hXaE1sX0lGTWhScEVfMDh3QmpjSUJlNjc3SEdRY2xVS2c3dHJ0YU5LS3pCdElkeEVqcUs4dQ?oc=5",
+      "published": "2027-01-02T07:00:40Z"
+    },
     {
       "ticker": "PARB.OL",
       "name": "Pareto Bank",
