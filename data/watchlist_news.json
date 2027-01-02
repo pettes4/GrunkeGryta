@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:27:55Z",
+  "updated": "2027-01-02T12:38:56Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -148,10 +148,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "ENDRA Life Sciences Extends Noble Africa Merger Deadline | NDRA SEC Filing - Form 425",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWUVxVFpZeDN6bDlzVFpZTXJaZTVueE56WUFEblNraHNmb0lYR3FGXy0yWDJYaW8tTWlfRU1XcEVCSnFZdW5CU29LeWNIQ21DV1hYLXAxOGc0MGdIUEVuZ1ZEWXdmVGk1SzctLWV0YWxkQlFHN3RDbGd5VzQ1TEpzV0JoaG04cXQ1NDdDTUZkNzNqR0FjZ1dJWW9ncDEzQ1FxOVRHZlpXLWExTkU5RGd3VnpaanNldG1FOUh1T3ZvUzAwUQ?oc=5",
-      "published": "2026-12-31T21:19:33Z"
+      "title": "NDRA: ENDRA Life Sciences Inc. filed SEC Form 8-K: Entry into a...",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUlfMW5zVWk3VThLZzdqZVZMbWE1Vi1sTkRaMElxdzlsZ29Ba203dHlha0xLU2lNVnp6S3JZTURUcVBNalpDSWJmRmVMWUh4S1BrMzEyeTB5c3VCNUdSZFZtbktxTFlEZG5oWEFMS1ZoTGtFZDNJOUpmMjRBeC1zU0NuWHZsUEhzbWhMbHdoeDBIcUVwTVJhWDFsSjY?oc=5",
+      "published": "2026-12-31T21:25:15Z"
     },
     {
       "ticker": "NDRA",
@@ -160,6 +160,14 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOby1GNjFWQnBsaEdTeHdmSWQwdGNDYW9IcmRZOUIzZ05faGRhaDFSWnpka0dReW15b3hmcWtiaVJFNmdwR2tsTFVsUlctUk5YUnVNaEJGRnAxOGxDejBCU282NjQ1cS1aaHByMHBjNjBQWFhPT0p4SU1JX1F3SHZTOURSMWpTMUtLNVNKcUFQRExZbGNneHZsVEpXNUkyWmstTVIxY0FPeVhPdmNxYkdDcXVzUVI4cmQ2NXYxOHliSmlkMDAzbE01dXlseGZ4QUpfdnVMc1g1anlUTzQ?oc=5",
       "published": "2026-12-31T21:17:39Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "title": "ASML Holding (ASML) Stock Forecast & Analyst Price Targets",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrUkpaZHJVMGFPMFg0amdNeUxDZk9fazUyV29XdkhiNDVkSFRsQW9EQ0VCYkxpbVM4NENtUlVfX3lRcHRka2lCdHNtNkFCME9xRTVqOFlhMFQ?oc=5",
+      "published": "2026-12-31T21:00:00Z"
     },
     {
       "ticker": "BOL.ST",
@@ -200,14 +208,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTF9raktfQmhiemJNWFk0SXpiQ0Q2LWh6YnF6WWZkUjhaZzBtSi1DMTVpUGZTLW9oSVp2eW13alRMazhvdGM1QlpHdWlQYlREUERMOHlpUkNCV0tHU3l1QnVObGNFRXp2NmRhaEpmWUItVmNqMHUwNHcyMjlYM0Y5ME5iSFNRcHcxY293d0FOM3ZHY1lMMDN6dDRXT01Bcy0yS0I1UGlUN3J0NkxPeFlJc2JhU1E?oc=5",
       "published": "2026-12-31T13:55:16Z"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Holding N.V. (ASML) Is a Trending Stock: Facts to Know Before Betting on It",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeHlGNk9tTnNfZTJacTJRVmNWdVN1cmUxRlBtV0E1ckpUSE5tcTNPWHV3RXZWNklmRVlfWGVkVHdLYWR5OVB3c3VqVzdOR0pnLW16aGk0QnFadDVPc2VWZlQzT1FHbmpTenRDOERrQi14c1dzSWFZbmx3Z3F5NE9uUFdVM1Y5dDdFZE45aUJWWQ?oc=5",
-      "published": "2026-12-31T13:00:05Z"
     },
     {
       "ticker": "SALME.OL",
@@ -386,6 +386,14 @@
       "published": "2026-12-24T08:58:01Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-24T08:00:00Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
@@ -428,18 +436,10 @@
     {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime ASA",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
       "title": "Ragnvald Risans mange lodd: – Da ser vi minst 50 prosent oppside",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmRhVTZpVWRiaThXcEtvcnRRQ01lRllET1pYcTR0QW9xdGdEU1NyektKMEwzbjBDU3dfNE1CSDRQTDFxZmZBc0VFcnlPQWlWMWlkaWJsLWZBRzBEQW1rSnhlQVI5TWxyWGUzUnBEMTUyUmYyMG42eFR1UndRYWpSTWpEOHdMbzI5Vzd4T3IwZlg4Q2hkSi1pU1RwUEFMemdSYm1XSG5ldHV4WmN3S1VyT1BuRks5QQ?oc=5",
-      "published": "2026-12-23T06:12:09Z"
+      "published": "2026-12-23T08:00:00Z"
     },
     {
       "ticker": "AHTS.OL",
