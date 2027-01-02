@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:48:57Z",
+  "updated": "2027-01-02T08:38:51Z",
   "items": [
     {
       "ticker": "ASMDEE-B.ST",
@@ -128,14 +128,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRDd5Z0xlWmdRbzlaYzNkeFBORl9EdnBtSElLeHh2N2VpUkpQd1c1ZGx5d2d0UDZsdlZDSG1jNHV6RDUtaGxiSkZQTVc1YnFyRGE3MGNyeC0zNk5xcEMtXzl5MlVYSzVxUEluLUpQc2gxUTJOSDZLLUtUY01TeGladGtJeS1HeGRIeUZFWg?oc=5",
       "published": "2026-12-30T13:53:06Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Cybersäkerhetsaktier stiger i förhandeln i USA (Finwire News)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTWx0ekUySWE1UWNTVW5qNjFNUFdFZUZRZW0xNGZZN3dQVTQ0VDh1dzlOZ1g1cEdxSVBKUC02TXJpUDhRd1NBTkZzNUxZSDhRVE1IbGRuQ0wwODFqdFVZ?oc=5",
-      "published": "2026-12-30T12:56:31Z"
     },
     {
       "ticker": "VAR.OL",
@@ -322,6 +314,14 @@
       "published": "2026-12-25T09:41:50Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-24T08:00:00Z"
+    },
+    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kapital-porteføljen suser oppover på vei ut av 2026",
@@ -376,14 +376,6 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zYnJhaXlEc2NhQ2l4RmVOOGFkM3djdDRKTl9tMlFoYUpQM3hZRHZvMnBxM3JZZVVrdkRJcVB3MF90aDU1RmlqTGFqeVJrX1FuVGQ3YjJ0ck1VWUc0d0l6LUVLN3RtU1NvZ2dn?oc=5",
       "published": "2026-12-23T07:40:13Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Ragnvald Risans mange lodd: – Da ser vi minst 50 prosent oppside",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmRhVTZpVWRiaThXcEtvcnRRQ01lRllET1pYcTR0QW9xdGdEU1NyektKMEwzbjBDU3dfNE1CSDRQTDFxZmZBc0VFcnlPQWlWMWlkaWJsLWZBRzBEQW1rSnhlQVI5TWxyWGUzUnBEMTUyUmYyMG42eFR1UndRYWpSTWpEOHdMbzI5Vzd4T3IwZlg4Q2hkSi1pU1RwUEFMemdSYm1XSG5ldHV4WmN3S1VyT1BuRks5QQ?oc=5",
-      "published": "2026-12-23T06:12:09Z"
     },
     {
       "ticker": "DFENS.OL",

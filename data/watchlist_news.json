@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:49:33Z",
+  "updated": "2027-01-02T08:39:06Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -148,10 +148,10 @@
     {
       "ticker": "NDRA",
       "name": "ENDRA Life Sciences Inc.",
-      "title": "NDRA: ENDRA Life Sciences Inc. filed SEC Form 8-K: Entry into a...",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUlfMW5zVWk3VThLZzdqZVZMbWE1Vi1sTkRaMElxdzlsZ29Ba203dHlha0xLU2lNVnp6S3JZTURUcVBNalpDSWJmRmVMWUh4S1BrMzEyeTB5c3VCNUdSZFZtbktxTFlEZG5oWEFMS1ZoTGtFZDNJOUpmMjRBeC1zU0NuWHZsUEhzbWhMbHdoeDBIcUVwTVJhWDFsSjY?oc=5",
-      "published": "2026-12-31T21:25:15Z"
+      "title": "ENDRA Life Sciences Extends Noble Africa Merger Deadline | NDRA SEC Filing - Form 425",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWUVxVFpZeDN6bDlzVFpZTXJaZTVueE56WUFEblNraHNmb0lYR3FGXy0yWDJYaW8tTWlfRU1XcEVCSnFZdW5CU29LeWNIQ21DV1hYLXAxOGc0MGdIUEVuZ1ZEWXdmVGk1SzctLWV0YWxkQlFHN3RDbGd5VzQ1TEpzV0JoaG04cXQ1NDdDTUZkNzNqR0FjZ1dJWW9ncDEzQ1FxOVRHZlpXLWExTkU5RGd3VnpaanNldG1FOUh1T3ZvUzAwUQ?oc=5",
+      "published": "2026-12-31T21:19:33Z"
     },
     {
       "ticker": "NDRA",
@@ -386,20 +386,20 @@
       "published": "2026-12-24T08:58:01Z"
     },
     {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime ASA",
+      "title": "Han har fått sjefsjobb i Ålesund",
+      "source": "aesby.no",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
+      "published": "2026-12-24T08:00:00Z"
+    },
+    {
       "ticker": "SALME.OL",
       "name": "Salmon Evolution ASA",
       "title": "(+) 13 tonn slam gikk urenset ut fra Salmon Evolution",
       "source": "LandbasedAQ.no",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY015ZGMwZzdqcGdPdklnVl80WWEtVi12MWh6UWk1Zi1VM1BvRExIcDJCSlJ6VTNrYVBtRGk4aElqNzVvSkU3Vk9jUXRCOWtZZDVNSFpjUFdtX3JQaE44UWI5X3FKR1o1UmU2cExrNnNYYWk2b1lkZ3ViM0RhTjZLYVg0dkFNamtoUXV4NTB3a1lVNUh4QWRUNWMtMGZuaEpDckhDaVNxQy1LMVZNNmgxRzFKUzNRMFZEaXd1OQ?oc=5",
       "published": "2026-12-24T06:43:57Z"
-    },
-    {
-      "ticker": "AHTS.OL",
-      "name": "AHTS Group Ltd.",
-      "title": "AHTS Group Ltd. ( “AHTS”) – Resolution to Issue Deferred Consideration Shares",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc19EOWNNbnlFUnlQREdhaEE5WmtWNGUzZWR4UzdiSm9jYS1tWXZWY3lzSTRSbFlGOW1KYkZsQmw0Y1lyLXlQbGpqUjY2eVBtdGZOYW4zU2EtYnVhbDRPalNHT0szbHBYeTJWZ05wRGcyR0xrUFlIeFNGWHpGQVBoRExoa0Z3RmowZEI4ZlloVFZfZjRHVTg0UkJTSndwcDdlUjdQb1pDdzd6cUk2bXcwcEpxb2xKaExORTFiQlVTOU9YQTdLMWJhbm02eFAxa2VBX21rUkpnbmVVRWhRdlJpbmNjalBWTVpmaXdfaXp6eGxWZw?oc=5",
-      "published": "2026-12-23T15:45:00Z"
     },
     {
       "ticker": "KIT.OL",
@@ -440,14 +440,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFRBZmJfUXlkT3BVSmx5Q2ZDZ0ljUGswc2tyOE5TdEFMTkNyZV9yMmJCWVNFNVFBUENjVjFYajNBSXpUR193M3N6SjJqTDZBbC1SVmp4eDhxUnJtTUZweXF4MTZySnRXM0M0X21pWVZhTDlZbDRFOTZWQUNESVpwSU9Nb3VRQldyVDNQSlZ1WTFETVJ6Z1lwWS1kdTN2ZktfWnZjbmhnQS1QLTg2MzRlOHNfRzQwN20ydWhJVWdaOA?oc=5",
       "published": "2026-12-23T08:00:00Z"
-    },
-    {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime ASA",
-      "title": "Ragnvald Risans mange lodd: – Da ser vi minst 50 prosent oppside",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmRhVTZpVWRiaThXcEtvcnRRQ01lRllET1pYcTR0QW9xdGdEU1NyektKMEwzbjBDU3dfNE1CSDRQTDFxZmZBc0VFcnlPQWlWMWlkaWJsLWZBRzBEQW1rSnhlQVI5TWxyWGUzUnBEMTUyUmYyMG42eFR1UndRYWpSTWpEOHdMbzI5Vzd4T3IwZlg4Q2hkSi1pU1RwUEFMemdSYm1XSG5ldHV4WmN3S1VyT1BuRks5QQ?oc=5",
-      "published": "2026-12-23T06:12:09Z"
     },
     {
       "ticker": "AHTS.OL",
