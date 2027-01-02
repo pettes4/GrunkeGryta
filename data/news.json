@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:30:26Z",
+  "updated": "2027-01-02T11:27:41Z",
   "items": [
     {
       "ticker": "VAR.OL",
@@ -314,14 +314,6 @@
       "published": "2026-12-25T08:00:00Z"
     },
     {
-      "ticker": "KMAR.OL",
-      "name": "Kongsberg Maritime",
-      "title": "Han har fått sjefsjobb i Ålesund",
-      "source": "aesby.no",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVpSW80RF85R2hRaF85X2tBLTZHM2hscUlQY1NhZjhpMXRjY1JPU2piVThzR2owbnF1R0NoNGk3VTBIRFJTaDdoUFNVMVhiYlN3LV9tWmJNSDN4UXM1dUxrZnI0ZTdkc0NzNFdmdG55RWJPd3ZHMzVtLTFHeWRtUFd2eHY3dDFldkE?oc=5",
-      "published": "2026-12-24T08:00:00Z"
-    },
-    {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
       "title": "Kapital-porteføljen suser oppover på vei ut av 2026",
@@ -338,12 +330,20 @@
       "published": "2026-12-23T16:39:22Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Analytiker spår Oslo Børs svakt opp",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
+      "published": "2026-12-23T08:00:00Z"
+    },
+    {
       "ticker": "KMAR.OL",
       "name": "Kongsberg Maritime",
       "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
+      "published": "2026-12-23T08:00:00Z"
     },
     {
       "ticker": "PROT.OL",
@@ -351,14 +351,6 @@
       "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Analytiker spår Oslo Børs svakt opp",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9EYXNuRmt5a3ZPaXpxVEloRFIzUDdkYzVrY3lLS1NmZDREUWtrdVVEcXFhM3lGamlLTGRBcVc4bXpGUnFpSzgwUFBYenF6enpoamRraElLa3AzWTREMUVVSzAtY2M5eDU0ME1meEpLM2VlaXA3YkZQMGdQSXJKSGIyS3V0emk2VThCUmJubGkwWXc?oc=5",
       "published": "2026-12-23T08:00:00Z"
     },
     {
@@ -376,6 +368,14 @@
       "source": "Energiwatch.no",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zYnJhaXlEc2NhQ2l4RmVOOGFkM3djdDRKTl9tMlFoYUpQM3hZRHZvMnBxM3JZZVVrdkRJcVB3MF90aDU1RmlqTGFqeVJrX1FuVGQ3YjJ0ck1VWUc0d0l6LUVLN3RtU1NvZ2dn?oc=5",
       "published": "2026-12-23T07:40:13Z"
+    },
+    {
+      "ticker": "KMAR.OL",
+      "name": "Kongsberg Maritime",
+      "title": "Ragnvald Risans mange lodd: – Da ser vi minst 50 prosent oppside",
+      "source": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmRhVTZpVWRiaThXcEtvcnRRQ01lRllET1pYcTR0QW9xdGdEU1NyektKMEwzbjBDU3dfNE1CSDRQTDFxZmZBc0VFcnlPQWlWMWlkaWJsLWZBRzBEQW1rSnhlQVI5TWxyWGUzUnBEMTUyUmYyMG42eFR1UndRYWpSTWpEOHdMbzI5Vzd4T3IwZlg4Q2hkSi1pU1RwUEFMemdSYm1XSG5ldHV4WmN3S1VyT1BuRks5QQ?oc=5",
+      "published": "2026-12-23T06:12:09Z"
     },
     {
       "ticker": "DFENS.OL",
