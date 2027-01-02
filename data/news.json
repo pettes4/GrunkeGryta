@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-02T08:38:51Z",
+  "updated": "2027-01-02T09:32:54Z",
   "items": [
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi",
+      "title": "Venter oljeprishopp etter angrep mot Iran: – Potensielt et kraftig tilbakeslag for oljemarkedet (+)",
+      "source": "Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc2FFNkF1Q1FIR25uMXdHXzQ0SlZDN3BEeUxPVXRQV19ZLWRpNlp0VGkxTmlQMHJ1VHh5YTFNUnhEVjJidm8tOU9mU0hicGNjaFdlYVRMWDFEelhpZ25yMXlvQV82Tk82MHU0cnRtS3RrZHozNVQ1Z2x0LTJjRHp0SmFDRVZBQkFFakVwS1hDdGlsMWljUEgtUTFTWk4tTWxMX1FOV1VibGF5WUZsMXgtdWFha3pyNG50SnVHSnhRdE1NdENxaDY0OWFFa1ZMVWtmYV9ZX3RveWVUbDA?oc=5",
+      "published": "2027-01-02T07:49:00Z"
+    },
     {
       "ticker": "ASMDEE-B.ST",
       "name": "Asmodee",
@@ -44,14 +52,6 @@
     {
       "ticker": "PROT.OL",
       "name": "Protector Forsikring",
-      "title": "Nordnets kunder økte aksjeeksponeringen i desember - Nvidia mest kjøpt og Frontline mest solgt",
-      "source": "Cision News",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RKRTRwcVZYUVoyUjJuNjY2ZVRmVHVfU2s2UGhQOFNpV1FkMEJDei1iZW9jUkVjSzdWRDl0RkJydkNyVlNJMWJwUUp3QTh1YVh1ZVd3bHI5bE5TUFktZFAxYndmVmZwOXB6dmhhSnZISTBiX2JvMHY3N2pRTjhsTVZLNlNqeDgwYk1aVExLbTZTTzUwWTJQOXpGVEVQR00zcTZid05lMU1DMnVwYi1USUJrelBHYTRhOE5mNDVkU2NZR3BIYUhaNGk5RnFLaU11UTQzSnhoNA?oc=5",
-      "published": "2027-01-01T06:30:00Z"
-    },
-    {
-      "ticker": "VAR.OL",
-      "name": "Vår Energi",
       "title": "Nordnets kunder økte aksjeeksponeringen i desember - Nvidia mest kjøpt og Frontline mest solgt",
       "source": "Cision News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2RKRTRwcVZYUVoyUjJuNjY2ZVRmVHVfU2s2UGhQOFNpV1FkMEJDei1iZW9jUkVjSzdWRDl0RkJydkNyVlNJMWJwUUp3QTh1YVh1ZVd3bHI5bE5TUFktZFAxYndmVmZwOXB6dmhhSnZISTBiX2JvMHY3N2pRTjhsTVZLNlNqeDgwYk1aVExLbTZTTzUwWTJQOXpGVEVQR00zcTZid05lMU1DMnVwYi1USUJrelBHYTRhOE5mNDVkU2NZR3BIYUhaNGk5RnFLaU11UTQzSnhoNA?oc=5",
