@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:31:41Z",
+  "updated": "2027-01-02T05:19:55Z",
   "events": [
     {
       "ticker": "PARB.OL",
@@ -228,7 +228,7 @@
       "price_to_book": 1162.8597,
       "dividend_yield": 0.0069,
       "debt_to_equity": 8.897,
-      "target_price": 1939.3341,
+      "target_price": 1937.9025,
       "analysts": 17,
       "currency": "USD",
       "financial_currency": "EUR"
