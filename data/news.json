@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:42:16Z",
+  "updated": "2027-01-02T03:41:16Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -162,11 +162,19 @@
       "published": "2026-12-30T10:07:04Z"
     },
     {
+      "ticker": "DFENS.OL",
+      "name": "Fjord Defence Group",
+      "title": "Aksjedesk | Fjord Defence Group kursmål 2027: 5% oppside – anbefaling og aksjea...",
+      "source": "TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JRHBvaFBEMmZpbnBOMzEwa2xhODA5WjZWTnVYcTVxMEVEVFdhdmU2Q21KWjdOYlpHWk5pM29QMnUwMExJczVjaV9jR1VGbFF5?oc=5",
+      "published": "2026-12-30T08:00:00Z"
+    },
+    {
       "ticker": "SMOP.OL",
       "name": "Smartoptics Group",
       "title": "Oslo Børs stiger på årets siste handelsdag",
       "source": "Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmV1STlKdkRMakFFWVVFRi1DMmdNMllTSGdvWmZkUnM1NndreVh3SXNlMEt2RG5Lam4tcUVWdnNWY2JsUGtXdWc2anhpSnFyNFB6U3VjQ1JHcHNoeVIybkcwcFN1akhxWk4wZFhEZjV2dDFDRjBIZHVDMUR5VFl2OHd6N2wzMHNxc3BOYWNZN2otWkdRZjZfdUQ5MWxHTXQ1X3JqRW00TDdEUWs4dlE5MnNSTWdCYkd4aEdJNDdLRFk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWk1ka05FMXB2cGF6djFIdk14MGxRUTZLMmt0bGw5RWJoMXQ1VTFzbUpUVjJHd3c5b0xaNFlPVGs3X0gzTDBGcmNudGlvT2tOQmV0NWdteTViMXhVSjhaU21mRmI3ZlZyWEZnd3RrN0pnbkNMOEluRWNxYXE2RzRnbm5tbURzazduOERQcnh3SXlRMnEtYmVLM2FvWQ?oc=5",
       "published": "2026-12-29T23:02:00Z"
     },
     {
@@ -320,14 +328,6 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0UydEUydm1CUXRpZDFyNjEteldhYjZ1SFZrRTh3SURSdjZoaUVqb2p5cjItRnZBOFI0M1FqOWo1Z2VaaFRpb09PQTRkZDJCVnVva1RNOVhWNUxyNjFJd3RpaXVfdnNPS1RKWGoyaW9sQzJmemQxY2JkY3BKaGttVUJBUldFZw?oc=5",
       "published": "2026-12-23T16:39:22Z"
-    },
-    {
-      "ticker": "DFENS.OL",
-      "name": "Fjord Defence Group",
-      "title": "Tusenvis aksjonærer strømmet til: Dette er julens mest populære aksjer",
-      "source": "Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0JubnJaTDhqeE92YkdSVExfc3N2eHVFNkFGaDlycnpPOTRmLVdnNm8wSlIyNDBJeUxuQzFkZzQzdDVheGRJY2xpSEc3OEtnb3RDdUo5cmh5cFMtbWFNSnJleGhTUmlNYTRlSm5mMmVoZ2N6bDl5X1JBQUR3TzFGTEs0TW1tZ2xFVlhPX1NaUk1PSEpJUlhfMzNWTXRhTUhYekNQUVhpNXJLOHVTTlNYUGlaN3lWNDZ1RVJJaC1KNkp1Znc?oc=5",
-      "published": "2026-12-23T11:03:25Z"
     },
     {
       "ticker": "KMAR.OL",
