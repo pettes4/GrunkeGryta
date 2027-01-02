@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:47:04Z",
+  "updated": "2027-01-02T01:52:11Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -172,6 +172,14 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
+      "title": "ASML Holding NV (ASML) Stock Price Today, Chart & Market Cap 2026",
+      "source": "KuCoin",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LdFJ1UVVTaDRINnR0eU41WDdIUV94VWlsVXFBWWxIZkxLUlBHLVJ2QjBRV1VYUkJVeGxLcnJLc0xVM296aTlkd0hB?oc=5",
+      "published": "2026-12-31T17:51:54Z"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
       "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkNyVjZnV1MtUlhkc0lDV3ItU1YzcTVXS3AyNHhKN3VMNGlJbC12VFd6VFM5eVd4REtheVNZSkcxWWRLQVVzRXVVZWlXa3ptTnVLY1dacXJHbUpfX0pmSnlEYm10OWFfRVk3Y2JXa2xacl93YU9xcEZ0MmFOdUp4LVo3ek9ZZHhWM0plVGVXa3Jhb3BoSkxBdHpEMzVJa2lmRXNaX3lfUVdmaTF5NXJHZTJRMzdaeUFaUDk4YUJfZW9fM3E4RlBwdjFURQ?oc=5",
@@ -242,12 +250,12 @@
       "published": "2026-12-31T10:41:18Z"
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcVZGZVgyQ0NjSC00Vk5XNF8wT2w1ZzRCcHM5Yllfa3ZNZEc2eGxJQU5YTGxHaEJseFc0LXh0Z3lTMUZOVHM3UkZ3MmV3QmNOX2hiLV9MMURyNW1peWhUcnZ5clZHa1ZjT0tqcmV3RlVFSjJTVWZSNEIwTVFocXRob2daeFF4VjNXQzZmVzNQeVBXUmdrTVBYeVZkaUdFWXJZcWJRYWRnSm1qN3Z6M2lhYk1TY2xkVnU5SEkwSUZ0cHdtSDMyaVlPbnNzR3Z1MkRRNFE0R3JqVWFFSHhZUjJndElQUmRHLW5mVlAtQ2RiM0V5UQ?oc=5",
-      "published": "2026-12-31T09:41:17Z"
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "title": "Stockholmsbörsen på grönt årets sista handelsdag",
+      "source": "EFN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mX3BjOVZsLXNzcUhCYWd3LUJYd3JmSDJXYTFCbjhRTTVZTF9EUmoyX2E4TGp4R243YWxPUjhDQUZ0RVF3S3hiZjZVRndZbENQZjNqallSb2JCODZSbk85VURja3NiYUNWeTA3UjE4VEM?oc=5",
+      "published": "2026-12-31T10:16:43Z"
     },
     {
       "ticker": "BOL.ST",
@@ -280,14 +288,6 @@
       "source": "Affärsvärlden",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
       "published": "2026-12-30T18:17:34Z"
-    },
-    {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
-      "source": "Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5",
-      "published": "2026-12-30T14:01:47Z"
     },
     {
       "ticker": "PARB.OL",
