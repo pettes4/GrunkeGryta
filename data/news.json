@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:37:55Z",
+  "updated": "2027-01-02T06:46:31Z",
   "items": [
     {
       "ticker": "PARB.OL",
@@ -96,6 +96,14 @@
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1BPZVBPeG1KRWJnUnc0Z21SdkNmMllLRTViTVBZNHd0a0FsZXlnRXVhNHBLMXV2WUJpLW9YT2MxSUktLTFzMUkxODJZZU5GNTBwZVJrd2ZmOWVYcWs0aHctN0xYcUpOWDRwc0puc3Z6WllZQUVsZzhEY21OY25YLXVKd3N1X2tXWHppMGhTbE5qUlhlN2daUFBuQQ?oc=5",
       "published": "2026-12-30T18:18:09Z"
+    },
+    {
+      "ticker": "ASMDEE-B.ST",
+      "name": "Asmodee",
+      "title": "Xspray Pharma lämnar sin uppdaterade ansökan om marknadsgodkännande för Dasynoc till FDA (Finwire News)",
+      "source": "Aktiellt",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqbml5bnprUlZOZHJpcXR4b1hOb2xucUl3RWpYUnpNYnFqRXllb1lsN0t4eUhKTDg0bllNTV9LeGN2UUVFZHM4RHpoSUVIMkZURFpmMzV1R09sOUpIUjI4?oc=5",
+      "published": "2026-12-30T14:41:32Z"
     },
     {
       "ticker": "NAS.OL",
@@ -248,14 +256,6 @@
       "source": "Kronstadposten",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzFKRmpaaEstQmhEU2ZnNmxXWHVkai1jS2wwR0thTlVabVZKY0gwWHAtcTlHSHhWMS1mOFdpeDRnRzBKanQ1ZzB5RUpIU1JJRHVXdG15XzZpUnBPRXNFLXZmbHJ2c1pnZnplS0VjTjVzV1BIVThNdF9Fb09WekRZeVFkcENSU19lWEtFLW02LXJBOG05S2thMUNTQQ?oc=5",
       "published": "2026-12-28T16:58:07Z"
-    },
-    {
-      "ticker": "ASMDEE-B.ST",
-      "name": "Asmodee",
-      "title": "Micropos Medicals vd köper aktier för nära 100 000 kronor (FinWire Smallcap)",
-      "source": "Aktiellt",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42ZjRWencwdmRoWWNjbmZQcVdLdGlhMzYwSFRfSFFraVgwTFNxbkVmSkM5eG1fYTRmYVM2VU1ydzlXVGdSMmVzZWhfMDlQMk1EMGg5NW5paEZTc3doZXJF?oc=5",
-      "published": "2026-12-28T10:56:13Z"
     },
     {
       "ticker": "SCATC.OL",
